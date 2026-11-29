@@ -107,7 +107,10 @@ Every long-running service is stateless, exposes `/healthz` (liveness), and drai
 ## Deploying
 
 Each repo's CI tests every PR and, on `main`, pushes `ghcr.io/divyajain987/<repo>:<sha>` and `:latest`.
-Each repo also has a `railway.json`, so it can be added to one Railway project as its own service.
+
+- **AWS:** [deploy-aws.md](deploy-aws.md) walks through deploying everything into your own AWS account
+  with one CloudFormation stack (ECS Fargate, RDS, ALB, Secrets Manager).
+- **Railway:** each repo also has a `railway.json`, so it can be added to one Railway project as its own service.
 
 Deploy order for a change that spans services (normally you deploy just one):
 
