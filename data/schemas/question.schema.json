@@ -1,0 +1,137 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/divyajain987/owlmate/blob/main/data/schemas/question.schema.json",
+  "title": "OwlMate Question",
+  "description": "Schema for a single question in the OwlMate question bank",
+  "type": "object",
+  "required": ["id", "grade", "subject", "chapter_no", "sub_topic", "type", "difficulty", "bloom_level", "stem", "correct_answer", "explanation", "marks"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique question ID: {grade}-{subject_code}-ch{nn}-{type_code}-{seq}. E.g. g6-ss-ch08-mcq-001",
+      "pattern": "^g\\d+-[a-z]+-ch\\d+-[a-z]+-\\d+$"
+    },
+    "grade": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12,
+      "description": "School grade (1–12)"
+    },
+    "subject": {
+      "type": "string",
+      "enum": ["social-science", "science", "maths", "english", "hindi", "sanskrit"],
+      "description": "Subject slug"
+    },
+    "chapter_no": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Chapter number within the subject"
+    },
+    "chapter_title": {
+      "type": "string",
+      "description": "Chapter title as it appears in the NCERT textbook"
+    },
+    "sub_topic": {
+      "type": "string",
+      "description": "Sub-topic or section heading within the chapter. Use textbook section names where possible."
+    },
+    "type": {
+      "type": "string",
+      "enum": ["mcq", "short", "long", "true_false", "fill_blank", "match", "diagram", "source_based"],
+      "description": "Question type"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard"],
+      "description": "Difficulty level: easy = recall/direct, medium = application, hard = analysis/evaluation"
+    },
+    "bloom_level": {
+      "type": "string",
+      "enum": ["remember", "understand", "apply", "analyse", "evaluate", "create"],
+      "description": "Bloom's taxonomy cognitive level"
+    },
+    "stem": {
+      "type": "string",
+      "minLength": 10,
+      "description": "The question text shown to the student"
+    },
+    "options": {
+      "type": "array",
+      "description": "Answer options for MCQ / match / true_false questions",
+      "items": {
+        "type": "object",
+        "required": ["key", "text"],
+        "properties": {
+          "key": { "type": "string", "maxLength": 1, "description": "Option label: A, B, C, D" },
+          "text": { "type": "string", "description": "Option text" }
+        }
+      },
+      "minItems": 2,
+      "maxItems": 4
+    },
+    "correct_answer": {
+      "description": "For MCQ/true_false: option key (e.g. 'A'). For short/long: model answer text. For fill_blank: the missing word/phrase.",
+      "oneOf": [
+        { "type": "string" },
+        { "type": "array", "items": { "type": "string" } }
+      ]
+    },
+    "marking_rubric": {
+      "type": "array",
+      "description": "For short/long answers: list of marking points, each worth stated marks",
+      "items": {
+        "type": "object",
+        "required": ["point", "marks"],
+        "properties": {
+          "point": { "type": "string", "description": "What the student must include" },
+          "marks": { "type": "number", "minimum": 0.5 }
+        }
+      }
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Explanation shown after the student answers — why this answer is correct"
+    },
+    "marks": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 10,
+      "description": "Maximum marks for this question"
+    },
+    "source": {
+      "type": "string",
+      "enum": ["curated", "ai_reviewed", "featured"],
+      "default": "curated",
+      "description": "Question origin and review status. 'curated' = manually written, highest trust."
+    },
+    "ncert_ref": {
+      "type": "string",
+      "description": "NCERT textbook page reference, e.g. 'p.126' or 'pp.130-131'"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Optional free-form tags for filtering, e.g. ['map', 'diagram', 'important']"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the question was added (YYYY-MM-DD)"
+    },
+    "contributor": {
+      "type": "string",
+      "description": "GitHub username of contributor. Leave blank if added by maintainer."
+    }
+  },
+  "if": {
+    "properties": { "type": { "const": "mcq" } }
+  },
+  "then": {
+    "required": ["options"],
+    "properties": {
+      "correct_answer": { "type": "string", "maxLength": 1 }
+    }
+  }
+}
