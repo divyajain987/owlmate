@@ -1,6 +1,6 @@
 # 🦉 OwlMate
 
-> Your child's wise study companion — CBSE Grade 6 exam preparation with AI-powered practice, weakness detection, and a parent dashboard.
+> Your child's wise study companion: CBSE Grade 6 exam preparation with AI-powered practice, weakness detection, and a parent dashboard.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Data License: CC BY-SA 4.0](https://img.shields.io/badge/Data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
@@ -8,7 +8,8 @@
 
 ## What is OwlMate?
 
-OwlMate helps students prepare for exams **chapter by chapter** and practice **cumulative** tests — the way a home tutor would. Parents get a live dashboard showing exactly where their child is struggling and what to do about it.
+OwlMate helps students prepare for exams **chapter by chapter** and practice **cumulative** tests, the way a
+home tutor would. Parents get a live dashboard showing where their child is struggling and what to do about it.
 
 **Key features:**
 - 📝 Chapter-wise MCQ + subjective question practice
@@ -21,154 +22,72 @@ OwlMate helps students prepare for exams **chapter by chapter** and practice **c
 - 📚 NCERT syllabus auto-sync + PDF/camera/QR content upload
 - 🔄 Self-improving question bank with feedback loop
 
-**Starting with:** CBSE Grade 6 · Social Science, Science, Maths, English  
+**Starting with:** CBSE Grade 6 · Social Science, Science, Maths, English
 **Extending to:** All CBSE grades (same schema, zero code changes)
 
 ---
 
-## Quick Start
+## Repositories
 
-### Prerequisites
-- Node.js 20+
-- Python 3.11+
-- Docker + Docker Compose (for local full-stack)
-- A [Supabase](https://supabase.com) project (free tier)
-- An API key from [Anthropic](https://console.anthropic.com) or [OpenAI](https://platform.openai.com)
+OwlMate is a set of independently deployable services. **This repo** holds the architecture docs,
+service key tooling, and local full-stack setup.
 
-### 1. Clone & install
+| Repo | What it is |
+|---|---|
+| [owlmate-web](https://github.com/divyajain987/owlmate-web) | Next.js web app |
+| [owlmate-gateway](https://github.com/divyajain987/owlmate-gateway) | Public API: sign-in checks, rate limits, orchestration |
+| [owlmate-data](https://github.com/divyajain987/owlmate-data) | Data layer: the only service with database access |
+| [owlmate-ai](https://github.com/divyajain987/owlmate-ai) | AI answer evaluation and question drafting (Claude) |
+| [owlmate-db](https://github.com/divyajain987/owlmate-db) | Versioned database migrations |
+| [owlmate-qbank](https://github.com/divyajain987/owlmate-qbank) | Question bank (CC BY-SA) and its sync job: **contribute questions here** |
 
-```bash
-git clone https://github.com/divyajain987/owlmate.git
-cd owlmate
-npm install          # installs all workspace packages
-pip install -r apps/ai-service/requirements.txt
-```
-
-### 2. Configure environment
-
-```bash
-cp .env.example .env.local
-# Fill in your Supabase URL, anon key, and LLM API key
-```
-
-### 3. Run locally
-
-```bash
-# Option A: Everything with Docker Compose
-docker compose up
-
-# Option B: Individual services
-npm run dev:web      # Next.js on http://localhost:3000
-npm run dev:api      # API server on http://localhost:3001
-npm run dev:ai       # AI service on http://localhost:3002
-```
-
-### 4. Seed the database
-
-```bash
-npm run db:push      # Apply schema to Supabase
-npm run db:seed      # Import Grade 6 SS question bank
-```
+How they fit together, how they authenticate to each other, and how each one scales:
+**[docs/architecture.md](docs/architecture.md)**.
 
 ---
 
-## Project Structure
+## Run the whole stack locally
 
+Prerequisites: Docker, Node 22+, and a [Supabase](https://supabase.com) project (free tier) for sign-in.
+
+```bash
+git clone git@github.com:divyajain987/owlmate.git && cd owlmate
+./scripts/clone-all.sh                  # clones the service repos next to this one
+node scripts/gen-service-keys.mjs       # one keypair per service → .secrets/ (git-ignored)
+cp .env.example .env                    # Supabase URL/keys and ANTHROPIC_API_KEY
+docker compose up --build
 ```
-owlmate/
-├── apps/
-│   ├── web/                    # Next.js 14 frontend
-│   │   └── src/
-│   │       ├── app/            # App Router pages
-│   │       ├── components/     # UI, student, parent, admin, bot components
-│   │       ├── lib/            # Supabase client, utils
-│   │       └── hooks/          # Custom React hooks
-│   │
-│   ├── api/                    # Node.js / Express API
-│   │   └── src/
-│   │       ├── routes/         # auth, questions, attempts, papers, progress
-│   │       ├── services/       # business logic
-│   │       └── middleware/     # auth, rate-limit, error handling
-│   │
-│   └── ai-service/             # Python FastAPI — LLM calls
-│       ├── routes/             # /evaluate, /diagnose, /generate, /ocr
-│       ├── services/           # LLM clients, RAG, OCR, bot engine
-│       └── prompts/            # Versioned prompt templates
-│
-├── packages/
-│   ├── qbank/                  # Question bank utilities (validate, import, export)
-│   └── shared/                 # Shared TypeScript types used by web + api
-│
-├── data/
-│   ├── schemas/
-│   │   └── question.schema.json   # JSON Schema for all question files
-│   └── grade6/
-│       ├── social-science/     # ch01.json … ch12.json
-│       ├── science/
-│       ├── maths/
-│       └── english/
-│
-├── scripts/
-│   ├── ncert-scraper.py        # Pull NCERT PDFs for all Grade 6 subjects
-│   ├── seed-db.ts              # Import data/ into Supabase
-│   └── embed-chapters.py       # Chunk + embed textbook for RAG
-│
-├── .github/
-│   ├── workflows/
-│   │   ├── ci.yml              # Lint + test on every PR
-│   │   ├── validate-qbank.yml  # Validate data/**/*.json against schema
-│   │   ├── deploy-web.yml      # Deploy to Vercel on push to main
-│   │   └── deploy-api.yml      # Deploy API Docker image to Railway
-│   └── ISSUE_TEMPLATE/
-│       ├── add-questions.md
-│       ├── wrong-answer.md
-│       └── request-subject.md
-│
-├── docs/                       # Architecture, contributing guides
-├── docker-compose.yml
-├── package.json                # Workspace root
-├── .env.example
-├── CONTRIBUTING.md
-├── LICENSE                     # MIT (code)
-└── LICENSE-DATA                # CC BY-SA 4.0 (question bank)
+
+- Web app: http://localhost:3000
+- API: http://localhost:8080
+- Postgres, `data` and `ai` are deliberately **not** reachable from your machine, as in production.
+
+Check that everything works end to end (dev setups that use `SUPABASE_JWT_SECRET`):
+
+```bash
+GATEWAY_URL=http://localhost:8080 SUPABASE_JWT_SECRET=... node scripts/smoke-test.mjs
 ```
+
+To work on one service, run just that service from its own repo (each README explains how) and point it at the others.
 
 ---
 
-## Contributing Questions
+## Contributing
 
-The question bank lives in `data/grade6/` as JSON files. **You don't need to know how to code** to contribute questions.
-
-1. Fork this repo
-2. Copy `data/schemas/question.schema.json` to understand the format
-3. Add your questions to the right chapter file (e.g. `data/grade6/social-science/ch08.json`)
-4. Open a Pull Request — the CI bot will validate your JSON automatically
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
-
----
-
-## Deployment
-
-| Service | Platform | Free tier |
-|---------|----------|-----------|
-| Frontend (Next.js) | Vercel | ✅ Hobby |
-| API (Node.js) | Railway | ✅ $5 credit |
-| AI Service (Python) | Railway | ✅ $5 credit |
-| Database | Supabase | ✅ 500 MB |
-| File Storage | Supabase Storage | ✅ 1 GB |
+- **Questions:** the question bank lives in [owlmate-qbank](https://github.com/divyajain987/owlmate-qbank).
+  You don't need to code. See its [CONTRIBUTING.md](https://github.com/divyajain987/owlmate-qbank/blob/main/CONTRIBUTING.md).
+- **Code:** open an issue in the relevant service repo, then a PR there. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
 ## License
 
-- **Code:** MIT License — see [LICENSE](LICENSE)
-- **Question bank data:** Creative Commons BY-SA 4.0 — see [LICENSE-DATA](LICENSE-DATA)
-
----
+- **Code:** MIT License. See [LICENSE](LICENSE)
+- **Question bank data:** Creative Commons BY-SA 4.0. See [LICENSE-DATA](LICENSE-DATA)
 
 ## Acknowledgements
 
-Question content is derived from NCERT textbooks published by the National Council of Educational Research and Training (NCERT), India, available at [ncert.nic.in](https://ncert.nic.in).
+Question content is derived from NCERT textbooks published by the National Council of Educational Research and
+Training (NCERT), India, available at [ncert.nic.in](https://ncert.nic.in).
 
 Built with ❤️ for every parent helping their child study at the dining table.
