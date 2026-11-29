@@ -1,57 +1,94 @@
-version: '3.9'
+# Full OwlMate stack for local development.
+#
+# Expects the service repos checked out next to this one:
+#   ../owlmate-db  ../owlmate-data  ../owlmate-ai  ../owlmate-gateway  ../owlmate-qbank  ../owlmate-web
+# (scripts/clone-all.sh does that), keys in .secrets/ (scripts/gen-service-keys.mjs),
+# and settings in .env (copy .env.example).
+#
+# Networks mirror production: only gateway and web are reachable from your machine.
+# Postgres, data and ai sit on an internal network with no published ports.
+
+name: owlmate
 
 services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: owlmate
+      POSTGRES_PASSWORD: owlmate
+      POSTGRES_DB: owlmate
+    volumes: [pgdata:/var/lib/postgresql/data]
+    networks: [internal]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "owlmate"]
+      interval: 3s
+      retries: 20
+
+  db-migrate:
+    build: ../owlmate-db
+    environment:
+      DATABASE_URL: postgres://owlmate:owlmate@postgres:5432/owlmate?sslmode=disable
+    networks: [internal]
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  data:
+    build: ../owlmate-data
+    env_file: [.secrets/data.env]
+    environment:
+      DATABASE_URL: postgres://owlmate:owlmate@postgres:5432/owlmate?sslmode=disable
+    networks: [internal]
+    depends_on:
+      db-migrate: { condition: service_completed_successfully }
+    deploy: { replicas: 2 }
+
+  ai:
+    build: ../owlmate-ai
+    env_file: [.secrets/ai.env]
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    # `egress` lets it reach the Anthropic API; nothing can reach it from outside.
+    networks: [internal, egress]
+
+  qbank-sync:
+    build: ../owlmate-qbank
+    env_file: [.secrets/qbank.env]
+    environment:
+      DATA_SERVICE_URL: http://data:8081
+    networks: [internal]
+    depends_on: [data]
+    restart: on-failure
+
+  gateway:
+    build: ../owlmate-gateway
+    env_file: [.secrets/gateway.env]
+    environment:
+      DATA_SERVICE_URL: http://data:8081
+      AI_SERVICE_URL: http://ai:8082
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_JWKS_URL: ${SUPABASE_JWKS_URL:-}
+      SUPABASE_JWT_SECRET: ${SUPABASE_JWT_SECRET:-}
+      CORS_ORIGINS: http://localhost:3000
+      TRUST_PROXY: 0
+    ports: ["8080:8080"]
+    networks: [internal, edge]
+    depends_on: [data, ai]
+
   web:
     build:
-      context: ./apps/web
-      dockerfile: Dockerfile.dev
-    ports:
-      - "3000:3000"
-    volumes:
-      - ./apps/web:/app
-      - /app/node_modules
-      - /app/.next
-    environment:
-      - NEXT_PUBLIC_SUPABASE_URL=${NEXT_PUBLIC_SUPABASE_URL}
-      - NEXT_PUBLIC_SUPABASE_ANON_KEY=${NEXT_PUBLIC_SUPABASE_ANON_KEY}
-      - NEXT_PUBLIC_APP_URL=http://localhost:3000
-    depends_on:
-      - api
+      context: ../owlmate-web
+      args:
+        NEXT_PUBLIC_GATEWAY_URL: http://localhost:8080
+        NEXT_PUBLIC_SUPABASE_URL: ${SUPABASE_URL:-}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${SUPABASE_ANON_KEY:-}
+    ports: ["3000:3000"]
+    networks: [edge]
 
-  api:
-    build:
-      context: ./apps/api
-      dockerfile: Dockerfile.dev
-    ports:
-      - "3001:3001"
-    volumes:
-      - ./apps/api:/app
-      - /app/node_modules
-    environment:
-      - SUPABASE_URL=${NEXT_PUBLIC_SUPABASE_URL}
-      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY}
-      - JWT_SECRET=${JWT_SECRET}
-      - API_SECRET=${API_SECRET}
-      - AI_SERVICE_URL=http://ai-service:3002
-      - PORT=3001
-    depends_on:
-      - ai-service
+networks:
+  internal:
+    internal: true
+  edge: {}
+  egress: {}
 
-  ai-service:
-    build:
-      context: ./apps/ai-service
-      dockerfile: Dockerfile.dev
-    ports:
-      - "3002:3002"
-    volumes:
-      - ./apps/ai-service:/app
-    environment:
-      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
-      - OPENAI_API_KEY=${OPENAI_API_KEY}
-      - LLM_PROVIDER=${LLM_PROVIDER:-anthropic}
-      - LLM_EVAL_MODEL=${LLM_EVAL_MODEL:-claude-haiku-4-5}
-      - LLM_GEN_MODEL=${LLM_GEN_MODEL:-claude-sonnet-4-5}
-      - SUPABASE_URL=${NEXT_PUBLIC_SUPABASE_URL}
-      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY}
-      - OCR_PROVIDER=${OCR_PROVIDER:-llm}
-      - PORT=3002
+volumes:
+  pgdata: {}
