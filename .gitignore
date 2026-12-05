@@ -58,3 +58,4 @@ data/grade6/**/*.embeddings.json
 
 # AWS deploy settings (deploy/aws/config.example.env)
 deploy/aws/config.env
+deploy/ec2/config.env
