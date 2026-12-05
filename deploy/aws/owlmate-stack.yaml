@@ -1,24 +1,10 @@
 AWSTemplateFormatVersion: "2010-09-09"
 Description: >-
   OwlMate on AWS: VPC, RDS Postgres, ECS Fargate services (web, gateway, data, ai),
-  one-off task definitions (db migrations, qbank sync), HTTPS load balancer and autoscaling.
-  See docs/deploy-aws.md.
+  one-off task definitions (db migrations, qbank sync), a load balancer serving the app and API
+  on one address over plain HTTP (no domain yet), and autoscaling. See docs/deploy-aws.md.
 
 Parameters:
-  AppDomain:
-    Type: String
-    Description: Domain for the web app, e.g. app.owlmate.in
-  ApiDomain:
-    Type: String
-    Description: Domain for the public API, e.g. api.owlmate.in
-  CertificateArn:
-    Type: String
-    Description: ACM certificate (same region) covering AppDomain and ApiDomain
-  HostedZoneId:
-    Type: String
-    Default: ""
-    Description: Route 53 hosted zone for the domains. Leave empty to create DNS records yourself.
-
   WebImage:
     Type: String
     Default: ghcr.io/divyajain987/owlmate-web:latest
@@ -44,6 +30,9 @@ Parameters:
   SupabaseJwksUrl:
     Type: String
     Description: e.g. https://abcdefgh.supabase.co/auth/v1/.well-known/jwks.json
+  SupabaseAnonKey:
+    Type: String
+    Description: The project's anon (publishable) key. Public by design; the web app hands it to browsers.
 
   GatewayKeySecretArn:
     Type: String
@@ -64,6 +53,12 @@ Parameters:
   DbInstanceClass:
     Type: String
     Default: db.t4g.micro
+  DbEngineVersion:
+    Type: String
+    Default: "17.9"
+    Description: >-
+      Postgres version. up.sh picks the newest 17.x RDS offers in the region when it creates the
+      stack, then keeps it (aws rds describe-db-engine-versions --engine postgres).
   DbMultiAz:
     Type: String
     Default: "false"
@@ -84,9 +79,6 @@ Parameters:
     Type: Number
     Default: 6
     Description: Upper bound for CPU-based autoscaling of each service
-
-Conditions:
-  HasHostedZone: !Not [!Equals [!Ref HostedZoneId, ""]]
 
 Resources:
   # ── Network ─────────────────────────────────────────────────────
@@ -195,10 +187,9 @@ Resources:
   AlbSecurityGroup:
     Type: AWS::EC2::SecurityGroup
     Properties:
-      GroupDescription: Public load balancer
+      GroupDescription: Public load balancer (HTTP only until a domain and certificate are added)
       VpcId: !Ref Vpc
       SecurityGroupIngress:
-        - { IpProtocol: tcp, FromPort: 443, ToPort: 443, CidrIp: 0.0.0.0/0 }
         - { IpProtocol: tcp, FromPort: 80, ToPort: 80, CidrIp: 0.0.0.0/0 }
   WebSecurityGroup:
     Type: AWS::EC2::SecurityGroup
@@ -247,7 +238,6 @@ Resources:
   DbSecret:
     Type: AWS::SecretsManager::Secret
     Properties:
-      Name: !Sub "${AWS::StackName}/db-master"
       Description: OwlMate RDS master credentials
       GenerateSecretString:
         SecretStringTemplate: '{"username": "owlmate"}'
@@ -265,7 +255,7 @@ Resources:
     UpdateReplacePolicy: Snapshot
     Properties:
       Engine: postgres
-      EngineVersion: "17.11" # check current versions: aws rds describe-db-engine-versions --engine postgres
+      EngineVersion: !Ref DbEngineVersion
       DBInstanceClass: !Ref DbInstanceClass
       AllocatedStorage: "20"
       MaxAllocatedStorage: 100
@@ -381,6 +371,10 @@ Resources:
           PortMappings: [{ ContainerPort: 3000 }]
           Environment:
             - { Name: PORT, Value: "3000" }
+            # Public settings, read at runtime. The gateway is on the same address under /v1.
+            - { Name: GATEWAY_URL, Value: "" }
+            - { Name: SUPABASE_URL, Value: !Ref SupabaseUrl }
+            - { Name: SUPABASE_ANON_KEY, Value: !Ref SupabaseAnonKey }
           LogConfiguration:
             LogDriver: awslogs
             Options:
@@ -410,7 +404,7 @@ Resources:
             - { Name: AI_SERVICE_URL, Value: "http://ai.owlmate.internal:8082" }
             - { Name: SUPABASE_URL, Value: !Ref SupabaseUrl }
             - { Name: SUPABASE_JWKS_URL, Value: !Ref SupabaseJwksUrl }
-            - { Name: CORS_ORIGINS, Value: !Sub "https://${AppDomain}" }
+            - { Name: CORS_ORIGINS, Value: !Sub "http://${LoadBalancer.DNSName},http://localhost:3000" }
             - { Name: TRUST_PROXY, Value: "1" }
           Secrets:
             - { Name: SERVICE_PRIVATE_KEY_B64, ValueFrom: !Ref GatewayKeySecretArn }
@@ -554,7 +548,10 @@ Resources:
               awslogs-region: !Ref AWS::Region
               awslogs-stream-prefix: qbank-sync
 
-  # ── Public HTTPS load balancer: app.<domain> → web, api.<domain> → gateway ──
+  # ── Public load balancer: /v1/* → gateway, everything else → web, on one address ──
+  # Plain HTTP for now: there is no domain to get a certificate for. Sign-in tokens therefore
+  # cross the internet unencrypted. Add a domain + ACM certificate and an HTTPS listener before
+  # anyone other than the family uses it (docs/deploy-aws.md, "Adding a domain and HTTPS").
   LoadBalancer:
     Type: AWS::ElasticLoadBalancingV2::LoadBalancer
     Properties:
@@ -569,20 +566,7 @@ Resources:
       LoadBalancerArn: !Ref LoadBalancer
       Port: 80
       Protocol: HTTP
-      DefaultActions:
-        - Type: redirect
-          RedirectConfig: { Protocol: HTTPS, Port: "443", StatusCode: HTTP_301 }
-  HttpsListener:
-    Type: AWS::ElasticLoadBalancingV2::Listener
-    Properties:
-      LoadBalancerArn: !Ref LoadBalancer
-      Port: 443
-      Protocol: HTTPS
-      SslPolicy: ELBSecurityPolicy-TLS13-1-2-2021-06
-      Certificates: [{ CertificateArn: !Ref CertificateArn }]
-      DefaultActions:
-        - Type: fixed-response
-          FixedResponseConfig: { StatusCode: "404", ContentType: text/plain, MessageBody: not found }
+      DefaultActions: [{ Type: forward, TargetGroupArn: !Ref WebTargetGroup }]
   WebTargetGroup:
     Type: AWS::ElasticLoadBalancingV2::TargetGroup
     Properties:
@@ -603,25 +587,18 @@ Resources:
       HealthCheckPath: /healthz
       TargetGroupAttributes:
         - { Key: deregistration_delay.timeout_seconds, Value: "30" }
-  WebRule:
-    Type: AWS::ElasticLoadBalancingV2::ListenerRule
-    Properties:
-      ListenerArn: !Ref HttpsListener
-      Priority: 10
-      Conditions: [{ Field: host-header, HostHeaderConfig: { Values: [!Ref AppDomain] } }]
-      Actions: [{ Type: forward, TargetGroupArn: !Ref WebTargetGroup }]
   GatewayRule:
     Type: AWS::ElasticLoadBalancingV2::ListenerRule
     Properties:
-      ListenerArn: !Ref HttpsListener
-      Priority: 20
-      Conditions: [{ Field: host-header, HostHeaderConfig: { Values: [!Ref ApiDomain] } }]
+      ListenerArn: !Ref HttpListener
+      Priority: 10
+      Conditions: [{ Field: path-pattern, PathPatternConfig: { Values: ["/v1/*"] } }]
       Actions: [{ Type: forward, TargetGroupArn: !Ref GatewayTargetGroup }]
 
   # ── Long-running services (each deploys and scales on its own) ──
   WebService:
     Type: AWS::ECS::Service
-    DependsOn: WebRule
+    DependsOn: HttpListener
     Properties:
       ServiceName: web
       Cluster: !Ref Cluster
@@ -771,31 +748,11 @@ Resources:
         TargetValue: 60
         PredefinedMetricSpecification: { PredefinedMetricType: ECSServiceAverageCPUUtilization }
 
-  # ── DNS (only when a Route 53 hosted zone is given) ──
-  AppDnsRecord:
-    Type: AWS::Route53::RecordSet
-    Condition: HasHostedZone
-    Properties:
-      HostedZoneId: !Ref HostedZoneId
-      Name: !Ref AppDomain
-      Type: A
-      AliasTarget:
-        DNSName: !GetAtt LoadBalancer.DNSName
-        HostedZoneId: !GetAtt LoadBalancer.CanonicalHostedZoneID
-  ApiDnsRecord:
-    Type: AWS::Route53::RecordSet
-    Condition: HasHostedZone
-    Properties:
-      HostedZoneId: !Ref HostedZoneId
-      Name: !Ref ApiDomain
-      Type: A
-      AliasTarget:
-        DNSName: !GetAtt LoadBalancer.DNSName
-        HostedZoneId: !GetAtt LoadBalancer.CanonicalHostedZoneID
-
 Outputs:
+  AppUrl:
+    Description: The web app; the API is at the same address under /v1
+    Value: !Sub "http://${LoadBalancer.DNSName}"
   LoadBalancerDns:
-    Description: Point AppDomain and ApiDomain here (CNAME) if you don't use Route 53
     Value: !GetAtt LoadBalancer.DNSName
   ClusterName:
     Value: !Ref Cluster

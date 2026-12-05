@@ -44,8 +44,8 @@ service key tooling, and local full-stack setup.
 How they fit together, how they authenticate to each other, and how each one scales:
 **[docs/architecture.md](docs/architecture.md)**.
 
-Deploying to your own AWS account (ECS Fargate, RDS, one CloudFormation stack):
-**[docs/deploy-aws.md](docs/deploy-aws.md)**.
+Deploying to your own AWS account (ECS Fargate, RDS, one CloudFormation stack), with one command up and
+one down: **[docs/deploy-aws.md](docs/deploy-aws.md)**. In Claude Code, the `owlmate-aws` skill runs it.
 
 ---
 

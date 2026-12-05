@@ -1,305 +1,157 @@
 # Deploying OwlMate to AWS
 
-This guide deploys every OwlMate component into your own AWS account with one CloudFormation
-stack ([`deploy/aws/owlmate-stack.yaml`](../deploy/aws/owlmate-stack.yaml)) and two helper
-scripts. Expect about an hour the first time, most of it waiting for AWS.
+Everything runs in your own AWS account from one CloudFormation stack
+([`deploy/aws/owlmate-stack.yaml`](../deploy/aws/owlmate-stack.yaml)), driven by three scripts:
+
+```bash
+deploy/aws/up.sh          # deploy or update everything; safe to re-run
+deploy/aws/status.sh      # what's running
+deploy/aws/down.sh        # tear down (shows the plan first; deletes only with --confirm)
+```
+
+In Claude Code, the `owlmate-aws` skill ([.claude/skills/owlmate-aws](../.claude/skills/owlmate-aws/SKILL.md))
+runs these for you: ask it to "deploy OwlMate to AWS", "show the AWS status" or "tear down the AWS
+deployment". It confirms the cost before the first deploy and tears down only when you ask.
+
+> **Current mode: plain HTTP, no domain.** The app is served at the load balancer's own address, for
+> example `http://owlmate-alb-123.ap-south-1.elb.amazonaws.com`. That's enough to try it out with one
+> family account, but sign-in links and session tokens cross the internet **unencrypted**. Add a domain
+> and HTTPS ([below](#adding-a-domain-and-https-later)) before anyone else uses it.
 
 ## What you get
 
 ```
-                    Internet
-                       │  HTTPS (ACM certificate)
-              ┌────────▼─────────┐
-              │ Application Load │  app.<domain> → web
-              │ Balancer         │  api.<domain> → gateway
-              └───┬──────────┬───┘
-   public subnets │          │
- ─────────────────┼──────────┼──────────────────────────────────────────
-  private subnets │          │
-           ┌──────▼──┐  ┌────▼─────┐  signed service JWTs
-           │ web     │  │ gateway  ├──────────────┬────────────────┐
-           │ (ECS)   │  │ (ECS)    │              │                │
-           └─────────┘  └──────────┘     ┌────────▼───────┐  ┌─────▼──────┐
-                                         │ data (ECS)     │  │ ai (ECS)   │──► Anthropic API
-           one-off ECS tasks:            │ data.owlmate.  │  │ ai.owlmate.│    (via NAT)
-           • db-migrate ───────────┐     │ internal:8081  │  │ internal   │
-           • qbank-sync ──► data   │     └────────┬───────┘  └────────────┘
-                                   │  TLS (verify-full)
-                                 ┌─▼────────────▼─┐
-                                 │ RDS Postgres 17│  encrypted, private, backups 7 days
-                                 └────────────────┘
+                     Internet
+                        │  HTTP :80
+               ┌────────▼─────────┐
+               │ Application Load │  /v1/*  → gateway
+               │ Balancer         │  else   → web
+               └───┬──────────┬───┘
+    public subnets │          │
+  ─────────────────┼──────────┼──────────────────────────────────────────
+   private subnets │          │
+            ┌──────▼──┐  ┌────▼─────┐  signed service JWTs
+            │ web     │  │ gateway  ├──────────────┬────────────────┐
+            │ (ECS)   │  │ (ECS)    │              │                │
+            └─────────┘  └──────────┘     ┌────────▼───────┐  ┌─────▼──────┐
+                                          │ data (ECS)     │  │ ai (ECS)   │──► Anthropic API
+            one-off ECS tasks:            │ data.owlmate.  │  │ ai.owlmate.│    (via NAT)
+            • db-migrate ───────────┐     │ internal:8081  │  │ internal   │
+            • qbank-sync ──► data   │     └────────┬───────┘  └────────────┘
+                                    │  TLS (verify-full)
+                                  ┌─▼────────────▼─┐
+                                  │ RDS Postgres 17│  encrypted, private, backups 7 days
+                                  └────────────────┘
+
+  Sign-in: Supabase Auth (browser ↔ Supabase over HTTPS; the gateway checks tokens against its JWKS)
 ```
 
 | Component | AWS service | Scales by |
 |---|---|---|
-| owlmate-web | ECS Fargate service behind the ALB | CPU autoscaling, 1 → 6 tasks |
-| owlmate-gateway | ECS Fargate service behind the ALB | CPU autoscaling, 2 → 6 tasks |
-| owlmate-data | ECS Fargate service, private, `data.owlmate.internal` | CPU autoscaling, 2 → 6 tasks |
-| owlmate-ai | ECS Fargate service, private, `ai.owlmate.internal` | CPU autoscaling, 1 → 6 tasks |
+| owlmate-web | ECS Fargate service behind the ALB | CPU autoscaling, `WEB_COUNT` → 6 tasks |
+| owlmate-gateway | ECS Fargate service behind the ALB (`/v1/*`) | CPU autoscaling, `GATEWAY_COUNT` → 6 |
+| owlmate-data | ECS Fargate service, private, `data.owlmate.internal` | CPU autoscaling, `DATA_COUNT` → 6 |
+| owlmate-ai | ECS Fargate service, private, `ai.owlmate.internal` | CPU autoscaling, `AI_COUNT` → 6 |
 | owlmate-db | One-off ECS task (`run-job.sh migrate`) | n/a |
 | owlmate-qbank | One-off ECS task (`run-job.sh qbank-sync`) | n/a |
-| Database | RDS PostgreSQL 17, `db.t4g.micro`, 20 GB gp3, encrypted | Change `DbInstanceClass` / `DbMultiAz` |
-| Secrets | AWS Secrets Manager (keys, DB password, Anthropic key) | n/a |
+| Database | RDS PostgreSQL 17, `db.t4g.micro`, 20 GB gp3, encrypted | `DB_INSTANCE_CLASS` / `DB_MULTI_AZ` |
+| Secrets | AWS Secrets Manager (service keys, DB password, Anthropic key) | n/a |
 | Logs | CloudWatch Logs, `/owlmate/<service>`, 30-day retention | n/a |
 
-**Security, briefly:**
-- **Public:** only the load balancer is public. Every task runs in private subnets with no public IP.
-- **Network:** each security group accepts traffic only from that service's callers. For example, only
-  gateway can reach ai, and only data and the migration job can reach the database.
-- **Service identity:** every internal call also carries a 60-second token signed by the caller's own
-  key, as described in [architecture.md](architecture.md).
-- **Database:** encrypted at rest. Connections use TLS with full certificate verification against the
-  RDS CA bundle.
-- **Secrets:** stored in Secrets Manager. Each task receives only its own secrets, injected at start,
-  and the tasks have no other AWS permissions.
+The web app and the API share one address, so there's no CORS to configure. The web app reads its
+settings (`SUPABASE_URL`, `SUPABASE_ANON_KEY`, `GATEWAY_URL`) when it starts, so the same image works at
+any address.
 
-**Approximate cost** with the defaults: **US$120–160 per month**. That's roughly $60 for Fargate
-(6 tasks), $33 plus data transfer for the NAT gateway, about $20 for the load balancer, about $15 for
-RDS, plus Secrets Manager and logs. Lower the task counts to 1 each for a test environment. Prices vary
-by region, so check the [AWS Pricing Calculator](https://calculator.aws/) for yours.
+**Security, briefly:**
+- **Public:** only the load balancer. Every task runs in private subnets with no public IP.
+- **Network:** each security group accepts traffic only from that service's callers: only gateway can
+  reach ai, and only data and the migration job can reach the database.
+- **Service identity:** every internal call carries a 60-second token signed by the caller's own key
+  ([architecture.md](architecture.md)).
+- **Database:** encrypted at rest; connections use TLS with full certificate verification.
+- **Secrets:** in Secrets Manager. Each task receives only its own, and has no other AWS permissions.
+- **Gap for now:** browser ↔ load balancer is plain HTTP.
+
+**Approximate cost** with one task per service (the config.env default): **about US$90–110 a month**:
+roughly $35 for Fargate, $33 plus data transfer for the NAT gateway, about $20 for the load balancer,
+about $15 for RDS, plus Secrets Manager and logs. The money stops when you tear it down, except a few
+cents a month for the kept database snapshot and secrets. Check the
+[AWS Pricing Calculator](https://calculator.aws/) for your region.
 
 ---
 
-## Step 1 — Prerequisites
+## First deploy
 
-You need:
-
-- An AWS account and a user or SSO role with administrator access.
-- A domain you control, e.g. `owlmate.in`. You'll use two names: `app.owlmate.in` and `api.owlmate.in`.
-- A [Supabase](https://supabase.com) project, used for user sign-in only. The data lives in RDS.
-- An [Anthropic API key](https://console.anthropic.com).
-- On your Mac: the AWS CLI v2 (recent), the GitHub CLI (`gh`, already signed in), Node 22+, and
-  this repo cloned.
-
-Update the AWS CLI. The installed 2.2.x is from 2021:
+### 1. Tools and AWS sign-in
 
 ```bash
-brew install awscli
+brew install awscli gh node     # or: brew upgrade awscli  (needs AWS CLI v2.13+)
 ```
 
 ```bash
-aws --version
-```
-
-Sign in. With IAM Identity Center (SSO), which is recommended:
-
-```bash
-aws configure sso
-```
-
-Or with an access key for an IAM user:
-
-```bash
-aws configure
-```
-
-Pick a region and use it for every step. This guide uses Mumbai:
-
-```bash
-export AWS_REGION=ap-south-1
+gh auth login
 ```
 
 ```bash
-aws sts get-caller-identity
+aws configure sso               # or: aws configure, with an IAM user's access key
 ```
 
-The last command should print your account ID. Set your domain names once for the commands below:
+The AWS identity needs rights to create everything in the stack (an administrator, for a personal
+account). Pick the region once in `config.env`, for example `ap-south-1` (Mumbai).
+
+### 2. Supabase project (sign-in)
+
+1. Create a free project at [supabase.com](https://supabase.com) (any region; Mumbai is closest to India).
+2. **Project Settings → API** (or **Connect**): copy the **Project URL** and the **anon / publishable** key.
+   Both are public by design.
+3. **Project Settings → JWT Keys**: make sure the project signs tokens with **asymmetric keys** (ECC).
+   New projects do; older ones show a button to migrate. `up.sh` checks this.
+4. **Authentication → Sign In / Providers**: keep **Email** enabled (sign-in is by emailed magic link).
+
+The redirect URL is set after the first deploy, once the address exists (step 5).
+
+### 3. Settings
 
 ```bash
-export APP_DOMAIN=app.owlmate.in API_DOMAIN=api.owlmate.in
+cp deploy/aws/config.example.env deploy/aws/config.env
 ```
 
-## Step 2 — Configure Supabase (user sign-in)
+Fill in `AWS_REGION`, `SUPABASE_URL` and `SUPABASE_ANON_KEY`. The file is git-ignored.
 
-1. In the Supabase dashboard, open your project → **Project Settings → API**. Note the **Project URL**
-   (`https://<ref>.supabase.co`) and the **anon public** key.
-2. Open **Project Settings → JWT Keys**. Make sure the project signs tokens with **asymmetric JWT
-   signing keys** (ECC or RSA); if it still uses only the legacy shared secret, follow the prompt
-   there to migrate. The gateway verifies sessions against
-   `https://<ref>.supabase.co/auth/v1/.well-known/jwks.json`. Open that URL in a browser and check
-   that it lists at least one key.
-3. Open **Authentication → URL Configuration**. Set **Site URL** to `https://app.owlmate.in` and add
-   `https://app.owlmate.in/**` to **Redirect URLs**, so the email sign-in links return to your app.
+### 4. Deploy
 
 ```bash
-export SUPABASE_URL=https://<ref>.supabase.co SUPABASE_ANON_KEY=<anon-key>
-```
-
-## Step 3 — Request the HTTPS certificate
-
-Request one certificate in **the same region** as the stack, covering both names:
-
-```bash
-CERT_ARN=$(aws acm request-certificate --domain-name "$APP_DOMAIN" --subject-alternative-names "$API_DOMAIN" --validation-method DNS --query CertificateArn --output text); echo "$CERT_ARN"
-```
-
-Show the DNS records ACM needs to see:
-
-```bash
-aws acm describe-certificate --certificate-arn "$CERT_ARN" --query "Certificate.DomainValidationOptions[].ResourceRecord" --output table
-```
-
-- **Domain in Route 53:** open the certificate in the ACM console and click **Create records in
-  Route 53**.
-- **Domain elsewhere** (GoDaddy, Namecheap, Cloudflare…): add each `CNAME` from the table at your DNS provider.
-
-Then wait until it says *Issued*. This usually takes a few minutes, up to an hour:
-
-```bash
-aws acm wait certificate-validated --certificate-arn "$CERT_ARN" && echo issued
-```
-
-If your domain is in Route 53, note its hosted zone ID. The stack will then create the `app` and `api`
-records for you:
-
-```bash
-export HOSTED_ZONE_ID=$(aws route53 list-hosted-zones-by-name --dns-name owlmate.in --query "HostedZones[0].Id" --output text | sed 's#/hostedzone/##'); echo "$HOSTED_ZONE_ID"
-```
-
-Otherwise:
-
-```bash
-export HOSTED_ZONE_ID=
-```
-
-## Step 4 — Build the web image for your domains
-
-The web app's public settings are compiled into its image, so set them on the `owlmate-web` repo
-and rebuild it once:
-
-```bash
-gh variable set NEXT_PUBLIC_GATEWAY_URL -R divyajain987/owlmate-web --body "https://$API_DOMAIN"
+deploy/aws/up.sh --preflight    # checks tools, AWS sign-in, Supabase keys, secrets; changes nothing
 ```
 
 ```bash
-gh variable set NEXT_PUBLIC_SUPABASE_URL -R divyajain987/owlmate-web --body "$SUPABASE_URL"
+deploy/aws/up.sh
 ```
 
-```bash
-gh variable set NEXT_PUBLIC_SUPABASE_ANON_KEY -R divyajain987/owlmate-web --body "$SUPABASE_ANON_KEY"
-```
-
-```bash
-gh workflow run ci.yml -R divyajain987/owlmate-web --ref main
-```
-
-The anon key is meant to be public; it's safe in the browser. Wait for the run to go green:
-
-```bash
-gh run watch -R divyajain987/owlmate-web $(gh run list -R divyajain987/owlmate-web -L 1 --json databaseId -q '.[0].databaseId')
-```
-
-Also check that the latest CI run on `main` is green for every other service repo. The images the
-stack deploys come from those runs:
-
-```bash
-for r in owlmate-db owlmate-data owlmate-ai owlmate-gateway owlmate-qbank owlmate-web; do echo "$r: $(gh run list -R divyajain987/$r -b main -L 1 --json conclusion -q '.[0].conclusion')"; done
-```
-
-## Step 5 — Generate service keys and store all secrets
-
-From the root of this repo, generate one keypair per service. Skip this if `.secrets/` already exists
-from local development and you're happy to reuse those keys; for production, fresh keys are better:
-
-```bash
-node scripts/gen-service-keys.mjs --force
-```
-
-Store them, plus your Anthropic key (you'll be prompted; input is hidden), in Secrets Manager:
+`up.sh` generates the service keys (`scripts/gen-service-keys.mjs`) and stores them in Secrets Manager.
+The first time, it stops and asks you to enter the Anthropic API key at a hidden prompt:
 
 ```bash
 deploy/aws/create-secrets.sh
 ```
 
-This writes the five secret ARNs to `.secrets/aws-secret-arns.env`, which git ignores. The private keys
-never leave your machine except into Secrets Manager.
+Then run `up.sh` again. It picks the latest `main` image of every service, creates the stack (20–30
+minutes, most of it the database), runs the database migrations and the question bank sync, checks the
+app and API, and prints the address.
 
-## Step 6 — Deploy the stack
+### 5. Point Supabase at the app
 
-Pin each service to the exact commit you tested rather than `latest`, so a later push can't change
-what's running:
+In Supabase → **Authentication → URL Configuration**, using the address `up.sh` printed:
 
-```bash
-for r in db data ai gateway qbank web; do export TAG_${r}=$(gh api repos/divyajain987/owlmate-$r/commits/main -q .sha); done
-```
+- **Site URL:** `http://<load-balancer-address>`
+- **Redirect URLs:** add `http://<load-balancer-address>/**`
 
-Then deploy. The first run takes about **20–30 minutes**, mostly RDS:
+Open the address, go to **Practice**, and sign in with your email.
 
-```bash
-aws cloudformation deploy \
-  --stack-name owlmate \
-  --template-file deploy/aws/owlmate-stack.yaml \
-  --capabilities CAPABILITY_IAM \
-  --parameter-overrides \
-    AppDomain="$APP_DOMAIN" ApiDomain="$API_DOMAIN" \
-    CertificateArn="$CERT_ARN" HostedZoneId="$HOSTED_ZONE_ID" \
-    SupabaseUrl="$SUPABASE_URL" SupabaseJwksUrl="$SUPABASE_URL/auth/v1/.well-known/jwks.json" \
-    WebImage="ghcr.io/divyajain987/owlmate-web:$TAG_web" \
-    GatewayImage="ghcr.io/divyajain987/owlmate-gateway:$TAG_gateway" \
-    DataImage="ghcr.io/divyajain987/owlmate-data:$TAG_data" \
-    AiImage="ghcr.io/divyajain987/owlmate-ai:$TAG_ai" \
-    DbImage="ghcr.io/divyajain987/owlmate-db:$TAG_db" \
-    QbankImage="ghcr.io/divyajain987/owlmate-qbank:$TAG_qbank" \
-    $(cat .secrets/aws-secret-arns.env)
-```
+### 6. Roles (optional)
 
-To see what was created, open **CloudFormation → owlmate → Outputs** in the console, or run:
-
-```bash
-aws cloudformation describe-stacks --stack-name owlmate --query "Stacks[0].Outputs" --output table
-```
-
-If the deploy fails, open **CloudFormation → owlmate → Events**; the first red row says why. The usual
-causes are in [Troubleshooting](#troubleshooting).
-
-## Step 7 — Point DNS at the load balancer (only if not using Route 53)
-
-If you passed a `HostedZoneId`, this is already done. Otherwise, at your DNS provider create two
-**CNAME** records, `app` and `api`, both pointing at the `LoadBalancerDns` output.
-
-## Step 8 — Create the database schema
-
-```bash
-deploy/aws/run-job.sh migrate
-```
-
-You should see `Applied: 20261129000001_init.sql` and `✓ migrate succeeded`. Run this again before
-deploying any `owlmate-data` version that needs a newer schema.
-
-## Step 9 — Load the question bank
-
-```bash
-deploy/aws/run-job.sh qbank-sync
-```
-
-You should see `✓ 13 questions valid`, then `✓ 13 questions synced`. Run it again whenever questions
-are merged into `owlmate-qbank` (after pinning `QbankImage` to the new commit, see
-[Deploying a new version](#deploying-a-new-version-of-one-service)).
-
-## Step 10 — Check it works
-
-```bash
-curl -s https://$API_DOMAIN/healthz
-```
-
-```bash
-curl -s "https://$API_DOMAIN/v1/questions?grade=6&subject=social-science&chapter=8" | head -c 300; echo
-```
-
-The first should print `{"status":"ok"}`. The second should list questions, with no `correct_answer`
-fields. Then open `https://app.owlmate.in/practice`, sign in with your email, answer an MCQ and a
-short-answer question. The short answer goes through `owlmate-ai`, so it also checks your Anthropic key.
-
-Logs for any service:
-
-```bash
-aws logs tail /owlmate/gateway --follow
-```
-
-## Step 11 — Make yourself an admin
-
-Roles come from Supabase `app_metadata`, which users can't edit themselves. After signing in once, run
-this in **Supabase → SQL Editor**:
+Everyone is a `student` by default. Roles live in Supabase `app_metadata`, which users can't edit.
+After signing in once, in **Supabase → SQL Editor**:
 
 ```sql
 update auth.users
@@ -307,81 +159,65 @@ set raw_app_meta_data = raw_app_meta_data || '{"role": "admin"}'
 where email = 'you@example.com';
 ```
 
-Use `"parent"` instead of `"admin"` for parent accounts. The change applies from your next sign-in.
+Use `"parent"` for parent accounts. It applies from the next sign-in.
 
 ---
 
-## Running it day to day
+## Day to day
 
-### Deploying a new version of one service
+- **Update everything to the latest `main`:** `deploy/aws/up.sh`. Only services whose image changed roll.
+  ECS starts new tasks, waits for health checks, then stops the old ones; a failing deploy rolls back.
+- **A new migration that the new `data` image needs first:** run it before the update:
+  `STACK=owlmate AWS_REGION=ap-south-1 deploy/aws/run-job.sh migrate`, then `up.sh`.
+- **Scaling:** change the `*_COUNT` / `MAX_TASKS_PER_SERVICE` / `DB_*` values in `config.env` and run
+  `deploy/aws/up.sh --skip-jobs`. Each service also autoscales on CPU (target 60%). Keep `PG_POOL_MAX`
+  (10) × data tasks under the database's connection limit (about 80 on `db.t4g.micro`).
+- **Rotating a service key:** see [architecture.md](architecture.md#generating-and-rotating-keys). On AWS,
+  update the callee's trusted-keys secret, then
+  `aws ecs update-service --cluster owlmate --service data --force-new-deployment`.
+- **Backups:** RDS keeps automated backups for 7 days (point-in-time restore in the RDS console).
 
-Each service deploys on its own. Merge to that repo's `main`, wait for its CI, then update only its
-image. Every other parameter keeps its current value:
-
-```bash
-aws cloudformation deploy --stack-name owlmate --template-file deploy/aws/owlmate-stack.yaml --capabilities CAPABILITY_IAM --parameter-overrides GatewayImage="ghcr.io/divyajain987/owlmate-gateway:$(gh api repos/divyajain987/owlmate-gateway/commits/main -q .sha)"
-```
-
-ECS does a rolling deploy: new tasks must pass health checks before old ones stop, and a failing deploy
-rolls back automatically (deployment circuit breaker).
-
-For a change that spans services, deploy in this order: `DbImage` then `run-job.sh migrate`, then
-data, then ai and gateway, then web. Keep schema and API changes backward compatible (add, don't rename).
-
-### Scaling
-
-- **Automatic:** each service keeps its average CPU near 60%, between its count and `MaxTasksPerService`.
-- **Change the floor or ceiling:** redeploy with `--parameter-overrides GatewayCount=4 MaxTasksPerService=10`.
-- **Bigger database:** `DbInstanceClass=db.t4g.small` (or larger) and `DbMultiAz=true` for a standby in a
-  second zone. RDS applies this with a short restart.
-- **Connection limit:** keep `PG_POOL_MAX` (10) × data task count below the database's connection limit
-  (about 80 on `db.t4g.micro`).
-
-### Rotating a service key
-
-Follow [architecture.md → Generating and rotating keys](architecture.md#generating-and-rotating-keys).
-On AWS, step 2 means putting `{"gateway": ["<old>", "<new>"]}` into the callee's trusted-keys secret,
-then forcing a new deployment so tasks pick it up:
+## Tearing it down
 
 ```bash
-aws ecs update-service --cluster owlmate --service data --force-new-deployment
-```
-
-### Backups and restore
-
-RDS keeps automated backups for 7 days (point-in-time restore from the RDS console). Deleting the
-stack keeps a final snapshot (`DeletionPolicy: Snapshot`), and deletion protection is on.
-
-### Tearing it all down
-
-Turn off deletion protection, then delete the stack. A final database snapshot is kept:
-
-```bash
-aws rds modify-db-instance --db-instance-identifier $(aws cloudformation describe-stack-resource --stack-name owlmate --logical-resource-id Database --query StackResourceDetail.PhysicalResourceId --output text) --no-deletion-protection --apply-immediately
+deploy/aws/down.sh                    # prints exactly what would be deleted; deletes nothing
 ```
 
 ```bash
-aws cloudformation delete-stack --stack-name owlmate
+deploy/aws/down.sh --confirm owlmate  # deletes the stack
 ```
 
-The five secrets from Step 5 aren't part of the stack. Delete them in Secrets Manager if you no
-longer need them.
+It turns off the database's deletion protection, deletes the stack and waits. A **final database
+snapshot is always kept**, so you can restore later; delete it in the RDS console (or with
+`aws rds delete-db-snapshot`) when you no longer need the data. The five secrets are kept too, so the
+next `up.sh` doesn't ask for the Anthropic key again; add `--delete-secrets` to schedule them for
+deletion (recoverable for 7 days, and `up.sh` restores them if you redeploy within that time).
+Supabase accounts are untouched.
 
----
+## Adding a domain and HTTPS later
+
+When you buy a domain, the change is small and the app keeps working at the same time:
+
+1. Request an ACM certificate for it in the stack's region (DNS validation; automatic in Route 53).
+2. Add an HTTPS listener (port 443, the certificate) with the same two routes, and change the HTTP
+   listener to redirect to HTTPS; open 443 in the load balancer's security group.
+3. Point the domain at the load balancer (Route 53 alias or a CNAME).
+4. In Supabase, change the Site URL and redirect URL to `https://<domain>`.
+
+Ask the `owlmate-aws` skill to "add my domain and HTTPS" and it will make these changes to the stack and
+scripts.
 
 ## Troubleshooting
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| Stack fails on `HttpsListener` | Certificate not issued yet, or in another region | Finish Step 3 in the same region, then redeploy |
-| Stack fails on `Database` with an engine version error | That Postgres minor version isn't offered in your region | `aws rds describe-db-engine-versions --engine postgres --query "DBEngineVersions[].EngineVersion"`, and update `EngineVersion` in the template |
-| A service is stuck at 0 running tasks / `CannotPullContainerError` | Image tag doesn't exist, or no outbound internet | Check the tag with `gh run list`; the NAT gateway must exist |
-| `ResourceInitializationError: unable to pull secrets` | Wrong secret ARN, or secret in another region | Re-run `create-secrets.sh` in the stack's region and redeploy |
-| Gateway returns 401 for signed-in users | JWKS URL wrong, or the project still uses the legacy JWT secret | Recheck Step 2.2 |
-| Browser shows a CORS error | Web image built with a different API URL | Recheck Step 4 and rebuild the web image |
-| Short answers return "ai service unavailable" | Missing or invalid Anthropic key | `aws logs tail /owlmate/ai`, fix the secret, then force a new deployment of `ai` |
-| `migrate` fails with a certificate error | Old `owlmate-db` image without the RDS CA bundle | Pin `DbImage` to the latest `main` commit and redeploy |
+| `up.sh` stops at "No signing keys" | The Supabase project still uses the legacy shared JWT secret | Supabase → Project Settings → JWT Keys → migrate to asymmetric keys |
+| Stack fails on `Database` with an engine version error | Rare: version listing changed mid-deploy | Re-run `up.sh` after deleting the failed stack (`down.sh`) |
+| A service is stuck at 0 running tasks / `CannotPullContainerError` | Image tag doesn't exist yet | Wait for that repo's CI on `main` (`gh run list -R divyajain987/<repo>`) and re-run |
+| `ResourceInitializationError: unable to pull secrets` | Secret missing or in another region | Run `create-secrets.sh` with the stack's `AWS_REGION`, then `up.sh` |
+| The magic link opens the wrong address or `localhost` | Supabase URL settings not updated | Step 5 |
+| Gateway returns 401 for a signed-in user | Wrong Supabase project in config.env | Recheck `SUPABASE_URL` and re-run `up.sh` |
+| Short answers return "ai service unavailable" | Missing or invalid Anthropic key | Run `create-secrets.sh`, then `aws ecs update-service --cluster owlmate --service ai --force-new-deployment` |
+| `migrate` fails with a certificate error | Old `owlmate-db` image | Re-run `up.sh` (it pins the latest `main` image) |
 
-Further reading for each AWS service: [ECS on Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html),
-[RDS for PostgreSQL](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_PostgreSQL.html),
-[ACM DNS validation](https://docs.aws.amazon.com/acm/latest/userguide/dns-validation.html).
+Logs: `aws logs tail /owlmate/<web|gateway|data|ai|jobs> --since 30m --follow`.
