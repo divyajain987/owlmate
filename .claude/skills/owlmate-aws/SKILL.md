@@ -1,9 +1,12 @@
 ---
 name: owlmate-aws
-description: Deploy the whole OwlMate platform (web, gateway, data, ai, Postgres, migrations, question bank) to AWS ECS Fargate, check its status, update it, scale it, or tear it down. Use when the user asks to deploy, redeploy, update, check, scale, or take down / destroy / tear down OwlMate on AWS. Teardown only on the user's explicit request.
+description: Deploy the OwlMate PRODUCTION cluster (web, gateway, data, ai, RDS Postgres, migrations, question bank on AWS ECS Fargate, deploy/aws), check its status, update it, scale it, or tear it down. Use when the user asks about the production / full / ECS cluster deployment. Not for the single-server test setup (that is the owlmate-test-server skill). Teardown only on the user's explicit request.
 ---
 
-# OwlMate on AWS
+# OwlMate on AWS (production cluster)
+
+This is the production setup. The temporary single-server test setup is separate (`deploy/ec2`,
+`docs/deploy-test-server.md`, the `owlmate-test-server` skill); don't mix their files or docs.
 
 Everything runs from `deploy/aws/` in this repo. The scripts do the work; your job is to run them in the
 right order, handle the stops that need a person, and report clearly. `docs/deploy-aws.md` has the full

@@ -9,6 +9,7 @@ EXIT_NEED_SECRET=4   # a secret (Anthropic API key) must be entered by a person
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 AWS_DIR="$ROOT/deploy/aws"
+# Each deployment (deploy/aws = production cluster, deploy/ec2 = test server) has its own config.env.
 CONFIG_FILE="${OWLMATE_AWS_CONFIG:-$AWS_DIR/config.env}"
 SERVICES=(db data ai gateway qbank web)
 
@@ -19,7 +20,7 @@ warn()  { printf '  ! %s\n' "$*" >&2; }
 die()   { local code="$1"; shift; printf '  ✗ %s\n' "$*" >&2; exit "$code"; }
 
 load_config() {
-  [ -f "$CONFIG_FILE" ] || die $EXIT_CONFIG "No config at $CONFIG_FILE. Copy deploy/aws/config.example.env to deploy/aws/config.env and fill it in."
+  [ -f "$CONFIG_FILE" ] || die $EXIT_CONFIG "No config at $CONFIG_FILE. Copy config.example.env next to it to config.env and fill it in."
   set -a
   # shellcheck disable=SC1090
   . "$CONFIG_FILE"
