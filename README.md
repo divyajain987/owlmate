@@ -44,8 +44,12 @@ service key tooling, and local full-stack setup.
 How they fit together, how they authenticate to each other, and how each one scales:
 **[docs/architecture.md](docs/architecture.md)**.
 
-Deploying to your own AWS account (ECS Fargate, RDS, one CloudFormation stack), with one command up and
-one down: **[docs/deploy-aws.md](docs/deploy-aws.md)**. In Claude Code, the `owlmate-aws` skill runs it.
+Deploying to your own AWS account, each with one command up and one down:
+
+- **Test server** (one small EC2 server, Docker Compose, about US$20–25/month):
+  **[docs/deploy-test-server.md](docs/deploy-test-server.md)**. In Claude Code: the `owlmate-test-server` skill.
+- **Production cluster** (ECS Fargate, RDS, load balancer, autoscaling):
+  **[docs/deploy-aws.md](docs/deploy-aws.md)**. In Claude Code: the `owlmate-aws` skill.
 
 ---
 

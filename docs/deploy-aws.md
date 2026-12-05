@@ -1,4 +1,7 @@
-# Deploying OwlMate to AWS
+# Deploying OwlMate to AWS (production cluster)
+
+*For a low-cost single-server setup while testing, see [deploy-test-server.md](deploy-test-server.md)
+instead. The two are independent.*
 
 Everything runs in your own AWS account from one CloudFormation stack
 ([`deploy/aws/owlmate-stack.yaml`](../deploy/aws/owlmate-stack.yaml)), driven by three scripts:

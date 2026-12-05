@@ -1,0 +1,119 @@
+# OwlMate on one server. Copied to /opt/owlmate on the EC2 server by deploy/ec2/up.sh; don't run it
+# on your laptop (use the repo's docker-compose.yml there).
+#
+# Caddy is the only thing listening publicly: /v1/* → gateway, everything else → web.
+# Postgres, data and ai sit on an internal network that nothing outside Docker can reach.
+# Settings come from app.env (written by deploy.sh); service keys from secrets/*.env.
+
+name: owlmate
+
+x-service: &service
+  restart: unless-stopped
+  logging:
+    driver: json-file
+    options: { max-size: 10m, max-file: "3" }
+
+services:
+  caddy:
+    <<: *service
+    image: caddy:2-alpine
+    ports: ["80:80", "443:443"]
+    environment:
+      # ":80" serves plain HTTP on any address. Set SITE_ADDRESS to a domain later and Caddy
+      # gets and renews an HTTPS certificate for it automatically.
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+    networks: [edge]
+    depends_on: [web, gateway]
+
+  postgres:
+    <<: *service
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: owlmate
+      POSTGRES_PASSWORD: ${PG_PASSWORD:?}
+      POSTGRES_DB: owlmate
+    volumes: [/var/lib/owlmate/pgdata:/var/lib/postgresql/data]
+    networks: [internal]
+    shm_size: 128mb
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "owlmate"]
+      interval: 5s
+      retries: 30
+
+  data:
+    <<: *service
+    image: ${DATA_IMAGE:?}
+    env_file: [secrets/data.env]
+    environment:
+      DATABASE_URL: postgres://owlmate:${PG_PASSWORD}@postgres:5432/owlmate?sslmode=disable
+      PG_POOL_MAX: "5"
+    networks: [internal]
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  ai:
+    <<: *service
+    image: ${AI_IMAGE:?}
+    env_file: [secrets/ai.env]
+    environment:
+      WEB_CONCURRENCY: "1"
+    # `egress` lets it reach the Anthropic API; nothing can reach it from outside.
+    networks: [internal, egress]
+
+  gateway:
+    <<: *service
+    image: ${GATEWAY_IMAGE:?}
+    env_file: [secrets/gateway.env]
+    environment:
+      DATA_SERVICE_URL: http://data:8081
+      AI_SERVICE_URL: http://ai:8082
+      SUPABASE_URL: ${SUPABASE_URL:?}
+      SUPABASE_JWKS_URL: ${SUPABASE_JWKS_URL:?}
+      CORS_ORIGINS: ${APP_ORIGIN:?}
+      TRUST_PROXY: "1"
+    # `edge` for Caddy and for fetching Supabase's signing keys; `internal` for data and ai.
+    networks: [internal, edge]
+    depends_on:
+      data: { condition: service_healthy }
+      ai: { condition: service_started }
+
+  web:
+    <<: *service
+    image: ${WEB_IMAGE:?}
+    environment:
+      GATEWAY_URL: ""
+      SUPABASE_URL: ${SUPABASE_URL:?}
+      SUPABASE_ANON_KEY: ${SUPABASE_ANON_KEY:?}
+    networks: [edge]
+
+  # ── One-off jobs (deploy.sh runs them with `docker compose run --rm`) ──
+  db-migrate:
+    image: ${DB_IMAGE:?}
+    profiles: [jobs]
+    environment:
+      DATABASE_URL: postgres://owlmate:${PG_PASSWORD}@postgres:5432/owlmate?sslmode=disable
+    networks: [internal]
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  qbank-sync:
+    image: ${QBANK_IMAGE:?}
+    profiles: [jobs]
+    env_file: [secrets/qbank.env]
+    environment:
+      DATA_SERVICE_URL: http://data:8081
+    networks: [internal]
+    depends_on:
+      data: { condition: service_healthy }
+
+networks:
+  internal:
+    internal: true
+  edge: {}
+  egress: {}
+
+volumes:
+  caddy-data: {}

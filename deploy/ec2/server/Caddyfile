@@ -1,0 +1,19 @@
+# One address for the app and the API. SITE_ADDRESS is ":80" (plain HTTP on any address) until a
+# domain is set, e.g. SITE_ADDRESS=owlmate.example.in, at which point Caddy serves HTTPS with an
+# automatic Let's Encrypt certificate and redirects HTTP to it.
+{$SITE_ADDRESS} {
+	encode zstd gzip
+
+	handle /v1/* {
+		reverse_proxy gateway:8080
+	}
+
+	handle {
+		reverse_proxy web:3000
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}

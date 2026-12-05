@@ -1,0 +1,167 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  OwlMate on one small EC2 server: the whole stack runs with Docker Compose behind Caddy on port 80.
+  For testing with a few users. Postgres data lives on its own disk, which is snapshotted when the
+  stack is deleted. See docs/deploy-ec2.md.
+
+Parameters:
+  InstanceType:
+    Type: String
+    Default: t3.small
+    AllowedValues: [t3.micro, t3.small, t3.medium, t3a.micro, t3a.small, t3a.medium]
+    Description: x86 only (the images are built for amd64). t3.small (2 GB) is comfortable; t3.micro (1 GB) is tight.
+  ImageId:
+    Type: AWS::EC2::Image::Id
+    Description: >-
+      Amazon Linux 2023 x86_64 AMI. up.sh looks up the latest at first create and keeps it after that,
+      because changing it replaces the server.
+  DataVolumeSize:
+    Type: Number
+    Default: 10
+    Description: GiB for the Postgres data disk
+
+Resources:
+  # ── A small public network of its own (no NAT gateway, no load balancer: both cost money) ──
+  Vpc:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.30.0.0/16
+      EnableDnsSupport: true
+      EnableDnsHostnames: true
+      Tags: [{ Key: Name, Value: !Ref AWS::StackName }]
+  InternetGateway:
+    Type: AWS::EC2::InternetGateway
+  GatewayAttachment:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties: { VpcId: !Ref Vpc, InternetGatewayId: !Ref InternetGateway }
+  Subnet:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.30.1.0/24
+      AvailabilityZone: !Select [0, !GetAZs ""]
+      Tags: [{ Key: Name, Value: !Sub "${AWS::StackName}-public" }]
+  RouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties: { VpcId: !Ref Vpc }
+  DefaultRoute:
+    Type: AWS::EC2::Route
+    DependsOn: GatewayAttachment
+    Properties: { RouteTableId: !Ref RouteTable, DestinationCidrBlock: 0.0.0.0/0, GatewayId: !Ref InternetGateway }
+  SubnetRoutes:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties: { SubnetId: !Ref Subnet, RouteTableId: !Ref RouteTable }
+
+  # Only port 80 is open. There is no SSH: the scripts run commands through AWS Systems Manager.
+  # Postgres, data and ai are reachable only inside Docker's internal network on the server.
+  ServerSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: OwlMate server (HTTP only)
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 80, ToPort: 80, CidrIp: 0.0.0.0/0 }
+        - { IpProtocol: tcp, FromPort: 443, ToPort: 443, CidrIp: 0.0.0.0/0 }   # for HTTPS once a domain is added
+
+  # ── Permissions: Systems Manager access, and read-only access to this stack's own parameters ──
+  ServerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement: [{ Effect: Allow, Principal: { Service: ec2.amazonaws.com }, Action: sts:AssumeRole }]
+      ManagedPolicyArns: [arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore]
+      Policies:
+        - PolicyName: read-own-secrets
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [ssm:GetParametersByPath, ssm:GetParameter, ssm:GetParameters]
+                Resource: !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter/${AWS::StackName}/*"
+  ServerProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties: { Roles: [!Ref ServerRole] }
+
+  Server:
+    Type: AWS::EC2::Instance
+    DependsOn: DefaultRoute
+    Properties:
+      InstanceType: !Ref InstanceType
+      ImageId: !Ref ImageId
+      IamInstanceProfile: !Ref ServerProfile
+      SubnetId: !Ref Subnet
+      SecurityGroupIds: [!Ref ServerSecurityGroup]
+      MetadataOptions: { HttpTokens: required, HttpEndpoint: enabled }
+      BlockDeviceMappings:
+        - DeviceName: /dev/xvda
+          Ebs: { VolumeSize: 20, VolumeType: gp3, Encrypted: true, DeleteOnTermination: true }
+      Tags: [{ Key: Name, Value: !Ref AWS::StackName }]
+      # One-time setup: Docker + Compose, 2 GB swap, and the data disk at /var/lib/owlmate.
+      # The app itself is deployed (and redeployed) by deploy/ec2/up.sh through Systems Manager.
+      UserData:
+        Fn::Base64: |
+          #!/bin/bash
+          set -euxo pipefail
+          dnf install -y docker
+          mkdir -p /usr/local/lib/docker/cli-plugins
+          curl -fsSL -o /usr/local/lib/docker/cli-plugins/docker-compose \
+            https://github.com/docker/compose/releases/latest/download/docker-compose-linux-x86_64
+          chmod +x /usr/local/lib/docker/cli-plugins/docker-compose
+          systemctl enable --now docker
+
+          if [ ! -f /swapfile ]; then
+            dd if=/dev/zero of=/swapfile bs=1M count=2048
+            chmod 600 /swapfile && mkswap /swapfile
+            echo '/swapfile none swap defaults 0 0' >> /etc/fstab
+          fi
+          swapon -a
+
+          # The data disk is attached a moment after boot: wait for a second, non-root disk.
+          root_disk="$(lsblk -no PKNAME "$(findmnt -no SOURCE /)")"
+          for i in $(seq 1 60); do
+            data_disk="$(lsblk -dno NAME,TYPE | awk -v r="$root_disk" '$2=="disk" && $1!=r {print $1; exit}')"
+            [ -n "$data_disk" ] && break
+            sleep 5
+          done
+          dev="/dev/$data_disk"
+          blkid "$dev" || mkfs -t xfs -L owlmate-data "$dev"
+          mkdir -p /var/lib/owlmate
+          grep -q owlmate-data /etc/fstab || echo 'LABEL=owlmate-data /var/lib/owlmate xfs defaults,nofail 0 2' >> /etc/fstab
+          mount -a
+          touch /var/lib/owlmate/.ready
+
+  # Postgres lives here, not on the server's own disk: it survives replacing the server, and a
+  # snapshot is taken automatically when the stack is deleted.
+  DataVolume:
+    Type: AWS::EC2::Volume
+    DeletionPolicy: Snapshot
+    UpdateReplacePolicy: Snapshot
+    Properties:
+      AvailabilityZone: !GetAtt Subnet.AvailabilityZone
+      Size: !Ref DataVolumeSize
+      VolumeType: gp3
+      Encrypted: true
+      Tags: [{ Key: Name, Value: !Sub "${AWS::StackName}-data" }]
+  DataVolumeAttachment:
+    Type: AWS::EC2::VolumeAttachment
+    Properties: { InstanceId: !Ref Server, VolumeId: !Ref DataVolume, Device: /dev/sdf }
+
+  # A fixed public address, so it doesn't change if the server is replaced or restarted.
+  PublicIp:
+    Type: AWS::EC2::EIP
+    Properties:
+      Domain: vpc
+      InstanceId: !Ref Server
+      Tags: [{ Key: Name, Value: !Ref AWS::StackName }]
+
+Outputs:
+  AppUrl:
+    Description: The app; the API is at the same address under /v1
+    Value: !Sub "http://${PublicIp}"
+  PublicIp:
+    Value: !Ref PublicIp
+  InstanceId:
+    Value: !Ref Server
+  DataVolumeId:
+    Value: !Ref DataVolume
