@@ -55,3 +55,6 @@ data/grade6/**/*.embeddings.json
 
 # Service keys (scripts/gen-service-keys.mjs)
 .secrets/
+
+# AWS deploy settings (deploy/aws/config.example.env)
+deploy/aws/config.env

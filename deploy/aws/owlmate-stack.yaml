@@ -1,0 +1,770 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  OwlMate on AWS: VPC, RDS Postgres, ECS Fargate services (web, gateway, data, ai),
+  one-off task definitions (db migrations, qbank sync), a load balancer serving the app and API
+  on one address over plain HTTP (no domain yet), and autoscaling. See docs/deploy-aws.md.
+
+Parameters:
+  WebImage:
+    Type: String
+    Default: ghcr.io/divyajain987/owlmate-web:latest
+  GatewayImage:
+    Type: String
+    Default: ghcr.io/divyajain987/owlmate-gateway:latest
+  DataImage:
+    Type: String
+    Default: ghcr.io/divyajain987/owlmate-data:latest
+  AiImage:
+    Type: String
+    Default: ghcr.io/divyajain987/owlmate-ai:latest
+  DbImage:
+    Type: String
+    Default: ghcr.io/divyajain987/owlmate-db:latest
+  QbankImage:
+    Type: String
+    Default: ghcr.io/divyajain987/owlmate-qbank:latest
+
+  SupabaseUrl:
+    Type: String
+    Description: e.g. https://abcdefgh.supabase.co
+  SupabaseJwksUrl:
+    Type: String
+    Description: e.g. https://abcdefgh.supabase.co/auth/v1/.well-known/jwks.json
+  SupabaseAnonKey:
+    Type: String
+    Description: The project's anon (publishable) key. Public by design; the web app hands it to browsers.
+
+  GatewayKeySecretArn:
+    Type: String
+    Description: Secrets Manager ARN holding the gateway's SERVICE_PRIVATE_KEY_B64
+  QbankKeySecretArn:
+    Type: String
+    Description: Secrets Manager ARN holding the qbank job's SERVICE_PRIVATE_KEY_B64
+  DataTrustedKeysSecretArn:
+    Type: String
+    Description: Secrets Manager ARN holding owlmate-data's TRUSTED_SERVICE_KEYS JSON
+  AiTrustedKeysSecretArn:
+    Type: String
+    Description: Secrets Manager ARN holding owlmate-ai's TRUSTED_SERVICE_KEYS JSON
+  AnthropicApiKeySecretArn:
+    Type: String
+    Description: Secrets Manager ARN holding ANTHROPIC_API_KEY
+
+  DbInstanceClass:
+    Type: String
+    Default: db.t4g.micro
+  DbEngineVersion:
+    Type: String
+    Default: "17.9"
+    Description: >-
+      Postgres version. up.sh picks the newest 17.x RDS offers in the region when it creates the
+      stack, then keeps it (aws rds describe-db-engine-versions --engine postgres).
+  DbMultiAz:
+    Type: String
+    Default: "false"
+    AllowedValues: ["true", "false"]
+  WebCount:
+    Type: Number
+    Default: 1
+  GatewayCount:
+    Type: Number
+    Default: 2
+  DataCount:
+    Type: Number
+    Default: 2
+  AiCount:
+    Type: Number
+    Default: 1
+  MaxTasksPerService:
+    Type: Number
+    Default: 6
+    Description: Upper bound for CPU-based autoscaling of each service
+
+Resources:
+  # ── Network ─────────────────────────────────────────────────────
+  Vpc:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.20.0.0/16
+      EnableDnsHostnames: true
+      EnableDnsSupport: true
+      Tags: [{ Key: Name, Value: !Ref AWS::StackName }]
+
+  InternetGateway:
+    Type: AWS::EC2::InternetGateway
+  GatewayAttachment:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties:
+      VpcId: !Ref Vpc
+      InternetGatewayId: !Ref InternetGateway
+
+  PublicSubnetA:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.20.0.0/24
+      AvailabilityZone: !Select [0, !GetAZs ""]
+      MapPublicIpOnLaunch: true
+      Tags: [{ Key: Name, Value: !Sub "${AWS::StackName}-public-a" }]
+  PublicSubnetB:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.20.1.0/24
+      AvailabilityZone: !Select [1, !GetAZs ""]
+      MapPublicIpOnLaunch: true
+      Tags: [{ Key: Name, Value: !Sub "${AWS::StackName}-public-b" }]
+  PrivateSubnetA:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.20.10.0/24
+      AvailabilityZone: !Select [0, !GetAZs ""]
+      Tags: [{ Key: Name, Value: !Sub "${AWS::StackName}-private-a" }]
+  PrivateSubnetB:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.20.11.0/24
+      AvailabilityZone: !Select [1, !GetAZs ""]
+      Tags: [{ Key: Name, Value: !Sub "${AWS::StackName}-private-b" }]
+
+  PublicRouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref Vpc
+  PublicDefaultRoute:
+    Type: AWS::EC2::Route
+    DependsOn: GatewayAttachment
+    Properties:
+      RouteTableId: !Ref PublicRouteTable
+      DestinationCidrBlock: 0.0.0.0/0
+      GatewayId: !Ref InternetGateway
+  PublicSubnetARoutes:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref PublicSubnetA
+      RouteTableId: !Ref PublicRouteTable
+  PublicSubnetBRoutes:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref PublicSubnetB
+      RouteTableId: !Ref PublicRouteTable
+
+  # Private tasks reach GHCR, Supabase and the Anthropic API through one NAT gateway.
+  NatEip:
+    Type: AWS::EC2::EIP
+    DependsOn: GatewayAttachment
+    Properties:
+      Domain: vpc
+  NatGateway:
+    Type: AWS::EC2::NatGateway
+    Properties:
+      AllocationId: !GetAtt NatEip.AllocationId
+      SubnetId: !Ref PublicSubnetA
+  PrivateRouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref Vpc
+  PrivateDefaultRoute:
+    Type: AWS::EC2::Route
+    Properties:
+      RouteTableId: !Ref PrivateRouteTable
+      DestinationCidrBlock: 0.0.0.0/0
+      NatGatewayId: !Ref NatGateway
+  PrivateSubnetARoutes:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref PrivateSubnetA
+      RouteTableId: !Ref PrivateRouteTable
+  PrivateSubnetBRoutes:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref PrivateSubnetB
+      RouteTableId: !Ref PrivateRouteTable
+
+  # ── Security groups: each service accepts traffic only from its callers ──
+  AlbSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Public load balancer (HTTP only until a domain and certificate are added)
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 80, ToPort: 80, CidrIp: 0.0.0.0/0 }
+  WebSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: owlmate-web tasks
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 3000, ToPort: 3000, SourceSecurityGroupId: !Ref AlbSecurityGroup }
+  GatewaySecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: owlmate-gateway tasks
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 8080, ToPort: 8080, SourceSecurityGroupId: !Ref AlbSecurityGroup }
+  JobsSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: One-off tasks (db migrations, qbank sync); no inbound traffic
+      VpcId: !Ref Vpc
+  DataSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: owlmate-data tasks
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 8081, ToPort: 8081, SourceSecurityGroupId: !Ref GatewaySecurityGroup }
+        - { IpProtocol: tcp, FromPort: 8081, ToPort: 8081, SourceSecurityGroupId: !Ref JobsSecurityGroup }
+  AiSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: owlmate-ai tasks
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 8082, ToPort: 8082, SourceSecurityGroupId: !Ref GatewaySecurityGroup }
+  DbSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: RDS Postgres
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 5432, ToPort: 5432, SourceSecurityGroupId: !Ref DataSecurityGroup }
+        - { IpProtocol: tcp, FromPort: 5432, ToPort: 5432, SourceSecurityGroupId: !Ref JobsSecurityGroup }
+
+  # ── Database ────────────────────────────────────────────────────
+  DbSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Description: OwlMate RDS master credentials
+      GenerateSecretString:
+        SecretStringTemplate: '{"username": "owlmate"}'
+        GenerateStringKey: password
+        PasswordLength: 32
+        ExcludePunctuation: true # keeps the password URL-safe for dbmate
+  DbSubnetGroup:
+    Type: AWS::RDS::DBSubnetGroup
+    Properties:
+      DBSubnetGroupDescription: OwlMate private subnets
+      SubnetIds: [!Ref PrivateSubnetA, !Ref PrivateSubnetB]
+  Database:
+    Type: AWS::RDS::DBInstance
+    DeletionPolicy: Snapshot
+    UpdateReplacePolicy: Snapshot
+    Properties:
+      Engine: postgres
+      EngineVersion: !Ref DbEngineVersion
+      DBInstanceClass: !Ref DbInstanceClass
+      AllocatedStorage: "20"
+      MaxAllocatedStorage: 100
+      StorageType: gp3
+      StorageEncrypted: true
+      DBName: owlmate
+      MasterUsername: !Sub "{{resolve:secretsmanager:${DbSecret}:SecretString:username}}"
+      MasterUserPassword: !Sub "{{resolve:secretsmanager:${DbSecret}:SecretString:password}}"
+      DBSubnetGroupName: !Ref DbSubnetGroup
+      VPCSecurityGroups: [!Ref DbSecurityGroup]
+      PubliclyAccessible: false
+      MultiAZ: !Ref DbMultiAz
+      BackupRetentionPeriod: 7
+      DeletionProtection: true
+      AutoMinorVersionUpgrade: true
+      EnablePerformanceInsights: false
+  DbSecretAttachment:
+    Type: AWS::SecretsManager::SecretTargetAttachment
+    Properties:
+      SecretId: !Ref DbSecret
+      TargetId: !Ref Database
+      TargetType: AWS::RDS::DBInstance
+
+  # ── Private DNS for service-to-service calls (data.owlmate.internal, ai.owlmate.internal) ──
+  ServiceNamespace:
+    Type: AWS::ServiceDiscovery::PrivateDnsNamespace
+    Properties:
+      Name: owlmate.internal
+      Vpc: !Ref Vpc
+  DataDiscovery:
+    Type: AWS::ServiceDiscovery::Service
+    Properties:
+      Name: data
+      NamespaceId: !Ref ServiceNamespace
+      DnsConfig:
+        RoutingPolicy: MULTIVALUE
+        DnsRecords: [{ Type: A, TTL: 10 }]
+      HealthCheckCustomConfig: { FailureThreshold: 1 }
+  AiDiscovery:
+    Type: AWS::ServiceDiscovery::Service
+    Properties:
+      Name: ai
+      NamespaceId: !Ref ServiceNamespace
+      DnsConfig:
+        RoutingPolicy: MULTIVALUE
+        DnsRecords: [{ Type: A, TTL: 10 }]
+      HealthCheckCustomConfig: { FailureThreshold: 1 }
+
+  # ── ECS ─────────────────────────────────────────────────────────
+  Cluster:
+    Type: AWS::ECS::Cluster
+    Properties:
+      ClusterName: !Ref AWS::StackName
+      ClusterSettings: [{ Name: containerInsights, Value: enabled }]
+
+  # Lets ECS pull images, write logs and read exactly the secrets each task needs. Tasks get no other AWS access.
+  TaskExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: ecs-tasks.amazonaws.com }
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy
+      Policies:
+        - PolicyName: read-owlmate-secrets
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource:
+                  - !Ref DbSecret
+                  - !Ref GatewayKeySecretArn
+                  - !Ref QbankKeySecretArn
+                  - !Ref DataTrustedKeysSecretArn
+                  - !Ref AiTrustedKeysSecretArn
+                  - !Ref AnthropicApiKeySecretArn
+
+  WebLogs:
+    Type: AWS::Logs::LogGroup
+    Properties: { LogGroupName: !Sub "/${AWS::StackName}/web", RetentionInDays: 30 }
+  GatewayLogs:
+    Type: AWS::Logs::LogGroup
+    Properties: { LogGroupName: !Sub "/${AWS::StackName}/gateway", RetentionInDays: 30 }
+  DataLogs:
+    Type: AWS::Logs::LogGroup
+    Properties: { LogGroupName: !Sub "/${AWS::StackName}/data", RetentionInDays: 30 }
+  AiLogs:
+    Type: AWS::Logs::LogGroup
+    Properties: { LogGroupName: !Sub "/${AWS::StackName}/ai", RetentionInDays: 30 }
+  JobLogs:
+    Type: AWS::Logs::LogGroup
+    Properties: { LogGroupName: !Sub "/${AWS::StackName}/jobs", RetentionInDays: 30 }
+
+  WebTask:
+    Type: AWS::ECS::TaskDefinition
+    Properties:
+      Family: !Sub "${AWS::StackName}-web"
+      Cpu: "256"
+      Memory: "512"
+      NetworkMode: awsvpc
+      RequiresCompatibilities: [FARGATE]
+      RuntimePlatform: { OperatingSystemFamily: LINUX, CpuArchitecture: X86_64 }
+      ExecutionRoleArn: !GetAtt TaskExecutionRole.Arn
+      ContainerDefinitions:
+        - Name: web
+          Image: !Ref WebImage
+          Essential: true
+          PortMappings: [{ ContainerPort: 3000 }]
+          Environment:
+            - { Name: PORT, Value: "3000" }
+            # Public settings, read at runtime. The gateway is on the same address under /v1.
+            - { Name: GATEWAY_URL, Value: "" }
+            - { Name: SUPABASE_URL, Value: !Ref SupabaseUrl }
+            - { Name: SUPABASE_ANON_KEY, Value: !Ref SupabaseAnonKey }
+          LogConfiguration:
+            LogDriver: awslogs
+            Options:
+              awslogs-group: !Ref WebLogs
+              awslogs-region: !Ref AWS::Region
+              awslogs-stream-prefix: web
+
+  GatewayTask:
+    Type: AWS::ECS::TaskDefinition
+    Properties:
+      Family: !Sub "${AWS::StackName}-gateway"
+      Cpu: "256"
+      Memory: "512"
+      NetworkMode: awsvpc
+      RequiresCompatibilities: [FARGATE]
+      RuntimePlatform: { OperatingSystemFamily: LINUX, CpuArchitecture: X86_64 }
+      ExecutionRoleArn: !GetAtt TaskExecutionRole.Arn
+      ContainerDefinitions:
+        - Name: gateway
+          Image: !Ref GatewayImage
+          Essential: true
+          PortMappings: [{ ContainerPort: 8080 }]
+          Environment:
+            - { Name: PORT, Value: "8080" }
+            - { Name: SERVICE_NAME, Value: gateway }
+            - { Name: DATA_SERVICE_URL, Value: "http://data.owlmate.internal:8081" }
+            - { Name: AI_SERVICE_URL, Value: "http://ai.owlmate.internal:8082" }
+            - { Name: SUPABASE_URL, Value: !Ref SupabaseUrl }
+            - { Name: SUPABASE_JWKS_URL, Value: !Ref SupabaseJwksUrl }
+            - { Name: CORS_ORIGINS, Value: !Sub "http://${LoadBalancer.DNSName},http://localhost:3000" }
+            - { Name: TRUST_PROXY, Value: "1" }
+          Secrets:
+            - { Name: SERVICE_PRIVATE_KEY_B64, ValueFrom: !Ref GatewayKeySecretArn }
+          LogConfiguration:
+            LogDriver: awslogs
+            Options:
+              awslogs-group: !Ref GatewayLogs
+              awslogs-region: !Ref AWS::Region
+              awslogs-stream-prefix: gateway
+
+  DataTask:
+    Type: AWS::ECS::TaskDefinition
+    Properties:
+      Family: !Sub "${AWS::StackName}-data"
+      Cpu: "256"
+      Memory: "512"
+      NetworkMode: awsvpc
+      RequiresCompatibilities: [FARGATE]
+      RuntimePlatform: { OperatingSystemFamily: LINUX, CpuArchitecture: X86_64 }
+      ExecutionRoleArn: !GetAtt TaskExecutionRole.Arn
+      ContainerDefinitions:
+        - Name: data
+          Image: !Ref DataImage
+          Essential: true
+          PortMappings: [{ ContainerPort: 8081 }]
+          Environment:
+            - { Name: PORT, Value: "8081" }
+            - { Name: SERVICE_NAME, Value: data }
+            - { Name: PGHOST, Value: !GetAtt Database.Endpoint.Address }
+            - { Name: PGPORT, Value: !GetAtt Database.Endpoint.Port }
+            - { Name: PGDATABASE, Value: owlmate }
+            - { Name: PGSSLMODE, Value: verify-full }
+            - { Name: NODE_EXTRA_CA_CERTS, Value: /app/certs/rds-global-bundle.pem }
+            - { Name: PG_POOL_MAX, Value: "10" }
+          Secrets:
+            - { Name: PGUSER, ValueFrom: !Sub "${DbSecret}:username::" }
+            - { Name: PGPASSWORD, ValueFrom: !Sub "${DbSecret}:password::" }
+            - { Name: TRUSTED_SERVICE_KEYS, ValueFrom: !Ref DataTrustedKeysSecretArn }
+          HealthCheck:
+            Command: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8081/readyz >/dev/null || exit 1"]
+            Interval: 15
+            Timeout: 5
+            Retries: 3
+            StartPeriod: 20
+          LogConfiguration:
+            LogDriver: awslogs
+            Options:
+              awslogs-group: !Ref DataLogs
+              awslogs-region: !Ref AWS::Region
+              awslogs-stream-prefix: data
+
+  AiTask:
+    Type: AWS::ECS::TaskDefinition
+    Properties:
+      Family: !Sub "${AWS::StackName}-ai"
+      Cpu: "512"
+      Memory: "1024"
+      NetworkMode: awsvpc
+      RequiresCompatibilities: [FARGATE]
+      RuntimePlatform: { OperatingSystemFamily: LINUX, CpuArchitecture: X86_64 }
+      ExecutionRoleArn: !GetAtt TaskExecutionRole.Arn
+      ContainerDefinitions:
+        - Name: ai
+          Image: !Ref AiImage
+          Essential: true
+          PortMappings: [{ ContainerPort: 8082 }]
+          Environment:
+            - { Name: PORT, Value: "8082" }
+            - { Name: SERVICE_NAME, Value: ai }
+            - { Name: WEB_CONCURRENCY, Value: "2" }
+          Secrets:
+            - { Name: TRUSTED_SERVICE_KEYS, ValueFrom: !Ref AiTrustedKeysSecretArn }
+            - { Name: ANTHROPIC_API_KEY, ValueFrom: !Ref AnthropicApiKeySecretArn }
+          HealthCheck:
+            Command: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8082/healthz')\" || exit 1"]
+            Interval: 15
+            Timeout: 5
+            Retries: 3
+            StartPeriod: 20
+          LogConfiguration:
+            LogDriver: awslogs
+            Options:
+              awslogs-group: !Ref AiLogs
+              awslogs-region: !Ref AWS::Region
+              awslogs-stream-prefix: ai
+
+  # One-off: `aws ecs run-task` (see docs/deploy-aws.md).
+  MigrateTask:
+    Type: AWS::ECS::TaskDefinition
+    Properties:
+      Family: !Sub "${AWS::StackName}-db-migrate"
+      Cpu: "256"
+      Memory: "512"
+      NetworkMode: awsvpc
+      RequiresCompatibilities: [FARGATE]
+      RuntimePlatform: { OperatingSystemFamily: LINUX, CpuArchitecture: X86_64 }
+      ExecutionRoleArn: !GetAtt TaskExecutionRole.Arn
+      ContainerDefinitions:
+        - Name: db-migrate
+          Image: !Ref DbImage
+          Essential: true
+          Environment:
+            - { Name: PGHOST, Value: !GetAtt Database.Endpoint.Address }
+            - { Name: PGPORT, Value: !GetAtt Database.Endpoint.Port }
+            - { Name: PGDATABASE, Value: owlmate }
+            - { Name: PGSSLMODE, Value: verify-full }
+            - { Name: PGSSLROOTCERT, Value: /app/certs/rds-global-bundle.pem }
+          Secrets:
+            - { Name: PGUSER, ValueFrom: !Sub "${DbSecret}:username::" }
+            - { Name: PGPASSWORD, ValueFrom: !Sub "${DbSecret}:password::" }
+          LogConfiguration:
+            LogDriver: awslogs
+            Options:
+              awslogs-group: !Ref JobLogs
+              awslogs-region: !Ref AWS::Region
+              awslogs-stream-prefix: db-migrate
+
+  QbankSyncTask:
+    Type: AWS::ECS::TaskDefinition
+    Properties:
+      Family: !Sub "${AWS::StackName}-qbank-sync"
+      Cpu: "256"
+      Memory: "512"
+      NetworkMode: awsvpc
+      RequiresCompatibilities: [FARGATE]
+      RuntimePlatform: { OperatingSystemFamily: LINUX, CpuArchitecture: X86_64 }
+      ExecutionRoleArn: !GetAtt TaskExecutionRole.Arn
+      ContainerDefinitions:
+        - Name: qbank-sync
+          Image: !Ref QbankImage
+          Essential: true
+          Environment:
+            - { Name: SERVICE_NAME, Value: qbank }
+            - { Name: DATA_SERVICE_URL, Value: "http://data.owlmate.internal:8081" }
+          Secrets:
+            - { Name: SERVICE_PRIVATE_KEY_B64, ValueFrom: !Ref QbankKeySecretArn }
+          LogConfiguration:
+            LogDriver: awslogs
+            Options:
+              awslogs-group: !Ref JobLogs
+              awslogs-region: !Ref AWS::Region
+              awslogs-stream-prefix: qbank-sync
+
+  # ── Public load balancer: /v1/* → gateway, everything else → web, on one address ──
+  # Plain HTTP for now: there is no domain to get a certificate for. Sign-in tokens therefore
+  # cross the internet unencrypted. Add a domain + ACM certificate and an HTTPS listener before
+  # anyone other than the family uses it (docs/deploy-aws.md, "Adding a domain and HTTPS").
+  LoadBalancer:
+    Type: AWS::ElasticLoadBalancingV2::LoadBalancer
+    Properties:
+      Scheme: internet-facing
+      Subnets: [!Ref PublicSubnetA, !Ref PublicSubnetB]
+      SecurityGroups: [!Ref AlbSecurityGroup]
+      LoadBalancerAttributes:
+        - { Key: routing.http.drop_invalid_header_fields.enabled, Value: "true" }
+  HttpListener:
+    Type: AWS::ElasticLoadBalancingV2::Listener
+    Properties:
+      LoadBalancerArn: !Ref LoadBalancer
+      Port: 80
+      Protocol: HTTP
+      DefaultActions: [{ Type: forward, TargetGroupArn: !Ref WebTargetGroup }]
+  WebTargetGroup:
+    Type: AWS::ElasticLoadBalancingV2::TargetGroup
+    Properties:
+      VpcId: !Ref Vpc
+      TargetType: ip
+      Protocol: HTTP
+      Port: 3000
+      HealthCheckPath: /
+      TargetGroupAttributes:
+        - { Key: deregistration_delay.timeout_seconds, Value: "30" }
+  GatewayTargetGroup:
+    Type: AWS::ElasticLoadBalancingV2::TargetGroup
+    Properties:
+      VpcId: !Ref Vpc
+      TargetType: ip
+      Protocol: HTTP
+      Port: 8080
+      HealthCheckPath: /healthz
+      TargetGroupAttributes:
+        - { Key: deregistration_delay.timeout_seconds, Value: "30" }
+  GatewayRule:
+    Type: AWS::ElasticLoadBalancingV2::ListenerRule
+    Properties:
+      ListenerArn: !Ref HttpListener
+      Priority: 10
+      Conditions: [{ Field: path-pattern, PathPatternConfig: { Values: ["/v1/*"] } }]
+      Actions: [{ Type: forward, TargetGroupArn: !Ref GatewayTargetGroup }]
+
+  # ── Long-running services (each deploys and scales on its own) ──
+  WebService:
+    Type: AWS::ECS::Service
+    DependsOn: HttpListener
+    Properties:
+      ServiceName: web
+      Cluster: !Ref Cluster
+      TaskDefinition: !Ref WebTask
+      LaunchType: FARGATE
+      DesiredCount: !Ref WebCount
+      DeploymentConfiguration:
+        MinimumHealthyPercent: 100
+        MaximumPercent: 200
+        DeploymentCircuitBreaker: { Enable: true, Rollback: true }
+      NetworkConfiguration:
+        AwsvpcConfiguration:
+          Subnets: [!Ref PrivateSubnetA, !Ref PrivateSubnetB]
+          SecurityGroups: [!Ref WebSecurityGroup]
+          AssignPublicIp: DISABLED
+      LoadBalancers:
+        - { ContainerName: web, ContainerPort: 3000, TargetGroupArn: !Ref WebTargetGroup }
+
+  GatewayService:
+    Type: AWS::ECS::Service
+    DependsOn: GatewayRule
+    Properties:
+      ServiceName: gateway
+      Cluster: !Ref Cluster
+      TaskDefinition: !Ref GatewayTask
+      LaunchType: FARGATE
+      DesiredCount: !Ref GatewayCount
+      DeploymentConfiguration:
+        MinimumHealthyPercent: 100
+        MaximumPercent: 200
+        DeploymentCircuitBreaker: { Enable: true, Rollback: true }
+      NetworkConfiguration:
+        AwsvpcConfiguration:
+          Subnets: [!Ref PrivateSubnetA, !Ref PrivateSubnetB]
+          SecurityGroups: [!Ref GatewaySecurityGroup]
+          AssignPublicIp: DISABLED
+      LoadBalancers:
+        - { ContainerName: gateway, ContainerPort: 8080, TargetGroupArn: !Ref GatewayTargetGroup }
+
+  DataService:
+    Type: AWS::ECS::Service
+    Properties:
+      ServiceName: data
+      Cluster: !Ref Cluster
+      TaskDefinition: !Ref DataTask
+      LaunchType: FARGATE
+      DesiredCount: !Ref DataCount
+      DeploymentConfiguration:
+        MinimumHealthyPercent: 100
+        MaximumPercent: 200
+        DeploymentCircuitBreaker: { Enable: true, Rollback: true }
+      NetworkConfiguration:
+        AwsvpcConfiguration:
+          Subnets: [!Ref PrivateSubnetA, !Ref PrivateSubnetB]
+          SecurityGroups: [!Ref DataSecurityGroup]
+          AssignPublicIp: DISABLED
+      ServiceRegistries:
+        - RegistryArn: !GetAtt DataDiscovery.Arn
+
+  AiService:
+    Type: AWS::ECS::Service
+    Properties:
+      ServiceName: ai
+      Cluster: !Ref Cluster
+      TaskDefinition: !Ref AiTask
+      LaunchType: FARGATE
+      DesiredCount: !Ref AiCount
+      DeploymentConfiguration:
+        MinimumHealthyPercent: 100
+        MaximumPercent: 200
+        DeploymentCircuitBreaker: { Enable: true, Rollback: true }
+      NetworkConfiguration:
+        AwsvpcConfiguration:
+          Subnets: [!Ref PrivateSubnetA, !Ref PrivateSubnetB]
+          SecurityGroups: [!Ref AiSecurityGroup]
+          AssignPublicIp: DISABLED
+      ServiceRegistries:
+        - RegistryArn: !GetAtt AiDiscovery.Arn
+
+  # ── Autoscaling: keep average CPU near 60% per service ──
+  WebScaling:
+    Type: AWS::ApplicationAutoScaling::ScalableTarget
+    Properties:
+      ServiceNamespace: ecs
+      ScalableDimension: ecs:service:DesiredCount
+      ResourceId: !Sub "service/${Cluster}/${WebService.Name}"
+      MinCapacity: !Ref WebCount
+      MaxCapacity: !Ref MaxTasksPerService
+  WebScalingPolicy:
+    Type: AWS::ApplicationAutoScaling::ScalingPolicy
+    Properties:
+      PolicyName: cpu60
+      PolicyType: TargetTrackingScaling
+      ScalingTargetId: !Ref WebScaling
+      TargetTrackingScalingPolicyConfiguration:
+        TargetValue: 60
+        PredefinedMetricSpecification: { PredefinedMetricType: ECSServiceAverageCPUUtilization }
+  GatewayScaling:
+    Type: AWS::ApplicationAutoScaling::ScalableTarget
+    Properties:
+      ServiceNamespace: ecs
+      ScalableDimension: ecs:service:DesiredCount
+      ResourceId: !Sub "service/${Cluster}/${GatewayService.Name}"
+      MinCapacity: !Ref GatewayCount
+      MaxCapacity: !Ref MaxTasksPerService
+  GatewayScalingPolicy:
+    Type: AWS::ApplicationAutoScaling::ScalingPolicy
+    Properties:
+      PolicyName: cpu60
+      PolicyType: TargetTrackingScaling
+      ScalingTargetId: !Ref GatewayScaling
+      TargetTrackingScalingPolicyConfiguration:
+        TargetValue: 60
+        PredefinedMetricSpecification: { PredefinedMetricType: ECSServiceAverageCPUUtilization }
+  DataScaling:
+    Type: AWS::ApplicationAutoScaling::ScalableTarget
+    Properties:
+      ServiceNamespace: ecs
+      ScalableDimension: ecs:service:DesiredCount
+      ResourceId: !Sub "service/${Cluster}/${DataService.Name}"
+      MinCapacity: !Ref DataCount
+      MaxCapacity: !Ref MaxTasksPerService
+  DataScalingPolicy:
+    Type: AWS::ApplicationAutoScaling::ScalingPolicy
+    Properties:
+      PolicyName: cpu60
+      PolicyType: TargetTrackingScaling
+      ScalingTargetId: !Ref DataScaling
+      TargetTrackingScalingPolicyConfiguration:
+        TargetValue: 60
+        PredefinedMetricSpecification: { PredefinedMetricType: ECSServiceAverageCPUUtilization }
+  AiScaling:
+    Type: AWS::ApplicationAutoScaling::ScalableTarget
+    Properties:
+      ServiceNamespace: ecs
+      ScalableDimension: ecs:service:DesiredCount
+      ResourceId: !Sub "service/${Cluster}/${AiService.Name}"
+      MinCapacity: !Ref AiCount
+      MaxCapacity: !Ref MaxTasksPerService
+  AiScalingPolicy:
+    Type: AWS::ApplicationAutoScaling::ScalingPolicy
+    Properties:
+      PolicyName: cpu60
+      PolicyType: TargetTrackingScaling
+      ScalingTargetId: !Ref AiScaling
+      TargetTrackingScalingPolicyConfiguration:
+        TargetValue: 60
+        PredefinedMetricSpecification: { PredefinedMetricType: ECSServiceAverageCPUUtilization }
+
+Outputs:
+  AppUrl:
+    Description: The web app; the API is at the same address under /v1
+    Value: !Sub "http://${LoadBalancer.DNSName}"
+  LoadBalancerDns:
+    Value: !GetAtt LoadBalancer.DNSName
+  ClusterName:
+    Value: !Ref Cluster
+  PrivateSubnets:
+    Value: !Sub "${PrivateSubnetA},${PrivateSubnetB}"
+  JobsSecurityGroup:
+    Value: !Ref JobsSecurityGroup
+  MigrateTaskDefinition:
+    Value: !Ref MigrateTask
+  QbankSyncTaskDefinition:
+    Value: !Ref QbankSyncTask
+  DatabaseEndpoint:
+    Value: !GetAtt Database.Endpoint.Address
+  DbSecretArn:
+    Value: !Ref DbSecret

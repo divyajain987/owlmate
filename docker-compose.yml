@@ -12,7 +12,7 @@ name: owlmate
 
 services:
   postgres:
-    image: postgres:16-alpine
+    image: postgres:17-alpine
     environment:
       POSTGRES_USER: owlmate
       POSTGRES_PASSWORD: owlmate
@@ -75,12 +75,11 @@ services:
     depends_on: [data, ai]
 
   web:
-    build:
-      context: ../owlmate-web
-      args:
-        NEXT_PUBLIC_GATEWAY_URL: http://localhost:8080
-        NEXT_PUBLIC_SUPABASE_URL: ${SUPABASE_URL:-}
-        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${SUPABASE_ANON_KEY:-}
+    build: ../owlmate-web
+    environment:
+      GATEWAY_URL: http://localhost:8080
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_ANON_KEY: ${SUPABASE_ANON_KEY:-}
     ports: ["3000:3000"]
     networks: [edge]
 
