@@ -64,3 +64,8 @@ deploy/ec2/config.env
 desktop/var/
 # Mail login (an app password): never commit
 desktop/config.env
+
+# Books, papers and circulars are copyrighted and this repository is public: never commit them.
+# (The question bank in data/ is JSON; upload documents through the owner's content library instead.)
+data/**/*.pdf
+data/*.pdf
