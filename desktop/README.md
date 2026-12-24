@@ -35,8 +35,8 @@ process**: Node is only needed to build the screens, never to run them.
 - **Student:** Practice, Progress (score by chapter, score over time, topic mastery, activity),
   plus *Written answers*, *Study plan* and *Ask Maa* as "Soon" placeholders.
 - **Parent:** My family (each child's latest score, activity and weak topics), each child's full
-  progress and review of any round, add/edit/remove a child, set their login, Account (name, email,
-  backups), plus *Papers*, *Study plans* and *Answer sheets* as "Soon" placeholders.
+  progress and review of any round, add/edit/remove a child, set their login, Account (name and
+  login email), plus *Papers*, *Study plans* and *Answer sheets* as "Soon" placeholders.
 - A "Soon" page says what the feature will do and which phase it belongs to. It switches on when its
   backend is built.
 
@@ -89,8 +89,7 @@ What each can do:
 | Practise chapters, see their own results | no | yes |
 | See each child's progress, rounds and weak topics (read only) | yes | no |
 | Add children, edit their details, change a child's username or password, remove a child | yes | no |
-| Back up the database | yes | no |
-| Review drafted questions; manage the content library | **owner only** | no |
+| Review drafted questions; manage the content library; make and download backups | **owner only** | no |
 
 - A child's login is refused by every parent page, and the other way round.
 - A parent session locks after **20 minutes without use**. Changing a child's login asks the
@@ -98,7 +97,7 @@ What each can do:
 - **Forgot password?** For a parent, the login page emails a code to choose a new one. A child who
   forgets asks a parent, who sets a new one from the child's page.
 - Wrong passwords lock that login for a minute after 5 tries.
-- **Remove a child** (their page, **Remove child**): asks for your password and the child's first name, saves a full backup first, then deletes their login, rounds and answers. Their username becomes free again.
+- **Remove a child** (their page, **Remove child**): asks for your password and the child's first name, saves a full backup first (the owner can download it), then deletes their login, rounds and answers. Their username becomes free again.
 - **Change your email** (**Edit my name**, then **Change email**): asks for the new address and your password, sends a code to the **new** address, and the old email keeps working until it's typed. Afterwards your other devices are logged out and the old address gets a notice.
 - Each child sees only chapters for their own grade, and only their own rounds.
 - If email isn't working, set a password directly from the `desktop` folder:
@@ -124,7 +123,7 @@ The parent's name is copied from the old record; fix it with **Edit my name**.
 | Questions | `data/grade<N>/<subject>/chNN.json`, checked against `data/schemas/question.schema.json` |
 | Students and progress | `desktop/var/owlmate.db` (SQLite, not in git) |
 | Mail login | `desktop/config.env` (not in git; copy of `config.example.env`) |
-| Backups | `desktop/var/backups/`, made from the Progress page; copy them somewhere safe |
+| Backups | `desktop/var/backups/`, made by the owner (Overview page); copy them somewhere safe |
 | Screens | `desktop/ui/` (Next.js source) built into `desktop/ui/out/` (not in git) |
 
 To restore a backup: stop the app, copy the backup over `desktop/var/owlmate.db`, start it again.

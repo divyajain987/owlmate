@@ -1114,22 +1114,24 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             row = conn.execute("SELECT * FROM parents WHERE id = ?", (parent["id"],)).fetchone()
         return parent_session_info(row)
 
-    # Backups hold every account on this Mac (including password hashes), so parents only.
+    # ---- owner area: backups ------------------------------------------------------------------
+    # A backup holds every account on this Mac, including all families' password hashes, so only
+    # the owner may make or download one.
 
-    @app.get("/api/parent/backups")
-    def list_backups(_: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
+    @app.get("/api/admin/backups")
+    def list_backups(_: sqlite3.Row = Depends(current_admin)) -> list[dict[str, Any]]:
         if not settings.backup_dir.exists():
             return []
         files = sorted(settings.backup_dir.glob("owlmate-*.db"), reverse=True)
         return [{"name": f.name, "bytes": f.stat().st_size} for f in files]
 
-    @app.post("/api/parent/backups", status_code=201)
-    def make_backup(_: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+    @app.post("/api/admin/backups", status_code=201)
+    def make_backup(_: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
         path = db.backup(settings.db_path, settings.backup_dir)
         return {"name": path.name, "bytes": path.stat().st_size, "folder": str(settings.backup_dir)}
 
-    @app.get("/api/parent/backups/{name}")
-    def download_backup(name: str, _: sqlite3.Row = Depends(current_parent)) -> FileResponse:
+    @app.get("/api/admin/backups/{name}")
+    def download_backup(name: str, _: sqlite3.Row = Depends(current_admin)) -> FileResponse:
         path = settings.backup_dir / name
         if Path(name).name != name or not name.startswith("owlmate-") or not path.is_file():
             raise HTTPException(404, "No such backup")

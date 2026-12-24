@@ -86,7 +86,7 @@ export default function ParentHome() {
         </div>
       )}
       <p className="mt-6 text-sm text-slate-500">
-        Backups and your account are under <Link href="/parent/account/" className="text-indigo-700 hover:underline">Account</Link>.
+        Your name and login email are under <Link href="/parent/account/" className="text-indigo-700 hover:underline">Account</Link>.
       </p>
     </>
   );

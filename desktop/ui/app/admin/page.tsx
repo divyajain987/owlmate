@@ -1,11 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 import type { AdminSummary } from "@/lib/types";
-import { Alert, Badge, Card, LinkButton, Loading, PageHeader } from "@/components/ui";
+import { Backups } from "@/components/backups";
+import { Alert, Badge, Card, LinkButton, Loading, PageHeader, SectionTitle } from "@/components/ui";
 
 export default function AdminHome() {
   const { me } = useAuth();
@@ -44,10 +44,8 @@ export default function AdminHome() {
           <div className="mt-auto"><LinkButton href="/admin/library/">Open the library</LinkButton></div>
         </Card>
       </div>
-      <p className="mt-6 text-sm text-slate-500">
-        Backups and family accounts are managed from a parent login under{" "}
-        <Link href="/login/?tab=parent" className="text-indigo-700 hover:underline">Account</Link>.
-      </p>
+      <SectionTitle>Backups</SectionTitle>
+      <Backups />
     </>
   );
 }

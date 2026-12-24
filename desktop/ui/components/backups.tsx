@@ -11,15 +11,15 @@ export function Backups() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
-  useEffect(() => { api.get<BackupFile[]>("/parent/backups").then(setFiles).catch((e) => setError(e.message)); }, []);
+  useEffect(() => { api.get<BackupFile[]>("/admin/backups").then(setFiles).catch((e) => setError(e.message)); }, []);
 
   async function backUp() {
     setBusy(true);
     setError("");
     try {
-      const b = await api.post<BackupFile>("/parent/backups");
-      setFiles(await api.get<BackupFile[]>("/parent/backups"));
-      window.location.href = `/api/parent/backups/${encodeURIComponent(b.name)}`;
+      const b = await api.post<BackupFile>("/admin/backups");
+      setFiles(await api.get<BackupFile[]>("/admin/backups"));
+      window.location.href = `/api/admin/backups/${encodeURIComponent(b.name)}`;
     } catch (e) {
       setError(e instanceof Error ? e.message : "Couldn't make a backup.");
     } finally {
@@ -42,7 +42,7 @@ export function Backups() {
         <ul className="space-y-1 text-sm">
           {files.slice(0, 5).map((f) => (
             <li key={f.name}>
-              <a className="inline-flex items-center gap-1.5 text-indigo-700 hover:underline" href={`/api/parent/backups/${encodeURIComponent(f.name)}`}>
+              <a className="inline-flex items-center gap-1.5 text-indigo-700 hover:underline" href={`/api/admin/backups/${encodeURIComponent(f.name)}`}>
                 <Download className="h-3.5 w-3.5" aria-hidden /> {f.name}
               </a>
               <span className="text-slate-500"> ({Math.max(1, Math.round(f.bytes / 1024))} KB)</span>

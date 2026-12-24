@@ -24,7 +24,7 @@ export default function RemoveChildPage() {
           const v = formValues(ev);
           submit(async () => {
             const r = await api.post<{ backup: string }>(`/parent/children/${id}/delete`, v);
-            setFlash(`${child.first_name} was removed. A backup from just before is saved as ${r.backup}.`);
+            setFlash(`${child.first_name} was removed. A backup from just before is saved as ${r.backup}; the app owner can download it.`);
             router.push("/parent/");
           });
         }}>

@@ -66,7 +66,7 @@ is a deploy decision, not a rewrite.
 
 A parent registers and confirms their email, adds children, and each child logs in and practises a
 chapter's MCQ and true/false questions with instant feedback, sees results, retries wrong answers,
-and sees their progress. The parent sees each child's progress. Backups are one click.
+and sees their progress. The parent sees each child's progress. The owner makes backups with one click.
 
 **Done when:** it runs on the Mac and a parent can register, confirm their email and add a child; the
 child can log in, finish a chapter round, see results, retry wrong answers, and see the round on
@@ -91,7 +91,7 @@ the progress page; and the parent can see it too. *Met, with one chapter of cont
 | Same, as a Next.js app (cloud) | 🟡 | Cloud | `/practice` page exists, ran locally earlier |
 | Attempt logging | ✅ | Local | SQLite, per student |
 | Attempt logging in the cloud DB | 🟡 | Cloud | `POST /attempts` and an attempts table exist |
-| Backup and restore | ✅ | Local | One SQLite file; parents make and download backups |
+| Backup and restore | ✅ | Local | One SQLite file; the app owner makes and downloads backups (they hold every family's accounts) |
 | Deploy to Vercel and Railway | ⏸ | Cloud | Replaced by AWS scripts (written, never run on real AWS). Parked for local-first |
 
 ## Phase 2: More content, progress dashboard and paper generator

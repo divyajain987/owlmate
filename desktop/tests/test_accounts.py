@@ -32,7 +32,6 @@ def test_nothing_works_without_logging_in(anon):
     for method, path in [
         ("get", "/api/me"), ("get", "/api/chapters"), ("get", "/api/progress"), ("post", "/api/rounds"),
         ("get", "/api/rounds/1"), ("get", "/api/parent/children"), ("post", "/api/parent/children"),
-        ("get", "/api/parent/backups"),
     ]:
         assert getattr(anon, method)(path).status_code == 401, path
 
@@ -251,7 +250,6 @@ PARENT_PAGES = [
     ("patch", "/api/parent/children/1"), ("post", "/api/parent/children/1/login"),
     ("get", "/api/parent/children/1/progress"), ("get", "/api/parent/children/1/rounds/1"),
     ("patch", "/api/parent/profile"),
-    ("get", "/api/parent/backups"), ("post", "/api/parent/backups"), ("get", "/api/parent/backups/owlmate-x.db"),
 ]
 CHILD_PAGES = [
     ("get", "/api/chapters"), ("post", "/api/rounds"), ("get", "/api/rounds/1"),

@@ -110,18 +110,29 @@ def test_unknown_chapter_and_round(client):
     assert client.get("/api/rounds/999").status_code == 404
 
 
-def test_backup_is_a_working_copy(parent, client, settings):
+def test_backup_is_a_working_copy(admin, client, settings):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
     client.post(f"/api/rounds/{r['round_id']}/answers", json={"question_id": r["questions"][0]["id"], "chosen": "A"})
-    made = parent.post("/api/parent/backups").json()
-    assert parent.get("/api/parent/backups").json()[0]["name"] == made["name"]
-    dl = parent.get(f"/api/parent/backups/{made['name']}")
+    made = admin.post("/api/admin/backups").json()
+    assert admin.get("/api/admin/backups").json()[0]["name"] == made["name"]
+    dl = admin.get(f"/api/admin/backups/{made['name']}")
     assert dl.status_code == 200
     copy = sqlite3.connect(settings.backup_dir / made["name"])
     assert copy.execute("SELECT COUNT(*) FROM answers").fetchone()[0] == 1
     copy.close()
-    assert parent.get("/api/parent/backups/..%2Fowlmate.db").status_code == 404
-    assert parent.get("/api/parent/backups/owlmate.db").status_code == 404
+    assert admin.get("/api/admin/backups/..%2Fowlmate.db").status_code == 404
+    assert admin.get("/api/admin/backups/owlmate.db").status_code == 404
+
+
+def test_backups_are_the_owners_alone_because_they_hold_every_familys_accounts(parent, client, anon, admin):
+    for method, path in [("get", "/api/admin/backups"), ("post", "/api/admin/backups"), ("get", "/api/admin/backups/owlmate-x.db")]:
+        assert getattr(anon, method)(path).status_code == 401, path
+        assert getattr(client, method)(path).status_code == 403, path   # a child
+        assert getattr(parent, method)(path).status_code == 403, path   # a parent
+    made = admin.post("/api/admin/backups").json()
+    assert parent.get(f"/api/admin/backups/{made['name']}").status_code == 403
+    for method, path in [("get", "/api/parent/backups"), ("post", "/api/parent/backups")]:  # the old addresses are gone
+        assert getattr(parent, method)(path).status_code in (404, 405), path
 
 
 def test_progress_survives_restart(settings, client, mailer):

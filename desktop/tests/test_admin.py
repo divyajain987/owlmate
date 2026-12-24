@@ -67,6 +67,7 @@ def upload(admin, content: bytes, name="book.pdf", **fields):
 OWNER_PAGES = [
     ("get", "/api/admin/summary"), ("get", "/api/admin/library"), ("get", "/api/admin/review"),
     ("post", "/api/admin/library/links"), ("get", "/api/admin/library/1/file"), ("delete", "/api/admin/library/1"),
+    ("get", "/api/admin/backups"), ("post", "/api/admin/backups"), ("get", "/api/admin/backups/owlmate-x.db"),
 ]
 OTHER_PAGES = [("get", "/api/parent/children"), ("get", "/api/chapters"), ("post", "/api/rounds"), ("get", "/api/progress")]
 

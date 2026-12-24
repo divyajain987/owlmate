@@ -5,7 +5,6 @@ import { useAuth } from "@/lib/auth";
 import { setFlash } from "@/lib/flash";
 import { formValues, useSubmit } from "@/lib/forms";
 import type { Me } from "@/lib/types";
-import { Backups } from "@/components/backups";
 import { Alert, Button, Card, FormError, LinkButton, Loading, PageHeader, SectionTitle, TextField } from "@/components/ui";
 import { useState } from "react";
 
@@ -46,8 +45,9 @@ export default function AccountPage() {
         </LinkButton>
       </Card>
 
-      <SectionTitle>Backup</SectionTitle>
-      <Backups />
+      <p className="mt-8 max-w-md text-sm text-slate-500">
+        Backups of the whole app are made by the app owner, because a backup holds every family&apos;s accounts.
+      </p>
     </>
   );
 }
