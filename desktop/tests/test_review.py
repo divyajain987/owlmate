@@ -97,6 +97,7 @@ def test_review_is_for_the_owner_only(anon, client, parent, admin):
     for method, path in [
         ("get", "/api/admin/review"), ("get", f"/api/admin/review/chapters/{DRAFT}"),
         ("post", f"/api/admin/review/questions/{Q1}"), ("post", f"/api/admin/review/chapters/{DRAFT}/approve-pending"),
+        ("post", "/api/admin/review/approve-all"),
     ]:
         kwargs = {"json": {"decision": "approve"}} if "questions" in path else {}
         assert getattr(anon, method)(path, **kwargs).status_code == 401, path
@@ -128,3 +129,102 @@ def test_summary_reports_drafts_for_the_check_command(data_dir):
     s = bank.chapter(DRAFT).summary()
     assert (s["practice_count"], s["pending_count"]) == (0, 3)
     assert bank.chapter(DRAFT).summary({Q1})["practice_count"] == 1
+
+
+# ---- "mark all as reviewed" ------------------------------------------------------------------------
+
+def test_mark_all_as_reviewed_approves_everything_undecided_but_not_rejected_ones(admin, client):
+    decide(admin, Q3, "reject")
+    r = admin.post("/api/admin/review/approve-all")
+    assert r.json() == {"approved": 2}
+    ids = [q["id"] for q in client.post("/api/rounds", json={"chapter_key": DRAFT}).json()["questions"]]
+    assert ids == [Q1, Q2]  # the rejected one stays hidden
+    assert admin.post("/api/admin/review/approve-all").json() == {"approved": 0}  # nothing left; safe to repeat
+    assert admin.get("/api/admin/review").json()["pending_total"] == 0
+
+
+def test_bulk_approvals_are_marked_so_they_can_be_told_from_ones_that_were_read(admin, client):
+    decide(admin, Q1, "approve")                               # read and approved one by one
+    admin.post("/api/admin/review/approve-all")                # the rest in bulk
+    qs = {q["id"]: q for q in admin.get(f"/api/admin/review/chapters/{DRAFT}").json()["questions"]}
+    assert qs[Q1]["approved_in_bulk"] is False
+    assert qs[Q2]["approved_in_bulk"] is True and qs[Q3]["approved_in_bulk"] is True
+    ov = admin.get("/api/admin/review").json()
+    assert ov["approved_in_bulk_total"] == 2 and ov["chapters"][0]["approved_in_bulk"] == 2
+    assert admin.get("/api/admin/summary").json()["review"]["approved_in_bulk"] == 2
+
+    # reading one afterwards makes it a proper review; undoing returns it to "to review"
+    assert decide(admin, Q2, "approve").json()["approved_in_bulk"] is False
+    assert decide(admin, Q3, "reset").json()["status"] == "pending"
+    assert admin.get("/api/admin/review").json()["approved_in_bulk_total"] == 0
+
+
+def test_approving_a_whole_chapter_is_also_a_bulk_approval(admin):
+    admin.post(f"/api/admin/review/chapters/{DRAFT}/approve-pending")
+    assert admin.get("/api/admin/review").json()["approved_in_bulk_total"] == 3
+
+
+def test_an_edited_question_loses_its_bulk_approval_too(app, admin, client, settings):
+    admin.post("/api/admin/review/approve-all")
+    path = settings.data_dir / "grade6" / "social-science" / "ch05.json"
+    doc = json.loads(path.read_text())
+    doc["questions"][0]["explanation"] = "A better explanation of the answer."
+    path.write_text(json.dumps(doc))
+    TestClient(app).post("/api/reload")
+    q = admin.get(f"/api/admin/review/chapters/{DRAFT}").json()["questions"][0]
+    assert q["status"] == "pending" and q["approved_in_bulk"] is False and q["changed_since_approved"]
+    assert [c["practice_count"] for c in client.get("/api/chapters").json() if c["key"] == DRAFT] == [2]
+
+
+# ---- the terminal command -------------------------------------------------------------------------
+
+def run_approve_all(monkeypatch, settings, typed):
+    from owlmate_local import __main__ as cli
+
+    answers = iter(typed)
+    monkeypatch.setattr("builtins.input", lambda prompt="": next(answers))
+    return cli.approve_all(settings)
+
+
+def review_rows(settings):
+    import sqlite3
+
+    conn = sqlite3.connect(settings.db_path)
+    rows = conn.execute("SELECT question_id, status, method, admin_id FROM question_reviews ORDER BY question_id").fetchall()
+    conn.close()
+    return rows
+
+
+def test_terminal_approve_all_needs_the_exact_confirmation(monkeypatch, settings, app, admin):
+    assert run_approve_all(monkeypatch, settings, ["yes"]) == 1
+    assert review_rows(settings) == []  # nothing changed
+
+
+def test_terminal_approve_all_marks_bulk_attributes_the_owner_and_keeps_rejections(monkeypatch, settings, app, admin):
+    decide(admin, Q2, "reject")
+    decide(admin, Q1, "approve")
+    assert run_approve_all(monkeypatch, settings, ["APPROVE ALL"]) == 0
+    rows = {r[0]: r[1:] for r in review_rows(settings)}
+    assert rows[Q1][:2] == ("approved", "reviewed")          # read by hand earlier: stays "reviewed"
+    assert rows[Q2][:2] == ("rejected", "reviewed")          # stays rejected
+    assert rows[Q3] == ("approved", "bulk", 1)               # bulk, attributed to the owner
+    assert run_approve_all(monkeypatch, settings, []) == 0   # nothing left: it doesn't even ask
+
+
+def test_upgrading_to_v8_keeps_earlier_approvals_as_read(settings, mailer):
+    import sqlite3
+
+    from owlmate_local import db
+    from owlmate_local.app import create_app
+
+    settings.db_path.parent.mkdir(parents=True)
+    conn = sqlite3.connect(settings.db_path)
+    for sql in db.MIGRATIONS[:7]:
+        conn.executescript(sql)
+    conn.execute("PRAGMA user_version = 7")
+    conn.execute("INSERT INTO question_reviews (question_id, status, content_hash, decided_at)"
+                 " VALUES ('g6-ss-ch05-mcq-001', 'approved', 'h', 'x')")
+    conn.commit()
+    conn.close()
+    create_app(settings, mailer=mailer)
+    assert review_rows(settings) == [("g6-ss-ch05-mcq-001", "approved", "reviewed", None)]

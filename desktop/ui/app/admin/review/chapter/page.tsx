@@ -9,7 +9,7 @@ import type { DraftQuestion, Chapter } from "@/lib/types";
 import { Alert, Badge, Button, Card, Loading, PageHeader } from "@/components/ui";
 
 interface Detail { chapter: Chapter; questions: DraftQuestion[] }
-type Filter = "pending" | "all";
+type Filter = "pending" | "bulk" | "all";
 
 export default function ReviewChapterPage() {
   const key = useSearchParams().get("key") ?? "";
@@ -54,7 +54,10 @@ export default function ReviewChapterPage() {
   if (!d) return <Loading />;
 
   const pending = d.questions.filter((q) => q.status === "pending").length;
-  const shown = filter === "all" ? d.questions : d.questions.filter((q) => q.status === "pending");
+  const inBulk = d.questions.filter((q) => q.approved_in_bulk).length;
+  const shown = filter === "all" ? d.questions
+    : filter === "bulk" ? d.questions.filter((q) => q.approved_in_bulk)
+    : d.questions.filter((q) => q.status === "pending");
 
   return (
     <>
@@ -67,12 +70,12 @@ export default function ReviewChapterPage() {
 
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <div className="inline-flex rounded-lg bg-slate-100 p-1 text-sm">
-          {(["pending", "all"] as const).map((f) => (
+          {(["pending", ...(inBulk ? (["bulk"] as const) : []), "all"] as const).map((f) => (
             <button
               key={f} onClick={() => setFilter(f)} aria-pressed={filter === f}
               className={clsx("rounded-md px-3 py-1.5 font-medium", filter === f ? "bg-white shadow-sm" : "text-slate-600")}
             >
-              {f === "pending" ? `To review (${pending})` : `All (${d.questions.length})`}
+              {f === "pending" ? `To review (${pending})` : f === "bulk" ? `Approved, not read (${inBulk})` : `All (${d.questions.length})`}
             </button>
           ))}
         </div>
@@ -96,7 +99,8 @@ export default function ReviewChapterPage() {
                   <Badge tone="indigo">{q.sub_topic}</Badge>
                   <Badge>{q.difficulty}</Badge>
                   <Badge>{q.type === "true_false" ? "True/False" : "Multiple choice"}</Badge>
-                  {q.status === "approved" && <Badge tone="emerald">Approved</Badge>}
+                  {q.status === "approved" && !q.approved_in_bulk && <Badge tone="emerald">Approved</Badge>}
+                  {q.approved_in_bulk && <Badge tone="amber">Approved in bulk, not read</Badge>}
                   {q.status === "rejected" && <Badge tone="rose">Rejected</Badge>}
                   {q.changed_since_approved && <Badge tone="amber">Changed since you approved it</Badge>}
                 </div>
@@ -112,6 +116,7 @@ export default function ReviewChapterPage() {
                 <p className="mt-3 rounded-md bg-slate-50 p-3 text-sm text-slate-700"><span className="font-medium">Explanation: </span>{q.explanation}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {q.status !== "approved" && <Button onClick={() => decide(q, "approve")} loading={busy === q.id}>Approve</Button>}
+                  {q.approved_in_bulk && <Button onClick={() => decide(q, "approve")} loading={busy === q.id}>I&apos;ve read this</Button>}
                   {q.status !== "rejected" && <Button variant="secondary" className="!text-rose-700" onClick={() => decide(q, "reject")} disabled={busy === q.id}>Reject</Button>}
                   {q.status !== "pending" && <Button variant="ghost" onClick={() => decide(q, "reset")} disabled={busy === q.id}>Undo</Button>}
                 </div>

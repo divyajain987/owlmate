@@ -166,6 +166,14 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                 stale.add(r["question_id"])
         return decided, stale
 
+    def bulk_ids(conn: sqlite3.Connection) -> set[str]:
+        """Approved questions whose approval was made in bulk, not one at a time."""
+        out: set[str] = set()
+        for r in conn.execute("SELECT question_id, content_hash FROM question_reviews WHERE status = 'approved' AND method = 'bulk'"):
+            if bank().hashes.get(r["question_id"]) == r["content_hash"]:
+                out.add(r["question_id"])
+        return out
+
     def approved_ids(conn: sqlite3.Connection) -> set[str]:
         return {qid for qid, status in review_state(conn)[0].items() if status == "approved"}
 
@@ -1024,8 +1032,11 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     # Questions marked "pending_review" are hidden from students until the app owner approves them
     # here. An approval is stored with a fingerprint of the question, so changing it undoes it.
 
-    def draft_view(q: dict[str, Any], decided: dict[str, str], stale: set[str]) -> dict[str, Any]:
+    def draft_view(
+        q: dict[str, Any], decided: dict[str, str], stale: set[str], bulk: set[str] = frozenset()  # type: ignore[assignment]
+    ) -> dict[str, Any]:
         return {
+            "approved_in_bulk": q["id"] in bulk,
             "id": q["id"], "type": q["type"], "stem": q["stem"], "options": q.get("options", []),
             "correct_answer": q["correct_answer"], "explanation": q["explanation"],
             "sub_topic": q["sub_topic"], "difficulty": q["difficulty"],
@@ -1040,6 +1051,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     def review_overview(_: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
             decided, _stale = review_state(conn)
+            bulk = bulk_ids(conn)
         chapters_out = []
         for ch in bank().chapters.values():
             drafts = chapter_drafts(ch)
@@ -1048,8 +1060,13 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             counts = {"pending": 0, "approved": 0, "rejected": 0}
             for q in drafts:
                 counts[decided.get(q["id"], "pending")] += 1
-            chapters_out.append({**ch.summary(), "drafts": len(drafts), **counts})
-        return {"pending_total": sum(c["pending"] for c in chapters_out), "chapters": chapters_out}
+            in_bulk = sum(1 for q in drafts if q["id"] in bulk)
+            chapters_out.append({**ch.summary(), "drafts": len(drafts), **counts, "approved_in_bulk": in_bulk})
+        return {
+            "pending_total": sum(c["pending"] for c in chapters_out),
+            "approved_in_bulk_total": sum(c["approved_in_bulk"] for c in chapters_out),
+            "chapters": chapters_out,
+        }
 
     @app.get("/api/admin/review/chapters/{key}")
     def review_chapter(key: str, _: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
@@ -1058,18 +1075,23 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             raise HTTPException(404, "No drafted questions in that chapter")
         with db.session(settings.db_path) as conn:
             decided, stale = review_state(conn)
-        return {"chapter": ch.summary(), "questions": [draft_view(q, decided, stale) for q in chapter_drafts(ch)]}
+            bulk = bulk_ids(conn)
+        return {"chapter": ch.summary(), "questions": [draft_view(q, decided, stale, bulk) for q in chapter_drafts(ch)]}
 
-    def record_decision(conn: sqlite3.Connection, admin: sqlite3.Row, qid: str, decision: str) -> None:
+    def record_decision(
+        conn: sqlite3.Connection, admin: sqlite3.Row, qid: str, decision: str, method: str = "reviewed"
+    ) -> None:
         if decision == "reset":
             conn.execute("DELETE FROM question_reviews WHERE question_id = ?", (qid,))
             return
         conn.execute(
-            "INSERT INTO question_reviews (question_id, status, content_hash, admin_id, decided_at)"
-            " VALUES (?, ?, ?, ?, ?)"
+            "INSERT INTO question_reviews (question_id, status, content_hash, admin_id, decided_at, method)"
+            " VALUES (?, ?, ?, ?, ?, ?)"
             " ON CONFLICT(question_id) DO UPDATE SET status = excluded.status,"
-            " content_hash = excluded.content_hash, admin_id = excluded.admin_id, decided_at = excluded.decided_at",
-            (qid, "approved" if decision == "approve" else "rejected", bank().hashes[qid], admin["id"], db.now()),
+            " content_hash = excluded.content_hash, admin_id = excluded.admin_id,"
+            " decided_at = excluded.decided_at, method = excluded.method",
+            (qid, "approved" if decision == "approve" else "rejected", bank().hashes[qid], admin["id"],
+             db.now(), method),
         )
 
     @app.post("/api/admin/review/questions/{question_id}")
@@ -1082,7 +1104,8 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         with db.session(settings.db_path) as conn:
             record_decision(conn, admin, question_id, body.decision)
             decided, stale = review_state(conn)
-        return draft_view(q, decided, stale)
+            bulk = bulk_ids(conn)
+        return draft_view(q, decided, stale, bulk)
 
     @app.post("/api/admin/review/chapters/{key}/approve-pending")
     def approve_pending(key: str, admin: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
@@ -1095,8 +1118,23 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             decided, _stale = review_state(conn)
             for q in chapter_drafts(ch):
                 if q["id"] not in decided:
-                    record_decision(conn, admin, q["id"], "approve")
+                    record_decision(conn, admin, q["id"], "approve", "bulk")
                     approved_now += 1
+        return {"approved": approved_now}
+
+    @app.post("/api/admin/review/approve-all")
+    def approve_all(admin: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
+        """Mark every drafted question that has no decision yet as reviewed. Rejected questions stay
+        rejected. Each is recorded as a *bulk* approval, so they can be told apart from the ones
+        the owner actually read, and re-reviewed later."""
+        approved_now = 0
+        with db.session(settings.db_path) as conn:
+            decided, _stale = review_state(conn)
+            for ch in bank().chapters.values():
+                for q in chapter_drafts(ch):
+                    if q["id"] not in decided:
+                        record_decision(conn, admin, q["id"], "approve", "bulk")
+                        approved_now += 1
         return {"approved": approved_now}
 
     @app.patch("/api/parent/profile")
@@ -1246,8 +1284,10 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         counts = {"pending": 0, "approved": 0, "rejected": 0}
         for q in drafts:
             counts[decided.get(q["id"], "pending")] += 1
+        with db.session(settings.db_path) as conn:
+            in_bulk = len({q["id"] for q in drafts} & bulk_ids(conn))
         return {
-            "review": {"drafts": len(drafts), **counts},
+            "review": {"drafts": len(drafts), **counts, "approved_in_bulk": in_bulk},
             "library": {
                 "total": sum(r["n"] for r in sources),
                 "needs_ocr": sum(r["n"] for r in sources if r["status"] == "needs_ocr"),

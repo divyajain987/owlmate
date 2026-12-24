@@ -153,6 +153,12 @@ reading them.
   question goes back to "to review", so a corrected question is always looked at again.
 - The app never edits the JSON files. To fix a question, edit its file and run `check`; then reload.
 - Rejected questions stay hidden. Chapters where nothing is approved yet don't appear for children.
+- **Mark all as reviewed:** the owner's Overview page has a button for approving every undecided
+  question at once (or, in a terminal, `.venv/bin/python -m owlmate_local approve-all`, which asks you
+  to type `APPROVE ALL`). Rejected questions stay rejected. These are recorded as **bulk approvals**,
+  not reading: each one is flagged "Approved in bulk, not read", chapters show how many there are, and
+  a chapter's **Approved, not read** tab lists them, with an **I've read this** button, so they can be
+  checked later. Any of them can be undone.
 - Curated questions (`"source": "curated"`) need no review.
 - The first drafts are listed in [`data/grade6/DRAFTS.md`](../data/grade6/DRAFTS.md), with what to
   check in each subject.

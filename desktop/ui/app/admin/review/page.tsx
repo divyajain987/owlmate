@@ -30,6 +30,7 @@ export default function ReviewPage() {
             {data.pending_total
               ? <>{data.pending_total} question{data.pending_total === 1 ? "" : "s"} waiting for review.</>
               : "Everything has been reviewed."}
+            {data.approved_in_bulk_total > 0 && <> {data.approved_in_bulk_total} {data.approved_in_bulk_total === 1 ? "was" : "were"} approved in bulk without being read.</>}
           </Alert>
           {[...bySubject.entries()].map(([subject, list]) => (
             <section key={subject} className="mb-6">
@@ -44,6 +45,7 @@ export default function ReviewPage() {
                         <Badge tone={c.pending ? "amber" : "slate"}>{c.pending} to review</Badge>
                         <Badge tone="emerald">{c.approved} approved</Badge>
                         {c.rejected > 0 && <Badge tone="rose">{c.rejected} rejected</Badge>}
+                        {c.approved_in_bulk > 0 && <Badge tone="amber">{c.approved_in_bulk} in bulk, not read</Badge>}
                       </p>
                     </div>
                     <Link

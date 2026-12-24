@@ -68,6 +68,7 @@ OWNER_PAGES = [
     ("get", "/api/admin/summary"), ("get", "/api/admin/library"), ("get", "/api/admin/review"),
     ("post", "/api/admin/library/links"), ("get", "/api/admin/library/1/file"), ("delete", "/api/admin/library/1"),
     ("get", "/api/admin/backups"), ("post", "/api/admin/backups"), ("get", "/api/admin/backups/owlmate-x.db"),
+    ("post", "/api/admin/review/approve-all"),
 ]
 OTHER_PAGES = [("get", "/api/parent/children"), ("get", "/api/chapters"), ("post", "/api/rounds"), ("get", "/api/progress")]
 
@@ -125,7 +126,7 @@ def test_the_owner_session_locks_after_20_idle_minutes(admin, settings):
 
 def test_summary_counts_drafts_and_library(admin):
     s = admin.get("/api/admin/summary").json()
-    assert s["review"] == {"drafts": 3, "pending": 3, "approved": 0, "rejected": 0}
+    assert s["review"] == {"drafts": 3, "pending": 3, "approved": 0, "rejected": 0, "approved_in_bulk": 0}
     assert s["library"]["total"] == 0
     upload(admin, make_pdf(TEXT))
     admin.post("/api/admin/review/questions/g6-ss-ch05-mcq-001", json={"decision": "approve"})

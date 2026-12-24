@@ -4,6 +4,7 @@
     python -m owlmate_local --no-open  # start without opening a browser
     python -m owlmate_local check      # check every question file against the schema
     python -m owlmate_local create-admin   # make the app owner's login (once, at this Mac)
+    python -m owlmate_local approve-all    # mark every undecided drafted question as reviewed (bulk)
     python -m owlmate_local reset-password  # set a new password (if email isn't working)
 """
 
@@ -71,6 +72,41 @@ def create_admin(settings: Settings) -> int:
     return 0
 
 
+def approve_all(settings: Settings) -> int:
+    """Mark every drafted question that has no decision yet as reviewed, in bulk. Questions that were
+    rejected stay rejected. Each is recorded as a bulk approval (not read one by one), attributed to
+    the owner, so it can be told apart from the ones that were really read, and undone later."""
+    from . import db
+    from .qbank import is_draft, load_bank
+
+    db.migrate(settings.db_path)
+    bank = load_bank(settings.data_dir, settings.schema_path)
+    with db.session(settings.db_path) as conn:
+        decided = {r["question_id"] for r in conn.execute("SELECT question_id, content_hash FROM question_reviews")
+                   if bank.hashes.get(r["question_id"]) == r["content_hash"]}
+        todo = [q["id"] for ch in bank.chapters.values() for q in ch.questions if is_draft(q) and q["id"] not in decided]
+        if not todo:
+            print("Nothing to do: every drafted question already has a decision.")
+            return 0
+        print(f"This will make {len(todo)} drafted question(s) visible to children, WITHOUT reading them.")
+        print("They will be marked as bulk approvals; you can undo any of them in the owner area.")
+        if input("Type APPROVE ALL to continue: ").strip() != "APPROVE ALL":
+            print("Cancelled. Nothing was changed.")
+            return 1
+        owner = conn.execute("SELECT id FROM admins ORDER BY id LIMIT 1").fetchone()
+        stamp = db.now()
+        for qid in todo:
+            conn.execute(
+                "INSERT INTO question_reviews (question_id, status, content_hash, admin_id, decided_at, method)"
+                " VALUES (?, 'approved', ?, ?, ?, 'bulk')"
+                " ON CONFLICT(question_id) DO UPDATE SET status = 'approved', content_hash = excluded.content_hash,"
+                " admin_id = excluded.admin_id, decided_at = excluded.decided_at, method = 'bulk'",
+                (qid, bank.hashes[qid], owner["id"] if owner else None, stamp),
+            )
+    print(f"Done: {len(todo)} question(s) marked as reviewed (bulk).")
+    return 0
+
+
 def reset_password(settings: Settings) -> int:
     """For when email isn't working: someone sitting at this Mac sets a new password for a
     parent, a child or the owner."""
@@ -119,7 +155,7 @@ def reset_password(settings: Settings) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="owlmate_local", description="OwlMate on this Mac")
-    parser.add_argument("command", nargs="?", default="serve", choices=["serve", "check", "create-admin", "reset-password"])
+    parser.add_argument("command", nargs="?", default="serve", choices=["serve", "check", "create-admin", "approve-all", "reset-password"])
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-open", action="store_true", help="don't open the browser")
     args = parser.parse_args(argv)
@@ -129,6 +165,8 @@ def main(argv: list[str] | None = None) -> int:
         return check(settings)
     if args.command == "create-admin":
         return create_admin(settings)
+    if args.command == "approve-all":
+        return approve_all(settings)
     if args.command == "reset-password":
         return reset_password(settings)
 

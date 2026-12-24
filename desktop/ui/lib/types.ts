@@ -62,7 +62,7 @@ export interface Source {
 }
 
 export interface AdminSummary {
-  review: { drafts: number; pending: number; approved: number; rejected: number };
+  review: { drafts: number; pending: number; approved: number; rejected: number; approved_in_bulk: number };
   library: { total: number; needs_ocr: number; by_kind: Record<string, number> };
 }
 
@@ -79,6 +79,7 @@ export interface Chapter {
 }
 
 export interface ReviewChapter extends Chapter {
+  approved_in_bulk: number;
   pending_count: number;
   drafts: number;
   pending: number;
@@ -87,6 +88,7 @@ export interface ReviewChapter extends Chapter {
 }
 
 export interface ReviewOverview {
+  approved_in_bulk_total: number;
   pending_total: number;
   chapters: ReviewChapter[];
 }
@@ -101,6 +103,7 @@ export interface DraftQuestion {
   sub_topic: string;
   difficulty: string;
   status: "pending" | "approved" | "rejected";
+  approved_in_bulk: boolean;
   changed_since_approved: boolean;
 }
 

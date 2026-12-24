@@ -235,6 +235,13 @@ MIGRATIONS = [
     CREATE UNIQUE INDEX content_sources_sha ON content_sources(sha256) WHERE sha256 IS NOT NULL;
     CREATE INDEX content_sources_subject ON content_sources(subject, grade, chapter_no);
     """,
+    # v8: how an approval was made. "reviewed" = the owner looked at that question and approved it;
+    # "bulk" = approved along with others without being read one by one ("mark all as reviewed").
+    # Earlier approvals were all made one at a time, so they count as reviewed.
+    """
+    ALTER TABLE question_reviews ADD COLUMN method TEXT NOT NULL DEFAULT 'reviewed'
+        CHECK (method IN ('reviewed', 'bulk'));
+    """,
 ]
 
 
