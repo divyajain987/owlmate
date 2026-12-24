@@ -9,7 +9,7 @@ import { Alert, Badge, Card, EmptyState, Loading, PageHeader } from "@/component
 export default function ReviewPage() {
   const [data, setData] = useState<ReviewOverview | null>(null);
   const [error, setError] = useState("");
-  useEffect(() => { api.get<ReviewOverview>("/parent/review").then(setData).catch((e) => setError(e.message)); }, []);
+  useEffect(() => { api.get<ReviewOverview>("/admin/review").then(setData).catch((e) => setError(e.message)); }, []);
   if (error) return <Alert tone="error">{error}</Alert>;
   if (!data) return <Loading />;
 
@@ -20,7 +20,7 @@ export default function ReviewPage() {
     <>
       <PageHeader
         title="Review questions"
-        description="New questions are drafts. Your children can't see a question until you approve it. Check the answer and the explanation, then approve or reject."
+        description="New questions are drafts. Children can't see a question until you approve it. Check the answer and the explanation, then approve or reject."
       />
       {data.chapters.length === 0 ? (
         <EmptyState title="Nothing to review">Drafted questions appear here when they are added to the question bank.</EmptyState>
@@ -28,7 +28,7 @@ export default function ReviewPage() {
         <>
           <Alert tone={data.pending_total ? "warning" : "success"} className="mb-6">
             {data.pending_total
-              ? <>{data.pending_total} question{data.pending_total === 1 ? "" : "s"} waiting for your review.</>
+              ? <>{data.pending_total} question{data.pending_total === 1 ? "" : "s"} waiting for review.</>
               : "Everything has been reviewed."}
           </Alert>
           {[...bySubject.entries()].map(([subject, list]) => (
@@ -47,7 +47,7 @@ export default function ReviewPage() {
                       </p>
                     </div>
                     <Link
-                      href={`/parent/review/chapter/?key=${encodeURIComponent(c.key)}`}
+                      href={`/admin/review/chapter/?key=${encodeURIComponent(c.key)}`}
                       className="text-sm font-medium text-indigo-700 hover:underline"
                     >
                       {c.pending ? "Review these →" : "Look again →"}

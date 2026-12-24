@@ -29,7 +29,42 @@ export interface ChildSummary extends Child {
   latest_round: { round_id: number; chapter_title: string; percent: number; finished_at: string } | null;
 }
 
-export type Me = { role: "parent"; profile: Parent } | { role: "child"; profile: Child };
+export interface Admin {
+  id: number;
+  email: string;
+  name: string;
+}
+
+export type Me =
+  | { role: "parent"; profile: Parent }
+  | { role: "child"; profile: Child }
+  | { role: "admin"; profile: Admin };
+
+export type SourceStatus = "text_ready" | "needs_ocr" | "unreadable" | "link_saved";
+
+export interface Source {
+  id: number;
+  kind: "textbook" | "question_paper" | "worksheet" | "notes" | "link";
+  kind_name: string;
+  title: string;
+  grade: number | null;
+  subject: string | null;
+  subject_name: string | null;
+  chapter_no: number | null;
+  file_name: string | null;
+  bytes: number | null;
+  url: string | null;
+  pages: number | null;
+  text_chars: number | null;
+  status: SourceStatus;
+  notes: string | null;
+  created_at: string;
+}
+
+export interface AdminSummary {
+  review: { drafts: number; pending: number; approved: number; rejected: number };
+  library: { total: number; needs_ocr: number; by_kind: Record<string, number> };
+}
 
 export interface Chapter {
   pending_count?: number;

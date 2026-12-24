@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 78 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 104 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -108,7 +108,7 @@ paper can be generated for chosen chapters and downloaded.
 
 | Feature | Status | Where | Notes |
 |---|---|---|---|
-| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), all hidden until a parent approves them. See `data/grade6/DRAFTS.md` |
+| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), all hidden until the app owner approves them. See `data/grade6/DRAFTS.md` |
 | Sanskrit papers | 🟡 | Local | Eight basics chapters drafted (alphabet, numbers, pronouns, verbs, cases, vocabulary, gender and number, question words). Real school papers ⬜ |
 | `fill_blank` and `match` question types | ⬜ | Local | Deterministic grading, no AI |
 | Mastery scores | 🟡 | Local | "Mastered" = latest answer was right. Not yet a 0–100% score per sub-topic |
@@ -148,10 +148,14 @@ paper can be generated for chosen chapters and downloaded.
 
 | Feature | Status | Where | Notes |
 |---|---|---|---|
-| PDF upload, camera OCR, QR scan | ⬜ | | |
+| PDF upload | ✅ | Local | In the owner's content library; text is extracted from digital PDFs |
+| Camera capture and OCR for scanned pages and photos | ⬜ | | Scanned files are stored and marked "needs OCR" |
+| QR scan | ⬜ | | |
 | Topic weightage settings | ⬜ | | |
 | AI question generation | 🟡 | Cloud | `/v1/generate` and an admin route exist; no quality filter |
-| Parent review of drafted questions | ✅ | Local | Approve or reject each question, or the rest of a chapter; an approval is tied to the exact question text. No in-app editing yet |
+| Owner review of drafted questions | ✅ | Local | The app owner approves or rejects each question, or the rest of a chapter; an approval is tied to the exact question text. Parents can't see or approve drafts. No in-app editing yet |
+| App owner (admin) role | ✅ | Local | Separate login, created only at the terminal (`create-admin`); locks after 20 idle minutes; refused by every parent and child page, and the other way round |
+| Content library | ✅ | Local | The owner uploads books, question papers, worksheets and notes (PDF, PNG, JPG or text, up to 60 MB, type checked from the file itself) and saves links. Kept on this computer, not in git. PDF text is extracted. Turning sources into questions ⬜ |
 | Question states (pending, reviewed, live, featured, under review, retired) | 🟡 | Local | `pending_review` then approved or rejected is built; featured, under review and retired are not |
 
 AI-written questions never reach students until a person approves them.

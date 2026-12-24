@@ -179,6 +179,62 @@ MIGRATIONS = [
         decided_at   TEXT NOT NULL
     );
     """,
+    # v7: the app owner ("admin"), kept apart from parents and children. The owner reviews drafted
+    # questions and manages the content library (uploaded books, papers and saved links). Owner
+    # accounts are created at the terminal on this Mac, never through the website. Sessions gain
+    # a third role, so that table is rebuilt (everyone is logged out once).
+    """
+    CREATE TABLE admins (
+        id            INTEGER PRIMARY KEY,
+        email         TEXT NOT NULL UNIQUE,
+        name          TEXT NOT NULL,
+        password_hash TEXT NOT NULL,
+        created_at    TEXT NOT NULL
+    );
+
+    DROP TABLE sessions;
+    CREATE TABLE sessions (
+        token_hash  TEXT PRIMARY KEY,
+        role        TEXT NOT NULL CHECK (role IN ('parent', 'child', 'admin')),
+        parent_id   INTEGER REFERENCES parents(id) ON DELETE CASCADE,
+        student_id  INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        admin_id    INTEGER REFERENCES admins(id) ON DELETE CASCADE,
+        created_at  TEXT NOT NULL,
+        last_seen   TEXT NOT NULL,
+        CHECK (
+            (role = 'parent' AND parent_id IS NOT NULL AND student_id IS NULL AND admin_id IS NULL)
+         OR (role = 'child'  AND student_id IS NOT NULL AND parent_id IS NULL AND admin_id IS NULL)
+         OR (role = 'admin'  AND admin_id IS NOT NULL AND parent_id IS NULL AND student_id IS NULL)
+        )
+    );
+
+    ALTER TABLE question_reviews ADD COLUMN admin_id INTEGER REFERENCES admins(id) ON DELETE SET NULL;
+
+    -- Books, question papers, worksheets, notes and links the owner adds to improve the content.
+    -- Uploaded files live in desktop/var/library (not in git: textbooks are copyrighted).
+    CREATE TABLE content_sources (
+        id          INTEGER PRIMARY KEY,
+        kind        TEXT NOT NULL CHECK (kind IN ('textbook', 'question_paper', 'worksheet', 'notes', 'link')),
+        title       TEXT NOT NULL,
+        grade       INTEGER CHECK (grade IS NULL OR grade BETWEEN 1 AND 12),
+        subject     TEXT,
+        chapter_no  INTEGER,
+        file_name   TEXT,            -- the name it was uploaded with (cleaned)
+        stored_as   TEXT,            -- where it is kept inside the library folder
+        mime        TEXT,
+        bytes       INTEGER,
+        sha256      TEXT,
+        url         TEXT,
+        pages       INTEGER,
+        text_chars  INTEGER,
+        status      TEXT NOT NULL CHECK (status IN ('text_ready', 'needs_ocr', 'unreadable', 'link_saved')),
+        notes       TEXT,
+        admin_id    INTEGER REFERENCES admins(id) ON DELETE SET NULL,
+        created_at  TEXT NOT NULL
+    );
+    CREATE UNIQUE INDEX content_sources_sha ON content_sources(sha256) WHERE sha256 IS NOT NULL;
+    CREATE INDEX content_sources_subject ON content_sources(subject, grade, chapter_no);
+    """,
 ]
 
 

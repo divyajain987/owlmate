@@ -20,14 +20,14 @@ export default function ReviewChapterPage() {
 
   useEffect(() => {
     if (!key) { setError("No chapter chosen."); return; }
-    api.get<Detail>(`/parent/review/chapters/${encodeURIComponent(key)}`).then(setD).catch((e) => setError(e.message));
+    api.get<Detail>(`/admin/review/chapters/${encodeURIComponent(key)}`).then(setD).catch((e) => setError(e.message));
   }, [key]);
 
   async function decide(q: DraftQuestion, decision: "approve" | "reject" | "reset") {
     setBusy(q.id);
     setError("");
     try {
-      const updated = await api.post<DraftQuestion>(`/parent/review/questions/${q.id}`, { decision });
+      const updated = await api.post<DraftQuestion>(`/admin/review/questions/${q.id}`, { decision });
       setD((cur) => cur && { ...cur, questions: cur.questions.map((x) => (x.id === q.id ? updated : x)) });
     } catch (e) {
       setError(e instanceof Error ? e.message : "Couldn't save that.");
@@ -41,8 +41,8 @@ export default function ReviewChapterPage() {
     setBusy("all");
     setError("");
     try {
-      await api.post(`/parent/review/chapters/${encodeURIComponent(key)}/approve-pending`);
-      setD(await api.get<Detail>(`/parent/review/chapters/${encodeURIComponent(key)}`));
+      await api.post(`/admin/review/chapters/${encodeURIComponent(key)}/approve-pending`);
+      setD(await api.get<Detail>(`/admin/review/chapters/${encodeURIComponent(key)}`));
     } catch (e) {
       setError(e instanceof Error ? e.message : "Couldn't save that.");
     } finally {
@@ -59,7 +59,7 @@ export default function ReviewChapterPage() {
   return (
     <>
       <PageHeader
-        back={{ href: "/parent/review/", label: "Review questions" }}
+        back={{ href: "/admin/review/", label: "Review questions" }}
         title={`${d.chapter.subject_name} ${d.chapter.chapter_no}: ${d.chapter.title}`}
         description="Read each question and its answer. Approve it if it is right and suits the textbook; reject it if it is wrong or unclear."
       />

@@ -25,7 +25,7 @@ BOARDS = {"CBSE": "CBSE", "ICSE": "ICSE", "STATE": "State board", "OTHER": "Othe
 PASSWORD_ITERATIONS = 200_000
 SESSION_COOKIE = "owlmate_session"
 SESSION_HOURS = 12
-PARENT_IDLE_MINUTES = 20  # a parent left logged in on a shared Mac locks itself
+PARENT_IDLE_MINUTES = 20  # a parent or the owner left logged in on a shared Mac locks itself
 
 CODE_MINUTES = 15
 CODE_MAX_GUESSES = 5
@@ -35,6 +35,7 @@ LOCKOUT_SECONDS = 60
 
 MIN_PASSWORD = 8        # parents
 MIN_CHILD_PASSWORD = 6  # children (set by the parent)
+MIN_ADMIN_PASSWORD = 10  # the app owner
 MAX_PASSWORD = 128
 
 _EMAIL = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
@@ -291,6 +292,10 @@ def public_parent(row: Any) -> dict[str, Any]:
         "last_name": row["last_name"],
         "pending_email": row["pending_email"],  # an email change waiting for its code, or None
     }
+
+
+def public_admin(row: Any) -> dict[str, Any]:
+    return {"id": row["id"], "email": row["email"], "name": row["name"]}
 
 
 def public_child(row: Any) -> dict[str, Any]:

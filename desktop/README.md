@@ -65,9 +65,14 @@ from. Nothing leaves this Mac except those emails, sent through your own mail ac
 `config.env` holds the app password, so it is ignored by git: never commit it or paste it in a
 chat. If it leaks, revoke the app password on the Google page and make a new one.
 
-## Accounts: parents and children
+## Accounts: the owner, parents and children
 
-There are two kinds of login, and they are kept apart:
+There are three kinds of login, and they are kept apart:
+
+- **The owner** (admin) runs OwlMate on this computer. The owner reviews drafted questions and adds
+  books, question papers and links to the content library. There is **no sign-up** for the owner: the
+  account is made once, at the terminal, so only whoever controls this Mac can become the owner.
+  See [The owner](#the-owner-and-the-content-library) below.
 
 - **A parent** registers with their own email and a password (8+ characters). We email a 6-digit
   code (valid 15 minutes, 5 tries); typing it confirms the email and logs in. The parent then
@@ -85,6 +90,7 @@ What each can do:
 | See each child's progress, rounds and weak topics (read only) | yes | no |
 | Add children, edit their details, change a child's username or password, remove a child | yes | no |
 | Back up the database | yes | no |
+| Review drafted questions; manage the content library | **owner only** | no |
 
 - A child's login is refused by every parent page, and the other way round.
 - A parent session locks after **20 minutes without use**. Changing a child's login asks the
@@ -135,12 +141,13 @@ To restore a backup: stop the app, copy the backup over `desktop/var/owlmate.db`
 Only `mcq` and `true_false` questions are practised for now. Written types (`short`, `long`,
 `source_based`) are loaded and counted, and will be graded by AI in Phase 3.
 
-### Drafted questions and the parent review
+### Drafted questions and the owner's review
 
 A question with `"source": "pending_review"` is a **draft** (for example, written by AI). Children
-**cannot see it** until a parent approves it: log in as a parent and open **Review questions**.
-Each question is shown with its correct answer and explanation; you **Approve** or **Reject** it, or
-approve the rest of a chapter at once after reading them.
+**cannot see it** until the **owner** approves it: log in at **Owner login** and open **Review
+questions**. Parents can't see or approve drafts. Each question is shown with its correct answer and
+explanation; the owner **Approves** or **Rejects** it, or approves the rest of a chapter at once after
+reading them.
 
 - An approval is saved in the database together with a fingerprint of the exact question. **If you
   later change the question's text or answer in the JSON file, the approval stops counting** and the
@@ -150,6 +157,31 @@ approve the rest of a chapter at once after reading them.
 - Curated questions (`"source": "curated"`) need no review.
 - The first drafts are listed in [`data/grade6/DRAFTS.md`](../data/grade6/DRAFTS.md), with what to
   check in each subject.
+
+## The owner and the content library
+
+**Make the owner account** (once, in a terminal on this Mac; the password is typed hidden):
+
+```bash
+cd desktop
+.venv/bin/python -m owlmate_local create-admin
+```
+
+Then open the app, click **Owner login** at the bottom of the login page, and log in. The owner area
+locks after 20 minutes without use, and no parent or child can open it. If you forget the password:
+`.venv/bin/python -m owlmate_local reset-password` and choose the owner (`a1`).
+
+The **Content library** keeps the material used to improve the questions:
+
+- **Upload** a textbook, question paper, worksheet or notes: a PDF, a PNG or JPG picture, or plain text,
+  up to 60 MB. The app checks what the file really is (not its name), and refuses anything else.
+  Optionally say which subject, grade and chapter it belongs to.
+- **PDFs are read:** their text is extracted and counted. A scanned PDF (pictures of pages) or a photo
+  is marked **needs OCR**, because its words can't be used until they are read from the picture.
+- **Save a link** to a website. Links are only saved: the app never opens or downloads them.
+- Files are stored in `desktop/var/library/`, which is **not in git**. Textbooks are copyrighted and
+  this repository is public, so they stay on this computer. Deleting an item removes its file too.
+- This is the storage and checking step. Turning uploaded material into new questions is a later step.
 
 ## Tests
 

@@ -1,8 +1,8 @@
 # Drafted questions: what they are and what to check
 
 On 24 December 2026, 472 multiple-choice and true/false questions were drafted by AI (Claude) for
-Grade 6. They are marked `"source": "pending_review"`, so **students cannot see any of them until a
-parent approves them** in the app (parent login, then *Review questions*). Chapter 8 of Social
+Grade 6. They are marked `"source": "pending_review"`, so **students cannot see any of them until the
+app owner approves them** in the app (owner login, then *Review questions*). Chapter 8 of Social
 Science (13 questions) is separate: it was written by hand and is already live.
 
 | Subject | Chapters | Questions | Based on |

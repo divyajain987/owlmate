@@ -5,7 +5,7 @@ import Link from "next/link";
 import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 import { gradeLabel, pct, timeAgo } from "@/lib/format";
-import type { ChildProgress, ChildSummary, ReviewOverview } from "@/lib/types";
+import type { ChildProgress, ChildSummary } from "@/lib/types";
 import { ActivityStrip } from "@/components/charts";
 import { Alert, Badge, Card, EmptyState, LinkButton, Loading, PageHeader } from "@/components/ui";
 
@@ -14,7 +14,6 @@ interface Row { child: ChildSummary; progress: ChildProgress | null }
 export default function ParentHome() {
   const { me } = useAuth();
   const [rows, setRows] = useState<Row[] | null>(null);
-  const [toReview, setToReview] = useState(0);
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -24,7 +23,6 @@ export default function ParentHome() {
         children.map((c) => api.get<ChildProgress>(`/parent/children/${c.id}/progress`).catch(() => null)),
       );
       setRows(children.map((child, i) => ({ child, progress: progress[i] })));
-      api.get<ReviewOverview>("/parent/review").then((r) => setToReview(r.pending_total)).catch(() => undefined);
     })().catch((e) => setError(e.message));
   }, []);
 
@@ -38,12 +36,6 @@ export default function ParentHome() {
         description="Your children and how they're doing. To keep their practice private, this area locks after 20 minutes without use."
         actions={<LinkButton href="/parent/add/">+ Add a child</LinkButton>}
       />
-      {toReview > 0 && (
-        <Alert tone="warning" className="mb-4">
-          {toReview} new question{toReview === 1 ? " is" : "s are"} waiting for your review. Children can't see them until you approve them.{" "}
-          <Link href="/parent/review/" className="font-medium underline">Review questions</Link>
-        </Alert>
-      )}
       {rows.length === 0 ? (
         <EmptyState title="No children yet" action={<LinkButton href="/parent/add/">Add your first child</LinkButton>}>
           Add a child to give them a username and password. They can then log in and practise.

@@ -69,6 +69,9 @@ export default function LoginPage() {
         {isParent ? "New here? " : "A parent needs to register first. "}
         <Link href="/register/" className="font-medium text-indigo-700 hover:underline">Register as a parent</Link>
       </p>
+      <p className="mt-8 text-center text-xs text-slate-400">
+        <Link href="/admin-login/" className="hover:text-slate-600">Owner login</Link>
+      </p>
     </>
   );
 }

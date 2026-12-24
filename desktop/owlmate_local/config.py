@@ -65,6 +65,8 @@ class Settings:
     db_path: Path
     backup_dir: Path
     ui_dir: Path = DESKTOP_DIR / "ui" / "out"  # the built screens (npm run build in desktop/ui)
+    library_dir: Path = DESKTOP_DIR / "var" / "library"  # uploaded books and papers (never in git)
+    max_upload_bytes: int = 60 * 1024 * 1024
     smtp: SmtpSettings = field(default_factory=SmtpSettings)
 
     @classmethod
@@ -81,5 +83,6 @@ class Settings:
             db_path=Path(os.environ.get("OWLMATE_DB", var_dir / "owlmate.db")),
             backup_dir=Path(os.environ.get("OWLMATE_BACKUP_DIR", var_dir / "backups")),
             ui_dir=Path(os.environ.get("OWLMATE_UI_DIR", DESKTOP_DIR / "ui" / "out")),
+            library_dir=Path(os.environ.get("OWLMATE_LIBRARY_DIR", var_dir / "library")),
             smtp=SmtpSettings.from_values(values),
         )

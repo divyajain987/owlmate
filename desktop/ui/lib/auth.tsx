@@ -15,8 +15,11 @@ interface AuthState {
 
 const AuthContext = createContext<AuthState | null>(null);
 
-export const homeFor = (role: Me["role"]) => (role === "parent" ? "/parent/" : "/practice/");
-const LOGIN_PAGES = ["/login/", "/register/", "/verify/", "/forgot/", "/reset/"];
+export const homeFor = (role: Me["role"]) =>
+  role === "parent" ? "/parent/" : role === "admin" ? "/admin/" : "/practice/";
+const loginFor = (role: Me["role"] | null) =>
+  role === "parent" ? "/login/?tab=parent" : role === "admin" ? "/admin-login/" : "/login/";
+const LOGIN_PAGES = ["/login/", "/register/", "/verify/", "/forgot/", "/reset/", "/admin-login/"];
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [me, setMe] = useState<Me | null>(null);
@@ -38,10 +41,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const onUnauthorized = (ev: Event) => {
       const path = (ev as CustomEvent<{ path: string }>).detail?.path ?? "";
       if (path === "/me" || LOGIN_PAGES.includes(pathname)) return;
-      const wasParent = me?.role === "parent";
-      if (wasParent) setFlash("For safety, the parent area locks after 20 minutes without use. Please log in again.");
+      const role = me?.role ?? null;
+      if (role === "parent") setFlash("For safety, the parent area locks after 20 minutes without use. Please log in again.");
+      if (role === "admin") setFlash("For safety, the owner area locks after 20 minutes without use. Please log in again.");
       setMe(null);
-      router.replace(wasParent ? "/login/?tab=parent" : "/login/");
+      router.replace(loginFor(role));
     };
     window.addEventListener(UNAUTHORIZED_EVENT, onUnauthorized);
     return () => window.removeEventListener(UNAUTHORIZED_EVENT, onUnauthorized);
@@ -68,7 +72,7 @@ export function useRequireRole(role: Me["role"]): Me | null {
   const router = useRouter();
   useEffect(() => {
     if (loading) return;
-    if (!me) router.replace(role === "parent" ? "/login/?tab=parent" : "/login/");
+    if (!me) router.replace(loginFor(role));
     else if (me.role !== role) router.replace(homeFor(me.role));
   }, [loading, me, role, router]);
   return me && me.role === role ? me : null;

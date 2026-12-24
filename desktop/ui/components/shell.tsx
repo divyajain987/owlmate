@@ -20,9 +20,14 @@ const STUDENT_NAV: NavItem[] = [
   { href: "/oral/", label: "Ask Maa", soon: true },
 ];
 
+const ADMIN_NAV: NavItem[] = [
+  { href: "/admin/", label: "Overview" },
+  { href: "/admin/review/", label: "Review questions" },
+  { href: "/admin/library/", label: "Content library" },
+];
+
 const PARENT_NAV: NavItem[] = [
   { href: "/parent/", label: "My family" },
-  { href: "/parent/review/", label: "Review questions" },
   { href: "/parent/papers/", label: "Papers", soon: true },
   { href: "/parent/study-plans/", label: "Study plans", soon: true },
   { href: "/parent/answer-sheets/", label: "Answer sheets", soon: true },
@@ -46,28 +51,31 @@ export function FlashBanner() {
   return <Alert tone="success" className="mb-4">{message}</Alert>;
 }
 
-export function AppShell({ role, children }: { role: "parent" | "child"; children: ReactNode }) {
+export function AppShell({ role, children }: { role: "parent" | "child" | "admin"; children: ReactNode }) {
   const me = useRequireRole(role);
   const { logout } = useAuth();
   const pathname = usePathname();
   if (!me) return <Loading />;
 
-  const nav = role === "parent" ? PARENT_NAV : STUDENT_NAV;
+  const nav = role === "parent" ? PARENT_NAV : role === "admin" ? ADMIN_NAV : STUDENT_NAV;
   const isActive = (href: string) =>
-    href === "/parent/" ? pathname === "/parent/" || pathname.startsWith("/parent/child") || pathname === "/parent/add/"
+    href === "/admin/" ? pathname === "/admin/"
+      : href === "/parent/" ? pathname === "/parent/" || pathname.startsWith("/parent/child") || pathname === "/parent/add/"
       : href === "/practice/" ? pathname.startsWith("/practice/") || pathname.startsWith("/results/")
       : pathname.startsWith(href);
 
   const who =
-    me.role === "parent"
-      ? { badge: "Parent", name: me.profile.first_name }
-      : { badge: gradeLabel(me.profile), name: me.profile.first_name };
+    me.role === "admin"
+      ? { badge: "Owner", name: me.profile.name }
+      : me.role === "parent"
+        ? { badge: "Parent", name: me.profile.first_name }
+        : { badge: gradeLabel(me.profile), name: me.profile.first_name };
 
   return (
     <div className="min-h-screen">
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
-          <Link href={role === "parent" ? "/parent/" : "/practice/"} aria-label="OwlMate home"><Brand /></Link>
+          <Link href={role === "parent" ? "/parent/" : role === "admin" ? "/admin/" : "/practice/"} aria-label="OwlMate home"><Brand /></Link>
           <div className="flex items-center gap-3 text-sm">
             <span className="hidden items-center gap-2 sm:flex">
               <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-700">{who.badge}</span>

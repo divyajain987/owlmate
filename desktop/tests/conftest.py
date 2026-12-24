@@ -77,6 +77,7 @@ def settings(tmp_path: Path, data_dir: Path) -> Settings:
         db_path=tmp_path / "var" / "owlmate.db",
         backup_dir=tmp_path / "var" / "backups",
         ui_dir=tmp_path / "no-ui",  # never the real build, so tests don't depend on having run npm
+        library_dir=tmp_path / "library",  # never the real library of uploaded books
     )
 
 
@@ -161,6 +162,23 @@ def backdate_codes(settings: Settings, seconds: int = 120) -> None:
     conn.close()
 
 
+ADMIN_EMAIL = "owner@example.com"
+ADMIN_PASSWORD = "owner password 1"
+
+
+def make_admin(settings: Settings, email: str = ADMIN_EMAIL, password: str = ADMIN_PASSWORD, name: str = "Owner") -> None:
+    """Owner accounts only exist because someone made one at the terminal; tests do the same directly."""
+    from owlmate_local.students import hash_password
+
+    conn = sqlite3.connect(settings.db_path)
+    conn.execute(
+        "INSERT INTO admins (email, name, password_hash, created_at) VALUES (?, ?, ?, '2026-12-24T10:00:00+00:00')",
+        (email, name, hash_password(password)),
+    )
+    conn.commit()
+    conn.close()
+
+
 @pytest.fixture
 def mailer() -> FakeMailer:
     return FakeMailer()
@@ -191,5 +209,15 @@ def client(app, parent) -> TestClient:
     add_child(parent)
     c = TestClient(app)
     r = c.post("/api/session/child", json={"username": "aarav", "password": CHILD_PASSWORD})
+    assert r.status_code == 200, r.text
+    return c
+
+
+@pytest.fixture
+def admin(app, settings) -> TestClient:
+    """The app owner, logged in."""
+    make_admin(settings)
+    c = TestClient(app)
+    r = c.post("/api/session/admin", json={"email": ADMIN_EMAIL, "password": ADMIN_PASSWORD})
     assert r.status_code == 200, r.text
     return c

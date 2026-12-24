@@ -2,15 +2,19 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
+import os
+import re
 import secrets
 import sqlite3
+from urllib.parse import urlsplit
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Literal
 
-from fastapi import Depends, FastAPI, HTTPException, Request, Response
+from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, Response, UploadFile
 from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -20,7 +24,7 @@ from . import students as st
 from .config import Settings
 from .grading import NotGradable, grade
 from .mailer import MailError, Mailer, SmtpMailer
-from .qbank import PENDING_REVIEW, QuestionBank, is_draft, load_bank, public_question
+from .qbank import PENDING_REVIEW, SUBJECT_NAMES, QuestionBank, is_draft, load_bank, public_question
 
 WEAK_BELOW = 0.6  # a sub-topic is "weak" when under 60% of its questions were last answered right
 
@@ -69,6 +73,15 @@ class ChildLoginIn(BaseModel):
     parent_password: str = Field(max_length=st.MAX_PASSWORD)  # the parent proves it's them again
 
 
+class LinkIn(BaseModel):
+    title: str = Field(max_length=200)
+    url: str = Field(max_length=2000)
+    grade: int | None = None
+    subject: str | None = None
+    chapter_no: int | None = None
+    notes: str = Field(default="", max_length=1000)
+
+
 class DecisionIn(BaseModel):
     decision: Literal["approve", "reject", "reset"]
 
@@ -95,6 +108,12 @@ NOT_BUILT_PAGE = """<!doctype html><meta charset="utf-8"><title>OwlMate</title>
 npm install
 npm run build</pre>
 <p>Then restart OwlMate. (Needs Node 22 or newer, only for this one step.)</p>"""
+
+LIBRARY_KINDS = {
+    "textbook": "Textbook", "question_paper": "Question paper", "worksheet": "Worksheet",
+    "notes": "Notes", "link": "Link",
+}
+MIN_TEXT_PER_PAGE = 40  # fewer characters per page than this and a PDF is probably scanned pictures
 
 BAD_CODE = "That code isn't right or has expired. Ask for a new one."
 NO_MAIL = "Email isn't set up yet, so codes can't be sent. See desktop/README.md, 'Email setup'."
@@ -127,6 +146,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         # Local and tiny: always revalidate, so an updated app.js is used straight after a restart.
         response = await call_next(request)
         response.headers.setdefault("Cache-Control", "no-cache")
+        response.headers.setdefault("X-Content-Type-Options", "nosniff")  # never guess a file's type
         return response
 
     def bank() -> QuestionBank:
@@ -155,14 +175,15 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
 
     def start_session(
         conn: sqlite3.Connection, response: Response, *, parent_id: int | None = None,
-        student_id: int | None = None,
+        student_id: int | None = None, admin_id: int | None = None,
     ) -> None:
         token, hashed = st.new_session_token()
         stamp = db.now()
+        role = "admin" if admin_id else "parent" if parent_id else "child"
         conn.execute(
-            "INSERT INTO sessions (token_hash, role, parent_id, student_id, created_at, last_seen)"
-            " VALUES (?, ?, ?, ?, ?, ?)",
-            (hashed, "parent" if parent_id else "child", parent_id, student_id, stamp, stamp),
+            "INSERT INTO sessions (token_hash, role, parent_id, student_id, admin_id, created_at, last_seen)"
+            " VALUES (?, ?, ?, ?, ?, ?, ?)",
+            (hashed, role, parent_id, student_id, admin_id, stamp, stamp),
         )
         response.set_cookie(
             st.SESSION_COOKIE, token, httponly=True, samesite="strict", path="/",
@@ -179,7 +200,9 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         found: tuple[str, sqlite3.Row] | None = None
         with db.session(settings.db_path) as conn:
             conn.execute("DELETE FROM sessions WHERE created_at < ?", (too_old,))
-            conn.execute("DELETE FROM sessions WHERE role = 'parent' AND last_seen < ?", (idle,))
+            conn.execute(
+                "DELETE FROM sessions WHERE role IN ('parent', 'admin') AND last_seen < ?", (idle,)
+            )
             sess = conn.execute(
                 "SELECT * FROM sessions WHERE token_hash = ?", (st.token_hash(token),)
             ).fetchone()
@@ -194,6 +217,14 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                         (st.iso(now), sess["token_hash"]),
                     )
                     found = ("parent", row)
+            elif sess is not None and sess["role"] == "admin":
+                row = conn.execute("SELECT * FROM admins WHERE id = ?", (sess["admin_id"],)).fetchone()
+                if row is not None:
+                    conn.execute(
+                        "UPDATE sessions SET last_seen = ? WHERE token_hash = ?",
+                        (st.iso(now), sess["token_hash"]),
+                    )
+                    found = ("admin", row)
             elif sess is not None:
                 row = conn.execute("SELECT * FROM students WHERE id = ?", (sess["student_id"],)).fetchone()
                 if row is not None:
@@ -206,6 +237,12 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         role, row = current_principal(request)
         if role != "parent":
             raise HTTPException(403, "This page is for parents.")
+        return row
+
+    def current_admin(request: Request) -> sqlite3.Row:
+        role, row = current_principal(request)
+        if role != "admin":
+            raise HTTPException(403, "This page is for the app owner.")
         return row
 
     def current_child(request: Request) -> sqlite3.Row:
@@ -346,6 +383,9 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     def child_session_info(row: sqlite3.Row) -> dict[str, Any]:
         return {"role": "child", "profile": st.public_child(row)}
 
+    def admin_session_info(row: sqlite3.Row) -> dict[str, Any]:
+        return {"role": "admin", "profile": st.public_admin(row)}
+
     @app.post("/api/parents", status_code=201)
     def register_parent(body: dict[str, Any]) -> dict[str, Any]:
         """Create the parent account (not yet usable) and email a code to confirm the address."""
@@ -465,6 +505,24 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             start_session(conn, response, student_id=row["id"])
             return child_session_info(row)
 
+    @app.post("/api/session/admin")
+    def admin_log_in(body: ParentLogin, response: Response) -> dict[str, Any]:
+        """The app owner's login. Owner accounts are made at the terminal (create-admin), not here."""
+        email = st.normalise_email(body.email)
+        key = f"admin:{email}"
+        wait = limiter.wait_seconds(key)
+        if wait:
+            raise HTTPException(429, f"Too many wrong tries. Try again in {wait} seconds.")
+        with db.session(settings.db_path) as conn:
+            row = conn.execute("SELECT * FROM admins WHERE email = ?", (email,)).fetchone()
+            right = st.check_password(body.password, row["password_hash"] if row else st.DUMMY_HASH)
+            if row is None or not right:
+                limiter.failed(key)
+                raise HTTPException(401, "That email or password isn't right.")
+            limiter.succeeded(key)
+            start_session(conn, response, admin_id=row["id"])
+            return admin_session_info(row)
+
     @app.delete("/api/session", status_code=204)
     def log_out(request: Request, response: Response) -> None:
         token = request.cookies.get(st.SESSION_COOKIE)
@@ -517,6 +575,8 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     @app.get("/api/me")
     def me(request: Request) -> dict[str, Any]:
         role, row = current_principal(request)
+        if role == "admin":
+            return admin_session_info(row)
         return parent_session_info(row) if role == "parent" else child_session_info(row)
 
     # ---- API: practice (signed in) -----------------------------------------------------------
@@ -960,9 +1020,9 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             pass
         return parent_session_info(updated)
 
-    # ---- parent area: reviewing drafted questions --------------------------------------------
-    # Questions marked "pending_review" are hidden from students until a parent approves them here.
-    # An approval is stored with a fingerprint of the question, so changing the question undoes it.
+    # ---- owner area: reviewing drafted questions ---------------------------------------------
+    # Questions marked "pending_review" are hidden from students until the app owner approves them
+    # here. An approval is stored with a fingerprint of the question, so changing it undoes it.
 
     def draft_view(q: dict[str, Any], decided: dict[str, str], stale: set[str]) -> dict[str, Any]:
         return {
@@ -976,8 +1036,8 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     def chapter_drafts(ch: Any) -> list[dict[str, Any]]:
         return [q for q in ch.questions if is_draft(q)]
 
-    @app.get("/api/parent/review")
-    def review_overview(_: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+    @app.get("/api/admin/review")
+    def review_overview(_: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
             decided, _stale = review_state(conn)
         chapters_out = []
@@ -991,8 +1051,8 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             chapters_out.append({**ch.summary(), "drafts": len(drafts), **counts})
         return {"pending_total": sum(c["pending"] for c in chapters_out), "chapters": chapters_out}
 
-    @app.get("/api/parent/review/chapters/{key}")
-    def review_chapter(key: str, _: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+    @app.get("/api/admin/review/chapters/{key}")
+    def review_chapter(key: str, _: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
         ch = bank().chapter(key)
         if ch is None or not chapter_drafts(ch):
             raise HTTPException(404, "No drafted questions in that chapter")
@@ -1000,32 +1060,32 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             decided, stale = review_state(conn)
         return {"chapter": ch.summary(), "questions": [draft_view(q, decided, stale) for q in chapter_drafts(ch)]}
 
-    def record_decision(conn: sqlite3.Connection, parent: sqlite3.Row, qid: str, decision: str) -> None:
+    def record_decision(conn: sqlite3.Connection, admin: sqlite3.Row, qid: str, decision: str) -> None:
         if decision == "reset":
             conn.execute("DELETE FROM question_reviews WHERE question_id = ?", (qid,))
             return
         conn.execute(
-            "INSERT INTO question_reviews (question_id, status, content_hash, parent_id, decided_at)"
+            "INSERT INTO question_reviews (question_id, status, content_hash, admin_id, decided_at)"
             " VALUES (?, ?, ?, ?, ?)"
             " ON CONFLICT(question_id) DO UPDATE SET status = excluded.status,"
-            " content_hash = excluded.content_hash, parent_id = excluded.parent_id, decided_at = excluded.decided_at",
-            (qid, "approved" if decision == "approve" else "rejected", bank().hashes[qid], parent["id"], db.now()),
+            " content_hash = excluded.content_hash, admin_id = excluded.admin_id, decided_at = excluded.decided_at",
+            (qid, "approved" if decision == "approve" else "rejected", bank().hashes[qid], admin["id"], db.now()),
         )
 
-    @app.post("/api/parent/review/questions/{question_id}")
+    @app.post("/api/admin/review/questions/{question_id}")
     def decide_question(
-        question_id: str, body: DecisionIn, parent: sqlite3.Row = Depends(current_parent)
+        question_id: str, body: DecisionIn, admin: sqlite3.Row = Depends(current_admin)
     ) -> dict[str, Any]:
         q = bank().questions.get(question_id)
         if q is None or not is_draft(q):
             raise HTTPException(404, "That question isn't waiting for review")
         with db.session(settings.db_path) as conn:
-            record_decision(conn, parent, question_id, body.decision)
+            record_decision(conn, admin, question_id, body.decision)
             decided, stale = review_state(conn)
         return draft_view(q, decided, stale)
 
-    @app.post("/api/parent/review/chapters/{key}/approve-pending")
-    def approve_pending(key: str, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+    @app.post("/api/admin/review/chapters/{key}/approve-pending")
+    def approve_pending(key: str, admin: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
         """Approve every question in the chapter that has no decision yet (rejected ones stay rejected)."""
         ch = bank().chapter(key)
         if ch is None or not chapter_drafts(ch):
@@ -1035,7 +1095,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             decided, _stale = review_state(conn)
             for q in chapter_drafts(ch):
                 if q["id"] not in decided:
-                    record_decision(conn, parent, q["id"], "approve")
+                    record_decision(conn, admin, q["id"], "approve")
                     approved_now += 1
         return {"approved": approved_now}
 
@@ -1074,6 +1134,262 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         if Path(name).name != name or not name.startswith("owlmate-") or not path.is_file():
             raise HTTPException(404, "No such backup")
         return FileResponse(path, media_type="application/x-sqlite3", filename=name)
+
+    # ---- owner area: the content library -----------------------------------------------------
+    # Books, question papers, worksheets, notes and links the owner adds so the question bank can
+    # be improved from them. Files are kept in desktop/var/library (outside git, because textbooks
+    # are copyrighted). Turning them into questions is a later step; for now they are stored,
+    # checked and, for PDFs, their text is extracted and counted.
+
+    def clean_filename(name: str | None) -> str:
+        base = os.path.basename((name or "").replace("\\", "/")).strip()
+        base = re.sub(r"[^A-Za-z0-9._ ()-]", "_", base)[:120].strip(" .")
+        return base or "upload"
+
+    def sniff_type(path: Path) -> tuple[str, str] | None:
+        """What a file really is, from its first bytes: (extension, mime type), or None."""
+        with path.open("rb") as f:
+            head = f.read(16)
+        if head.startswith(b"%PDF-"):
+            return "pdf", "application/pdf"
+        if head.startswith(b"\x89PNG\r\n\x1a\n"):
+            return "png", "image/png"
+        if head[:3] == b"\xff\xd8\xff":
+            return "jpg", "image/jpeg"
+        if path.stat().st_size <= 10 * 1024 * 1024:
+            data = path.read_bytes()
+            if b"\x00" not in data[:8192]:
+                try:
+                    data.decode("utf-8")
+                    return "txt", "text/plain"
+                except UnicodeDecodeError:
+                    return None
+        return None
+
+    def read_pdf(path: Path, text_path: Path) -> tuple[int | None, int | None, str]:
+        """(pages, characters of text, status). Saves the text next to the PDF for later steps."""
+        from pypdf import PdfReader
+        from pypdf.errors import PyPdfError
+
+        try:
+            reader = PdfReader(str(path))
+            if reader.is_encrypted and not reader.decrypt(""):
+                return None, None, "unreadable"
+            pages = len(reader.pages)
+            chunks = [(page.extract_text() or "") for page in reader.pages[:3000]]
+        except (PyPdfError, ValueError, OSError, KeyError, RecursionError):
+            return None, None, "unreadable"
+        text = "\n\n".join(chunks)
+        text_path.write_text(text, encoding="utf-8")
+        status = "text_ready" if len(text) >= MIN_TEXT_PER_PAGE * max(pages, 1) else "needs_ocr"
+        return pages, len(text), status
+
+    def library_form_errors(
+        kind: str | None, title: str, grade: str | None, subject: str | None, chapter: str | None,
+        notes: str,
+    ) -> tuple[dict[str, Any], dict[str, str]]:
+        errors: dict[str, str] = {}
+        vals: dict[str, Any] = {}
+        title = st.clean(title)
+        if not title:
+            errors["title"] = "A title is needed."
+        elif len(title) > 200:
+            errors["title"] = "That title is too long (at most 200 characters)."
+        vals["title"] = title
+        vals["grade"] = None
+        if st.clean(grade):
+            try:
+                g = int(str(grade))
+                if not 1 <= g <= 12:
+                    raise ValueError
+                vals["grade"] = g
+            except ValueError:
+                errors["grade"] = "Choose a grade from 1 to 12."
+        subject = st.clean(subject)
+        if subject and subject not in SUBJECT_NAMES:
+            errors["subject"] = "Choose a subject from the list."
+        vals["subject"] = subject or None
+        vals["chapter_no"] = None
+        if st.clean(chapter):
+            try:
+                c = int(str(chapter))
+                if c < 1:
+                    raise ValueError
+                vals["chapter_no"] = c
+            except ValueError:
+                errors["chapter_no"] = "A chapter number is a whole number, 1 or more."
+        notes = (notes or "").strip()
+        if len(notes) > 1000:
+            errors["notes"] = "Notes are too long (at most 1000 characters)."
+        vals["notes"] = notes or None
+        vals["kind"] = kind
+        return vals, errors
+
+    def source_view(r: sqlite3.Row) -> dict[str, Any]:
+        return {
+            "id": r["id"], "kind": r["kind"], "kind_name": LIBRARY_KINDS[r["kind"]], "title": r["title"],
+            "grade": r["grade"], "subject": r["subject"],
+            "subject_name": SUBJECT_NAMES.get(r["subject"]) if r["subject"] else None,
+            "chapter_no": r["chapter_no"], "file_name": r["file_name"], "bytes": r["bytes"],
+            "url": r["url"], "pages": r["pages"], "text_chars": r["text_chars"], "status": r["status"],
+            "notes": r["notes"], "created_at": r["created_at"],
+        }
+
+    @app.get("/api/admin/summary")
+    def admin_summary(_: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            decided, _stale = review_state(conn)
+            sources = conn.execute("SELECT kind, status, COUNT(*) AS n FROM content_sources GROUP BY kind, status").fetchall()
+        drafts = [q for ch in bank().chapters.values() for q in ch.questions if is_draft(q)]
+        counts = {"pending": 0, "approved": 0, "rejected": 0}
+        for q in drafts:
+            counts[decided.get(q["id"], "pending")] += 1
+        return {
+            "review": {"drafts": len(drafts), **counts},
+            "library": {
+                "total": sum(r["n"] for r in sources),
+                "needs_ocr": sum(r["n"] for r in sources if r["status"] == "needs_ocr"),
+                "by_kind": {k: sum(r["n"] for r in sources if r["kind"] == k) for k in LIBRARY_KINDS},
+            },
+        }
+
+    @app.get("/api/admin/library")
+    def library_list(_: sqlite3.Row = Depends(current_admin)) -> list[dict[str, Any]]:
+        with db.session(settings.db_path) as conn:
+            rows = conn.execute("SELECT * FROM content_sources ORDER BY id DESC").fetchall()
+        return [source_view(r) for r in rows]
+
+    @app.post("/api/admin/library/files", status_code=201)
+    def library_upload(
+        request: Request,
+        file: UploadFile = File(...),
+        kind: str = Form(...),
+        title: str = Form(""),
+        grade: str = Form(""),
+        subject: str = Form(""),
+        chapter_no: str = Form(""),
+        notes: str = Form(""),
+        admin: sqlite3.Row = Depends(current_admin),
+    ) -> dict[str, Any]:
+        limit = settings.max_upload_bytes
+        declared = request.headers.get("content-length")
+        if declared and declared.isdigit() and int(declared) > limit + 1_000_000:
+            raise HTTPException(413, f"That file is too big (the limit is {limit // (1024 * 1024)} MB).")
+        original = clean_filename(file.filename)
+        vals, errors = library_form_errors(kind, title or Path(original).stem, grade, subject, chapter_no, notes)
+        if kind not in LIBRARY_KINDS or kind == "link":
+            errors["kind"] = "Choose what kind of material this is."
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+
+        settings.library_dir.mkdir(parents=True, exist_ok=True)
+        incoming = settings.library_dir / f".incoming-{secrets.token_hex(8)}"
+        sha = hashlib.sha256()
+        size = 0
+        try:
+            with incoming.open("wb") as out:
+                while chunk := file.file.read(1024 * 1024):
+                    size += len(chunk)
+                    if size > limit:
+                        raise HTTPException(413, f"That file is too big (the limit is {limit // (1024 * 1024)} MB).")
+                    sha.update(chunk)
+                    out.write(chunk)
+            if size == 0:
+                raise HTTPException(422, {"message": "That file is empty.", "fields": {"file": "That file is empty."}})
+            kind_of = sniff_type(incoming)
+            if kind_of is None:
+                raise HTTPException(422, {
+                    "message": "That file type isn't supported. Upload a PDF, a PNG or JPG picture, or a plain text file.",
+                    "fields": {"file": "Upload a PDF, PNG, JPG or plain text file."},
+                })
+            ext, mime = kind_of
+            digest = sha.hexdigest()
+            folder = settings.library_dir / digest[:2]
+            folder.mkdir(parents=True, exist_ok=True)
+            dest = folder / f"{digest}.{ext}"
+            with db.session(settings.db_path) as conn:
+                dup = conn.execute("SELECT title FROM content_sources WHERE sha256 = ?", (digest,)).fetchone()
+            if dup is not None:
+                raise HTTPException(409, {
+                    "message": f"That exact file is already in the library as “{dup['title']}”.",
+                    "fields": {"file": "That file is already in the library."},
+                })
+            os.replace(incoming, dest)
+        finally:
+            incoming.unlink(missing_ok=True)
+
+        pages = chars = None
+        if ext == "pdf":
+            pages, chars, status = read_pdf(dest, dest.with_name(f"{digest}.extracted.txt"))
+        elif ext == "txt":
+            chars, status = len(dest.read_text(encoding="utf-8")), "text_ready"
+        else:
+            pages, status = 1, "needs_ocr"  # a picture: its words need OCR before they can be used
+        with db.session(settings.db_path) as conn:
+            cur = conn.execute(
+                "INSERT INTO content_sources (kind, title, grade, subject, chapter_no, file_name, stored_as,"
+                " mime, bytes, sha256, pages, text_chars, status, notes, admin_id, created_at)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                (kind, vals["title"], vals["grade"], vals["subject"], vals["chapter_no"], original,
+                 f"{digest[:2]}/{digest}.{ext}", mime, size, digest, pages, chars, status, vals["notes"],
+                 admin["id"], db.now()),
+            )
+            row = conn.execute("SELECT * FROM content_sources WHERE id = ?", (cur.lastrowid,)).fetchone()
+        return source_view(row)
+
+    @app.post("/api/admin/library/links", status_code=201)
+    def library_add_link(body: LinkIn, admin: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
+        vals, errors = library_form_errors(
+            "link", body.title, str(body.grade or ""), body.subject, str(body.chapter_no or ""), body.notes
+        )
+        url = body.url.strip()
+        parts = urlsplit(url)
+        if (parts.scheme not in {"http", "https"} or not parts.hostname or parts.username
+                or parts.password or re.search(r"\s", url)):
+            errors["url"] = "Enter a web address that starts with http:// or https://."
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        with db.session(settings.db_path) as conn:
+            if conn.execute("SELECT 1 FROM content_sources WHERE url = ?", (url,)).fetchone():
+                raise HTTPException(409, {
+                    "message": "That link is already in the library.",
+                    "fields": {"url": "That link is already in the library."},
+                })
+            cur = conn.execute(
+                "INSERT INTO content_sources (kind, title, grade, subject, chapter_no, url, status, notes,"
+                " admin_id, created_at) VALUES ('link', ?, ?, ?, ?, ?, 'link_saved', ?, ?, ?)",
+                (vals["title"], vals["grade"], vals["subject"], vals["chapter_no"], url, vals["notes"],
+                 admin["id"], db.now()),
+            )
+            row = conn.execute("SELECT * FROM content_sources WHERE id = ?", (cur.lastrowid,)).fetchone()
+        return source_view(row)
+
+    def stored_path(r: sqlite3.Row) -> Path | None:
+        if not r["stored_as"]:
+            return None
+        path = (settings.library_dir / r["stored_as"]).resolve()
+        return path if settings.library_dir.resolve() in path.parents else None
+
+    @app.get("/api/admin/library/{source_id}/file")
+    def library_download(source_id: int, _: sqlite3.Row = Depends(current_admin)) -> FileResponse:
+        with db.session(settings.db_path) as conn:
+            r = conn.execute("SELECT * FROM content_sources WHERE id = ?", (source_id,)).fetchone()
+        path = stored_path(r) if r is not None else None
+        if r is None or path is None or not path.is_file():
+            raise HTTPException(404, "No such file")
+        return FileResponse(path, media_type=r["mime"], filename=r["file_name"])
+
+    @app.delete("/api/admin/library/{source_id}", status_code=204)
+    def library_delete(source_id: int, _: sqlite3.Row = Depends(current_admin)) -> None:
+        with db.session(settings.db_path) as conn:
+            r = conn.execute("SELECT * FROM content_sources WHERE id = ?", (source_id,)).fetchone()
+            if r is None:
+                raise HTTPException(404, "No such item")
+            conn.execute("DELETE FROM content_sources WHERE id = ?", (source_id,))
+        path = stored_path(r)
+        if path is not None:
+            path.unlink(missing_ok=True)
+            path.with_name(f"{r['sha256']}.extracted.txt").unlink(missing_ok=True)
 
     # ---- Pages -------------------------------------------------------------------------------
     # The screens are the Next.js app built into desktop/ui/out (static files), served from "/".
