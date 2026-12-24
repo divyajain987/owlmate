@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 3,
+    "chapter_title": "Number Play",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch03-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the greatest 4-digit number?",
+      "options": [
+        {
+          "key": "A",
+          "text": "9099"
+        },
+        {
+          "key": "B",
+          "text": "9990"
+        },
+        {
+          "key": "C",
+          "text": "9999"
+        },
+        {
+          "key": "D",
+          "text": "10000"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "9999 is the greatest number with four digits. 10000 has five digits.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Indian place value",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many zeros are there in one lakh (1,00,000)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "One lakh is written 1,00,000: a 1 followed by five zeros.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Indian place value",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "One crore is equal to how many lakhs?",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 lakhs"
+        },
+        {
+          "key": "B",
+          "text": "1000 lakhs"
+        },
+        {
+          "key": "C",
+          "text": "10 lakhs"
+        },
+        {
+          "key": "D",
+          "text": "50 lakhs"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "1 crore = 1,00,00,000 and 1 lakh = 1,00,000, so 1 crore = 100 lakhs.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Odd and even",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The sum of two odd numbers is always ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "even"
+        },
+        {
+          "key": "B",
+          "text": "a multiple of 3"
+        },
+        {
+          "key": "C",
+          "text": "a prime number"
+        },
+        {
+          "key": "D",
+          "text": "odd"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "For example 3 + 5 = 8 and 7 + 9 = 16. Two odd numbers always add up to an even number.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Odd and even",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When an even number is multiplied by an odd number, the product is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sometimes odd and sometimes even"
+        },
+        {
+          "key": "B",
+          "text": "always even"
+        },
+        {
+          "key": "C",
+          "text": "always zero"
+        },
+        {
+          "key": "D",
+          "text": "always odd"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "For example 4 × 3 = 12 and 6 × 5 = 30. Any number multiplied by an even number is even.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Reading numbers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the Indian system, 3,45,678 is read as ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "three thousand four hundred fifty-six lakh seventy-eight"
+        },
+        {
+          "key": "B",
+          "text": "three crore forty-five lakh sixty-seven thousand eight"
+        },
+        {
+          "key": "C",
+          "text": "three lakh forty-five thousand six hundred seventy-eight"
+        },
+        {
+          "key": "D",
+          "text": "thirty-four lakh fifty-six thousand seven hundred eighty"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The commas show the places: 3 lakh, 45 thousand, 678.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The smallest 5-digit number is 10000.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "10000 is the first number with five digits. The number before it, 9999, has only four.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Successor and predecessor",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The predecessor of a number is 1 more than the number.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The predecessor is 1 less. The successor is 1 more. For 10, the predecessor is 9 and the successor is 11.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

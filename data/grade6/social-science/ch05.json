@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 5,
+    "chapter_title": "India, That is Bharat",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch05-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "Names of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The name 'India' comes from the river ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yamuna"
+        },
+        {
+          "key": "B",
+          "text": "Ganga"
+        },
+        {
+          "key": "C",
+          "text": "Indus"
+        },
+        {
+          "key": "D",
+          "text": "Godavari"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Indus is called Sindhu in Sanskrit. The Greeks and Persians pronounced 'Sindhu' as 'Indus' and 'Hindu', which became India and Hindustan.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "The Constitution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Article 1 of the Constitution says, 'India, that is ... , shall be a Union of States.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aryavarta"
+        },
+        {
+          "key": "B",
+          "text": "Bharat"
+        },
+        {
+          "key": "C",
+          "text": "Jambudvipa"
+        },
+        {
+          "key": "D",
+          "text": "Hindustan"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Constitution of India uses both names: India and Bharat.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "The Vedas",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which is the oldest of the Vedas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Samaveda"
+        },
+        {
+          "key": "B",
+          "text": "the Atharvaveda"
+        },
+        {
+          "key": "C",
+          "text": "the Rigveda"
+        },
+        {
+          "key": "D",
+          "text": "the Yajurveda"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Rigveda is a collection of hymns and is the oldest of the four Vedas.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "The Vedas",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many Vedas are there?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "6"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The four Vedas are the Rigveda, Samaveda, Yajurveda and Atharvaveda.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "Epics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which are the two great epics of India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Vedas and the Upanishads"
+        },
+        {
+          "key": "B",
+          "text": "the Panchatantra and the Jataka tales"
+        },
+        {
+          "key": "C",
+          "text": "the Arthashastra and the Manusmriti"
+        },
+        {
+          "key": "D",
+          "text": "the Ramayana and the Mahabharata"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Epics are long stories about heroes and their deeds. These two are known across India and beyond.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "Names of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In ancient texts, the name 'Bharat' is linked to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Bharata clan and King Bharata"
+        },
+        {
+          "key": "B",
+          "text": "a British Viceroy"
+        },
+        {
+          "key": "C",
+          "text": "the Mauryan emperor Ashoka"
+        },
+        {
+          "key": "D",
+          "text": "the Mughal emperor Akbar"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Ancient texts speak of Bharatavarsha, the land of the Bharatas.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch05-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "Names of India",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: India has been known by many names, such as Bharat, Hindustan and India.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Different people at different times called the land by different names.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch05-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "The Constitution",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: The Constitution of India uses only the name 'India' and never 'Bharat'.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Article 1 says 'India, that is Bharat', so the Constitution uses both names.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

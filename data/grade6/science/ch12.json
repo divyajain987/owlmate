@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 12,
+    "chapter_title": "Beyond Earth",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch12-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many planets are there in our solar system?",
+      "options": [
+        {
+          "key": "A",
+          "text": "9"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The eight planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Planets",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which planet is known as the Red Planet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Saturn"
+        },
+        {
+          "key": "B",
+          "text": "Jupiter"
+        },
+        {
+          "key": "C",
+          "text": "Venus"
+        },
+        {
+          "key": "D",
+          "text": "Mars"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Iron-rich dust gives the surface of Mars a reddish colour.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Planets",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which is the largest planet in the solar system?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Saturn"
+        },
+        {
+          "key": "B",
+          "text": "Neptune"
+        },
+        {
+          "key": "C",
+          "text": "Earth"
+        },
+        {
+          "key": "D",
+          "text": "Jupiter"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Jupiter is so large that more than a thousand Earths could fit inside it.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "The Moon",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Earth's natural satellite is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Polaris"
+        },
+        {
+          "key": "B",
+          "text": "Sun"
+        },
+        {
+          "key": "C",
+          "text": "Moon"
+        },
+        {
+          "key": "D",
+          "text": "Venus"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A satellite goes around a planet. The Moon goes around the Earth.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Stars",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a star?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mars"
+        },
+        {
+          "key": "B",
+          "text": "the Moon"
+        },
+        {
+          "key": "C",
+          "text": "the Sun"
+        },
+        {
+          "key": "D",
+          "text": "the Earth"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A star makes its own light and heat. The Sun is the star at the centre of our solar system.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Space missions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In which year did India's Chandrayaan-3 land near the south pole of the Moon?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2014"
+        },
+        {
+          "key": "B",
+          "text": "2008"
+        },
+        {
+          "key": "C",
+          "text": "2019"
+        },
+        {
+          "key": "D",
+          "text": "2023"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Chandrayaan-3's lander touched down on 23 August 2023.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch12-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "The Moon",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: The Moon shines by its own light.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Moon reflects the light of the Sun.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch12-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Stars and planets",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Stars twinkle, but planets usually shine with a steady light.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Stars are so far away that their light flickers as it passes through our air. Planets are closer and look steadier.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

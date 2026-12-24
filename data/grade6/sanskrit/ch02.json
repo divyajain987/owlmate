@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 2,
+    "chapter_title": "संख्याः",
+    "textbook": "Grade 6 Sanskrit basics (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch02-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संख्याः",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पञ्च' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चार"
+        },
+        {
+          "key": "B",
+          "text": "पाँच"
+        },
+        {
+          "key": "C",
+          "text": "छह"
+        },
+        {
+          "key": "D",
+          "text": "सात"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पञ्च का अर्थ 5 है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संख्याः",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सप्त' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सात"
+        },
+        {
+          "key": "B",
+          "text": "नौ"
+        },
+        {
+          "key": "C",
+          "text": "आठ"
+        },
+        {
+          "key": "D",
+          "text": "छह"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सप्त का अर्थ 7 है। जैसे 'सप्तर्षि' यानी सात ऋषि।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संख्याः",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'दश' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दस"
+        },
+        {
+          "key": "B",
+          "text": "आठ"
+        },
+        {
+          "key": "C",
+          "text": "नौ"
+        },
+        {
+          "key": "D",
+          "text": "बीस"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "दश का अर्थ 10 है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संख्याः",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'आठ' को संस्कृत में क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अष्ट"
+        },
+        {
+          "key": "B",
+          "text": "नव"
+        },
+        {
+          "key": "C",
+          "text": "षट्"
+        },
+        {
+          "key": "D",
+          "text": "सप्त"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अष्ट का अर्थ 8 है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संख्याः",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'नौ' को संस्कृत में क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अष्ट"
+        },
+        {
+          "key": "B",
+          "text": "सप्त"
+        },
+        {
+          "key": "C",
+          "text": "दश"
+        },
+        {
+          "key": "D",
+          "text": "नव"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "नव का अर्थ 9 है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संख्याः",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'छह' को संस्कृत में क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सप्त"
+        },
+        {
+          "key": "B",
+          "text": "षट्"
+        },
+        {
+          "key": "C",
+          "text": "अष्ट"
+        },
+        {
+          "key": "D",
+          "text": "पञ्च"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "षट् का अर्थ 6 है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संख्याः",
+      "sub_topic": "संख्याएँ",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'त्रि' का अर्थ तीन है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "त्रि का अर्थ 3 है, जैसे 'त्रिभुज' यानी तीन भुजाओं वाला।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संख्याः",
+      "sub_topic": "संख्याएँ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'चत्वारः' का अर्थ पाँच है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'चत्वारः' का अर्थ चार है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

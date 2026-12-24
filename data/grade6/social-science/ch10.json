@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 10,
+    "chapter_title": "Grassroots Democracy: Governance",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch10-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The government that works for the whole country is called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Village Panchayat"
+        },
+        {
+          "key": "B",
+          "text": "Local Government"
+        },
+        {
+          "key": "C",
+          "text": "State Government"
+        },
+        {
+          "key": "D",
+          "text": "Union Government"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Union Government, in Delhi, makes decisions that apply to the whole country.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "India has government at three levels: the Union, the State and the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "school level"
+        },
+        {
+          "key": "B",
+          "text": "religious level"
+        },
+        {
+          "key": "C",
+          "text": "international level"
+        },
+        {
+          "key": "D",
+          "text": "local level"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Local governments, such as panchayats and municipalities, look after villages and towns.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'Democracy' means rule by ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "rich people only"
+        },
+        {
+          "key": "B",
+          "text": "the army"
+        },
+        {
+          "key": "C",
+          "text": "the people"
+        },
+        {
+          "key": "D",
+          "text": "one king"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "In a democracy, people choose their own leaders and have a say in decisions.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Voting",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "At what age can an Indian citizen vote in elections?",
+      "options": [
+        {
+          "key": "A",
+          "text": "16"
+        },
+        {
+          "key": "B",
+          "text": "18"
+        },
+        {
+          "key": "C",
+          "text": "21"
+        },
+        {
+          "key": "D",
+          "text": "25"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Every citizen aged 18 or more has the right to vote.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The document that sets out how India is governed is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Constitution"
+        },
+        {
+          "key": "B",
+          "text": "Ramayana"
+        },
+        {
+          "key": "C",
+          "text": "atlas"
+        },
+        {
+          "key": "D",
+          "text": "census"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Constitution lists our rights and duties and the rules for the government.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Elections",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In a democracy, leaders are chosen through ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a lottery"
+        },
+        {
+          "key": "B",
+          "text": "birth into a certain family"
+        },
+        {
+          "key": "C",
+          "text": "a race"
+        },
+        {
+          "key": "D",
+          "text": "elections"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "People vote, and those with the most support are elected to govern for a fixed period.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Voting",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: In India, every adult citizen has the right to vote.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "This is called universal adult franchise.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: The Constitution of India was adopted in 1947.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It was adopted on 26 November 1949 and came into force on 26 January 1950. India became independent in 1947.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

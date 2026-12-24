@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 7,
+    "chapter_title": "Temperature and its Measurement",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch07-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Thermometers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Temperature is measured with a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "stopwatch"
+        },
+        {
+          "key": "B",
+          "text": "thermometer"
+        },
+        {
+          "key": "C",
+          "text": "weighing balance"
+        },
+        {
+          "key": "D",
+          "text": "ruler"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A thermometer shows how hot or cold something is.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Body temperature",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The normal temperature of the human body is about ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "100°C"
+        },
+        {
+          "key": "B",
+          "text": "37°C"
+        },
+        {
+          "key": "C",
+          "text": "25°C"
+        },
+        {
+          "key": "D",
+          "text": "50°C"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "37°C is the same as about 98.6°F.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Boiling point",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "At what temperature does pure water boil, at sea level?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0°C"
+        },
+        {
+          "key": "B",
+          "text": "100°C"
+        },
+        {
+          "key": "C",
+          "text": "50°C"
+        },
+        {
+          "key": "D",
+          "text": "37°C"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Water boils at 100°C and freezes at 0°C.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Heat flow",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Heat always flows from ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a colder object to a hotter one"
+        },
+        {
+          "key": "B",
+          "text": "only through air"
+        },
+        {
+          "key": "C",
+          "text": "a hotter object to a colder one"
+        },
+        {
+          "key": "D",
+          "text": "nowhere; it stays still"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "That is why a hot cup of tea slowly cools down in a cooler room.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Conductors",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a good conductor of heat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a wooden spoon"
+        },
+        {
+          "key": "B",
+          "text": "a steel spoon"
+        },
+        {
+          "key": "C",
+          "text": "a plastic cup"
+        },
+        {
+          "key": "D",
+          "text": "a rubber band"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Metals pass heat quickly. Wood, plastic and rubber are poor conductors, so we use them for handles.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Using a thermometer",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "While measuring the temperature of hot water with a laboratory thermometer, the bulb should ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "touch the bottom of the beaker"
+        },
+        {
+          "key": "B",
+          "text": "be held in your hand"
+        },
+        {
+          "key": "C",
+          "text": "be fully in the water and not touch the bottom or sides"
+        },
+        {
+          "key": "D",
+          "text": "stay outside the water"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The bottom and sides of the beaker can be hotter than the water, which would give a wrong reading.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch07-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Sense of touch",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Our sense of touch always tells us exactly how hot something is.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Hands that have been in cold water make lukewarm water feel hot. A thermometer is more reliable.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch07-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Insulators",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Wood and plastic are poor conductors of heat.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "They pass heat slowly, which makes them good insulators.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 3,
+    "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch03-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Rice and wheat are rich in which nutrient, our main source of energy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "carbohydrates"
+        },
+        {
+          "key": "B",
+          "text": "water"
+        },
+        {
+          "key": "C",
+          "text": "vitamins"
+        },
+        {
+          "key": "D",
+          "text": "minerals"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Carbohydrates, such as starch and sugar, give us energy.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which nutrient helps our body to grow and to repair itself?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fats"
+        },
+        {
+          "key": "B",
+          "text": "water"
+        },
+        {
+          "key": "C",
+          "text": "proteins"
+        },
+        {
+          "key": "D",
+          "text": "carbohydrates"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Proteins build and repair body parts. Pulses, eggs, milk and fish are rich in them.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A lack of vitamin C in the diet causes ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "anaemia"
+        },
+        {
+          "key": "B",
+          "text": "scurvy"
+        },
+        {
+          "key": "C",
+          "text": "rickets"
+        },
+        {
+          "key": "D",
+          "text": "goitre"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Scurvy makes gums bleed. Lemons, oranges and amla have vitamin C. A lack of vitamin D causes rickets, of iodine goitre, and of iron anaemia.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these foods is rich in protein?",
+      "options": [
+        {
+          "key": "A",
+          "text": "cooking oil"
+        },
+        {
+          "key": "B",
+          "text": "butter"
+        },
+        {
+          "key": "C",
+          "text": "sugar"
+        },
+        {
+          "key": "D",
+          "text": "pulses (dal)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Dal and other pulses are good plant sources of protein.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food tests",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A few drops of iodine solution turn a food item blue-black. This shows that it contains ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "starch"
+        },
+        {
+          "key": "B",
+          "text": "protein"
+        },
+        {
+          "key": "C",
+          "text": "fat"
+        },
+        {
+          "key": "D",
+          "text": "vitamin C"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Iodine turns blue-black in the presence of starch.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A balanced diet is one that ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "is as sweet as possible"
+        },
+        {
+          "key": "B",
+          "text": "has only proteins"
+        },
+        {
+          "key": "C",
+          "text": "has mostly fried food"
+        },
+        {
+          "key": "D",
+          "text": "has all the nutrients in the right amounts"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The body needs carbohydrates, proteins, fats, vitamins, minerals, fibre and water together.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch03-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Mindful eating",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Eating slowly and paying attention to your food is part of mindful eating.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Eating slowly helps us enjoy food, chew well and notice when we are full.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch03-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Roughage (dietary fibre) gives us a lot of energy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Fibre does not give energy. It helps food to move through the body and prevents constipation.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

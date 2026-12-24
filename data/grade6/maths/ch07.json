@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 7,
+    "chapter_title": "Fractions",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch07-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Types of fractions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a proper fraction?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3/7"
+        },
+        {
+          "key": "B",
+          "text": "9/4"
+        },
+        {
+          "key": "C",
+          "text": "7/3"
+        },
+        {
+          "key": "D",
+          "text": "5/5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "In a proper fraction the top number (numerator) is smaller than the bottom number (denominator).",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which fraction is equivalent to 2/3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4/6"
+        },
+        {
+          "key": "B",
+          "text": "2/6"
+        },
+        {
+          "key": "C",
+          "text": "6/4"
+        },
+        {
+          "key": "D",
+          "text": "3/4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Multiply the top and bottom by 2: 2/3 = 4/6.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding fractions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is 3/8 + 2/8?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5/8"
+        },
+        {
+          "key": "B",
+          "text": "1/8"
+        },
+        {
+          "key": "C",
+          "text": "6/16"
+        },
+        {
+          "key": "D",
+          "text": "5/16"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The denominators are the same, so add the numerators: 3 + 2 = 5. The answer is 5/8.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Mixed fractions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "7/4 written as a mixed fraction is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 3/4"
+        },
+        {
+          "key": "B",
+          "text": "1 1/4"
+        },
+        {
+          "key": "C",
+          "text": "2 3/4"
+        },
+        {
+          "key": "D",
+          "text": "3 1/4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "7 ÷ 4 = 1 remainder 3, so 7/4 = 1 and 3/4.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the greatest of 1/2, 3/4, 2/5 and 1/3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2/5"
+        },
+        {
+          "key": "B",
+          "text": "1/2"
+        },
+        {
+          "key": "C",
+          "text": "1/3"
+        },
+        {
+          "key": "D",
+          "text": "3/4"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "As decimals: 3/4 = 0.75, 1/2 = 0.5, 2/5 = 0.4, 1/3 is about 0.33. So 3/4 is greatest.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding unlike fractions",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "What is 1/2 + 1/3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/6"
+        },
+        {
+          "key": "B",
+          "text": "2/5"
+        },
+        {
+          "key": "C",
+          "text": "5/6"
+        },
+        {
+          "key": "D",
+          "text": "2/6"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Use a common denominator, 6: 1/2 = 3/6 and 1/3 = 2/6, so the sum is 5/6.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Parts of a fraction",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: In the fraction 5/9, the number 9 is called the denominator.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The denominator is the bottom number. It tells into how many equal parts the whole is divided.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: 1/4 is greater than 1/3.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "When the numerators are the same, the fraction with the smaller denominator is bigger. 1/3 is a larger piece than 1/4.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

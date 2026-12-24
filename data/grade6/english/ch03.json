@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 3,
+    "chapter_title": "Grammar: Verbs and Tenses",
+    "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch03-mcq-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 3,
+      "chapter_title": "Grammar: Verbs and Tenses",
+      "sub_topic": "Present tense",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Choose the correct word: 'She ___ to school every day.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "going"
+        },
+        {
+          "key": "B",
+          "text": "goes"
+        },
+        {
+          "key": "C",
+          "text": "go"
+        },
+        {
+          "key": "D",
+          "text": "gone"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "With 'she', the simple present verb takes an -s or -es.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch03-mcq-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 3,
+      "chapter_title": "Grammar: Verbs and Tenses",
+      "sub_topic": "Past tense",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the simple past tense of 'eat'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "eated"
+        },
+        {
+          "key": "B",
+          "text": "eaten"
+        },
+        {
+          "key": "C",
+          "text": "ate"
+        },
+        {
+          "key": "D",
+          "text": "eats"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'Eat' is an irregular verb: eat, ate, eaten.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch03-mcq-003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 3,
+      "chapter_title": "Grammar: Verbs and Tenses",
+      "sub_topic": "Tenses",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'They played football yesterday.' This sentence is in the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "simple past tense"
+        },
+        {
+          "key": "B",
+          "text": "simple future tense"
+        },
+        {
+          "key": "C",
+          "text": "present continuous tense"
+        },
+        {
+          "key": "D",
+          "text": "simple present tense"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'Yesterday' and 'played' both show it already happened.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch03-mcq-004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 3,
+      "chapter_title": "Grammar: Verbs and Tenses",
+      "sub_topic": "Future tense",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Fill in the blank: 'I ___ visit my grandmother tomorrow.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "will"
+        },
+        {
+          "key": "B",
+          "text": "have"
+        },
+        {
+          "key": "C",
+          "text": "was"
+        },
+        {
+          "key": "D",
+          "text": "did"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'Will' shows something that is going to happen.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch03-mcq-005",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 3,
+      "chapter_title": "Grammar: Verbs and Tenses",
+      "sub_topic": "Continuous tense",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Fill in the blank: 'The children ___ playing in the garden now.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "are"
+        },
+        {
+          "key": "B",
+          "text": "was"
+        },
+        {
+          "key": "C",
+          "text": "be"
+        },
+        {
+          "key": "D",
+          "text": "is"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Present continuous uses am, is or are plus a verb ending in -ing. 'Children' is plural, so 'are'.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch03-mcq-006",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 3,
+      "chapter_title": "Grammar: Verbs and Tenses",
+      "sub_topic": "Types of verbs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is an action verb?",
+      "options": [
+        {
+          "key": "A",
+          "text": "run"
+        },
+        {
+          "key": "B",
+          "text": "happy"
+        },
+        {
+          "key": "C",
+          "text": "blue"
+        },
+        {
+          "key": "D",
+          "text": "table"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An action verb tells what someone or something does.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch03-tf-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 3,
+      "chapter_title": "Grammar: Verbs and Tenses",
+      "sub_topic": "Verbs",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A verb tells us about an action or a state.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Words like run, eat, is and seem are verbs.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch03-tf-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 3,
+      "chapter_title": "Grammar: Verbs and Tenses",
+      "sub_topic": "Past tense",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: 'Gone' is the simple past tense of 'go'.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The simple past tense of 'go' is 'went'. 'Gone' is the past participle, as in 'has gone'.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

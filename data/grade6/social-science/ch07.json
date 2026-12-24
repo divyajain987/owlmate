@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 7,
+    "chapter_title": "India's Cultural Roots",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch07-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddha",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Gautama Buddha gave his first sermon at ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lumbini"
+        },
+        {
+          "key": "B",
+          "text": "Bodh Gaya"
+        },
+        {
+          "key": "C",
+          "text": "Sarnath"
+        },
+        {
+          "key": "D",
+          "text": "Kushinagar"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "He was born at Lumbini and became enlightened at Bodh Gaya. His first teaching was at Sarnath.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Jainism",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mahavira is regarded as the ... Tirthankara of Jainism.",
+      "options": [
+        {
+          "key": "A",
+          "text": "24th"
+        },
+        {
+          "key": "B",
+          "text": "1st"
+        },
+        {
+          "key": "C",
+          "text": "23rd"
+        },
+        {
+          "key": "D",
+          "text": "12th"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Jain tradition names 24 Tirthankaras, and Mahavira was the last of them.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Values",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'Ahimsa', an idea important in Jainism, Buddhism and Hinduism, means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "non-violence"
+        },
+        {
+          "key": "B",
+          "text": "fasting"
+        },
+        {
+          "key": "C",
+          "text": "charity"
+        },
+        {
+          "key": "D",
+          "text": "truthfulness"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Ahimsa means not harming any living being.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Ashoka",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which emperor spread the message of Dhamma after the Kalinga war?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Samudragupta"
+        },
+        {
+          "key": "B",
+          "text": "Ashoka"
+        },
+        {
+          "key": "C",
+          "text": "Akbar"
+        },
+        {
+          "key": "D",
+          "text": "Shah Jahan"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Ashoka was deeply troubled by the suffering of the war and turned to peace and kindness.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Places of learning",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The ancient university of Nalanda was in present-day ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gujarat"
+        },
+        {
+          "key": "B",
+          "text": "Bihar"
+        },
+        {
+          "key": "C",
+          "text": "Kerala"
+        },
+        {
+          "key": "D",
+          "text": "Punjab"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Students came to Nalanda from many countries to study.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Literature",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Tirukkural, a famous Tamil work, was written by ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kalidasa"
+        },
+        {
+          "key": "B",
+          "text": "Thiruvalluvar"
+        },
+        {
+          "key": "C",
+          "text": "Tulsidas"
+        },
+        {
+          "key": "D",
+          "text": "Valmiki"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Tirukkural has short verses on how to live well.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch07-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddha",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The Buddha attained enlightenment at Bodh Gaya.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "He meditated under a peepal tree there, which became known as the Bodhi tree.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch07-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Buddhism began in Greece.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Buddhism began in India, from the teachings of Gautama Buddha.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 4,
+    "chapter_title": "Timeline and Sources of History",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch04-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Historians' tools",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A person who digs up and studies old objects to learn about the past is called an ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "archaeologist"
+        },
+        {
+          "key": "B",
+          "text": "astronomer"
+        },
+        {
+          "key": "C",
+          "text": "geographer"
+        },
+        {
+          "key": "D",
+          "text": "botanist"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Archaeologists study artefacts, buildings and remains from the past.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Writing carved on stone, metal or other hard surfaces is called an ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "coin"
+        },
+        {
+          "key": "B",
+          "text": "inscription"
+        },
+        {
+          "key": "C",
+          "text": "manuscript"
+        },
+        {
+          "key": "D",
+          "text": "seal"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Inscriptions, such as Ashoka's edicts, last a long time and tell us about rulers and events.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a written (literary) source of history?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a broken clay pot"
+        },
+        {
+          "key": "B",
+          "text": "a sharpened stone tool"
+        },
+        {
+          "key": "C",
+          "text": "an old silver coin"
+        },
+        {
+          "key": "D",
+          "text": "a palm-leaf manuscript"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Manuscripts are handwritten books or documents. Coins, tools and pots are archaeological sources.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Dates",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "BCE stands for ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Born in Common Era"
+        },
+        {
+          "key": "B",
+          "text": "Before Calendar Era"
+        },
+        {
+          "key": "C",
+          "text": "Before Common Era"
+        },
+        {
+          "key": "D",
+          "text": "Beyond Common Era"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "BCE counts years backwards before year 1. CE counts forwards from year 1.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many years are there in a century?",
+      "options": [
+        {
+          "key": "A",
+          "text": "100"
+        },
+        {
+          "key": "B",
+          "text": "1000"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "50"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A decade is 10 years, a century 100 years and a millennium 1000 years.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The year 1947 belongs to which century?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the 18th century"
+        },
+        {
+          "key": "B",
+          "text": "the 21st century"
+        },
+        {
+          "key": "C",
+          "text": "the 20th century"
+        },
+        {
+          "key": "D",
+          "text": "the 19th century"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The 20th century covers the years 1901 to 2000.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch04-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Timeline",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A timeline shows events in the order in which they happened.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It helps us see what happened first and what came after.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch04-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Oral history",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Stories passed down by word of mouth can never be a source of history.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Oral traditions, songs and folk stories help historians understand how people lived and what they remembered.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

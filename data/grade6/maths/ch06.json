@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 6,
+    "chapter_title": "Perimeter and Area",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch06-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the perimeter of a rectangle 8 cm long and 5 cm wide?",
+      "options": [
+        {
+          "key": "A",
+          "text": "13 cm"
+        },
+        {
+          "key": "B",
+          "text": "18 cm"
+        },
+        {
+          "key": "C",
+          "text": "26 cm"
+        },
+        {
+          "key": "D",
+          "text": "40 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Perimeter = 2 × (length + breadth) = 2 × (8 + 5) = 26 cm.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the area of a rectangle 8 cm long and 5 cm wide?",
+      "options": [
+        {
+          "key": "A",
+          "text": "80 cm²"
+        },
+        {
+          "key": "B",
+          "text": "26 cm²"
+        },
+        {
+          "key": "C",
+          "text": "13 cm²"
+        },
+        {
+          "key": "D",
+          "text": "40 cm²"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Area = length × breadth = 8 × 5 = 40 square cm.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A square has a side of 7 cm. What is its perimeter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "28 cm"
+        },
+        {
+          "key": "B",
+          "text": "49 cm"
+        },
+        {
+          "key": "C",
+          "text": "21 cm"
+        },
+        {
+          "key": "D",
+          "text": "14 cm"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A square has four equal sides: 4 × 7 = 28 cm. (49 would be its area, in cm².)",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the area of a square with a side of 6 m?",
+      "options": [
+        {
+          "key": "A",
+          "text": "24 m²"
+        },
+        {
+          "key": "B",
+          "text": "36 m²"
+        },
+        {
+          "key": "C",
+          "text": "12 m²"
+        },
+        {
+          "key": "D",
+          "text": "36 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Area = side × side = 6 × 6 = 36 square metres. Area is always in square units.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Area is measured in ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "cubic units, such as cm³"
+        },
+        {
+          "key": "B",
+          "text": "square units, such as cm²"
+        },
+        {
+          "key": "C",
+          "text": "degrees"
+        },
+        {
+          "key": "D",
+          "text": "units of length, such as cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Area tells how much surface a shape covers, so it uses square units. Length uses cm, and volume uses cm³.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area of a triangle",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "What is the area of a triangle with base 10 cm and height 6 cm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 cm²"
+        },
+        {
+          "key": "B",
+          "text": "16 cm²"
+        },
+        {
+          "key": "C",
+          "text": "15 cm²"
+        },
+        {
+          "key": "D",
+          "text": "60 cm²"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Area of a triangle = ½ × base × height = ½ × 10 × 6 = 30 square cm.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The perimeter of a shape is the total length of its boundary.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Walking once all the way around the edge of a shape covers its perimeter.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter and area",
+      "type": "true_false",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "True or False: Two rectangles with the same perimeter always have the same area.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A 1 cm by 7 cm rectangle and a 4 cm by 4 cm one both have a perimeter of 16 cm, but their areas are 7 cm² and 16 cm².",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

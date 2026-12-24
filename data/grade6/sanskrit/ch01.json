@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 1,
+    "chapter_title": "वर्णमाला",
+    "textbook": "Grade 6 Sanskrit basics (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch01-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वर्णमाला",
+      "sub_topic": "स्वर और व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृत वर्णमाला में 'अ' कौन-सा वर्ण है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनुस्वार"
+        },
+        {
+          "key": "B",
+          "text": "विसर्ग"
+        },
+        {
+          "key": "C",
+          "text": "स्वर"
+        },
+        {
+          "key": "D",
+          "text": "व्यञ्जन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अ, आ, इ, ई, उ, ऊ आदि स्वर हैं। इनका उच्चारण बिना किसी दूसरे वर्ण की सहायता के होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वर्णमाला",
+      "sub_topic": "स्वर और व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'क' कौन-सा वर्ण है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "व्यञ्जन"
+        },
+        {
+          "key": "B",
+          "text": "अनुस्वार"
+        },
+        {
+          "key": "C",
+          "text": "विसर्ग"
+        },
+        {
+          "key": "D",
+          "text": "स्वर"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क, ख, ग, घ आदि व्यञ्जन हैं। इनका उच्चारण स्वर की सहायता से होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वर्णमाला",
+      "sub_topic": "अनुस्वार और विसर्ग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "संस्कृत में 'ं' इस चिह्न को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "स्वर"
+        },
+        {
+          "key": "B",
+          "text": "विसर्ग"
+        },
+        {
+          "key": "C",
+          "text": "अनुस्वार"
+        },
+        {
+          "key": "D",
+          "text": "हल्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'ं' अनुस्वार है, जैसे 'अंकः' में। उसका उच्चारण नाक से होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वर्णमाला",
+      "sub_topic": "अनुस्वार और विसर्ग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'ः' इस चिह्न को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनुस्वार"
+        },
+        {
+          "key": "B",
+          "text": "विसर्ग"
+        },
+        {
+          "key": "C",
+          "text": "हल्"
+        },
+        {
+          "key": "D",
+          "text": "मात्रा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'ः' विसर्ग है, जैसे 'बालकः' में। इसका उच्चारण हल्के 'ह' जैसा होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वर्णमाला",
+      "sub_topic": "स्वर",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'ए' और 'ऐ' किस प्रकार के वर्ण हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनुस्वार"
+        },
+        {
+          "key": "B",
+          "text": "व्यञ्जन"
+        },
+        {
+          "key": "C",
+          "text": "स्वर"
+        },
+        {
+          "key": "D",
+          "text": "विसर्ग"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "ए, ऐ, ओ और औ संयुक्त स्वर कहलाते हैं, क्योंकि वे दो स्वरों के मेल से बनते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वर्णमाला",
+      "sub_topic": "व्यञ्जन के वर्ग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'क' से 'म' तक के व्यञ्जन (क, च, ट, त, प वर्ग) कितने वर्गों में बँटे हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नौ"
+        },
+        {
+          "key": "B",
+          "text": "पाँच"
+        },
+        {
+          "key": "C",
+          "text": "तीन"
+        },
+        {
+          "key": "D",
+          "text": "सात"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क-वर्ग, च-वर्ग, ट-वर्ग, त-वर्ग और प-वर्ग: कुल पाँच वर्ग हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वर्णमाला",
+      "sub_topic": "लिपि",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: संस्कृत देवनागरी लिपि में लिखी जाती है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "हिंदी की तरह संस्कृत भी देवनागरी में लिखी जाती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वर्णमाला",
+      "sub_topic": "स्वर और व्यञ्जन",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'ख' एक स्वर है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'ख' व्यञ्जन है। अ, आ, इ, ई आदि स्वर हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

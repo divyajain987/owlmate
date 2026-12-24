@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 5,
+    "chapter_title": "Prime Time",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch05-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a prime number?",
+      "options": [
+        {
+          "key": "A",
+          "text": "13"
+        },
+        {
+          "key": "B",
+          "text": "15"
+        },
+        {
+          "key": "C",
+          "text": "9"
+        },
+        {
+          "key": "D",
+          "text": "21"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "13 can only be divided by 1 and 13. 9 = 3×3, 15 = 3×5 and 21 = 3×7.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch05-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The only even prime number is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "2 has exactly two factors, 1 and 2. Every other even number can be divided by 2 as well, so it has more factors.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch05-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime and composite",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The number 1 is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "both prime and composite"
+        },
+        {
+          "key": "B",
+          "text": "a prime number"
+        },
+        {
+          "key": "C",
+          "text": "neither prime nor composite"
+        },
+        {
+          "key": "D",
+          "text": "a composite number"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A prime has exactly two factors. 1 has only one factor, itself, so it is neither prime nor composite.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch05-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these numbers is divisible by 3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "123"
+        },
+        {
+          "key": "B",
+          "text": "127"
+        },
+        {
+          "key": "C",
+          "text": "125"
+        },
+        {
+          "key": "D",
+          "text": "124"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A number is divisible by 3 if its digits add up to a multiple of 3. 1 + 2 + 3 = 6, so 123 is.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch05-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factorisation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the prime factorisation of 30?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 × 10"
+        },
+        {
+          "key": "B",
+          "text": "5 × 6"
+        },
+        {
+          "key": "C",
+          "text": "2 × 3 × 5"
+        },
+        {
+          "key": "D",
+          "text": "2 × 15"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "30 = 2 × 3 × 5, and 2, 3 and 5 are all prime. In the others, 15, 10 and 6 are not prime.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch05-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "What is the HCF (highest common factor) of 12 and 18?",
+      "options": [
+        {
+          "key": "A",
+          "text": "36"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 18: 1, 2, 3, 6, 9, 18. The highest they share is 6.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch05-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A number that has exactly two factors, 1 and itself, is a prime number.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "That is the definition of a prime number. For example 7 has only the factors 1 and 7.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch05-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: All odd numbers are prime.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "9 is odd but it equals 3 × 3, so it is not prime. Also 15 and 21.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

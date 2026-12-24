@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 1,
+    "chapter_title": "Locating Places on the Earth",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch01-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The imaginary line that divides the Earth into the Northern and Southern Hemispheres is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Prime Meridian"
+        },
+        {
+          "key": "B",
+          "text": "Tropic of Capricorn"
+        },
+        {
+          "key": "C",
+          "text": "Equator"
+        },
+        {
+          "key": "D",
+          "text": "Tropic of Cancer"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Equator is the line of 0° latitude, halfway between the North and South Poles.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the latitude of the Equator?",
+      "options": [
+        {
+          "key": "A",
+          "text": "90° N"
+        },
+        {
+          "key": "B",
+          "text": "0°"
+        },
+        {
+          "key": "C",
+          "text": "66½° N"
+        },
+        {
+          "key": "D",
+          "text": "23½° N"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Equator is 0°. The North Pole is 90° N.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Prime Meridian (0° longitude) passes through the town of ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cairo"
+        },
+        {
+          "key": "B",
+          "text": "New York"
+        },
+        {
+          "key": "C",
+          "text": "Delhi"
+        },
+        {
+          "key": "D",
+          "text": "Greenwich"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Greenwich, near London, was chosen as the starting line for measuring longitude, and it divides the Earth into the Eastern and Western Hemispheres.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "India's location",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which line of latitude passes through the middle of India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Tropic of Cancer"
+        },
+        {
+          "key": "B",
+          "text": "the Tropic of Capricorn"
+        },
+        {
+          "key": "C",
+          "text": "the Arctic Circle"
+        },
+        {
+          "key": "D",
+          "text": "the Equator"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Tropic of Cancer (23½° N) passes through eight states of India, including Gujarat, Madhya Pradesh and West Bengal.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Indian Standard Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Indian Standard Time is based on the longitude of ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0°"
+        },
+        {
+          "key": "B",
+          "text": "90° E"
+        },
+        {
+          "key": "C",
+          "text": "82½° E"
+        },
+        {
+          "key": "D",
+          "text": "60° E"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "This line passes near Prayagraj (Allahabad) in Uttar Pradesh and is used for the whole country.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Lines of longitude are also called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "equators"
+        },
+        {
+          "key": "B",
+          "text": "tropics"
+        },
+        {
+          "key": "C",
+          "text": "meridians"
+        },
+        {
+          "key": "D",
+          "text": "parallels"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lines of latitude are called parallels, and lines of longitude are called meridians.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Globes and maps",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A globe shows the shape of the Earth better than a flat map does.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A globe is a model of the Earth, so it avoids the stretching that happens when a round Earth is drawn flat.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Lines of latitude meet at the North and South Poles.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lines of latitude are parallel and never meet. It is the lines of longitude that meet at the poles.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

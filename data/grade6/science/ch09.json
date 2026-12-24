@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 9,
+    "chapter_title": "Methods of Separation in Everyday Life",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch09-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Winnowing",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Separating light husk from heavier grain by letting the wind blow it away is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "decantation"
+        },
+        {
+          "key": "B",
+          "text": "filtration"
+        },
+        {
+          "key": "C",
+          "text": "winnowing"
+        },
+        {
+          "key": "D",
+          "text": "sieving"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Farmers drop the mixture from a height. The wind carries the light husk away, and the grain falls down.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Hand-picking",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which method is the best for removing small stones from rice at home?",
+      "options": [
+        {
+          "key": "A",
+          "text": "magnetic separation"
+        },
+        {
+          "key": "B",
+          "text": "evaporation"
+        },
+        {
+          "key": "C",
+          "text": "hand-picking"
+        },
+        {
+          "key": "D",
+          "text": "condensation"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The stones are big enough to see and pick out by hand.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which method is used to get salt from salt water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "filtration"
+        },
+        {
+          "key": "B",
+          "text": "hand-picking"
+        },
+        {
+          "key": "C",
+          "text": "winnowing"
+        },
+        {
+          "key": "D",
+          "text": "evaporation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Heating or leaving the water in the Sun turns it into vapour and leaves the salt behind.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Magnetic separation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Iron filings mixed with sand can be separated using ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "filter paper"
+        },
+        {
+          "key": "B",
+          "text": "a magnet"
+        },
+        {
+          "key": "C",
+          "text": "evaporation"
+        },
+        {
+          "key": "D",
+          "text": "winnowing"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A magnet attracts the iron filings and leaves the sand.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Decantation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "After mud has settled at the bottom of a glass of water, gently pouring out the clear water is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "decantation"
+        },
+        {
+          "key": "B",
+          "text": "sieving"
+        },
+        {
+          "key": "C",
+          "text": "filtration"
+        },
+        {
+          "key": "D",
+          "text": "evaporation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Letting the mud settle is sedimentation. Pouring the clear liquid off is decantation.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Filtration",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Passing muddy water through filter paper to remove the mud is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "threshing"
+        },
+        {
+          "key": "B",
+          "text": "winnowing"
+        },
+        {
+          "key": "C",
+          "text": "evaporation"
+        },
+        {
+          "key": "D",
+          "text": "filtration"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The water passes through the tiny holes of the paper, and the mud stays behind.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch09-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Mixtures",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A mixture contains two or more substances that are not chemically joined together.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "In a mixture, such as sand and salt, each substance keeps its own properties, so they can be separated.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch09-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Winnowing",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Winnowing is used to separate a solid that has dissolved in water.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Winnowing separates light and heavy solids using wind. Evaporation is used for a dissolved solid.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 8,
+    "chapter_title": "वर्णमाला और मात्राएँ",
+    "textbook": "Grade 6 Hindi grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch08-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "स्वर और व्यंजन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से स्वर कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क"
+        },
+        {
+          "key": "B",
+          "text": "ग"
+        },
+        {
+          "key": "C",
+          "text": "आ"
+        },
+        {
+          "key": "D",
+          "text": "ख"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अ, आ, इ, ई, उ, ऊ आदि स्वर हैं। क, ख, ग व्यंजन हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "स्वर और व्यंजन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से व्यंजन कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ओ"
+        },
+        {
+          "key": "B",
+          "text": "अ"
+        },
+        {
+          "key": "C",
+          "text": "इ"
+        },
+        {
+          "key": "D",
+          "text": "म"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क से ज्ञ तक के वर्ण व्यंजन कहलाते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "मात्राएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'कि' में कौन-सी मात्रा लगी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ई की मात्रा (ी)"
+        },
+        {
+          "key": "B",
+          "text": "इ की मात्रा (ि)"
+        },
+        {
+          "key": "C",
+          "text": "ए की मात्रा (े)"
+        },
+        {
+          "key": "D",
+          "text": "उ की मात्रा (ु)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'ि' इ की मात्रा है, और यह व्यंजन के पहले लिखी जाती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "मात्राएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पुल' शब्द में कौन-सी मात्रा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "इ की मात्रा (ि)"
+        },
+        {
+          "key": "B",
+          "text": "ऊ की मात्रा (ू)"
+        },
+        {
+          "key": "C",
+          "text": "ओ की मात्रा (ो)"
+        },
+        {
+          "key": "D",
+          "text": "उ की मात्रा (ु)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'पुल' में 'प' के नीचे ु लगा है, यह उ की मात्रा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "मात्राएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'कैसे' शब्द के पहले अक्षर में कौन-सी मात्रा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ए की मात्रा (े)"
+        },
+        {
+          "key": "B",
+          "text": "ओ की मात्रा (ो)"
+        },
+        {
+          "key": "C",
+          "text": "ऐ की मात्रा (ै)"
+        },
+        {
+          "key": "D",
+          "text": "औ की मात्रा (ौ)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'कै' में 'क' के ऊपर ै लगा है, जो ऐ की मात्रा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "अनुस्वार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'ं' इस चिह्न को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विसर्ग"
+        },
+        {
+          "key": "B",
+          "text": "चंद्रबिंदु"
+        },
+        {
+          "key": "C",
+          "text": "हलंत"
+        },
+        {
+          "key": "D",
+          "text": "अनुस्वार"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'ं' अनुस्वार है, जैसे 'अंगूर' में। 'ँ' को चंद्रबिंदु और 'ः' को विसर्ग कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "विसर्ग",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: विसर्ग का चिह्न दो बिंदु (ः) होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "विसर्ग का उच्चारण थोड़े 'ह' जैसा होता है, जैसे 'दुःख' में।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "स्वर और व्यंजन",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'अ' एक व्यंजन है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'अ' स्वर है। व्यंजन क से शुरू होते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

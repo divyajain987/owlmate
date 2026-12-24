@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 9,
+    "chapter_title": "Symmetry",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch09-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 9,
+      "chapter_title": "Symmetry",
+      "sub_topic": "Lines of symmetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many lines of symmetry does a square have?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A square can be folded in half along 2 diagonals, 1 vertical line and 1 horizontal line: 4 in all.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch09-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 9,
+      "chapter_title": "Symmetry",
+      "sub_topic": "Lines of symmetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How many lines of symmetry does a rectangle (that is not a square) have?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "0"
+        },
+        {
+          "key": "C",
+          "text": "1"
+        },
+        {
+          "key": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Only the vertical and the horizontal fold lines work. The diagonals do not.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch09-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 9,
+      "chapter_title": "Symmetry",
+      "sub_topic": "Letters and symmetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these letters has a vertical line of symmetry?",
+      "options": [
+        {
+          "key": "A",
+          "text": "G"
+        },
+        {
+          "key": "B",
+          "text": "A"
+        },
+        {
+          "key": "C",
+          "text": "P"
+        },
+        {
+          "key": "D",
+          "text": "F"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Fold A down the middle and both halves match. F, G and P don't match when folded.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch09-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 9,
+      "chapter_title": "Symmetry",
+      "sub_topic": "Lines of symmetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many lines of symmetry does an equilateral triangle have?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "There is one line of symmetry through each corner to the middle of the opposite side.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch09-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 9,
+      "chapter_title": "Symmetry",
+      "sub_topic": "Lines of symmetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many lines of symmetry does a circle have?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "infinitely many"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Every line through the centre of a circle is a line of symmetry, and there are endless such lines.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch09-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 9,
+      "chapter_title": "Symmetry",
+      "sub_topic": "Rotational symmetry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A square looks exactly the same after being turned by 90° around its centre. How many times does it look the same in one full turn (360°)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Turns of 90°, 180°, 270° and 360° all match, so 4 times. This is called its order of rotational symmetry.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch09-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 9,
+      "chapter_title": "Symmetry",
+      "sub_topic": "Lines of symmetry",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A line of symmetry divides a shape into two parts that are mirror images of each other.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Folding along a line of symmetry makes the two halves fit exactly on top of each other.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch09-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 9,
+      "chapter_title": "Symmetry",
+      "sub_topic": "Letters and symmetry",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: The letter F has a line of symmetry.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "No fold line makes both halves of an F match, so it has no line of symmetry.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

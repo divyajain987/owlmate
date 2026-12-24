@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 3,
+    "chapter_title": "व्याकरण: विशेषण",
+    "textbook": "Grade 6 Hindi grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch03-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संज्ञा या सर्वनाम की विशेषता बताने वाले शब्द को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्रिया"
+        },
+        {
+          "key": "B",
+          "text": "सर्वनाम"
+        },
+        {
+          "key": "C",
+          "text": "विशेषण"
+        },
+        {
+          "key": "D",
+          "text": "संज्ञा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'लाल गुलाब' में 'लाल' शब्द गुलाब की विशेषता बताता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'लाल गुलाब' में विशेषण कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "में"
+        },
+        {
+          "key": "B",
+          "text": "लाल"
+        },
+        {
+          "key": "C",
+          "text": "है"
+        },
+        {
+          "key": "D",
+          "text": "गुलाब"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "विशेषण वह शब्द है जो किसी संज्ञा की विशेषता बताए। यहाँ 'लाल' रंग बताता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'चार किताबें' में 'चार' किस प्रकार का विशेषण है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "संख्यावाचक विशेषण"
+        },
+        {
+          "key": "B",
+          "text": "परिमाणवाचक विशेषण"
+        },
+        {
+          "key": "C",
+          "text": "सार्वनामिक विशेषण"
+        },
+        {
+          "key": "D",
+          "text": "गुणवाचक विशेषण"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जो विशेषण संख्या बताए, वह संख्यावाचक है, जैसे चार, दस, सौ।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'मीठा आम' में 'मीठा' किस प्रकार का विशेषण है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "संख्यावाचक विशेषण"
+        },
+        {
+          "key": "B",
+          "text": "सार्वनामिक विशेषण"
+        },
+        {
+          "key": "C",
+          "text": "गुणवाचक विशेषण"
+        },
+        {
+          "key": "D",
+          "text": "परिमाणवाचक विशेषण"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जो विशेषण किसी गुण, रंग, स्वाद आदि का बोध कराए, वह गुणवाचक विशेषण है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'थोड़ा दूध' में 'थोड़ा' किस प्रकार का विशेषण है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सार्वनामिक विशेषण"
+        },
+        {
+          "key": "B",
+          "text": "परिमाणवाचक विशेषण"
+        },
+        {
+          "key": "C",
+          "text": "गुणवाचक विशेषण"
+        },
+        {
+          "key": "D",
+          "text": "संख्यावाचक विशेषण"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जो विशेषण मात्रा या नाप-तौल बताए, वह परिमाणवाचक है, जैसे थोड़ा, बहुत, सारा।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से विशेषण कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुंदर"
+        },
+        {
+          "key": "B",
+          "text": "पर"
+        },
+        {
+          "key": "C",
+          "text": "मैं"
+        },
+        {
+          "key": "D",
+          "text": "चलना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'सुंदर' किसी की विशेषता बताता है। 'मैं' सर्वनाम, 'चलना' क्रिया और 'पर' संबंधबोधक है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेष्य",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: विशेषण जिस शब्द की विशेषता बताता है, उसे विशेष्य कहते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'सुंदर फूल' में 'सुंदर' विशेषण है और 'फूल' विशेष्य है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'दौड़ना' एक विशेषण है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'दौड़ना' एक क्रिया है, क्योंकि इससे काम का पता चलता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

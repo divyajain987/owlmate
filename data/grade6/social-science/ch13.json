@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 13,
+    "chapter_title": "The Value of Work",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch13-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Types of work",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Work done in exchange for money, such as a teacher's job, is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "paid work"
+        },
+        {
+          "key": "B",
+          "text": "rest"
+        },
+        {
+          "key": "C",
+          "text": "play"
+        },
+        {
+          "key": "D",
+          "text": "unpaid work"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "People who work in jobs or businesses earn a wage or income.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Types of work",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Cooking and caring for the family at home is an example of ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "unpaid work"
+        },
+        {
+          "key": "B",
+          "text": "no work at all"
+        },
+        {
+          "key": "C",
+          "text": "a game"
+        },
+        {
+          "key": "D",
+          "text": "paid work"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Care work at home is real and valuable work, though usually no wages are paid for it.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Dignity of labour",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Respecting every kind of honest work is called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "waste of time"
+        },
+        {
+          "key": "B",
+          "text": "dignity of labour"
+        },
+        {
+          "key": "C",
+          "text": "rule of kings"
+        },
+        {
+          "key": "D",
+          "text": "division of land"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A farmer, a cleaner, a teacher and a doctor all do useful work and deserve respect.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Interdependence",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "People depend on one another's work for what they need. This is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "interdependence"
+        },
+        {
+          "key": "B",
+          "text": "competition"
+        },
+        {
+          "key": "C",
+          "text": "independence"
+        },
+        {
+          "key": "D",
+          "text": "isolation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A baker needs the farmer's wheat, and the farmer needs the baker's bread.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Skills",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is an example of a skill?",
+      "options": [
+        {
+          "key": "A",
+          "text": "being tall"
+        },
+        {
+          "key": "B",
+          "text": "owning a car"
+        },
+        {
+          "key": "C",
+          "text": "owning a big house"
+        },
+        {
+          "key": "D",
+          "text": "stitching clothes"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A skill is something you learn to do well, through practice.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Child labour",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why should children not be made to do hard work for money?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They should be in school and safe"
+        },
+        {
+          "key": "B",
+          "text": "They are too clever for such work"
+        },
+        {
+          "key": "C",
+          "text": "All work is bad for everyone"
+        },
+        {
+          "key": "D",
+          "text": "It is always a holiday for them"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Every child has a right to learn, play and be protected from harm.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch13-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Dignity of labour",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: All honest work deserves respect.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Every honest job, big or small, helps society.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch13-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Types of work",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Only jobs that pay a salary count as work.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Care work at home, farming for the family and helping a neighbour are also work.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 11,
+    "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch11-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayati Raj",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The village-level local government is called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Zila Parishad"
+        },
+        {
+          "key": "B",
+          "text": "Gram Panchayat"
+        },
+        {
+          "key": "C",
+          "text": "Municipal Corporation"
+        },
+        {
+          "key": "D",
+          "text": "Lok Sabha"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Gram Panchayat looks after the needs of a village.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayati Raj",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The head of a Gram Panchayat is called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Collector"
+        },
+        {
+          "key": "B",
+          "text": "Governor"
+        },
+        {
+          "key": "C",
+          "text": "Sarpanch"
+        },
+        {
+          "key": "D",
+          "text": "Mayor"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Sarpanch is elected by the people of the village.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Gram Sabha",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "All the adult villagers whose names are on the voters' list together form the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vidhan Sabha"
+        },
+        {
+          "key": "B",
+          "text": "Zila Parishad"
+        },
+        {
+          "key": "C",
+          "text": "Gram Sabha"
+        },
+        {
+          "key": "D",
+          "text": "Panchayat Samiti"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Gram Sabha meets to discuss the village's needs and to check the work of the Gram Panchayat.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayati Raj",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The three tiers of Panchayati Raj are the Gram Panchayat, the Block (Panchayat Samiti) and the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Zila Parishad (district)"
+        },
+        {
+          "key": "B",
+          "text": "Municipal Council"
+        },
+        {
+          "key": "C",
+          "text": "Lok Sabha"
+        },
+        {
+          "key": "D",
+          "text": "Rajya Sabha"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Village, block and district are the three levels of rural local government.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Functions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a duty of a Gram Panchayat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "printing currency notes for India"
+        },
+        {
+          "key": "B",
+          "text": "providing clean drinking water"
+        },
+        {
+          "key": "C",
+          "text": "running the railway network"
+        },
+        {
+          "key": "D",
+          "text": "declaring war on another country"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Panchayats look after village roads, water, sanitation, street lights and similar local needs.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Elections",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "For how many years is a Panchayat elected?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "2"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Panchayat elections are held every five years.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch11-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Reservation",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: At least one third of the seats in Panchayats are reserved for women.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "This rule was brought in by the 73rd Amendment to the Constitution, so that women help to take decisions.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch11-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayati Raj",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A Gram Panchayat is in charge of a big city.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Villages have Gram Panchayats. Cities have municipal corporations.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

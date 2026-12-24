@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 6,
+    "chapter_title": "Materials Around Us",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch06-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Transparency",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Materials through which we can see clearly are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "opaque"
+        },
+        {
+          "key": "B",
+          "text": "transparent"
+        },
+        {
+          "key": "C",
+          "text": "translucent"
+        },
+        {
+          "key": "D",
+          "text": "lustrous"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Clear glass and clean water are transparent.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Transparency",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Wood does not let any light pass through it. It is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "soluble"
+        },
+        {
+          "key": "B",
+          "text": "translucent"
+        },
+        {
+          "key": "C",
+          "text": "opaque"
+        },
+        {
+          "key": "D",
+          "text": "transparent"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Opaque materials block light completely. Translucent materials let some light through.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these dissolves in water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "chalk powder"
+        },
+        {
+          "key": "B",
+          "text": "iron filings"
+        },
+        {
+          "key": "C",
+          "text": "salt"
+        },
+        {
+          "key": "D",
+          "text": "sand"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Salt dissolves and seems to disappear. Sand, chalk powder and iron filings do not.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The shiny surface of a metal is called its ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "transparency"
+        },
+        {
+          "key": "B",
+          "text": "solubility"
+        },
+        {
+          "key": "C",
+          "text": "hardness"
+        },
+        {
+          "key": "D",
+          "text": "lustre"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lustre is the shine of a material, as seen on a polished metal.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Natural and man-made",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a natural material?",
+      "options": [
+        {
+          "key": "A",
+          "text": "cotton"
+        },
+        {
+          "key": "B",
+          "text": "polythene"
+        },
+        {
+          "key": "C",
+          "text": "plastic"
+        },
+        {
+          "key": "D",
+          "text": "nylon"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cotton comes from a plant. Plastic, nylon and polythene are made in factories.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these floats on water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a dry cork"
+        },
+        {
+          "key": "B",
+          "text": "a steel spoon"
+        },
+        {
+          "key": "C",
+          "text": "a stone"
+        },
+        {
+          "key": "D",
+          "text": "an iron nail"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A cork is light for its size, so it floats. Iron, stone and steel sink.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch06-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Transparency",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Glass is a transparent material.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "We can see clearly through a clear glass window.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch06-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Materials that do not dissolve in water are called soluble.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Those that dissolve are soluble. Those that do not are insoluble.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

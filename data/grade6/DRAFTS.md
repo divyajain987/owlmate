@@ -1,0 +1,42 @@
+# Drafted questions: what they are and what to check
+
+On 24 December 2026, 472 multiple-choice and true/false questions were drafted by AI (Claude) for
+Grade 6. They are marked `"source": "pending_review"`, so **students cannot see any of them until a
+parent approves them** in the app (parent login, then *Review questions*). Chapter 8 of Social
+Science (13 questions) is separate: it was written by hand and is already live.
+
+| Subject | Chapters | Questions | Based on |
+|---|---|---|---|
+| Maths | 1 to 10 | 80 | *Ganita Prakash* (NCERT Grade 6) |
+| Science | 1 to 12 | 96 | *Curiosity* (NCERT Grade 6) |
+| Social Science | 1 to 7, 9 to 14 | 104 | *Exploring Society: India and Beyond* (NCERT) |
+| English | 1 to 8 | 64 | Grammar and vocabulary topics, not book chapters |
+| Hindi | 1 to 8 | 64 | Grammar and vocabulary topics, not book chapters |
+| Sanskrit | 1 to 8 | 64 | Basics (alphabet, numbers, pronouns, verbs, cases, words), not book chapters |
+
+## Please check these first
+
+1. **Chapter numbers and titles were written from memory.** The drafts could not be compared with
+   the books. Compare each chapter's title with your son's textbook contents page. If a title or
+   number is off, edit `chapter_no` / `chapter_title` in that file (and rename the file to match).
+2. **English, Hindi and Sanskrit are not tied to textbook chapters.** The exact stories, poems and
+   lessons of those books were not known, so these are grammar and vocabulary topics that fit the
+   Grade 6 syllabus. Compare them with what his school actually teaches.
+3. **Maths, chapter 4 (Data Handling):** the questions on mean, range and mode may be ahead of what
+   the chapter covers. Reject any that his class has not reached.
+4. **No page references** (`ncert_ref`) were added, because the real page numbers weren't available.
+5. **Read every answer and explanation.** Each question has one correct option; the arithmetic in
+   the Maths questions was checked by a script, and the rest was checked by reading.
+
+## How the drafts were checked by script
+
+- Every file passes the schema (`python -m owlmate_local check`).
+- No duplicate ids or duplicate questions.
+- Correct answers are spread across A to D (98, 87, 81 and 88), and true/false is 59 true, 59 false.
+- The correct option is the longest one in 20% of multiple-choice questions, which is about chance.
+
+## After you review
+
+Approved questions go live straight away. When you are happy with a whole chapter, you can change
+`"source": "pending_review"` to `"source": "curated"` in its file to make them permanent in git
+(keeping them in the app either way). Ask for help if you want that done in bulk.

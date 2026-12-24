@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 1,
+    "chapter_title": "The Wonderful World of Science",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch01-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A suggested explanation that can be tested by an experiment is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "conclusion"
+        },
+        {
+          "key": "B",
+          "text": "measurement"
+        },
+        {
+          "key": "C",
+          "text": "hypothesis"
+        },
+        {
+          "key": "D",
+          "text": "observation"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A hypothesis is an idea about why something happens. An experiment is then done to test whether it is right.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Observation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Looking carefully at things, using our senses, to find out about them is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "experiment"
+        },
+        {
+          "key": "B",
+          "text": "conclusion"
+        },
+        {
+          "key": "C",
+          "text": "hypothesis"
+        },
+        {
+          "key": "D",
+          "text": "observation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Observation is the starting point of science: noticing what is happening around us.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Experiments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do scientists repeat an experiment several times?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To check that the result is reliable"
+        },
+        {
+          "key": "B",
+          "text": "Because the first result is always wrong"
+        },
+        {
+          "key": "C",
+          "text": "To use up more materials"
+        },
+        {
+          "key": "D",
+          "text": "To make the experiment last longer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "If the same result comes again and again, we can trust it more.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientists",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which Indian scientist won the Nobel Prize in Physics in 1930 for his work on the scattering of light?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aryabhata"
+        },
+        {
+          "key": "B",
+          "text": "C. V. Raman"
+        },
+        {
+          "key": "C",
+          "text": "Homi J. Bhabha"
+        },
+        {
+          "key": "D",
+          "text": "A. P. J. Abdul Kalam"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "C. V. Raman won the 1930 Nobel Prize in Physics. The Raman effect is named after him.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science in India's past",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Sushruta, an ancient Indian physician, is known for his work in ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "surgery"
+        },
+        {
+          "key": "B",
+          "text": "mathematics"
+        },
+        {
+          "key": "C",
+          "text": "ship-building"
+        },
+        {
+          "key": "D",
+          "text": "astronomy"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Sushruta Samhita is an ancient text that describes surgery and medical care.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific attitude",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A good scientist should always ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hide mistakes"
+        },
+        {
+          "key": "B",
+          "text": "ignore results that look odd"
+        },
+        {
+          "key": "C",
+          "text": "report what was actually observed"
+        },
+        {
+          "key": "D",
+          "text": "change the results to match the guess"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Science is honest. Even surprising results must be recorded as they are.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Curiosity",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Science begins with curiosity and asking questions.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Asking 'why' and 'how' about the world around us is how scientific discoveries start.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science around us",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Science is done only in laboratories, by adults.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Anyone can observe, ask questions and test ideas, at home, in the garden or at school.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

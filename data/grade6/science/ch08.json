@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 8,
+    "chapter_title": "A Journey through States of Water",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch08-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Changes of state",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The change of liquid water into water vapour is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melting"
+        },
+        {
+          "key": "B",
+          "text": "freezing"
+        },
+        {
+          "key": "C",
+          "text": "condensation"
+        },
+        {
+          "key": "D",
+          "text": "evaporation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Evaporation happens when water turns into a gas, as when wet clothes dry in the Sun.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Changes of state",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The change of water vapour into liquid water is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melting"
+        },
+        {
+          "key": "B",
+          "text": "evaporation"
+        },
+        {
+          "key": "C",
+          "text": "boiling"
+        },
+        {
+          "key": "D",
+          "text": "condensation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Water droplets forming on the outside of a cold glass are condensation.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Freezing point",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "At what temperature does water freeze, at normal pressure?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0°C"
+        },
+        {
+          "key": "B",
+          "text": "−10°C"
+        },
+        {
+          "key": "C",
+          "text": "100°C"
+        },
+        {
+          "key": "D",
+          "text": "10°C"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Water freezes into ice at 0°C, and ice melts at 0°C.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Clouds",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Clouds form when ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Sun cools down"
+        },
+        {
+          "key": "B",
+          "text": "wind blows dust upwards"
+        },
+        {
+          "key": "C",
+          "text": "ice melts on the ground"
+        },
+        {
+          "key": "D",
+          "text": "water vapour cools and condenses into tiny droplets"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Water vapour rises, cools high up in the air and condenses into droplets that make clouds.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water cycle",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Rain, snow and hail falling from clouds are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "precipitation"
+        },
+        {
+          "key": "B",
+          "text": "sublimation"
+        },
+        {
+          "key": "C",
+          "text": "condensation"
+        },
+        {
+          "key": "D",
+          "text": "evaporation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Precipitation is water falling from the sky. It is one part of the water cycle.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Wet clothes dry fastest on a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hot, dry and windy day"
+        },
+        {
+          "key": "B",
+          "text": "cold and rainy day"
+        },
+        {
+          "key": "C",
+          "text": "cold, damp and still day"
+        },
+        {
+          "key": "D",
+          "text": "humid, cloudy day"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Warmth, dry air and wind all speed up evaporation.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of water",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Ice is water in its solid state.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Water can be a solid (ice), a liquid (water) or a gas (water vapour).",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Boiling point",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Water boils at 0°C.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Water boils at 100°C. At 0°C it freezes.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

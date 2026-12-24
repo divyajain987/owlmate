@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 6,
+    "chapter_title": "The Beginnings of Indian Civilisation",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch06-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan civilisation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Harappan civilisation grew up in the valley of the river ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Indus"
+        },
+        {
+          "key": "B",
+          "text": "Narmada"
+        },
+        {
+          "key": "C",
+          "text": "Brahmaputra"
+        },
+        {
+          "key": "D",
+          "text": "Ganga"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It is also called the Indus Valley Civilisation.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these was a city of the Harappan civilisation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ujjain"
+        },
+        {
+          "key": "B",
+          "text": "Pataliputra"
+        },
+        {
+          "key": "C",
+          "text": "Mohenjo-daro"
+        },
+        {
+          "key": "D",
+          "text": "Hastinapur"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Harappa and Mohenjo-daro were two of the biggest Harappan cities.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Harappan cities were famous for their ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "lack of houses"
+        },
+        {
+          "key": "B",
+          "text": "wooden palaces"
+        },
+        {
+          "key": "C",
+          "text": "winding, unplanned lanes"
+        },
+        {
+          "key": "D",
+          "text": "well-planned streets and drains"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Many houses had bathrooms linked to covered drains along the streets.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan sites",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which Harappan site in Gujarat is known for its dockyard?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lothal"
+        },
+        {
+          "key": "B",
+          "text": "Rakhigarhi"
+        },
+        {
+          "key": "C",
+          "text": "Kalibangan"
+        },
+        {
+          "key": "D",
+          "text": "Harappa"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lothal had a large structure thought to be a dockyard for ships.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan sites",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Great Bath was found at ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kalibangan"
+        },
+        {
+          "key": "B",
+          "text": "Dholavira"
+        },
+        {
+          "key": "C",
+          "text": "Mohenjo-daro"
+        },
+        {
+          "key": "D",
+          "text": "Lothal"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Great Bath is a large, brick-lined pool that may have been used for special ceremonies.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan crafts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Harappans made small stone objects with animal pictures and signs on them. These are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bells"
+        },
+        {
+          "key": "B",
+          "text": "seals"
+        },
+        {
+          "key": "C",
+          "text": "coins"
+        },
+        {
+          "key": "D",
+          "text": "scrolls"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Seals were probably used to mark goods in trade.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan script",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The Harappan script has been fully read and understood.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nobody has yet been able to decipher it, so we learn about the Harappans mostly from what they left behind.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan trade",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Harappan people traded with faraway lands such as Mesopotamia.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Archaeologists found Harappan seals and beads in Mesopotamia.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 1,
+    "chapter_title": "व्याकरण: संज्ञा",
+    "textbook": "Grade 6 Hindi grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch01-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा के भेद",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'राम' किस प्रकार की संज्ञा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जातिवाचक संज्ञा"
+        },
+        {
+          "key": "B",
+          "text": "भाववाचक संज्ञा"
+        },
+        {
+          "key": "C",
+          "text": "समूहवाचक संज्ञा"
+        },
+        {
+          "key": "D",
+          "text": "व्यक्तिवाचक संज्ञा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "किसी विशेष व्यक्ति, स्थान या वस्तु के नाम को व्यक्तिवाचक संज्ञा कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा के भेद",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'बचपन' शब्द में कौन-सी संज्ञा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "व्यक्तिवाचक संज्ञा"
+        },
+        {
+          "key": "B",
+          "text": "द्रव्यवाचक संज्ञा"
+        },
+        {
+          "key": "C",
+          "text": "जातिवाचक संज्ञा"
+        },
+        {
+          "key": "D",
+          "text": "भाववाचक संज्ञा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जिस शब्द से किसी भाव, गुण या अवस्था का बोध हो, उसे भाववाचक संज्ञा कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा के भेद",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सेना' किस प्रकार की संज्ञा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्रव्यवाचक संज्ञा"
+        },
+        {
+          "key": "B",
+          "text": "व्यक्तिवाचक संज्ञा"
+        },
+        {
+          "key": "C",
+          "text": "समूहवाचक संज्ञा"
+        },
+        {
+          "key": "D",
+          "text": "भाववाचक संज्ञा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जिससे एक ही प्रकार के लोगों या वस्तुओं के समूह का बोध हो, वह समूहवाचक संज्ञा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा के भेद",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से जातिवाचक संज्ञा कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दिल्ली"
+        },
+        {
+          "key": "B",
+          "text": "गंगा"
+        },
+        {
+          "key": "C",
+          "text": "मोहन"
+        },
+        {
+          "key": "D",
+          "text": "लड़का"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जिससे पूरी जाति का बोध हो, वह जातिवाचक संज्ञा है। गंगा, दिल्ली और मोहन विशेष नाम हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सोना' (धातु) किस प्रकार की संज्ञा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "व्यक्तिवाचक संज्ञा"
+        },
+        {
+          "key": "B",
+          "text": "समूहवाचक संज्ञा"
+        },
+        {
+          "key": "C",
+          "text": "द्रव्यवाचक संज्ञा"
+        },
+        {
+          "key": "D",
+          "text": "भाववाचक संज्ञा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जिससे किसी पदार्थ या द्रव्य का बोध हो, वह द्रव्यवाचक संज्ञा है, जैसे सोना, चाँदी, दूध।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा के भेद",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से व्यक्तिवाचक संज्ञा कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शहर"
+        },
+        {
+          "key": "B",
+          "text": "हिमालय"
+        },
+        {
+          "key": "C",
+          "text": "पर्वत"
+        },
+        {
+          "key": "D",
+          "text": "नदी"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "हिमालय एक विशेष पर्वत का नाम है। पर्वत, नदी और शहर सामान्य नाम हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: किसी व्यक्ति, वस्तु या स्थान के नाम को संज्ञा कहते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "संज्ञा नाम बताने वाला शब्द है, जैसे मीरा, किताब, जयपुर।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा के भेद",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'मिठास' जातिवाचक संज्ञा है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'मिठास' एक गुण का नाम है, इसलिए यह भाववाचक संज्ञा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

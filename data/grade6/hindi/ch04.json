@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 4,
+    "chapter_title": "व्याकरण: क्रिया और काल",
+    "textbook": "Grade 6 Hindi grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch04-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "क्रिया",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "जिस शब्द से किसी काम का करना या होना पता चले, उसे क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्रिया"
+        },
+        {
+          "key": "B",
+          "text": "सर्वनाम"
+        },
+        {
+          "key": "C",
+          "text": "विशेषण"
+        },
+        {
+          "key": "D",
+          "text": "संज्ञा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'खाना', 'पढ़ना', 'सोना' क्रियाएँ हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "काल",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'वह खेल रहा है।' यह वाक्य किस काल का है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भविष्यत् काल"
+        },
+        {
+          "key": "B",
+          "text": "संदिग्ध भूतकाल"
+        },
+        {
+          "key": "C",
+          "text": "वर्तमान काल"
+        },
+        {
+          "key": "D",
+          "text": "भूतकाल"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जो काम अभी हो रहा हो, उसे वर्तमान काल कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "काल",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'मैंने खाना खाया।' यह वाक्य किस काल का है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भूतकाल"
+        },
+        {
+          "key": "B",
+          "text": "आज्ञार्थ"
+        },
+        {
+          "key": "C",
+          "text": "भविष्यत् काल"
+        },
+        {
+          "key": "D",
+          "text": "वर्तमान काल"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जो काम बीत चुका हो, वह भूतकाल है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "काल",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'कल हम घूमने जाएँगे।' यह वाक्य किस काल का है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वर्तमान काल"
+        },
+        {
+          "key": "B",
+          "text": "आज्ञार्थ"
+        },
+        {
+          "key": "C",
+          "text": "भविष्यत् काल"
+        },
+        {
+          "key": "D",
+          "text": "भूतकाल"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जो काम आगे होने वाला हो, वह भविष्यत् काल है। 'जाएँगे' इसकी पहचान है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "काल",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पढ़ना' क्रिया का भूतकाल का रूप (पुल्लिंग, एकवचन) कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पढ़ा"
+        },
+        {
+          "key": "B",
+          "text": "पढ़ो"
+        },
+        {
+          "key": "C",
+          "text": "पढ़ेगा"
+        },
+        {
+          "key": "D",
+          "text": "पढ़ता"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'उसने पाठ पढ़ा' भूतकाल है। 'पढ़ता' वर्तमान और 'पढ़ेगा' भविष्यत् है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "क्रिया",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से क्रिया कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुंदर"
+        },
+        {
+          "key": "B",
+          "text": "वह"
+        },
+        {
+          "key": "C",
+          "text": "मेज़"
+        },
+        {
+          "key": "D",
+          "text": "दौड़ना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'दौड़ना' काम बताता है, इसलिए क्रिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "काल",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'गाएगा' भविष्यत् काल की क्रिया है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'-एगा' का रूप भविष्य में होने वाले काम को बताता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "काल",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'लिखा' वर्तमान काल की क्रिया है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'लिखा' भूतकाल की क्रिया है, क्योंकि काम हो चुका है। वर्तमान में 'लिखता है' कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}
