@@ -60,9 +60,8 @@ few cents a month. Anthropic API usage is billed separately.
 
 ## First deploy
 
-1. **Tools and sign-in.** `brew upgrade awscli` (CLI v2.13+ recommended), `gh auth login`, then
-   `aws configure sso` (or `aws configure`). The AWS identity needs rights to create EC2, IAM roles,
-   CloudFormation stacks and SSM parameters; an administrator is simplest for a personal account.
+1. **AWS account and sign-in.** New to AWS? Follow [aws-account-setup.md](aws-account-setup.md) once: it
+   creates the account, a budget alert, an admin user and the `owlmate` CLI profile. Also `gh auth login`.
 2. **Supabase project.** Create a free one at [supabase.com](https://supabase.com). Copy the **Project URL**
    and the **anon / publishable key** (Project Settings → API). Check that **Project Settings → JWT Keys**
    uses asymmetric (ECC) signing keys; new projects do.
