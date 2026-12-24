@@ -494,3 +494,154 @@ def test_upgrading_through_every_version_from_the_pin_era(settings, mailer):
     conn = sqlite3.connect(settings.db_path)
     assert conn.execute("SELECT student_id FROM rounds").fetchone() == (1,)
     conn.close()
+
+
+# ---- removing a child ----------------------------------------------------------------------------
+
+def play_round(child_client, answers=("A", "A")):
+    r = child_client.post("/api/rounds", json={"chapter_key": CH}).json()
+    for q, choice in zip(r["questions"], answers):
+        child_client.post(f"/api/rounds/{r['round_id']}/answers", json={"question_id": q["id"], "chosen": choice})
+    child_client.post(f"/api/rounds/{r['round_id']}/finish")
+    return r["round_id"]
+
+
+def delete_body(**kw):
+    return {"parent_password": PASSWORD, "confirm_name": "Aarav", **kw}
+
+
+def test_removing_a_child_needs_the_parents_password_and_the_childs_name(parent, client):
+    [kid] = parent.get("/api/parent/children").json()
+    url = f"/api/parent/children/{kid['id']}/delete"
+    r = parent.post(url, json=delete_body(parent_password="not my password"))
+    assert r.status_code == 422 and "parent_password" in r.json()["detail"]["fields"]
+    r = parent.post(url, json=delete_body(confirm_name="Someone"))
+    assert r.status_code == 422 and "confirm_name" in r.json()["detail"]["fields"]
+    assert len(parent.get("/api/parent/children").json()) == 1  # nothing happened
+
+
+def test_removing_a_child_deletes_their_data_after_saving_a_backup(app, parent, client, settings):
+    rid = play_round(client)
+    add_child(parent, first_name="Riya", username="riya")
+    riya = TestClient(app)
+    child_login(riya, username="riya")
+    riya_round = play_round(riya)
+    [aarav, _riya] = parent.get("/api/parent/children").json()
+
+    r = parent.post(f"/api/parent/children/{aarav['id']}/delete", json=delete_body(confirm_name=" aarav "))
+    assert r.status_code == 200 and r.json()["backup"].startswith("owlmate-")
+
+    # the backup was taken BEFORE the deletion, so it still has Aarav's round
+    copy = sqlite3.connect(settings.backup_dir / r.json()["backup"])
+    assert copy.execute("SELECT COUNT(*) FROM answers").fetchone()[0] == 4
+    assert copy.execute("SELECT COUNT(*) FROM students WHERE username = 'aarav'").fetchone()[0] == 1
+    copy.close()
+
+    conn = sqlite3.connect(settings.db_path)
+    assert conn.execute("SELECT COUNT(*) FROM students WHERE username = 'aarav'").fetchone()[0] == 0
+    assert conn.execute("SELECT COUNT(*) FROM rounds WHERE id = ?", (rid,)).fetchone()[0] == 0
+    assert conn.execute("SELECT COUNT(*) FROM answers").fetchone()[0] == 2  # only Riya's remain
+    conn.close()
+    assert [c["first_name"] for c in parent.get("/api/parent/children").json()] == ["Riya"]
+    assert client.get("/api/me").status_code == 401           # his open session ended
+    assert child_login(TestClient(app)).status_code == 401     # and he can't log in any more
+    assert riya.get(f"/api/rounds/{riya_round}").status_code == 200  # a sibling is untouched
+    add_child(parent, username="aarav")  # the username is free again
+
+
+def test_a_parent_cannot_remove_another_familys_child_and_a_child_cannot_remove_anyone(app, parent, client, mailer):
+    [kid] = parent.get("/api/parent/children").json()
+    other = TestClient(app)
+    sign_up(other, mailer, email="second@example.com")  # a different family, with their own password
+    url = f"/api/parent/children/{kid['id']}/delete"
+    body = {"parent_password": PASSWORD, "confirm_name": "Aarav"}
+    assert other.post(url, json=body).status_code == 404  # right password, but not their child
+    assert client.post(url, json=body).status_code == 403  # a child's session can't remove anyone
+    assert len(parent.get("/api/parent/children").json()) == 1
+
+
+# ---- changing a parent's email -------------------------------------------------------------------
+
+NEW = "priya.new@example.com"
+
+
+def start_change(parent, email=NEW, password=PASSWORD):
+    return parent.post("/api/parent/email/change", json={"email": email, "password": password})
+
+
+def test_changing_email_sends_the_code_to_the_new_address_and_the_old_one_keeps_working(app, parent, mailer):
+    before = len(mailer.sent)
+    r = start_change(parent)
+    assert r.status_code == 200 and r.json()["profile"]["pending_email"] == NEW
+    assert r.json()["profile"]["email"] == EMAIL
+    [(to, subject, body)] = mailer.sent[before:]
+    assert to == NEW and "change your email" in subject and PASSWORD not in body
+    other = TestClient(app)
+    assert parent_login(other).status_code == 200                      # old email still works
+    assert parent_login(TestClient(app), email=NEW).status_code == 401  # new one not yet
+
+
+def test_typing_the_code_switches_the_email_logs_out_other_devices_and_notifies_the_old_address(app, parent, mailer):
+    laptop = TestClient(app)
+    assert parent_login(laptop).status_code == 200
+    start_change(parent)
+    code = mailer.last_code(NEW)
+    bad = "000000" if code != "000000" else "111111"
+    assert parent.post("/api/parent/email/confirm", json={"code": bad}).status_code == 400
+    r = parent.post("/api/parent/email/confirm", json={"code": code})
+    assert r.status_code == 200
+    assert r.json()["profile"]["email"] == NEW and r.json()["profile"]["pending_email"] is None
+
+    assert parent.get("/api/me").json()["profile"]["email"] == NEW      # this device stays logged in
+    assert laptop.get("/api/me").status_code == 401                     # the other one doesn't
+    assert parent_login(TestClient(app), email=NEW).status_code == 200
+    assert parent_login(TestClient(app)).status_code == 401              # the old email is retired
+    to, subject, body = mailer.sent[-1]
+    assert to == EMAIL and "changed" in subject and NEW in body
+    assert parent.post("/api/parent/email/confirm", json={"code": code}).status_code == 400  # used up
+
+
+def test_email_change_safeguards(app, parent, mailer, settings):
+    assert start_change(parent, password="not my password").status_code == 422
+    assert start_change(parent, email="nope").status_code == 422
+    assert start_change(parent, email=EMAIL.upper()).status_code == 422   # it's already theirs
+    assert parent.post("/api/parent/email/confirm", json={"code": "123456"}).status_code == 400  # nothing pending
+
+    other = TestClient(app)
+    sign_up(other, mailer, email="taken@example.com")
+    r = start_change(parent, email="taken@example.com")
+    assert r.status_code == 409 and "already registered" in r.json()["detail"]["fields"]["email"]
+
+    sent = len(mailer.sent)
+    assert start_change(parent).status_code == 200
+    assert start_change(parent).status_code == 429          # not again within a minute
+    assert len(mailer.sent) == sent + 1
+    backdate_codes(settings)
+    assert start_change(parent).status_code == 200          # after a minute, a new code
+    assert parent.post("/api/parent/email/confirm", json={"code": mailer.last_code(NEW)}).status_code == 200
+
+
+def test_an_unconfirmed_signup_with_the_new_address_does_not_block_the_change(app, parent, mailer):
+    stranger = TestClient(app)
+    register(stranger, email=NEW)  # never confirmed
+    assert start_change(parent).status_code == 200
+    assert parent.post("/api/parent/email/confirm", json={"code": mailer.last_code(NEW)}).status_code == 200
+    assert parent.get("/api/me").json()["profile"]["email"] == NEW
+
+
+def test_email_change_needs_email_set_up_a_parent_session_and_the_codes_do_not_cross(settings, anon, client, parent, mailer):
+    assert anon.post("/api/parent/email/change", json={"email": NEW, "password": "x"}).status_code == 401
+    assert client.post("/api/parent/email/change", json={"email": NEW, "password": "x"}).status_code == 403
+    assert client.post("/api/parent/email/confirm", json={"code": "123456"}).status_code == 403
+    start_change(parent)
+    # a code meant for changing the email can't confirm a sign-up or reset a password
+    code = mailer.last_code(NEW)
+    assert anon.post("/api/verify", json={"email": NEW, "code": code}).status_code == 400
+    assert anon.post("/api/password/reset", json={
+        "email": EMAIL, "code": code, "password": "a brand new one", "password_confirm": "a brand new one",
+    }).status_code == 400
+    off = FakeMailer()
+    off.configured = False
+    c = TestClient(create_app(settings, mailer=off))
+    assert parent_login(c).status_code == 200
+    assert c.post("/api/parent/email/change", json={"email": NEW, "password": PASSWORD}).status_code == 503

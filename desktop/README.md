@@ -58,7 +58,7 @@ What each can do:
 |---|---|---|
 | Practise chapters, see their own results | no | yes |
 | See each child's progress, rounds and weak topics (read only) | yes | no |
-| Add children, edit their details, change a child's username or password | yes | no |
+| Add children, edit their details, change a child's username or password, remove a child | yes | no |
 | Back up the database | yes | no |
 
 - A child's login is refused by every parent page, and the other way round.
@@ -67,6 +67,8 @@ What each can do:
 - **Forgot password?** For a parent, the login page emails a code to choose a new one. A child who
   forgets asks a parent, who sets a new one from the child's page.
 - Wrong passwords lock that login for a minute after 5 tries.
+- **Remove a child** (their page, **Remove child**): asks for your password and the child's first name, saves a full backup first, then deletes their login, rounds and answers. Their username becomes free again.
+- **Change your email** (**Edit my name**, then **Change email**): asks for the new address and your password, sends a code to the **new** address, and the old email keeps working until it's typed. Afterwards your other devices are logged out and the old address gets a notice.
 - Each child sees only chapters for their own grade, and only their own rounds.
 - If email isn't working, set a password directly from the `desktop` folder:
   ```bash

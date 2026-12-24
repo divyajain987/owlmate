@@ -149,6 +149,25 @@ MIGRATIONS = [
     );
     CREATE INDEX email_codes_parent ON email_codes(parent_id, purpose, created_at);
     """,
+    # v5: a parent can change their login email. The new address is held in pending_email until a
+    # code sent to it is typed. Emailed codes get a third purpose, so that table is rebuilt (codes are
+    # short-lived, so any unused ones are simply dropped).
+    """
+    DROP TABLE email_codes;
+    CREATE TABLE email_codes (
+        id          INTEGER PRIMARY KEY,
+        parent_id   INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        purpose     TEXT NOT NULL CHECK (purpose IN ('verify', 'reset', 'change_email')),
+        salt        TEXT NOT NULL,
+        code_hash   TEXT NOT NULL,
+        created_at  TEXT NOT NULL,
+        expires_at  TEXT NOT NULL,
+        attempts    INTEGER NOT NULL DEFAULT 0,
+        used_at     TEXT
+    );
+    CREATE INDEX email_codes_parent ON email_codes(parent_id, purpose, created_at);
+    ALTER TABLE parents ADD COLUMN pending_email TEXT;
+    """,
 ]
 
 

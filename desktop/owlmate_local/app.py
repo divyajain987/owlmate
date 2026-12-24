@@ -69,6 +69,20 @@ class ChildLoginIn(BaseModel):
     parent_password: str = Field(max_length=st.MAX_PASSWORD)  # the parent proves it's them again
 
 
+class EmailChangeIn(BaseModel):
+    email: str = Field(max_length=254)
+    password: str = Field(max_length=st.MAX_PASSWORD)  # the parent proves it's them
+
+
+class CodeIn(BaseModel):
+    code: str = Field(max_length=12)
+
+
+class DeleteChildIn(BaseModel):
+    parent_password: str = Field(max_length=st.MAX_PASSWORD)
+    confirm_name: str = Field(max_length=100)  # the child's first name, typed to be sure
+
+
 BAD_CODE = "That code isn't right or has expired. Ask for a new one."
 NO_MAIL = "Email isn't set up yet, so codes can't be sent. See desktop/README.md, 'Email setup'."
 
@@ -755,6 +769,119 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         with db.session(settings.db_path) as conn:
             child = child_of(conn, parent, child_id)
             return {"child": st.public_child(child), **round_results(conn, get_round(conn, round_id, child))}
+
+    @app.post("/api/parent/children/{child_id}/delete")
+    def delete_child(
+        child_id: int, body: DeleteChildIn, parent: sqlite3.Row = Depends(current_parent)
+    ) -> dict[str, Any]:
+        """Remove a child and everything they did. Asks for the parent's own password and the
+        child's first name, and saves a full backup first so a mistake can be undone."""
+        key = f"parent:{parent['email']}"
+        wait = limiter.wait_seconds(key)
+        if wait:
+            raise HTTPException(429, f"Too many wrong tries. Try again in {wait} seconds.")
+        if not st.check_password(body.parent_password, parent["password_hash"]):
+            limiter.failed(key)
+            raise HTTPException(422, {
+                "message": "Your own password isn't right.",
+                "fields": {"parent_password": "That isn't your password."},
+            })
+        with db.session(settings.db_path) as conn:
+            child = child_of(conn, parent, child_id)
+        if st.clean(body.confirm_name).lower() != child["first_name"].lower():
+            raise HTTPException(422, {
+                "message": "Please type their first name exactly.",
+                "fields": {"confirm_name": f"Type {child['first_name']} to confirm."},
+            })
+        limiter.succeeded(key)
+        backup = db.backup(settings.db_path, settings.backup_dir)  # before anything is deleted
+        with db.session(settings.db_path) as conn:
+            conn.execute(
+                "DELETE FROM answers WHERE round_id IN (SELECT id FROM rounds WHERE student_id = ?)",
+                (child_id,),
+            )
+            conn.execute("DELETE FROM rounds WHERE student_id = ?", (child_id,))
+            conn.execute("DELETE FROM sessions WHERE student_id = ?", (child_id,))
+            conn.execute("DELETE FROM students WHERE id = ? AND parent_id = ?", (child_id, parent["id"]))
+        return {"ok": True, "backup": backup.name}
+
+    @app.post("/api/parent/email/change")
+    def start_email_change(body: EmailChangeIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        """Step 1: send a code to the NEW address. The old email keeps working until it is typed."""
+        require_mail()
+        key = f"parent:{parent['email']}"
+        wait = limiter.wait_seconds(key)
+        if wait:
+            raise HTTPException(429, f"Too many wrong tries. Try again in {wait} seconds.")
+        if not st.check_password(body.password, parent["password_hash"]):
+            limiter.failed(key)
+            raise HTTPException(422, {
+                "message": "Your own password isn't right.",
+                "fields": {"password": "That isn't your password."},
+            })
+        limiter.succeeded(key)
+        new = st.normalise_email(body.email)
+        if problem := st.email_error(new, "New email"):
+            raise HTTPException(422, {"message": problem, "fields": {"email": problem}})
+        if new == parent["email"]:
+            raise HTTPException(422, {
+                "message": "That is already your email.", "fields": {"email": "That is already your email."},
+            })
+        with db.session(settings.db_path) as conn:
+            other = parent_by_email(conn, new)
+            if other is not None and other["id"] != parent["id"]:
+                if other["email_verified_at"]:
+                    raise HTTPException(409, {
+                        "message": "That email is already registered.",
+                        "fields": {"email": "That email is already registered to another account."},
+                    })
+                conn.execute("DELETE FROM parents WHERE id = ?", (other["id"],))  # a never-confirmed sign-up
+            if parent["pending_email"] == new:
+                wait = resend_wait(conn, parent["id"], "change_email")
+                if wait:
+                    raise HTTPException(429, f"Please wait {wait} seconds before asking for another code.")
+            conn.execute("UPDATE parents SET pending_email = ? WHERE id = ?", (new, parent["id"]))
+            code = issue_code(conn, parent["id"], "change_email")
+            row = conn.execute("SELECT * FROM parents WHERE id = ?", (parent["id"],)).fetchone()
+        send_code(new, parent["first_name"], "change_email", code)
+        return parent_session_info(row)
+
+    @app.post("/api/parent/email/confirm")
+    def confirm_email_change(
+        body: CodeIn, request: Request, parent: sqlite3.Row = Depends(current_parent)
+    ) -> dict[str, Any]:
+        """Step 2: type the code that was sent to the new address."""
+        error: str | None = "There's no email change waiting. Start again."
+        old_email, updated = parent["email"], None
+        with db.session(settings.db_path) as conn:
+            row = conn.execute("SELECT * FROM parents WHERE id = ?", (parent["id"],)).fetchone()
+            if row["pending_email"]:
+                error = redeem_code(conn, parent["id"], "change_email", body.code)
+                if error is None:
+                    clash = parent_by_email(conn, row["pending_email"])
+                    if clash is not None and clash["id"] != parent["id"]:
+                        error = "That email was taken in the meantime. Please choose another."
+                        conn.execute("UPDATE parents SET pending_email = NULL WHERE id = ?", (parent["id"],))
+                    else:
+                        conn.execute(
+                            "UPDATE parents SET email = pending_email, pending_email = NULL WHERE id = ?",
+                            (parent["id"],),
+                        )
+                        keep = st.token_hash(request.cookies.get(st.SESSION_COOKIE, ""))
+                        conn.execute(  # every other device has to log in again with the new email
+                            "DELETE FROM sessions WHERE parent_id = ? AND token_hash != ?",
+                            (parent["id"], keep),
+                        )
+                        limiter.succeeded(f"parent:{old_email}")
+                        updated = conn.execute("SELECT * FROM parents WHERE id = ?", (parent["id"],)).fetchone()
+        if error:
+            raise HTTPException(400, error)
+        try:  # tell the old address, in case this wasn't the owner; failing to send isn't fatal
+            subject, text = st.email_changed_notice(updated["first_name"], updated["email"])
+            mail.send(old_email, subject, text)
+        except MailError:
+            pass
+        return parent_session_info(updated)
 
     @app.patch("/api/parent/profile")
     def edit_parent(body: dict[str, Any], parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:

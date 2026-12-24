@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 55 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 63 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -83,6 +83,8 @@ the progress page; and the parent can see it too. *Met, with one chapter of cont
 | Several children per parent | ✅ | Local | Each child: name, school, board, grade, optional section and date of birth |
 | Child login (no email needed) | ✅ | Local | Username and password set by the parent; parent can reset them |
 | Parent area walled off from children | ✅ | Local | Separate session types; child sessions get "403" on every parent page; parent locks after 20 idle minutes |
+| Remove a child | ✅ | Local | Needs the parent's password and the child's name; backup first |
+| Change parent email | ✅ | Local | Code to the new address; old address notified; other devices logged out. Deleting a whole parent account ⬜ |
 | Supabase auth | 🟡 | Cloud | Gateway verifies Supabase tokens; no live project confirmed |
 | Pick chapter, take MCQ quiz, see score | ✅ | Local | MCQ and true/false, instant feedback and explanation, results screen, Retry wrong |
 | Same, as a Next.js app | 🟡 | Cloud | `/practice` page exists, ran locally earlier |

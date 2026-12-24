@@ -221,6 +221,9 @@ def email_text(purpose: str, first_name: str, code: str) -> tuple[str, str]:
     if purpose == "verify":
         subject = "Your OwlMate verification code"
         what = "confirm your email address"
+    elif purpose == "change_email":
+        subject = "Your OwlMate code to change your email"
+        what = "confirm this as your new OwlMate login email"
     else:
         subject = "Your OwlMate password reset code"
         what = "choose a new password"
@@ -230,6 +233,17 @@ def email_text(purpose: str, first_name: str, code: str) -> tuple[str, str]:
         f"It works for {CODE_MINUTES} minutes. If you didn't ask for this, you can ignore this email.\n"
     )
     return subject, body
+
+
+def email_changed_notice(first_name: str, new_email: str) -> tuple[str, str]:
+    """Sent to the OLD address after a change, in case the owner didn't do it themselves."""
+    return (
+        "Your OwlMate login email was changed",
+        f"Hi {first_name},\n\nYour OwlMate login email was just changed to {new_email}.\n\n"
+        "If this was you, there's nothing to do. If it wasn't, someone with your password did it: "
+        "ask whoever runs OwlMate on your Mac to set a new password with "
+        "`python -m owlmate_local reset-password`.\n",
+    )
 
 
 # ---- sessions and limits ------------------------------------------------------------------------
@@ -275,6 +289,7 @@ def public_parent(row: Any) -> dict[str, Any]:
         "email": row["email"],
         "first_name": row["first_name"],
         "last_name": row["last_name"],
+        "pending_email": row["pending_email"],  # an email change waiting for its code, or None
     }
 
 

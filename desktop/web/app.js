@@ -462,7 +462,7 @@ async function registerPage() {
 }
 
 // A 6-digit code box with Resend. `onSubmit(code)` does the work and throws on failure.
-function codeForm({ email, title, intro, button, onSubmit, resend, extra = [] }) {
+function codeForm({ email, title, intro, button, onSubmit, resend, extra = [], back = ["#/login/parent", "Back to log in"] }) {
   const status = h("p", { class: "field-error", role: "alert" });
   const notice = h("p", { class: "small muted", role: "status" });
   const go = h("button", { type: "submit" }, button);
@@ -478,7 +478,7 @@ function codeForm({ email, title, intro, button, onSubmit, resend, extra = [] })
     ...extra,
     status, notice,
     h("div", { class: "actions" }, go),
-    h("p", { class: "small" }, resendBtn, " · ", h("a", { href: "#/login/parent" }, "Back to log in")));
+    h("p", { class: "small" }, resendBtn, " · ", h("a", { href: back[0] }, back[1])));
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault();
     clearErrors(form);
@@ -642,7 +642,8 @@ async function childPage(childId) {
     c.has_password ? null : h("p", { class: "error" }, "No login yet: choose a username and password so they can log in."),
     h("div", { class: "actions" },
       h("a", { class: "button secondary", href: `#/parent/child/${childId}/edit` }, "Edit details"),
-      h("a", { class: c.has_password ? "button secondary" : "button", href: `#/parent/child/${childId}/login` }, c.has_password ? "Change username or password" : "Set up their login")),
+      h("a", { class: c.has_password ? "button secondary" : "button", href: `#/parent/child/${childId}/login` }, c.has_password ? "Change username or password" : "Set up their login"),
+      h("a", { class: "button danger", href: `#/parent/child/${childId}/remove` }, "Remove child")),
     progressView(p, (id) => `#/parent/child/${childId}/round/${id}`));
 }
 
@@ -750,7 +751,6 @@ function parentProfilePage() {
   const form = h("form", { class: "card narrow", novalidate: true },
     field("first_name", "First name", h("input", { id: "first_name", name: "first_name", value: p.first_name, required: true, maxlength: "50" })),
     field("last_name", "Last name", h("input", { id: "last_name", name: "last_name", value: p.last_name, required: true, maxlength: "50" })),
-    h("p", { class: "muted small" }, `Login email: ${p.email}`),
     status,
     h("div", { class: "actions" }, save, h("a", { class: "button secondary", href: "#/parent" }, "Cancel")));
   form.addEventListener("submit", async (ev) => {
@@ -767,8 +767,99 @@ function parentProfilePage() {
     } catch (err) { showFieldErrors(form, status, err); }
     save.disabled = false;
   });
-  show(h("p", {}, h("a", { href: "#/parent" }, "← Back")), h("h1", {}, "Your name"), form);
+  show(h("p", {}, h("a", { href: "#/parent" }, "← Back")), h("h1", {}, "Your account"), form,
+       h("h2", {}, "Login email"),
+       h("div", { class: "card narrow" },
+         h("p", {}, p.email),
+         p.pending_email ? h("p", { class: "small muted" }, `A change to ${p.pending_email} is waiting for its code.`) : null,
+         h("a", { class: "button secondary", href: "#/parent/email" }, p.pending_email ? "Finish changing email" : "Change email")));
   form.querySelector("#first_name").focus();
+}
+
+// Change the parent's login email: ask for the new address and the password, then type the code
+// that was sent to the new address. The old email keeps working until the code is typed.
+function parentEmailPage() {
+  setNav("family");
+  const p = me.profile;
+  if (p.pending_email) { emailCodeStep(p.pending_email); return; }
+  const status = h("p", { class: "field-error", role: "alert" });
+  const go = h("button", { type: "submit" }, "Send me a code");
+  const form = h("form", { class: "card narrow", novalidate: true },
+    h("p", { class: "muted small" }, `Your login email is ${p.email}. We'll send a code to the new address; the old one keeps working until you type it.`),
+    field("email", "New email", h("input", { id: "email", name: "email", type: "email", required: true, maxlength: "254", autocomplete: "off" })),
+    field("password", "Your password", pwInput("password", "current-password"), "To make sure it's you."),
+    status,
+    h("div", { class: "actions" }, go, h("a", { class: "button secondary", href: "#/parent/profile" }, "Cancel")));
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    clearErrors(form);
+    status.textContent = "";
+    go.disabled = true;
+    try {
+      me = await api("/parent/email/change", { method: "POST", body: Object.fromEntries(new FormData(form)) });
+      renderWho();
+      emailCodeStep(me.profile.pending_email);
+      return;
+    } catch (err) { showFieldErrors(form, status, err); }
+    go.disabled = false;
+  });
+  show(h("p", {}, h("a", { href: "#/parent/profile" }, "← Back")), h("h1", {}, "Change your email"), form);
+  form.querySelector("#email").focus();
+}
+
+function emailCodeStep(newEmail) {
+  const { form, code } = codeForm({
+    email: newEmail,
+    title: "Check your new email 📬",
+    intro: `We sent a 6-digit code to ${newEmail}. Type it here to finish the change. It works for 15 minutes.`,
+    button: "Change my email",
+    back: ["#/parent/profile", "Cancel"],
+    onSubmit: async (value) => {
+      me = await api("/parent/email/confirm", { method: "POST", body: { code: value } });
+      renderWho();
+      flash = `Your login email is now ${me.profile.email}. Other devices have been logged out.`;
+      location.hash = "#/parent";
+    },
+    resend: async () => {
+      // Asking again needs the password again, so send them back to the first step.
+      location.hash = "#/parent/profile";
+    },
+  });
+  show(h("p", {}, h("a", { href: "#/parent/profile" }, "← Back")), form);
+  code.focus();
+}
+
+// Remove a child and everything they did. The parent types their password and the child's first
+// name; the app saves a backup first.
+async function childRemovePage(childId) {
+  setNav("family");
+  const c = (await api("/parent/children")).find((x) => x.id === childId);
+  if (!c) { location.hash = "#/parent"; return; }
+  const status = h("p", { class: "field-error", role: "alert" });
+  const go = h("button", { type: "submit", class: "danger" }, "Remove permanently");
+  const form = h("form", { class: "card narrow", novalidate: true },
+    h("p", {}, `This removes ${c.first_name}'s login, every round they've played and all their answers. `,
+      "It can't be undone from the app, but a full backup is saved first."),
+    field("confirm_name", `Type ${c.first_name}'s first name`, h("input", { id: "confirm_name", name: "confirm_name", required: true, maxlength: "100", autocomplete: "off" })),
+    field("parent_password", "Your own password", pwInput("parent_password", "current-password"), "To make sure it's you."),
+    status,
+    h("div", { class: "actions" }, go, h("a", { class: "button secondary", href: `#/parent/child/${childId}` }, "Keep them")));
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    clearErrors(form);
+    status.textContent = "";
+    go.disabled = true;
+    try {
+      const r = await api(`/parent/children/${childId}/delete`, { method: "POST", body: Object.fromEntries(new FormData(form)) });
+      flash = `${c.first_name} was removed. A backup from just before is saved as ${r.backup}.`;
+      location.hash = "#/parent";
+      return;
+    } catch (err) { showFieldErrors(form, status, err); }
+    go.disabled = false;
+  });
+  show(h("p", {}, h("a", { href: `#/parent/child/${childId}` }, "← Back")),
+       h("h1", {}, `Remove ${c.first_name}?`), form);
+  form.querySelector("#confirm_name").focus();
 }
 
 // ---- router ---------------------------------------------------------------------------------
@@ -808,10 +899,12 @@ async function route() {
       if (page !== "parent") { location.hash = "#/parent"; return; }
       if (a === "add") await childFormPage(null);
       else if (a === "profile") parentProfilePage();
+      else if (a === "email") parentEmailPage();
       else if (a === "child" && b) {
         const id = Number(b);
         if (c === "edit") await childFormPage(id);
         else if (c === "login") await childLoginPage(id);
+        else if (c === "remove") await childRemovePage(id);
         else if (c === "round" && d) await resultsPage(Number(d), id);
         else await childPage(id);
       } else await parentHome();
