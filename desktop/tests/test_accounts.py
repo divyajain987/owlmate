@@ -645,3 +645,16 @@ def test_email_change_needs_email_set_up_a_parent_session_and_the_codes_do_not_c
     c = TestClient(create_app(settings, mailer=off))
     assert parent_login(c).status_code == 200
     assert c.post("/api/parent/email/change", json={"email": NEW, "password": PASSWORD}).status_code == 503
+
+
+def test_rounds_finished_in_the_same_second_keep_their_order(parent, client, settings):
+    """Round ids break the tie, so "latest" is the last round played, not an arbitrary one."""
+    first = play_round(client, ("A", "A", "A", "A"))
+    second = play_round(client, ("A", "C", "A", "B"))
+    conn = sqlite3.connect(settings.db_path)
+    conn.execute("UPDATE rounds SET finished_at = '2026-12-24T10:00:00+00:00'")  # identical timestamps
+    conn.commit()
+    conn.close()
+    [kid] = parent.get("/api/parent/children").json()
+    assert kid["latest_round"]["round_id"] == second
+    assert [h["round_id"] for h in client.get("/api/progress").json()["history"]] == [first, second]

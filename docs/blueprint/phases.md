@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 63 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 68 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -87,7 +87,8 @@ the progress page; and the parent can see it too. *Met, with one chapter of cont
 | Change parent email | ✅ | Local | Code to the new address; old address notified; other devices logged out. Deleting a whole parent account ⬜ |
 | Supabase auth | 🟡 | Cloud | Gateway verifies Supabase tokens; no live project confirmed |
 | Pick chapter, take MCQ quiz, see score | ✅ | Local | MCQ and true/false, instant feedback and explanation, results screen, Retry wrong |
-| Same, as a Next.js app | 🟡 | Cloud | `/practice` page exists, ran locally earlier |
+| Next.js + Tailwind screens for the local app | ✅ | Local | Built to static files and served by the Python app (still one process); student, parent and login screens, with "Soon" placeholders for unbuilt features |
+| Same, as a Next.js app (cloud) | 🟡 | Cloud | `/practice` page exists, ran locally earlier |
 | Attempt logging | ✅ | Local | SQLite, per student |
 | Attempt logging in the cloud DB | 🟡 | Cloud | `POST /attempts` and an attempts table exist |
 | Backup and restore | ✅ | Local | One SQLite file; parents make and download backups |
@@ -113,8 +114,8 @@ paper can be generated for chosen chapters and downloaded.
 | Mastery scores | 🟡 | Local | "Mastered" = latest answer was right. Not yet a 0–100% score per sub-topic |
 | Mastery scores in the cloud DB | 🟡 | Cloud | `mastery_scores` table and a `/mastery` route exist |
 | Weak-topic list | ✅ | Local | Sub-topics under 60% |
-| Chapter bar chart | ⬜ | Local | Progress is a table for now |
-| Paper generator (Word/PDF) | ⬜ | | The paper-builder code isn't ported |
+| Charts: score by chapter, score over time, topic mastery heat map, 4-week activity | ✅ | Local | Student and parent views, from the data already stored |
+| Paper generator (Word/PDF) | ⬜ | | The paper-builder code isn't ported. A "Soon" screen for parents exists |
 | Parent account linking and view | ✅ | Local | Parent adds several children and sees each one's progress, rounds and weak topics (read only). Notifications and a parent dashboard with charts ⬜ |
 
 ## Phase 3: AI layer
@@ -134,14 +135,14 @@ paper can be generated for chosen chapters and downloaded.
 | Feature | Status | Where | Notes |
 |---|---|---|---|
 | Evaluation and generation service | 🟡 | Cloud | `/v1/evaluate` and `/v1/generate` exist. Never measured against golden sets |
-| Written-answer practice with AI grading | ⬜ | Local | 6 written questions are loaded and counted, not offered |
+| Written-answer practice with AI grading | ⬜ | Local | 6 written questions are loaded and counted, not offered. A "Soon" screen exists |
 | Golden sets (teacher-marked answers) | ⬜ | Local | Only the planned format is written down (`desktop/evals/golden/README.md`) |
 | Eval script and agreement bar | ⬜ | Local | |
 | Weakness diagnosis: rule part | ✅ | Local | |
 | Weakness diagnosis: AI explanation and reading suggestions | ⬜ | | |
 | NCERT scraper | ⬜ | | |
 | Textbook chunking and embeddings | ⬜ | | |
-| Study plan generator | ⬜ | | Cloud table exists, no code |
+| Study plan generator | ⬜ | | Cloud table exists, no code. "Soon" screens exist for students and parents |
 
 ## Phase 4: Multimodal ingest and growing question bank
 
@@ -180,8 +181,8 @@ AI-written questions never reach students until a person approves them.
 
 | Feature | Status | Notes |
 |---|---|---|
-| "Maa is testing me" oral bot | ⬜ | Cloud has a `bot_sessions` table only |
-| Handwritten answer-sheet marking | ⬜ | Cloud has the tables only |
+| "Maa is testing me" oral bot | ⬜ | Cloud has a `bot_sessions` table only. A "Soon" screen ("Ask Maa") exists |
+| Handwritten answer-sheet marking | ⬜ | Cloud has the tables only. A "Soon" screen for parents exists |
 
 ## Built beyond the original blueprint
 

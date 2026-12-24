@@ -1,5 +1,9 @@
 import sqlite3
 
+from fastapi.testclient import TestClient
+
+from owlmate_local.app import create_app
+
 CH = "g6-social-science-ch01"
 
 
@@ -13,10 +17,31 @@ def play(client, round_, choices):
     return client.post(f"/api/rounds/{round_['round_id']}/finish").json()
 
 
-def test_pages_are_served(anon):
-    client = anon
-    assert "OwlMate" in client.get("/").text
-    assert client.get("/static/app.js").status_code == 200
+def test_without_a_build_the_home_page_says_how_to_build_it(anon):
+    r = anon.get("/")
+    assert r.status_code == 503 and "npm run build" in r.text
+    assert anon.get("/api/health").status_code == 200  # the API doesn't need the screens
+
+
+def test_the_built_screens_are_served_and_the_api_still_wins(settings, mailer, tmp_path):
+    from dataclasses import replace
+
+    ui = tmp_path / "ui"
+    (ui / "login").mkdir(parents=True)
+    (ui / "index.html").write_text("<title>OwlMate home</title>")
+    (ui / "login" / "index.html").write_text("<title>OwlMate login</title>")
+    (ui / "404.html").write_text("<title>Not found page</title>")
+    (ui / "_next").mkdir()
+    (ui / "_next" / "app.js").write_text("console.log(1)")
+    c = TestClient(create_app(replace(settings, ui_dir=ui), mailer=mailer))
+    assert "OwlMate home" in c.get("/").text
+    assert "OwlMate login" in c.get("/login/").text
+    assert c.get("/login", follow_redirects=False).status_code in (307, 308)  # to /login/
+    assert c.get("/_next/app.js").status_code == 200
+    missing = c.get("/nothing-here/")
+    assert missing.status_code == 404 and "Not found page" in missing.text
+    assert c.get("/api/health").json()["ok"] is True
+    assert c.get("/api/me").status_code == 401  # real API answers, not a page
 
 
 def test_chapters_list(client):
@@ -109,3 +134,50 @@ def test_progress_survives_restart(settings, client, mailer):
     fresh = TestClient(create_app(settings, mailer=mailer))
     assert fresh.post("/api/session/child", json={"username": "aarav", "password": "secret1"}).status_code == 200
     assert fresh.get("/api/progress").json()["chapters"][0]["rounds"] == 1
+
+
+def test_progress_has_what_the_charts_need(client):
+    r = client.post("/api/rounds", json={"chapter_key": CH}).json()
+    ids = [q["id"] for q in r["questions"]]
+    for qid, choice in zip(ids, ["A", "A", "A", "B"]):  # Topic One: right, wrong; Topic Two: wrong, right
+        client.post(f"/api/rounds/{r['round_id']}/answers", json={"question_id": qid, "chosen": choice})
+    client.post(f"/api/rounds/{r['round_id']}/finish")
+    p = client.get("/api/progress").json()
+
+    [ch] = p["chapters"]
+    assert ch["topics"] == [
+        {"sub_topic": "Topic One", "total": 2, "seen": 2, "right": 1},
+        {"sub_topic": "Topic Two", "total": 2, "seen": 2, "right": 1},
+    ]
+    [h] = p["history"]
+    assert (h["round_id"], h["percent"], h["correct"], h["total"], h["kind"]) == (r["round_id"], 50, 2, 4, "chapter")
+    assert h["chapter_title"] == "Test Chapter" and h["finished_at"]
+
+    assert len(p["activity"]) == 28
+    assert p["activity"][-1]["answers"] == 4 and sum(d["answers"] for d in p["activity"]) == 4
+    assert [d["date"] for d in p["activity"]] == sorted(d["date"] for d in p["activity"])
+
+
+def test_an_unplayed_chapter_still_lists_its_topics(client):
+    [ch] = client.get("/api/progress").json()["chapters"]
+    assert all(t["seen"] == 0 and t["right"] == 0 for t in ch["topics"]) and len(ch["topics"]) == 2
+    assert client.get("/api/progress").json()["history"] == []
+
+
+def test_a_round_in_progress_does_not_reveal_answers_not_yet_given(client, parent):
+    r = client.post("/api/rounds", json={"chapter_key": CH}).json()
+    first = r["questions"][0]["id"]
+    client.post(f"/api/rounds/{r['round_id']}/answers", json={"question_id": first, "chosen": "A"})
+
+    mid = client.get(f"/api/rounds/{r['round_id']}").json()
+    done = [i for i in mid["items"] if i["chosen"] is not None]
+    todo = [i for i in mid["items"] if i["chosen"] is None]
+    assert len(done) == 1 and done[0]["correct_answer"] and done[0]["explanation"]
+    assert len(todo) == 3 and all(i["correct_answer"] is None and i["explanation"] is None for i in todo)
+
+    client.post(f"/api/rounds/{r['round_id']}/finish")  # once finished, the whole review is shown
+    end = client.get(f"/api/rounds/{r['round_id']}").json()
+    assert all(i["correct_answer"] and i["explanation"] for i in end["items"])
+
+    [kid] = parent.get("/api/parent/children").json()  # a parent always sees everything
+    assert all(i["correct_answer"] for i in parent.get(f"/api/parent/children/{kid['id']}/rounds/{r['round_id']}").json()["items"])

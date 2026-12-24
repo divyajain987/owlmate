@@ -1,0 +1,147 @@
+// The shapes the Python app sends. Kept in one place so a change to the API shows up as a type error.
+
+export interface Parent {
+  id: number;
+  email: string;
+  first_name: string;
+  last_name: string;
+  pending_email: string | null;
+}
+
+export interface Child {
+  id: number;
+  first_name: string;
+  last_name: string;
+  username: string | null;
+  has_password: boolean;
+  school: string;
+  board: string;
+  board_name: string;
+  grade: number;
+  section: string | null;
+  date_of_birth: string | null;
+}
+
+export interface ChildSummary extends Child {
+  answers: number;
+  days_practised: number;
+  last_practised: string | null;
+  latest_round: { round_id: number; chapter_title: string; percent: number; finished_at: string } | null;
+}
+
+export type Me = { role: "parent"; profile: Parent } | { role: "child"; profile: Child };
+
+export interface Chapter {
+  key: string;
+  grade: number;
+  subject: string;
+  subject_name: string;
+  chapter_no: number;
+  title: string;
+  practice_count: number;
+  later_count: number;
+}
+
+export interface Option {
+  key: string;
+  text: string;
+}
+
+export interface Question {
+  id: string;
+  type: string;
+  stem: string;
+  options: Option[];
+  sub_topic: string;
+  difficulty: string;
+  marks: number;
+}
+
+export interface RoundStart {
+  round_id: number;
+  kind: "chapter" | "retry_wrong";
+  chapter: Chapter | null;
+  questions: Question[];
+}
+
+export interface AnswerResult {
+  is_correct: boolean;
+  correct_answer: string;
+  explanation: string;
+}
+
+export interface ResultItem extends Question {
+  chosen: string | null;
+  is_correct: boolean | null;
+  correct_answer: string;
+  explanation: string;
+}
+
+export interface RoundResults {
+  round_id: number;
+  chapter: Partial<Chapter> & { key: string; title: string };
+  kind: "chapter" | "retry_wrong";
+  started_at: string;
+  finished_at: string | null;
+  total: number;
+  answered: number;
+  correct: number;
+  percent: number;
+  to_retry: number;
+  items: ResultItem[];
+  child?: Child; // present when a parent is looking
+}
+
+export interface TopicScore {
+  sub_topic: string;
+  total: number;
+  seen: number;
+  right: number;
+}
+
+export interface ChapterProgress extends Chapter {
+  rounds: number;
+  best_percent: number | null;
+  latest_percent: number | null;
+  latest_round_id: number | null;
+  mastered: number;
+  seen: number;
+  weak_sub_topics: { sub_topic: string; right: number; seen: number }[];
+  topics: TopicScore[];
+}
+
+export interface HistoryItem {
+  round_id: number;
+  finished_at: string;
+  kind: "chapter" | "retry_wrong";
+  chapter_key: string;
+  chapter_title: string;
+  correct: number;
+  total: number;
+  percent: number;
+}
+
+export interface Progress {
+  days_practised: number;
+  answers: number;
+  chapters: ChapterProgress[];
+  history: HistoryItem[];
+  activity: { date: string; answers: number }[];
+}
+
+export interface ChildProgress extends Progress {
+  child: Child;
+}
+
+export interface Health {
+  ok: boolean;
+  chapters: number;
+  questions: number;
+  problems: string[];
+  email_configured: boolean;
+}
+
+export interface BackupFile {
+  name: string;
+  bytes: number;
+}

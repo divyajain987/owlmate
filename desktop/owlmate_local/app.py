@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any, Literal
 
 from fastapi import Depends, FastAPI, HTTPException, Request, Response
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
@@ -83,8 +83,30 @@ class DeleteChildIn(BaseModel):
     confirm_name: str = Field(max_length=100)  # the child's first name, typed to be sure
 
 
+NOT_BUILT_PAGE = """<!doctype html><meta charset="utf-8"><title>OwlMate</title>
+<body style="font:16px system-ui;max-width:34rem;margin:4rem auto;padding:0 1rem;line-height:1.5">
+<h1>🦉 OwlMate</h1>
+<p>The screens haven't been built yet. In a terminal, run:</p>
+<pre style="background:#f1f5f9;padding:1rem;border-radius:8px">cd desktop/ui
+npm install
+npm run build</pre>
+<p>Then restart OwlMate. (Needs Node 22 or newer, only for this one step.)</p>"""
+
 BAD_CODE = "That code isn't right or has expired. Ask for a new one."
 NO_MAIL = "Email isn't set up yet, so codes can't be sent. See desktop/README.md, 'Email setup'."
+
+
+def daily_activity(stamps: list[str], days: int) -> list[dict[str, Any]]:
+    """Answers per local calendar day for the last `days` days, oldest first, zeros included."""
+    counts: dict[str, int] = defaultdict(int)
+    for stamp in stamps:
+        counts[datetime.fromisoformat(stamp).astimezone().date().isoformat()] += 1
+    today = datetime.now().astimezone().date()
+    out = []
+    for i in range(days - 1, -1, -1):
+        day = (today - timedelta(days=i)).isoformat()
+        out.append({"date": day, "answers": counts.get(day, 0)})
+    return out
 
 
 def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -> FastAPI:
@@ -560,7 +582,13 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     @app.get("/api/rounds/{round_id}")
     def results(round_id: int, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
-            return round_results(conn, get_round(conn, round_id, student))
+            r = round_results(conn, get_round(conn, round_id, student))
+        if not r["finished_at"]:  # mid-round (a resumed page): don't hand over answers not yet given
+            for item in r["items"]:
+                if item["chosen"] is None:
+                    item["correct_answer"] = None
+                    item["explanation"] = None
+        return r
 
     def build_progress(student: sqlite3.Row) -> dict[str, Any]:
         """One student's progress. Used by the student's own page and by their parent's view."""
@@ -568,7 +596,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         with db.session(settings.db_path) as conn:
             rounds = conn.execute(
                 "SELECT * FROM rounds WHERE student_id = ? AND finished_at IS NOT NULL"
-                " ORDER BY finished_at",
+                " ORDER BY finished_at, id",
                 (sid,),
             ).fetchall()
             mine = "FROM answers a JOIN rounds r ON r.id = a.round_id WHERE r.student_id = ?"
@@ -584,9 +612,17 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                 f"SELECT COUNT(DISTINCT substr(a.answered_at, 1, 10)) {mine}", (sid,)
             ).fetchone()[0]
             total_answers = conn.execute(f"SELECT COUNT(*) {mine}", (sid,)).fetchone()[0]
+            stamps = [r[0] for r in conn.execute(f"SELECT a.answered_at {mine}", (sid,))]
             by_chapter: dict[str, list[dict[str, Any]]] = defaultdict(list)
+            history: list[dict[str, Any]] = []
             for r in rounds:
-                by_chapter[r["chapter_key"]].append(round_results(conn, r))
+                res = round_results(conn, r)
+                by_chapter[r["chapter_key"]].append(res)
+                history.append({
+                    "round_id": res["round_id"], "finished_at": res["finished_at"], "kind": res["kind"],
+                    "chapter_key": r["chapter_key"], "chapter_title": res["chapter"].get("title"),
+                    "correct": res["correct"], "total": res["total"], "percent": res["percent"],
+                })
 
         out = []
         for ch in bank().chapters.values():
@@ -595,7 +631,9 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                 continue
             full = [r for r in played if r["kind"] == "chapter"]
             topics: dict[str, list[bool]] = defaultdict(list)
+            totals: dict[str, int] = defaultdict(int)
             for q in ch.practice_questions:
+                totals[q["sub_topic"]] += 1
                 if q["id"] in latest:
                     topics[q["sub_topic"]].append(latest[q["id"]])
             weak = sorted(
@@ -616,9 +654,20 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                     "mastered": sum(1 for q in ch.practice_questions if latest.get(q["id"])),
                     "seen": sum(1 for q in ch.practice_questions if q["id"] in latest),
                     "weak_sub_topics": weak,
+                    # every sub-topic with how much of it has been seen, and how much of that was
+                    # right the last time: what the mastery heat map is drawn from
+                    "topics": [
+                        {"sub_topic": t, "total": n, "seen": len(topics.get(t, [])),
+                         "right": sum(topics.get(t, []))}
+                        for t, n in sorted(totals.items())
+                    ],
                 }
             )
-        return {"days_practised": days, "answers": total_answers, "chapters": out}
+        return {
+            "days_practised": days, "answers": total_answers, "chapters": out,
+            "history": history[-60:],  # finished rounds, oldest first: the score-over-time chart
+            "activity": daily_activity(stamps, 28),
+        }
 
     @app.get("/api/progress")
     def progress(student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
@@ -643,7 +692,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         ).fetchone()
         latest = conn.execute(
             "SELECT * FROM rounds WHERE student_id = ? AND finished_at IS NOT NULL"
-            " ORDER BY finished_at DESC LIMIT 1",
+            " ORDER BY finished_at DESC, id DESC LIMIT 1",
             (child["id"],),
         ).fetchone()
         last_round = None
@@ -920,10 +969,14 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         return FileResponse(path, media_type="application/x-sqlite3", filename=name)
 
     # ---- Pages -------------------------------------------------------------------------------
+    # The screens are the Next.js app built into desktop/ui/out (static files), served from "/".
 
-    @app.get("/", include_in_schema=False)
-    def index() -> FileResponse:
-        return FileResponse(settings.web_dir / "index.html")
+    ui_ready = (settings.ui_dir / "index.html").is_file()
+    if ui_ready:
+        app.mount("/", StaticFiles(directory=settings.ui_dir, html=True), name="ui")
+    else:
+        @app.get("/", include_in_schema=False)
+        def not_built() -> HTMLResponse:
+            return HTMLResponse(NOT_BUILT_PAGE, status_code=503)
 
-    app.mount("/static", StaticFiles(directory=settings.web_dir), name="static")
     return app

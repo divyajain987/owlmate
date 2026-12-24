@@ -92,6 +92,9 @@ def main(argv: list[str] | None = None) -> int:
     from .app import create_app
 
     app = create_app(settings)
+    if not (settings.ui_dir / "index.html").is_file():
+        print("\nThe screens haven't been built yet, so the browser will show instructions.")
+        print("To build them (needs Node 22+, once):  cd ui && npm install && npm run build\n")
     url = f"http://127.0.0.1:{args.port}/"
     print(f"OwlMate is running at {url}  (press Ctrl+C to stop)")
     print(f"Progress is saved in {settings.db_path}")

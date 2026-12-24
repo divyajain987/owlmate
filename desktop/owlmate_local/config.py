@@ -64,7 +64,7 @@ class Settings:
     schema_path: Path
     db_path: Path
     backup_dir: Path
-    web_dir: Path
+    ui_dir: Path = DESKTOP_DIR / "ui" / "out"  # the built screens (npm run build in desktop/ui)
     smtp: SmtpSettings = field(default_factory=SmtpSettings)
 
     @classmethod
@@ -80,6 +80,6 @@ class Settings:
             ),
             db_path=Path(os.environ.get("OWLMATE_DB", var_dir / "owlmate.db")),
             backup_dir=Path(os.environ.get("OWLMATE_BACKUP_DIR", var_dir / "backups")),
-            web_dir=DESKTOP_DIR / "web",
+            ui_dir=Path(os.environ.get("OWLMATE_UI_DIR", DESKTOP_DIR / "ui" / "out")),
             smtp=SmtpSettings.from_values(values),
         )

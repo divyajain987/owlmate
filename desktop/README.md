@@ -1,26 +1,51 @@
 # OwlMate on this Mac (local-first)
 
 Chapter practice for CBSE Grade 6, running entirely on one Mac: one Python process, SQLite,
-and the JSON question bank in [`../data`](../data). No sign-in and no internet needed.
+and the JSON question bank in [`../data`](../data). Parents and children each log in; no internet is
+needed except for the sign-in emails.
 The plan and the rules are in [docs/blueprint/phases.md](../docs/blueprint/phases.md).
-
-## First time
-
-```bash
-cd desktop
-python3 -m venv .venv
-.venv/bin/pip install -r requirements-dev.txt
-```
 
 ## Run it
 
 ```bash
 cd desktop
+./start.sh
+```
+
+The first time, this sets up Python and **builds the screens** (needs [Node](https://nodejs.org) 22 or
+newer, only for that step; it takes a minute). After that it just starts. It opens
+<http://127.0.0.1:8765/> in your browser. Press Ctrl+C in the terminal to stop. It only listens on
+this Mac (127.0.0.1), not the home network.
+
+Doing it by hand instead:
+
+```bash
+cd desktop
+python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt   # once
+(cd ui && npm install && npm run build)                                  # once, and after changing screens
 .venv/bin/python -m owlmate_local
 ```
 
-It opens <http://127.0.0.1:8765/> in your browser. Press Ctrl+C in the terminal to stop.
-It only listens on this Mac (127.0.0.1), not the home network.
+## The screens
+
+The screens are a [Next.js](https://nextjs.org) + Tailwind app in [`ui/`](ui). `npm run build` turns
+it into plain static files in `ui/out/`, which the Python app serves, so OwlMate is still **one
+process**: Node is only needed to build the screens, never to run them.
+
+- **Student:** Practice, Progress (score by chapter, score over time, topic mastery, activity),
+  plus *Written answers*, *Study plan* and *Ask Maa* as "Soon" placeholders.
+- **Parent:** My family (each child's latest score, activity and weak topics), each child's full
+  progress and review of any round, add/edit/remove a child, set their login, Account (name, email,
+  backups), plus *Papers*, *Study plans* and *Answer sheets* as "Soon" placeholders.
+- A "Soon" page says what the feature will do and which phase it belongs to. It switches on when its
+  backend is built.
+
+**Working on the screens:** start the Python app (`.venv/bin/python -m owlmate_local --no-open`), then
+in another terminal `cd ui && npm run dev` and open <http://localhost:3000>. Changes show instantly and
+`/api` calls go to the Python app. Run `npm run build` when you're done so the Python app serves the
+new version. `npm run typecheck` checks the types.
+
+Node 22.6 needs a flag that the npm scripts already set; Node 22.12 or newer doesn't.
 
 ## Email setup (once)
 
@@ -94,7 +119,7 @@ The parent's name is copied from the old record; fix it with **Edit my name**.
 | Students and progress | `desktop/var/owlmate.db` (SQLite, not in git) |
 | Mail login | `desktop/config.env` (not in git; copy of `config.example.env`) |
 | Backups | `desktop/var/backups/`, made from the Progress page; copy them somewhere safe |
-| Pages | `desktop/web/` (plain HTML, CSS and JavaScript, no build step) |
+| Screens | `desktop/ui/` (Next.js source) built into `desktop/ui/out/` (not in git) |
 
 To restore a backup: stop the app, copy the backup over `desktop/var/owlmate.db`, start it again.
 

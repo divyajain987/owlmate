@@ -67,7 +67,7 @@ def settings(tmp_path: Path, data_dir: Path) -> Settings:
         schema_path=data_dir / "schemas" / "question.schema.json",
         db_path=tmp_path / "var" / "owlmate.db",
         backup_dir=tmp_path / "var" / "backups",
-        web_dir=REPO_DIR / "desktop" / "web",
+        ui_dir=tmp_path / "no-ui",  # never the real build, so tests don't depend on having run npm
     )
 
 
