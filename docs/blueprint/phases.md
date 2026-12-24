@@ -1,78 +1,191 @@
-# OwlMate blueprint: phases
+# OwlMate: plan and progress
 
-Read this first. It says what OwlMate is building now, what is parked, and the rules every phase follows.
+The single plan for OwlMate: what it is, the rules every phase follows, the six phases, and the
+status of every feature. It merges the original architecture blueprint (six phases, cloud-first)
+with the local-first decision made since. **Last updated: 2026-12-24.**
 
-OwlMate is CBSE Grade 6 exam practice for one student (my son), run at home.
+OwlMate is CBSE Grade 6 exam practice for one student at home, designed to grow to other grades,
+subjects and families.
 
 ## Decision: local-first for now
 
 Everything runs on one Mac:
 
 - **One Python process** (FastAPI + Uvicorn) serves the pages and the API.
-- **SQLite** keeps attempts and answers in one file.
+- **SQLite** keeps students, attempts and answers in one file.
 - **The question bank is JSON** in [`data/`](../../data), checked against
   [`data/schemas/question.schema.json`](../../data/schemas/question.schema.json).
-- **No cloud, no network** needed to practise. Students register with their own email (confirmed
-  by a 6-digit code sent through a mailbox the parent configures) and log in with email and
-  password. That separates students on a shared Mac; it is not real security.
+- **No cloud and no network** are needed to practise. Students register with their own email
+  (confirmed by a 6-digit code sent through a mailbox the parent configures) and log in with email
+  and password. That separates students on a shared Mac; it is not real security.
 
 The app lives in [`desktop/`](../../desktop). See its README to run it.
 
 **Parked, not deleted:** the cloud design (Supabase sign-in, Vercel, Railway, and the AWS deploys in
-[`deploy/`](../../deploy) and [`docs/deploy-*.md`](..)). The same JSON question bank feeds both, so
-moving to the cloud later is a deploy decision, not a rewrite.
+[`deploy/`](../../deploy) and [`docs/deploy-*.md`](..)), kept in separate service repos (web,
+gateway, data, ai, db, qbank). The same JSON question bank feeds both, so moving to the cloud later
+is a deploy decision, not a rewrite.
 
 ## Principles
 
-1. **Deterministic grading before AI.** If an answer can be checked by comparing it to a key (MCQ,
-   true/false, later fill-in-the-blank and match), the code checks it. AI only grades what can't be
-   checked this way (short, long and source-based answers).
-2. **Every AI result must be measurable.** No AI grader ships until it is scored against a golden set
-   in [`desktop/evals/golden/`](../../desktop/evals/golden). We compare its marks to a teacher's marks
-   and record the agreement. A prompt or model change that lowers agreement doesn't ship.
-3. **The question bank is the source of truth.** Questions are plain JSON files, reviewed by a person,
-   in git. The app never edits them.
+1. **Deterministic grading before AI.** If an answer can be checked against a key (MCQ, true/false,
+   later fill-in-the-blank and match), the code checks it. AI only grades what can't be checked
+   this way (short, long and source-based answers). The app must stay fully useful without any
+   LLM access.
+2. **Every AI result must be measurable.** No AI grader ships until it is scored against a golden
+   set in [`desktop/evals/golden/`](../../desktop/evals/golden): its marks compared with a
+   teacher's marks, with the agreement recorded. A prompt or model change that lowers agreement
+   doesn't ship.
+3. **The question bank is the source of truth.** Questions are plain JSON files, reviewed by a
+   person, in git. The app never edits them. Feedback raises a flag; a human decides.
 4. **The student's data stays on the Mac** and is easy to back up (one file).
 
-## Phase 1: chapter practice (built, not yet run in a browser)
+## How to read the status
 
-- **Students:** register (first and last name, email, school, board, grade, password; optional
-  section, date of birth, parent's email). A 6-digit emailed code confirms the email. Log in and
-  log out; forgot-password by emailed code. Rounds and progress are per student, and each student
-  sees only their grade's chapters.
-- Pick a subject and chapter; practise its **MCQ and true/false** questions.
-- Feedback after each answer: right or wrong, the correct answer, and the explanation.
-- **Results screen** at the end: score, and each question with your answer.
-- **Retry wrong**: a new round with only the questions you got wrong.
-- **Progress page**: per chapter, rounds played, best and latest score, questions mastered, and weak
-  sub-topics.
-- **Backup**: download a copy of the SQLite file; backups are also kept in `desktop/var/backups/`.
-- Short, long and source-based questions are loaded and counted but not offered yet (Phase 3).
+**Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
-**Done when:** it runs on the Mac, my son can register and confirm his email, log in, finish a chapter round, see results, retry wrong
-answers, and the progress page shows the rounds.
+**Where:**
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 44 automated tests.
+- **Cloud** is the separate service repos. They were built earlier and have not been run end to end
+  against real AWS. Their status comes from the routes and tables that exist in code, not from a
+  fresh test.
 
-## Phase 2: more content
+| Phase | Weeks | Goal | Progress |
+|---|---|---|---|
+| [1](#phase-1-foundation-question-bank-and-mcq-practice) | 1–3 | Question bank and MCQ practice | ✅ on the Mac; one chapter of content |
+| [2](#phase-2-more-content-progress-dashboard-and-paper-generator) | 4–6 | More content, progress dashboard, paper generator, parent view | 🟡 progress page only |
+| [3](#phase-3-ai-layer) | 7–10 | AI grading, weakness diagnosis, study plan, textbook RAG | 🟡 cloud service exists, unmeasured |
+| [4](#phase-4-multimodal-ingest-and-growing-question-bank) | 11–14 | Upload and OCR ingest, AI question generation, admin review | ⬜ |
+| [5](#phase-5-feedback-loop) | 15–18 | Feedback loop and self-improving question bank | ⬜ |
+| [6](#phase-6-multi-grade-open-source-schools) | Month 5+ | More grades, open source, schools, payments | ⬜ |
+| [Extras](#extras) | | "Maa" oral-exam bot, handwritten answer-sheet marking | ⬜ |
 
-- Add chapters as JSON for Social Science, Science, Maths and English (`data/grade6/<subject>/chNN.json`).
-- Add **Sanskrit** papers as JSON (`subject: "sanskrit"`; Devanagari text in `stem`/`options`).
-- Add deterministic types: `fill_blank` (normalised text match) and `match`.
-- `python -m owlmate_local check` validates every file against the schema before it's used.
+## Phase 1: Foundation (question bank and MCQ practice)
 
-**Done when:** each new file passes the check and shows up in the app with no code change.
+Students register, confirm their email, log in, practise a chapter's MCQ and true/false questions
+with instant feedback, see results, retry wrong answers, and see their progress. Backups are one
+click.
 
-## Phase 3: AI grading for written answers
+**Done when:** it runs on the Mac and a student can register, confirm their email, log in, finish a
+chapter round, see results, retry wrong answers, and see the round on the progress page.
+*Met, with one chapter of content.*
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| Repo structure | ✅ | Both | Split into 6 service repos plus this one, instead of one monorepo |
+| Question schema and validator | ✅ | Both | `python -m owlmate_local check` validates every file and the answer keys |
+| Question bank in JSON | 🟡 | Local | One chapter only (Social Science Ch 8, 13 questions; 7 playable now) |
+| Registration | ✅ | Local | First and last name, email, school, board, grade, password; optional section, date of birth, parent's email |
+| Email confirmation | ✅ | Local | 6-digit code, 15 minutes, 5 tries; confirmed on real Gmail |
+| Log in, log out, forgot password | ✅ | Local | Email and password; lockout after 5 wrong tries. Google login ⬜ |
+| Supabase auth | 🟡 | Cloud | Gateway verifies Supabase tokens; no live project confirmed |
+| Pick chapter, take MCQ quiz, see score | ✅ | Local | MCQ and true/false, instant feedback and explanation, results screen, Retry wrong |
+| Same, as a Next.js app | 🟡 | Cloud | `/practice` page exists, ran locally earlier |
+| Attempt logging | ✅ | Local | SQLite, per student |
+| Attempt logging in the cloud DB | 🟡 | Cloud | `POST /attempts` and an attempts table exist |
+| Backup and restore | ✅ | Local | One SQLite file; backups from the Progress page |
+| Deploy to Vercel and Railway | ⏸ | Cloud | Replaced by AWS scripts (written, never run on real AWS). Parked for local-first |
+
+## Phase 2: More content, progress dashboard and paper generator
+
+- Add chapters as JSON for Social Science, Science, Maths and English
+  (`data/grade6/<subject>/chNN.json`), and **Sanskrit** papers (`subject: "sanskrit"`, Devanagari
+  text in `stem` and `options`).
+- Add the deterministic question types `fill_blank` (normalised text match) and `match`.
+- Per-topic mastery scores, a chapter chart, a paper generator that matches the school's format,
+  and a parent view of a child's progress.
+
+**Done when:** each new chapter file passes `check` and appears in the app with no code change; a
+paper can be generated for chosen chapters and downloaded.
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| More chapters, all four subjects | ⬜ | Local | |
+| Sanskrit papers | ⬜ | Local | |
+| `fill_blank` and `match` question types | ⬜ | Local | Deterministic grading, no AI |
+| Mastery scores | 🟡 | Local | "Mastered" = latest answer was right. Not yet a 0–100% score per sub-topic |
+| Mastery scores in the cloud DB | 🟡 | Cloud | `mastery_scores` table and a `/mastery` route exist |
+| Weak-topic list | ✅ | Local | Sub-topics under 60% |
+| Chapter bar chart | ⬜ | Local | Progress is a table for now |
+| Paper generator (Word/PDF) | ⬜ | | The paper-builder code isn't ported |
+| Parent account linking and view | ⬜ | | Only an optional parent-email field exists |
+
+## Phase 3: AI layer
 
 - Grade `short`, `long` and `source_based` answers against each question's `marking_rubric`, with
   partial marks and a reason per rubric point.
 - **Claude API first**; **Ollama optional** for offline use, behind the same grader interface.
-- Before shipping, build golden sets in `desktop/evals/golden/`: real answers with a teacher's marks
-  per rubric point. An eval script reports agreement for each grader and prompt version.
-- The student always sees the AI's marks as "suggested". The parent can override them.
+- Before shipping, build golden sets in `desktop/evals/golden/`: real answers (names removed) with a
+  teacher's marks per rubric point. An eval script reports agreement for each grader and prompt
+  version.
+- The student sees AI marks as "suggested"; a parent can override them.
+- Then: weakness diagnosis with reading suggestions, a study plan from an exam date, and textbook
+  retrieval (NCERT chunks plus embeddings).
 
 **Done when:** the grader meets the agreement bar set on the golden set, and that number is recorded.
 
-## Later (parked)
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| Evaluation and generation service | 🟡 | Cloud | `/v1/evaluate` and `/v1/generate` exist. Never measured against golden sets |
+| Written-answer practice with AI grading | ⬜ | Local | 6 written questions are loaded and counted, not offered |
+| Golden sets (teacher-marked answers) | ⬜ | Local | Only the planned format is written down (`desktop/evals/golden/README.md`) |
+| Eval script and agreement bar | ⬜ | Local | |
+| Weakness diagnosis: rule part | ✅ | Local | |
+| Weakness diagnosis: AI explanation and reading suggestions | ⬜ | | |
+| NCERT scraper | ⬜ | | |
+| Textbook chunking and embeddings | ⬜ | | |
+| Study plan generator | ⬜ | | Cloud table exists, no code |
 
-Cumulative tests and paper generator, parent dashboard, handwritten upload, oral-exam mode, and
-moving to the cloud for more than one login.
+## Phase 4: Multimodal ingest and growing question bank
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| PDF upload, camera OCR, QR scan | ⬜ | | |
+| Topic weightage settings | ⬜ | | |
+| AI question generation | 🟡 | Cloud | `/v1/generate` and an admin route exist; no quality filter |
+| Admin review queue | ⬜ | | |
+| Question states (pending, reviewed, live, featured, under review, retired) | ⬜ | | Schema only knows curated, ai_reviewed and featured |
+
+AI-written questions never reach students until a person approves them.
+
+## Phase 5: Feedback loop
+
+| Feature | Status | Where |
+|---|---|---|
+| "Unclear / wrong answer / helpful" buttons | ⬜ | |
+| Parent override of AI marks | ⬜ | |
+| Nightly question quality scoring and quarantine | ⬜ | |
+| Prompt versioning | ⬜ | |
+| Weekly prompt review report | ⬜ | |
+| Offline MCQ cache | ⬜ | |
+
+## Phase 6: Multi-grade, open source, schools
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| More grades | 🟡 | Local | Groundwork done: each student sees only their grade. No Grade 7 content |
+| Open-source basics | 🟡 | Repo | MIT licence, CC BY-SA data licence and CONTRIBUTING exist |
+| Notifications | ⬜ | | |
+| School admin and class analytics | ⬜ | | |
+| Payments | ⬜ | | |
+
+## Extras
+
+| Feature | Status | Notes |
+|---|---|---|
+| "Maa is testing me" oral bot | ⬜ | Cloud has a `bot_sessions` table only |
+| Handwritten answer-sheet marking | ⬜ | Cloud has the tables only |
+
+## Built beyond the original blueprint
+
+| Feature | Status |
+|---|---|
+| Backup and restore of progress | ✅ |
+| Safe database upgrades, with an automatic backup first | ✅ |
+| AWS deploy and teardown scripts, with skills | 🟡 (never run on real AWS) |
+
+## Open points
+
+- **Biggest Phase 1 gap:** only one chapter of content exists. More chapters, including Sanskrit,
+  would make the biggest practical difference.
+- **Next up:** Phase 2 content, since it needs no new code for plain MCQ and true/false chapters.
