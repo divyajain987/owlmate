@@ -87,6 +87,9 @@ cents a month for the kept database snapshot and secrets. Check the
 
 ### 1. Tools and AWS sign-in
 
+New to AWS? Do [aws-account-setup.md](aws-account-setup.md) first; it sets up the account and the
+`owlmate` CLI profile that the scripts use.
+
 ```bash
 brew install awscli gh node     # or: brew upgrade awscli  (needs AWS CLI v2.13+)
 ```
