@@ -32,6 +32,32 @@ MIGRATIONS = [
     );
     CREATE INDEX answers_question ON answers(question_id, answered_at);
     """,
+    # v2: students, sign-in sessions, and an owner for each round.
+    # Rounds played before v2 have no student; the first student to register takes them over.
+    """
+    CREATE TABLE students (
+        id            INTEGER PRIMARY KEY,
+        first_name    TEXT NOT NULL,
+        last_name     TEXT NOT NULL,
+        school        TEXT NOT NULL,
+        board         TEXT NOT NULL,
+        grade         INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 12),
+        section       TEXT,
+        date_of_birth TEXT,
+        parent_email  TEXT,
+        pin_hash      TEXT NOT NULL,
+        created_at    TEXT NOT NULL
+    );
+
+    CREATE TABLE sessions (
+        token_hash  TEXT PRIMARY KEY,
+        student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        created_at  TEXT NOT NULL
+    );
+
+    ALTER TABLE rounds ADD COLUMN student_id INTEGER REFERENCES students(id);
+    CREATE INDEX rounds_student ON rounds(student_id, chapter_key);
+    """,
 ]
 
 

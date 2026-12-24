@@ -1,4 +1,7 @@
 // OwlMate local app. Plain JavaScript, no build step. Routes:
+//   #/who              "Who's practising?": pick a student
+//   #/register         register a new student
+//   #/pin/<student>    enter that student's PIN
 //   #/                 chapters to practise
 //   #/play/<round>     answer questions one at a time
 //   #/results/<round>  score and review
@@ -6,6 +9,8 @@
 "use strict";
 
 const app = document.getElementById("app");
+const whoBox = document.getElementById("who");
+let me = null; // the signed-in student, or null
 
 // ---- helpers --------------------------------------------------------------------------------
 
@@ -32,7 +37,17 @@ async function api(path, options = {}) {
     body: options.body ? JSON.stringify(options.body) : undefined,
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.detail || `Request failed (${res.status})`);
+  if (!res.ok) {
+    const detail = data.detail;
+    const err = new Error(
+      typeof detail === "string" ? detail
+        : detail && detail.message ? detail.message
+        : Array.isArray(detail) ? "Please check what you typed."
+        : `Request failed (${res.status})`);
+    err.status = res.status;
+    err.fields = (detail && detail.fields) || {};
+    throw err;
+  }
   return data;
 }
 
@@ -44,6 +59,21 @@ function show(...nodes) {
 function showError(err) {
   show(h("p", { class: "error" }, err.message || String(err)),
        h("p", {}, h("a", { href: "#/" }, "Back to chapters")));
+}
+
+function renderWho() {
+  document.querySelector(".top nav").hidden = !me;
+  whoBox.replaceChildren(me
+    ? h("span", {}, h("span", { class: "who-name" }, `${me.first_name} · Grade ${me.grade}${me.section ? "-" + me.section : ""}`),
+        h("button", { class: "linkish", onclick: signOut }, "Switch student"))
+    : "");
+}
+
+async function signOut() {
+  await api("/session", { method: "DELETE" }).catch(() => {});
+  me = null;
+  renderWho();
+  location.hash = "#/who";
 }
 
 function setNav(name) {
@@ -79,8 +109,8 @@ async function homePage() {
   const [chapters, progress] = await Promise.all([api("/chapters"), api("/progress")]);
   const byKey = Object.fromEntries(progress.chapters.map((c) => [c.key, c]));
   if (!chapters.length) {
-    show(h("h1", {}, "No chapters yet"),
-         h("p", { class: "muted" }, "Add question files to data/grade6/<subject>/chNN.json, then restart."));
+    show(h("h1", {}, `No Grade ${me.grade} chapters yet`),
+         h("p", { class: "muted" }, `Add question files to data/grade${me.grade}/<subject>/chNN.json, then restart.`));
     return;
   }
   const groups = {};
@@ -109,7 +139,7 @@ async function homePage() {
           : h("span", { class: "muted small" }, "Not ready yet"));
     }),
   ]);
-  show(h("h1", {}, "What shall we practise today?"),
+  show(h("h1", {}, `Hi ${me.first_name}! What shall we practise today?`),
        h("p", { class: "muted" }, "Pick a chapter. You'll see if each answer is right straight away."),
        sections);
 }
@@ -307,18 +337,161 @@ async function progressPage() {
       backupList));
 }
 
+// ---- students ------------------------------------------------------------------------------
+
+async function whoPage() {
+  setNav("");
+  const list = await api("/students");
+  if (!list.length) { location.hash = "#/register"; return; }
+  show(
+    h("h1", {}, "Who's practising? 🦉"),
+    h("div", { class: "students" }, list.map((s) =>
+      h("a", { class: "card student", href: `#/pin/${s.id}` },
+        h("span", { class: "avatar" }, s.first_name.slice(0, 1).toUpperCase()),
+        h("span", {}, h("strong", {}, `${s.first_name} ${s.last_name}`),
+          h("span", { class: "muted small" }, ` Grade ${s.grade}${s.section ? "-" + s.section : ""}`))))),
+    h("p", {}, h("a", { class: "button secondary", href: "#/register" }, "+ Register a new student")));
+}
+
+async function pinPage(studentId) {
+  setNav("");
+  const s = (await api("/students")).find((x) => x.id === studentId);
+  if (!s) { location.hash = "#/who"; return; }
+  const input = h("input", {
+    id: "pin", type: "password", inputmode: "numeric", autocomplete: "off", maxlength: "4",
+    pattern: "[0-9]{4}", class: "pin-input", "aria-label": "4-digit PIN", required: true,
+  });
+  const msg = h("p", { class: "field-error", role: "alert" });
+  const go = h("button", { type: "submit" }, "Start");
+  const submit = async (ev) => {
+    ev.preventDefault();
+    go.disabled = true;
+    msg.textContent = "";
+    try {
+      me = await api("/session", { method: "POST", body: { student_id: studentId, pin: input.value } });
+      renderWho();
+      location.hash = "#/";
+    } catch (err) {
+      msg.textContent = err.message;
+      input.value = "";
+      input.focus();
+    }
+    go.disabled = false;
+  };
+  show(
+    h("p", {}, h("a", { href: "#/who" }, "← Not you?")),
+    h("form", { class: "card narrow", onsubmit: submit },
+      h("h1", {}, `Hi ${s.first_name}!`),
+      h("label", { for: "pin" }, "Type your 4-digit PIN"),
+      input, msg, h("div", { class: "actions" }, go)),
+    h("p", { class: "muted small" }, "Forgot the PIN? A parent can set a new one: in Terminal, run ",
+      h("code", {}, ".venv/bin/python -m owlmate_local reset-pin"), " from the desktop folder."));
+  input.focus();
+}
+
+async function registerPage() {
+  setNav("");
+  const anyStudents = (await api("/students")).length > 0;
+  const field = (name, label, input, hint) => h("div", { class: "field" },
+    h("label", { for: name }, label, input.required ? "" : h("span", { class: "muted small" }, " (optional)")),
+    input,
+    hint ? h("div", { class: "muted small" }, hint) : null,
+    h("div", { class: "field-error", id: `${name}-error` }));
+  const input = (name, attrs = {}) => {
+    const el = h("input", { id: name, name, ...attrs });
+    return el;
+  };
+  const select = (name, options, attrs = {}) => h("select", { id: name, name, ...attrs },
+    h("option", { value: "" }, "Choose…"),
+    options.map(([v, t]) => h("option", { value: v }, t)));
+
+  const grades = Array.from({ length: 12 }, (_, i) => [String(i + 1), `Grade ${i + 1}`]);
+  const today = new Date().toISOString().slice(0, 10);
+  const status = h("p", { class: "field-error", role: "alert" });
+  const save = h("button", { type: "submit" }, "Register");
+
+  const form = h("form", { class: "card", novalidate: true },
+    h("div", { class: "grid2" },
+      field("first_name", "First name", input("first_name", { required: true, maxlength: "50", autocomplete: "given-name" })),
+      field("last_name", "Last name", input("last_name", { required: true, maxlength: "50", autocomplete: "family-name" }))),
+    field("school", "School", input("school", { required: true, maxlength: "120" })),
+    h("div", { class: "grid3" },
+      field("board", "Board", select("board", [["CBSE", "CBSE"], ["ICSE", "ICSE"], ["STATE", "State board"], ["OTHER", "Other"]], { required: true })),
+      field("grade", "Grade", select("grade", grades, { required: true })),
+      field("section", "Section", input("section", { maxlength: "10", placeholder: "e.g. B" }))),
+    h("div", { class: "grid2" },
+      field("date_of_birth", "Date of birth", input("date_of_birth", { type: "date", max: today })),
+      field("parent_email", "Parent's email", input("parent_email", { type: "email", maxlength: "254", autocomplete: "email" }),
+        "Kept on this Mac only. Nothing is sent anywhere.")),
+    h("div", { class: "grid2" },
+      field("pin", "Choose a 4-digit PIN", input("pin", { type: "password", inputmode: "numeric", maxlength: "4", required: true, autocomplete: "new-password" })),
+      field("pin_confirm", "Type the PIN again", input("pin_confirm", { type: "password", inputmode: "numeric", maxlength: "4", required: true, autocomplete: "new-password" }))),
+    status,
+    h("div", { class: "actions" }, save, anyStudents ? h("a", { class: "button secondary", href: "#/who" }, "Cancel") : null));
+
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    form.querySelectorAll(".field-error").forEach((e) => (e.textContent = ""));
+    form.querySelectorAll("[aria-invalid]").forEach((e) => e.removeAttribute("aria-invalid"));
+    status.textContent = "";
+    save.disabled = true;
+    const body = Object.fromEntries(new FormData(form));
+    try {
+      me = await api("/students", { method: "POST", body });
+      renderWho();
+      location.hash = "#/";
+    } catch (err) {
+      status.textContent = err.message;
+      let first = null;
+      for (const [name, message] of Object.entries(err.fields || {})) {
+        const box = document.getElementById(`${name}-error`);
+        const el = document.getElementById(name);
+        if (box) box.textContent = message;
+        if (el) { el.setAttribute("aria-invalid", "true"); first ||= el; }
+      }
+      if (first) first.focus();
+    }
+    save.disabled = false;
+  });
+
+  show(h("h1", {}, "Register a student"),
+       h("p", { class: "muted" }, "This stays on this Mac. Each student gets their own progress."),
+       form);
+  document.getElementById("first_name").focus();
+}
+
 // ---- router ---------------------------------------------------------------------------------
+
+const OPEN_PAGES = new Set(["who", "register", "pin"]);
 
 async function route() {
   onKeys(null);
   const [, page, id] = location.hash.split("/");
   try {
+    if (OPEN_PAGES.has(page)) {
+      if (page === "who") await whoPage();
+      else if (page === "register") await registerPage();
+      else await pinPage(Number(id));
+      return;
+    }
+    if (!me) {
+      try { me = await api("/me"); } catch (err) {
+        if (err.status !== 401) throw err;
+        location.hash = "#/who";
+        return;
+      }
+      renderWho();
+    }
     if (page === "play" && id) await resumePage(Number(id));
     else if (page === "results" && id) await resultsPage(Number(id));
     else if (page === "progress") await progressPage();
     else await homePage();
-  } catch (err) { showError(err); }
+  } catch (err) {
+    if (err.status === 401) { me = null; renderWho(); location.hash = "#/who"; return; }
+    showError(err);
+  }
 }
 
 window.addEventListener("hashchange", route);
+renderWho();
 route();

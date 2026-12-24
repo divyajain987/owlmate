@@ -87,3 +87,29 @@ th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line
 .stat b { display: block; font-size: 28px; }
 .error { background: var(--bad-soft); color: var(--bad); padding: 12px 16px; border-radius: 10px; }
 kbd { font-size: 13px; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; background: var(--card); }
+
+/* students */
+.top { gap: 16px; }
+.top nav { margin-left: auto; }
+.who { font-size: 15px; color: var(--muted); }
+.who-name { font-weight: 600; color: var(--ink); margin-right: 8px; }
+button.linkish { background: none; border: none; color: var(--brand); padding: 0; font-size: 15px; text-decoration: underline; }
+.students { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 16px 0; }
+.student { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); margin: 0; }
+.student:hover { border-color: var(--brand); background: var(--brand-soft); }
+.avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 20px; flex: none; }
+.narrow { max-width: 360px; }
+.pin-input { font-size: 32px; letter-spacing: 12px; width: 170px; text-align: center; }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+input, select { font: inherit; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; width: 100%; background: #fff; }
+.pin-input { width: 170px; }
+input:focus, select:focus { outline: 3px solid #a9a1f0; outline-offset: 1px; border-color: var(--brand); }
+[aria-invalid="true"] { border-color: var(--bad); }
+.field-error { color: var(--bad); font-size: 14px; min-height: 0; }
+.field-error:empty { display: none; }
+.grid2, .grid3 { display: grid; gap: 0 14px; }
+.grid2 { grid-template-columns: 1fr 1fr; }
+.grid3 { grid-template-columns: 1fr 1fr 1fr; }
+@media (max-width: 560px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+code { font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }

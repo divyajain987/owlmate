@@ -13,7 +13,8 @@ def play(client, round_, choices):
     return client.post(f"/api/rounds/{round_['round_id']}/finish").json()
 
 
-def test_pages_are_served(client):
+def test_pages_are_served(anon):
+    client = anon
     assert "OwlMate" in client.get("/").text
     assert client.get("/static/app.js").status_code == 200
 
@@ -106,4 +107,6 @@ def test_progress_survives_restart(settings, client):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
     client.post(f"/api/rounds/{r['round_id']}/finish")
     fresh = TestClient(create_app(settings))
+    me = client.get("/api/me").json()
+    assert fresh.post("/api/session", json={"student_id": me["id"], "pin": "1234"}).status_code == 200
     assert fresh.get("/api/progress").json()["chapters"][0]["rounds"] == 1
