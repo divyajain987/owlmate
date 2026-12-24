@@ -1,7 +1,9 @@
 // OwlMate local app. Plain JavaScript, no build step. Routes:
-//   #/who              "Who's practising?": pick a student
+//   #/login            log in with email and password
 //   #/register         register a new student
-//   #/pin/<student>    enter that student's PIN
+//   #/verify/<email>   type the 6-digit code emailed to confirm the address
+//   #/forgot           ask for a password reset code
+//   #/reset/<email>    type the code and choose a new password
 //   #/                 chapters to practise
 //   #/play/<round>     answer questions one at a time
 //   #/results/<round>  score and review
@@ -46,6 +48,8 @@ async function api(path, options = {}) {
         : `Request failed (${res.status})`);
     err.status = res.status;
     err.fields = (detail && detail.fields) || {};
+    err.code = detail && detail.code;
+    err.email = detail && detail.email;
     throw err;
   }
   return data;
@@ -65,15 +69,15 @@ function renderWho() {
   document.querySelector(".top nav").hidden = !me;
   whoBox.replaceChildren(me
     ? h("span", {}, h("span", { class: "who-name" }, `${me.first_name} · Grade ${me.grade}${me.section ? "-" + me.section : ""}`),
-        h("button", { class: "linkish", onclick: signOut }, "Switch student"))
+        h("button", { class: "linkish", onclick: logOut }, "Log out"))
     : "");
 }
 
-async function signOut() {
+async function logOut() {
   await api("/session", { method: "DELETE" }).catch(() => {});
   me = null;
   renderWho();
-  location.hash = "#/who";
+  location.hash = "#/login";
 }
 
 function setNav(name) {
@@ -337,147 +341,270 @@ async function progressPage() {
       backupList));
 }
 
-// ---- students ------------------------------------------------------------------------------
+// ---- login, registration and email codes ---------------------------------------------------
 
-async function whoPage() {
-  setNav("");
-  const list = await api("/students");
-  if (!list.length) { location.hash = "#/register"; return; }
-  show(
-    h("h1", {}, "Who's practising? 🦉"),
-    h("div", { class: "students" }, list.map((s) =>
-      h("a", { class: "card student", href: `#/pin/${s.id}` },
-        h("span", { class: "avatar" }, s.first_name.slice(0, 1).toUpperCase()),
-        h("span", {}, h("strong", {}, `${s.first_name} ${s.last_name}`),
-          h("span", { class: "muted small" }, ` Grade ${s.grade}${s.section ? "-" + s.section : ""}`))))),
-    h("p", {}, h("a", { class: "button secondary", href: "#/register" }, "+ Register a new student")));
-}
-
-async function pinPage(studentId) {
-  setNav("");
-  const s = (await api("/students")).find((x) => x.id === studentId);
-  if (!s) { location.hash = "#/who"; return; }
-  const input = h("input", {
-    id: "pin", type: "password", inputmode: "numeric", autocomplete: "off", maxlength: "4",
-    pattern: "[0-9]{4}", class: "pin-input", "aria-label": "4-digit PIN", required: true,
-  });
-  const msg = h("p", { class: "field-error", role: "alert" });
-  const go = h("button", { type: "submit" }, "Start");
-  const submit = async (ev) => {
-    ev.preventDefault();
-    go.disabled = true;
-    msg.textContent = "";
-    try {
-      me = await api("/session", { method: "POST", body: { student_id: studentId, pin: input.value } });
-      renderWho();
-      location.hash = "#/";
-    } catch (err) {
-      msg.textContent = err.message;
-      input.value = "";
-      input.focus();
-    }
-    go.disabled = false;
-  };
-  show(
-    h("p", {}, h("a", { href: "#/who" }, "← Not you?")),
-    h("form", { class: "card narrow", onsubmit: submit },
-      h("h1", {}, `Hi ${s.first_name}!`),
-      h("label", { for: "pin" }, "Type your 4-digit PIN"),
-      input, msg, h("div", { class: "actions" }, go)),
-    h("p", { class: "muted small" }, "Forgot the PIN? A parent can set a new one: in Terminal, run ",
-      h("code", {}, ".venv/bin/python -m owlmate_local reset-pin"), " from the desktop folder."));
-  input.focus();
-}
-
-async function registerPage() {
-  setNav("");
-  const anyStudents = (await api("/students")).length > 0;
-  const field = (name, label, input, hint) => h("div", { class: "field" },
+// One labelled form field with room for its error message.
+function field(name, label, input, hint) {
+  return h("div", { class: "field" },
     h("label", { for: name }, label, input.required ? "" : h("span", { class: "muted small" }, " (optional)")),
     input,
     hint ? h("div", { class: "muted small" }, hint) : null,
     h("div", { class: "field-error", id: `${name}-error` }));
-  const input = (name, attrs = {}) => {
-    const el = h("input", { id: name, name, ...attrs });
-    return el;
-  };
+}
+
+function clearErrors(form) {
+  form.querySelectorAll(".field-error").forEach((e) => (e.textContent = ""));
+  form.querySelectorAll("[aria-invalid]").forEach((e) => e.removeAttribute("aria-invalid"));
+}
+
+// Show an API error on the right fields (and a summary); focus the first bad field.
+function showFieldErrors(form, status, err) {
+  status.textContent = err.message;
+  let first = null;
+  for (const [name, message] of Object.entries(err.fields || {})) {
+    const box = form.querySelector(`#${name}-error`);
+    const el = form.querySelector(`#${name}`);
+    if (box) box.textContent = message;
+    if (el) { el.setAttribute("aria-invalid", "true"); first ||= el; }
+  }
+  if (first) first.focus();
+}
+
+function pwInput(name, autocomplete) {
+  return h("input", { id: name, name, type: "password", required: true, maxlength: "128", autocomplete });
+}
+
+function loginPage() {
+  setNav("");
+  const status = h("p", { class: "field-error", role: "alert" });
+  const go = h("button", { type: "submit" }, "Log in");
+  const form = h("form", { class: "card narrow", novalidate: true },
+    h("h1", {}, "Log in 🦉"),
+    field("email", "Email", h("input", { id: "email", name: "email", type: "email", required: true, autocomplete: "username", maxlength: "254" })),
+    field("password", "Password", pwInput("password", "current-password")),
+    status,
+    h("div", { class: "actions" }, go),
+    h("p", { class: "small" }, h("a", { href: "#/forgot" }, "Forgot your password?")));
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    clearErrors(form);
+    status.textContent = "";
+    go.disabled = true;
+    const body = Object.fromEntries(new FormData(form));
+    try {
+      me = await api("/session", { method: "POST", body });
+      renderWho();
+      location.hash = "#/";
+    } catch (err) {
+      if (err.status === 403 && err.code === "unverified") {
+        location.hash = `#/verify/${encodeURIComponent(err.email)}`;
+        return;
+      }
+      status.textContent = err.message;
+      form.querySelector("#password").value = "";
+      form.querySelector("#password").focus();
+    }
+    go.disabled = false;
+  });
+  show(form, h("p", {}, "New here? ", h("a", { href: "#/register" }, "Register a student")));
+  form.querySelector("#email").focus();
+}
+
+async function registerPage() {
+  setNav("");
   const select = (name, options, attrs = {}) => h("select", { id: name, name, ...attrs },
     h("option", { value: "" }, "Choose…"),
     options.map(([v, t]) => h("option", { value: v }, t)));
-
   const grades = Array.from({ length: 12 }, (_, i) => [String(i + 1), `Grade ${i + 1}`]);
   const today = new Date().toISOString().slice(0, 10);
   const status = h("p", { class: "field-error", role: "alert" });
   const save = h("button", { type: "submit" }, "Register");
+  const health = await api("/health");
 
   const form = h("form", { class: "card", novalidate: true },
+    health.email_configured ? null
+      : h("p", { class: "error" }, "Email isn't set up yet, so the confirmation code can't be sent. See desktop/README.md, 'Email setup'."),
     h("div", { class: "grid2" },
-      field("first_name", "First name", input("first_name", { required: true, maxlength: "50", autocomplete: "given-name" })),
-      field("last_name", "Last name", input("last_name", { required: true, maxlength: "50", autocomplete: "family-name" }))),
-    field("school", "School", input("school", { required: true, maxlength: "120" })),
+      field("first_name", "First name", h("input", { id: "first_name", name: "first_name", required: true, maxlength: "50", autocomplete: "given-name" })),
+      field("last_name", "Last name", h("input", { id: "last_name", name: "last_name", required: true, maxlength: "50", autocomplete: "family-name" }))),
+    field("email", "Student's email", h("input", { id: "email", name: "email", type: "email", required: true, maxlength: "254", autocomplete: "username" }),
+      "We'll send a code to confirm it. It's also the login name."),
+    field("school", "School", h("input", { id: "school", name: "school", required: true, maxlength: "120" })),
     h("div", { class: "grid3" },
       field("board", "Board", select("board", [["CBSE", "CBSE"], ["ICSE", "ICSE"], ["STATE", "State board"], ["OTHER", "Other"]], { required: true })),
       field("grade", "Grade", select("grade", grades, { required: true })),
-      field("section", "Section", input("section", { maxlength: "10", placeholder: "e.g. B" }))),
+      field("section", "Section", h("input", { id: "section", name: "section", maxlength: "10", placeholder: "e.g. B" }))),
     h("div", { class: "grid2" },
-      field("date_of_birth", "Date of birth", input("date_of_birth", { type: "date", max: today })),
-      field("parent_email", "Parent's email", input("parent_email", { type: "email", maxlength: "254", autocomplete: "email" }),
-        "Kept on this Mac only. Nothing is sent anywhere.")),
+      field("date_of_birth", "Date of birth", h("input", { id: "date_of_birth", name: "date_of_birth", type: "date", max: today })),
+      field("parent_email", "Parent's email", h("input", { id: "parent_email", name: "parent_email", type: "email", maxlength: "254" }),
+        "Kept on this Mac only.")),
     h("div", { class: "grid2" },
-      field("pin", "Choose a 4-digit PIN", input("pin", { type: "password", inputmode: "numeric", maxlength: "4", required: true, autocomplete: "new-password" })),
-      field("pin_confirm", "Type the PIN again", input("pin_confirm", { type: "password", inputmode: "numeric", maxlength: "4", required: true, autocomplete: "new-password" }))),
+      field("password", "Choose a password", pwInput("password", "new-password"), "At least 8 characters."),
+      field("password_confirm", "Type the password again", pwInput("password_confirm", "new-password"))),
     status,
-    h("div", { class: "actions" }, save, anyStudents ? h("a", { class: "button secondary", href: "#/who" }, "Cancel") : null));
+    h("div", { class: "actions" }, save, h("a", { class: "button secondary", href: "#/login" }, "Cancel")));
 
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault();
-    form.querySelectorAll(".field-error").forEach((e) => (e.textContent = ""));
-    form.querySelectorAll("[aria-invalid]").forEach((e) => e.removeAttribute("aria-invalid"));
+    clearErrors(form);
     status.textContent = "";
     save.disabled = true;
     const body = Object.fromEntries(new FormData(form));
     try {
-      me = await api("/students", { method: "POST", body });
-      renderWho();
-      location.hash = "#/";
+      const r = await api("/students", { method: "POST", body });
+      location.hash = `#/verify/${encodeURIComponent(r.email)}`;
+      return;
     } catch (err) {
-      status.textContent = err.message;
-      let first = null;
-      for (const [name, message] of Object.entries(err.fields || {})) {
-        const box = document.getElementById(`${name}-error`);
-        const el = document.getElementById(name);
-        if (box) box.textContent = message;
-        if (el) { el.setAttribute("aria-invalid", "true"); first ||= el; }
-      }
-      if (first) first.focus();
+      showFieldErrors(form, status, err);
     }
     save.disabled = false;
   });
 
   show(h("h1", {}, "Register a student"),
        h("p", { class: "muted" }, "This stays on this Mac. Each student gets their own progress."),
-       form);
-  document.getElementById("first_name").focus();
+       form,
+       h("p", {}, "Already registered? ", h("a", { href: "#/login" }, "Log in")));
+  form.querySelector("#first_name").focus();
+}
+
+// A 6-digit code box with Resend. `onSubmit(code)` does the work and throws on failure.
+function codeForm({ email, title, intro, button, onSubmit, resend, extra = [] }) {
+  const status = h("p", { class: "field-error", role: "alert" });
+  const notice = h("p", { class: "small muted", role: "status" });
+  const go = h("button", { type: "submit" }, button);
+  const code = h("input", {
+    id: "code", name: "code", inputmode: "numeric", autocomplete: "one-time-code", maxlength: "6",
+    pattern: "[0-9]{6}", class: "code-input", "aria-label": "6-digit code", required: true,
+  });
+  const resendBtn = h("button", { type: "button", class: "linkish" }, "Send a new code");
+  const form = h("form", { class: "card narrow", novalidate: true },
+    h("h1", {}, title),
+    h("p", {}, intro),
+    field("code", "6-digit code", code),
+    ...extra,
+    status, notice,
+    h("div", { class: "actions" }, go),
+    h("p", { class: "small" }, resendBtn, " · ", h("a", { href: "#/login" }, "Back to log in")));
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    clearErrors(form);
+    status.textContent = "";
+    notice.textContent = "";
+    go.disabled = true;
+    try {
+      await onSubmit(String(code.value).trim(), Object.fromEntries(new FormData(form)));
+      return;
+    } catch (err) {
+      showFieldErrors(form, status, err);
+      if (!err.fields || !Object.keys(err.fields).length) code.select();
+    }
+    go.disabled = false;
+  });
+  resendBtn.addEventListener("click", async () => {
+    resendBtn.disabled = true;
+    status.textContent = "";
+    notice.textContent = "";
+    try {
+      await resend();
+      notice.textContent = `A new code is on its way to ${email}.`;
+    } catch (err) { status.textContent = err.message; }
+    resendBtn.disabled = false;
+  });
+  return { form, code };
+}
+
+function verifyPage(email) {
+  setNav("");
+  const { form, code } = codeForm({
+    email,
+    title: "Check your email 📬",
+    intro: `We sent a 6-digit code to ${email}. Type it here to confirm your address. It works for 15 minutes.`,
+    button: "Confirm",
+    onSubmit: async (value) => {
+      me = await api("/verify", { method: "POST", body: { email, code: value } });
+      renderWho();
+      location.hash = "#/";
+    },
+    resend: () => api("/verify/resend", { method: "POST", body: { email } }),
+  });
+  show(form, h("p", { class: "muted small" }, "Can't find it? Look in spam, and check the address is right. If it isn't, ",
+    h("a", { href: "#/register" }, "register again"), " with the correct one."));
+  code.focus();
+}
+
+function forgotPage() {
+  setNav("");
+  const status = h("p", { class: "field-error", role: "alert" });
+  const go = h("button", { type: "submit" }, "Send me a code");
+  const form = h("form", { class: "card narrow", novalidate: true },
+    h("h1", {}, "Forgot your password?"),
+    h("p", { class: "muted" }, "Type your email and we'll send a code to choose a new password."),
+    field("email", "Email", h("input", { id: "email", name: "email", type: "email", required: true, maxlength: "254", autocomplete: "username" })),
+    status,
+    h("div", { class: "actions" }, go, h("a", { class: "button secondary", href: "#/login" }, "Cancel")));
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    clearErrors(form);
+    status.textContent = "";
+    go.disabled = true;
+    const email = form.querySelector("#email").value.trim();
+    try {
+      await api("/password/forgot", { method: "POST", body: { email } });
+      location.hash = `#/reset/${encodeURIComponent(email)}`;
+      return;
+    } catch (err) { status.textContent = err.message; }
+    go.disabled = false;
+  });
+  show(form);
+  form.querySelector("#email").focus();
+}
+
+function resetPage(email) {
+  setNav("");
+  const { form, code } = codeForm({
+    email,
+    title: "Choose a new password",
+    intro: `If ${email} is registered, we've sent it a 6-digit code. Type the code and your new password.`,
+    button: "Change password",
+    extra: [
+      field("password", "New password", pwInput("password", "new-password"), "At least 8 characters."),
+      field("password_confirm", "Type it again", pwInput("password_confirm", "new-password")),
+    ],
+    onSubmit: async (value, values) => {
+      await api("/password/reset", { method: "POST", body: { email, code: value, password: values.password, password_confirm: values.password_confirm } });
+      flash = "Your password is changed. Please log in.";
+      location.hash = "#/login";
+    },
+    resend: () => api("/password/forgot", { method: "POST", body: { email } }),
+  });
+  show(form);
+  code.focus();
 }
 
 // ---- router ---------------------------------------------------------------------------------
 
-const OPEN_PAGES = new Set(["who", "register", "pin"]);
+let flash = null; // a one-time message shown on the next page
+const OPEN_PAGES = new Set(["login", "register", "verify", "forgot", "reset"]);
 
 async function route() {
   onKeys(null);
   const [, page, id] = location.hash.split("/");
   try {
     if (OPEN_PAGES.has(page)) {
-      if (page === "who") await whoPage();
+      const arg = id ? decodeURIComponent(id) : "";
+      if (page === "login") loginPage();
       else if (page === "register") await registerPage();
-      else await pinPage(Number(id));
+      else if (page === "forgot") forgotPage();
+      else if (!arg) { location.hash = "#/login"; return; }
+      else if (page === "verify") verifyPage(arg);
+      else resetPage(arg);
+      if (flash) { app.prepend(h("p", { class: "ok", role: "status" }, flash)); flash = null; }
       return;
     }
     if (!me) {
       try { me = await api("/me"); } catch (err) {
         if (err.status !== 401) throw err;
-        location.hash = "#/who";
+        location.hash = "#/login";
         return;
       }
       renderWho();
@@ -487,7 +614,7 @@ async function route() {
     else if (page === "progress") await progressPage();
     else await homePage();
   } catch (err) {
-    if (err.status === 401) { me = null; renderWho(); location.hash = "#/who"; return; }
+    if (err.status === 401) { me = null; renderWho(); location.hash = "#/login"; return; }
     showError(err);
   }
 }

@@ -3,14 +3,13 @@
     python -m owlmate_local            # start the app and open it in the browser
     python -m owlmate_local --no-open  # start without opening a browser
     python -m owlmate_local check      # check every question file against the schema
-    python -m owlmate_local reset-pin  # set a new PIN for a student who forgot theirs
+    python -m owlmate_local reset-password  # set a new password (if email isn't working)
 """
 
 from __future__ import annotations
 
 import argparse
 import getpass
-import re
 import sys
 import threading
 import webbrowser
@@ -36,36 +35,39 @@ def check(settings: Settings) -> int:
     return 0
 
 
-def reset_pin(settings: Settings) -> int:
+def reset_password(settings: Settings) -> int:
+    """For when email isn't working: a parent, sitting at this Mac, sets a new password."""
     from . import db
-    from .students import hash_pin
+    from .students import hash_password, password_error
 
     db.migrate(settings.db_path)
     with db.session(settings.db_path) as conn:
-        rows = conn.execute("SELECT id, first_name, last_name, grade FROM students ORDER BY id").fetchall()
+        rows = conn.execute("SELECT id, email, first_name, last_name FROM students ORDER BY id").fetchall()
         if not rows:
             print("No students registered yet.")
             return 1
         for r in rows:
-            print(f"  {r['id']}: {r['first_name']} {r['last_name']} (grade {r['grade']})")
+            print(f"  {r['id']}: {r['first_name']} {r['last_name']} <{r['email']}>")
         choice = input("Number of the student: ").strip()
         row = next((r for r in rows if str(r["id"]) == choice), None)
         if row is None:
             print("No student with that number.")
             return 1
-        pin = getpass.getpass("New 4-digit PIN (hidden): ")
-        if not re.fullmatch(r"\d{4}", pin) or getpass.getpass("Type it again: ") != pin:
-            print("Not changed: the PIN must be 4 digits, typed the same twice.")
+        password = getpass.getpass("New password (hidden): ")
+        confirm = getpass.getpass("Type it again: ")
+        problem = password_error(password, confirm, row["email"])
+        if problem:
+            print(f"Not changed: {problem[1]}")
             return 1
-        conn.execute("UPDATE students SET pin_hash = ? WHERE id = ?", (hash_pin(pin), row["id"]))
+        conn.execute("UPDATE students SET password_hash = ? WHERE id = ?", (hash_password(password), row["id"]))
         conn.execute("DELETE FROM sessions WHERE student_id = ?", (row["id"],))
-    print(f"PIN changed for {row['first_name']}.")
+    print(f"Password changed for {row['first_name']}. They can log in with it now.")
     return 0
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="owlmate_local", description="OwlMate on this Mac")
-    parser.add_argument("command", nargs="?", default="serve", choices=["serve", "check", "reset-pin"])
+    parser.add_argument("command", nargs="?", default="serve", choices=["serve", "check", "reset-password"])
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-open", action="store_true", help="don't open the browser")
     args = parser.parse_args(argv)
@@ -73,8 +75,8 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "check":
         return check(settings)
-    if args.command == "reset-pin":
-        return reset_pin(settings)
+    if args.command == "reset-password":
+        return reset_password(settings)
 
     import uvicorn
 

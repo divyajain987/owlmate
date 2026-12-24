@@ -1,5 +1,7 @@
 import json
+import re
 import shutil
+import sqlite3
 from pathlib import Path
 
 import pytest
@@ -72,37 +74,87 @@ def settings(tmp_path: Path, data_dir: Path) -> Settings:
 STUDENT = {
     "first_name": "Aarav",
     "last_name": "Test",
+    "email": "aarav@example.com",
     "school": "Test Public School",
     "board": "CBSE",
     "grade": "6",
     "section": "B",
     "date_of_birth": "2014-05-01",
     "parent_email": "parent@example.com",
-    "pin": "1234",
-    "pin_confirm": "1234",
+    "password": "correct horse",
+    "password_confirm": "correct horse",
 }
+PASSWORD = STUDENT["password"]
 
 
-def register(client: TestClient, **overrides) -> dict:
-    r = client.post("/api/students", json={**STUDENT, **overrides})
+class FakeMailer:
+    """Stands in for SMTP: keeps what would have been sent."""
+
+    configured = True
+
+    def __init__(self) -> None:
+        self.sent: list[tuple[str, str, str]] = []
+        self.fail = False
+
+    def send(self, to: str, subject: str, body: str) -> None:
+        from owlmate_local.mailer import MailError
+
+        if self.fail:
+            raise MailError("Couldn't send the email (OSError). Check the mail settings in config.env.")
+        self.sent.append((to, subject, body))
+
+    def last_code(self, to: str) -> str:
+        for sent_to, _, body in reversed(self.sent):
+            if sent_to == to:
+                return re.search(r"\b(\d{6})\b", body).group(1)
+        raise AssertionError(f"no email was sent to {to}")
+
+
+def register(client: TestClient, **overrides):
+    """Register only (no code yet). Returns the response."""
+    return client.post("/api/students", json={**STUDENT, **overrides})
+
+
+def sign_up(client: TestClient, mailer: FakeMailer, **overrides) -> dict:
+    """Register, then confirm the email with the emailed code. Returns the profile (logged in)."""
+    data = {**STUDENT, **overrides}
+    r = client.post("/api/students", json=data)
     assert r.status_code == 201, r.text
+    r = client.post("/api/verify", json={"email": data["email"].lower(), "code": mailer.last_code(data["email"].lower())})
+    assert r.status_code == 200, r.text
     return r.json()
 
 
+def backdate_codes(settings: Settings, seconds: int = 120) -> None:
+    """Make every emailed code look `seconds` older (for the resend wait)."""
+    conn = sqlite3.connect(settings.db_path)
+    conn.execute(
+        "UPDATE email_codes SET created_at = strftime('%Y-%m-%dT%H:%M:%S+00:00',"
+        " datetime(created_at, ?))", (f"-{seconds} seconds",)
+    )
+    conn.commit()
+    conn.close()
+
+
 @pytest.fixture
-def app(settings: Settings):
-    return create_app(settings)
+def mailer() -> FakeMailer:
+    return FakeMailer()
+
+
+@pytest.fixture
+def app(settings: Settings, mailer: FakeMailer):
+    return create_app(settings, mailer=mailer)
 
 
 @pytest.fixture
 def anon(app) -> TestClient:
-    """Nobody signed in."""
+    """Nobody logged in."""
     return TestClient(app)
 
 
 @pytest.fixture
-def client(app) -> TestClient:
-    """A registered, signed-in Grade 6 student."""
+def client(app, mailer) -> TestClient:
+    """A registered, verified, logged-in Grade 6 student."""
     c = TestClient(app)
-    register(c)
+    sign_up(c, mailer)
     return c

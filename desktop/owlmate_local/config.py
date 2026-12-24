@@ -1,13 +1,61 @@
-"""Where things live. Every path can be overridden with an environment variable."""
+"""Where things live and how email is sent. Paths and mail settings can be overridden with
+environment variables; mail settings are normally kept in desktop/config.env (not in git)."""
 
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 DESKTOP_DIR = Path(__file__).resolve().parent.parent
 REPO_DIR = DESKTOP_DIR.parent
+
+
+def read_env_file(path: Path) -> dict[str, str]:
+    """KEY=VALUE lines; blank lines and # comments are ignored. Values may be in quotes."""
+    values: dict[str, str] = {}
+    if not path.is_file():
+        return values
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, _, value = line.partition("=")
+        value = value.strip()
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+            value = value[1:-1]
+        values[key.strip()] = value
+    return values
+
+
+@dataclass(frozen=True)
+class SmtpSettings:
+    host: str = ""
+    port: int = 587
+    username: str = ""
+    password: str = field(default="", repr=False)  # never shown in logs or errors
+    sender: str = ""
+    security: str = "starttls"  # starttls | ssl | none (none only for localhost)
+
+    @property
+    def configured(self) -> bool:
+        return bool(self.host and self.sender)
+
+    @classmethod
+    def from_values(cls, v: dict[str, str]) -> "SmtpSettings":
+        try:
+            port = int(v.get("OWLMATE_SMTP_PORT") or 587)
+        except ValueError:
+            port = 587
+        username = v.get("OWLMATE_SMTP_USER", "")
+        return cls(
+            host=v.get("OWLMATE_SMTP_HOST", ""),
+            port=port,
+            username=username,
+            password=v.get("OWLMATE_SMTP_PASSWORD", ""),
+            sender=v.get("OWLMATE_SMTP_FROM", "") or username,
+            security=(v.get("OWLMATE_SMTP_SECURITY") or "starttls").lower(),
+        )
 
 
 @dataclass(frozen=True)
@@ -17,11 +65,14 @@ class Settings:
     db_path: Path
     backup_dir: Path
     web_dir: Path
+    smtp: SmtpSettings = field(default_factory=SmtpSettings)
 
     @classmethod
     def from_env(cls) -> "Settings":
         var_dir = Path(os.environ.get("OWLMATE_VAR_DIR", DESKTOP_DIR / "var"))
         data_dir = Path(os.environ.get("OWLMATE_DATA_DIR", REPO_DIR / "data"))
+        values = read_env_file(Path(os.environ.get("OWLMATE_CONFIG", DESKTOP_DIR / "config.env")))
+        values.update({k: v for k, v in os.environ.items() if k.startswith("OWLMATE_SMTP_")})
         return cls(
             data_dir=data_dir,
             schema_path=Path(
@@ -30,4 +81,5 @@ class Settings:
             db_path=Path(os.environ.get("OWLMATE_DB", var_dir / "owlmate.db")),
             backup_dir=Path(os.environ.get("OWLMATE_BACKUP_DIR", var_dir / "backups")),
             web_dir=DESKTOP_DIR / "web",
+            smtp=SmtpSettings.from_values(values),
         )

@@ -58,6 +58,37 @@ MIGRATIONS = [
     ALTER TABLE rounds ADD COLUMN student_id INTEGER REFERENCES students(id);
     CREATE INDEX rounds_student ON rounds(student_id, chapter_key);
     """,
+    # v3: students log in with email + password, and the email is confirmed by an emailed code.
+    # (Needs SQLite 3.35+ for DROP COLUMN.) A student made under v2 has a PIN but no email, so they
+    # can never log in: their account is removed and any rounds they played go back to "no owner",
+    # which the first student to confirm an email takes over. The app backs up the database first.
+    """
+    DELETE FROM sessions;
+    UPDATE rounds SET student_id = NULL WHERE student_id IS NOT NULL;
+    DELETE FROM students;
+
+    ALTER TABLE students ADD COLUMN email TEXT;              -- lower case; the login name
+    ALTER TABLE students ADD COLUMN email_verified_at TEXT;  -- NULL until the code is confirmed
+    ALTER TABLE students ADD COLUMN password_hash TEXT;
+    ALTER TABLE students DROP COLUMN pin_hash;
+    CREATE UNIQUE INDEX students_email ON students(email);
+
+    -- A 6-digit code emailed to the student: purpose 'verify' (confirm the email) or 'reset'
+    -- (forgot password). Only a salted hash is stored; a code works once, for 15 minutes,
+    -- and dies after 5 wrong guesses.
+    CREATE TABLE email_codes (
+        id          INTEGER PRIMARY KEY,
+        student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        purpose     TEXT NOT NULL CHECK (purpose IN ('verify', 'reset')),
+        salt        TEXT NOT NULL,
+        code_hash   TEXT NOT NULL,
+        created_at  TEXT NOT NULL,
+        expires_at  TEXT NOT NULL,
+        attempts    INTEGER NOT NULL DEFAULT 0,
+        used_at     TEXT
+    );
+    CREATE INDEX email_codes_student ON email_codes(student_id, purpose, created_at);
+    """,
 ]
 
 
@@ -74,6 +105,18 @@ def connect(db_path: Path) -> sqlite3.Connection:
     return conn
 
 
+def _backup_before_upgrade(conn: sqlite3.Connection, db_path: Path, version: int) -> None:
+    """Keep a copy of an existing database before changing its layout."""
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    target = db_path.with_name(f"{db_path.name}.before-v{version + 1}-{stamp}.bak")
+    dst = sqlite3.connect(target)
+    try:
+        conn.backup(dst)
+    finally:
+        dst.close()
+    print(f"Upgrading {db_path.name} from v{version}. A copy is saved as {target.name}")
+
+
 def migrate(db_path: Path) -> int:
     conn = connect(db_path)
     try:
@@ -83,6 +126,8 @@ def migrate(db_path: Path) -> int:
             raise RuntimeError(
                 f"{db_path} is from a newer OwlMate (schema v{version}); update the app first"
             )
+        if 0 < version < len(MIGRATIONS):
+            _backup_before_upgrade(conn, db_path, version)
         for i in range(version, len(MIGRATIONS)):
             with conn:
                 conn.executescript(MIGRATIONS[i])

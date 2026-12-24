@@ -62,3 +62,5 @@ deploy/ec2/config.env
 
 # Local-first app: the student's progress database and backups stay on this Mac
 desktop/var/
+# Mail login (an app password): never commit
+desktop/config.env

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import secrets
 import sqlite3
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
@@ -18,6 +19,7 @@ from . import db
 from . import students as st
 from .config import Settings
 from .grading import NotGradable, grade
+from .mailer import MailError, Mailer, SmtpMailer
 from .qbank import QuestionBank, load_bank, public_question
 
 WEAK_BELOW = 0.6  # a sub-topic is "weak" when under 60% of its questions were last answered right
@@ -34,16 +36,37 @@ class AnswerIn(BaseModel):
     chosen: str = Field(min_length=1, max_length=1)
 
 
-class SignIn(BaseModel):
-    student_id: int
-    pin: str = Field(max_length=10)
+class Credentials(BaseModel):
+    email: str = Field(max_length=254)
+    password: str = Field(max_length=st.MAX_PASSWORD)
 
 
-def create_app(settings: Settings | None = None) -> FastAPI:
+class EmailOnly(BaseModel):
+    email: str = Field(max_length=254)
+
+
+class VerifyIn(BaseModel):
+    email: str = Field(max_length=254)
+    code: str = Field(max_length=12)
+
+
+class ResetIn(BaseModel):
+    email: str = Field(max_length=254)
+    code: str = Field(max_length=12)
+    password: str = Field(max_length=st.MAX_PASSWORD)
+    password_confirm: str = Field(max_length=st.MAX_PASSWORD)
+
+
+BAD_CODE = "That code isn't right or has expired. Ask for a new one."
+NO_MAIL = "Email isn't set up yet, so codes can't be sent. See desktop/README.md, 'Email setup'."
+
+
+def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -> FastAPI:
     settings = settings or Settings.from_env()
     db.migrate(settings.db_path)
     state: dict[str, QuestionBank] = {"bank": load_bank(settings.data_dir, settings.schema_path)}
-    limiter = st.PinLimiter()
+    limiter = st.AttemptLimiter()
+    mail: Mailer = mailer or SmtpMailer(settings.smtp)
 
     app = FastAPI(title="OwlMate (local)", docs_url="/api/docs", openapi_url="/api/openapi.json")
 
@@ -81,7 +104,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             conn.execute("DELETE FROM sessions WHERE created_at < ?", (oldest,))
             row = conn.execute(
                 "SELECT s.* FROM sessions x JOIN students s ON s.id = x.student_id"
-                " WHERE x.token_hash = ?",
+                " WHERE x.token_hash = ? AND s.email_verified_at IS NOT NULL",
                 (st.token_hash(token),),
             ).fetchone()
         if row is None:
@@ -143,6 +166,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             "chapters": len(bank().chapters),
             "questions": len(bank().questions),
             "problems": bank().problems,
+            "email_configured": mail.configured,
         }
 
     @app.post("/api/reload")
@@ -151,64 +175,227 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         state["bank"] = load_bank(settings.data_dir, settings.schema_path)
         return health()
 
-    # ---- API: students and sign-in -----------------------------------------------------------
+    # ---- API: registration, email codes, login ----------------------------------------------
 
-    @app.get("/api/students")
-    def list_students() -> list[dict[str, Any]]:
-        """For the "Who's practising?" screen: names and grade only."""
-        with db.session(settings.db_path) as conn:
-            rows = conn.execute(
-                "SELECT id, first_name, last_name, grade, section FROM students"
-                " ORDER BY first_name, last_name"
-            ).fetchall()
-        return [dict(r) for r in rows]
+    def student_by_email(conn: sqlite3.Connection, email: str) -> sqlite3.Row | None:
+        return conn.execute("SELECT * FROM students WHERE email = ?", (email,)).fetchone()
+
+    def issue_code(conn: sqlite3.Connection, student_id: int, purpose: str) -> str:
+        """Make a new code, replacing any earlier unused one. Returns the code to email."""
+        code, salt = st.new_code(), secrets.token_hex(8)
+        stamp = db.now()
+        conn.execute(
+            "UPDATE email_codes SET used_at = ? WHERE student_id = ? AND purpose = ? AND used_at IS NULL",
+            (stamp, student_id, purpose),
+        )
+        conn.execute(
+            "INSERT INTO email_codes (student_id, purpose, salt, code_hash, created_at, expires_at)"
+            " VALUES (?, ?, ?, ?, ?, ?)",
+            (student_id, purpose, salt, st.hash_code(code, salt), stamp, st.code_expiry()),
+        )
+        return code
+
+    def resend_wait(conn: sqlite3.Connection, student_id: int, purpose: str) -> int:
+        """Seconds until another code may be sent (0 = now)."""
+        row = conn.execute(
+            "SELECT created_at FROM email_codes WHERE student_id = ? AND purpose = ?"
+            " ORDER BY id DESC LIMIT 1",
+            (student_id, purpose),
+        ).fetchone()
+        if row is None:
+            return 0
+        age = st.seconds_since(row["created_at"])
+        return int(st.RESEND_SECONDS - age) + 1 if age < st.RESEND_SECONDS else 0
+
+    def redeem_code(conn: sqlite3.Connection, student_id: int, purpose: str, code: str) -> str | None:
+        """Check a typed code. Returns an error message, or None when it was right (and is now used).
+        Wrong guesses are counted and committed, so the caller must raise only after the
+        transaction ends."""
+        row = conn.execute(
+            "SELECT * FROM email_codes WHERE student_id = ? AND purpose = ? AND used_at IS NULL"
+            " ORDER BY id DESC LIMIT 1",
+            (student_id, purpose),
+        ).fetchone()
+        if row is None or st.is_expired(row["expires_at"]):
+            return BAD_CODE
+        if row["attempts"] >= st.CODE_MAX_GUESSES:
+            return "Too many wrong tries. Ask for a new code."
+        if not st.check_code(code, row["salt"], row["code_hash"]):
+            conn.execute("UPDATE email_codes SET attempts = attempts + 1 WHERE id = ?", (row["id"],))
+            return BAD_CODE
+        conn.execute("UPDATE email_codes SET used_at = ? WHERE id = ?", (db.now(), row["id"]))
+        return None
+
+    def send_code(email: str, first_name: str, purpose: str, code: str) -> None:
+        subject, body = st.email_text(purpose, first_name, code)
+        try:
+            mail.send(email, subject, body)
+        except MailError as exc:
+            raise HTTPException(502, str(exc)) from exc
+
+    def require_mail() -> None:
+        if not mail.configured:
+            raise HTTPException(503, NO_MAIL)
 
     @app.post("/api/students", status_code=201)
-    def register(body: dict[str, Any], response: Response) -> dict[str, Any]:
+    def register(body: dict[str, Any]) -> dict[str, Any]:
+        """Create the account (not yet usable) and email a code to confirm the address."""
+        require_mail()
         values, errors = st.validate_registration(body)
         if errors:
             raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        code: str | None = None
         with db.session(settings.db_path) as conn:
-            first = conn.execute("SELECT COUNT(*) FROM students").fetchone()[0] == 0
-            cur = conn.execute(
-                "INSERT INTO students (first_name, last_name, school, board, grade, section,"
-                " date_of_birth, parent_email, pin_hash, created_at)"
-                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                (
-                    values["first_name"], values["last_name"], values["school"], values["board"],
-                    values["grade"], values["section"], values["date_of_birth"],
-                    values["parent_email"], st.hash_pin(values["pin"]), db.now(),
-                ),
+            existing = student_by_email(conn, values["email"])
+            if existing is not None and existing["email_verified_at"]:
+                raise HTTPException(409, {
+                    "message": "That email is already registered.",
+                    "fields": {"email": "That email is already registered. Please log in instead."},
+                })
+            columns = (
+                values["first_name"], values["last_name"], values["school"], values["board"],
+                values["grade"], values["section"], values["date_of_birth"], values["parent_email"],
+                st.hash_password(values["password"]),
             )
-            student_id = cur.lastrowid
-            if first:  # rounds played before students existed belong to the first student
-                conn.execute("UPDATE rounds SET student_id = ? WHERE student_id IS NULL", (student_id,))
-            start_session(conn, response, student_id)
-            row = conn.execute("SELECT * FROM students WHERE id = ?", (student_id,)).fetchone()
-        return st.public_profile(row)
+            if existing is None:
+                cur = conn.execute(
+                    "INSERT INTO students (first_name, last_name, school, board, grade, section,"
+                    " date_of_birth, parent_email, password_hash, email, created_at)"
+                    " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                    (*columns, values["email"], db.now()),
+                )
+                student_id = cur.lastrowid
+            else:  # an earlier, never-confirmed attempt with this email: replace its details
+                student_id = existing["id"]
+                conn.execute(
+                    "UPDATE students SET first_name = ?, last_name = ?, school = ?, board = ?, grade = ?,"
+                    " section = ?, date_of_birth = ?, parent_email = ?, password_hash = ? WHERE id = ?",
+                    (*columns, student_id),
+                )
+            if resend_wait(conn, student_id, "verify") == 0:
+                code = issue_code(conn, student_id, "verify")
+        if code:
+            send_code(values["email"], values["first_name"], "verify", code)
+        return {"pending_verification": True, "email": values["email"]}
+
+    @app.post("/api/verify")
+    def verify(body: VerifyIn, response: Response) -> dict[str, Any]:
+        """Confirm the email with the emailed code, and log in."""
+        email = st.normalise_email(body.email)
+        error: str | None = BAD_CODE
+        profile = None
+        with db.session(settings.db_path) as conn:
+            row = student_by_email(conn, email)
+            if row is not None and not row["email_verified_at"]:
+                error = redeem_code(conn, row["id"], "verify", body.code)
+                if error is None:
+                    first = conn.execute(
+                        "SELECT COUNT(*) FROM students WHERE email_verified_at IS NOT NULL"
+                    ).fetchone()[0] == 0
+                    conn.execute(
+                        "UPDATE students SET email_verified_at = ? WHERE id = ?", (db.now(), row["id"])
+                    )
+                    if first:  # rounds played before students existed belong to the first student
+                        conn.execute(
+                            "UPDATE rounds SET student_id = ? WHERE student_id IS NULL", (row["id"],)
+                        )
+                    start_session(conn, response, row["id"])
+                    profile = st.public_profile(student_by_email(conn, email))
+        if error:
+            raise HTTPException(400, error)
+        return profile
+
+    @app.post("/api/verify/resend")
+    def resend_verification(body: EmailOnly) -> dict[str, Any]:
+        require_mail()
+        email = st.normalise_email(body.email)
+        code = None
+        with db.session(settings.db_path) as conn:
+            row = student_by_email(conn, email)
+            if row is not None and not row["email_verified_at"]:
+                wait = resend_wait(conn, row["id"], "verify")
+                if wait:
+                    raise HTTPException(429, f"Please wait {wait} seconds before asking for another code.")
+                code = issue_code(conn, row["id"], "verify")
+        if code:
+            send_code(email, row["first_name"], "verify", code)
+        return {"ok": True}  # the same answer whether or not the email is registered
 
     @app.post("/api/session")
-    def sign_in(body: SignIn, response: Response) -> dict[str, Any]:
-        wait = limiter.wait_seconds(body.student_id)
+    def log_in(body: Credentials, response: Response) -> dict[str, Any]:
+        email = st.normalise_email(body.email)
+        wait = limiter.wait_seconds(email)
         if wait:
-            raise HTTPException(429, f"Too many wrong PINs. Try again in {wait} seconds.")
+            raise HTTPException(429, f"Too many wrong tries. Try again in {wait} seconds.")
+        code = None
         with db.session(settings.db_path) as conn:
-            row = conn.execute("SELECT * FROM students WHERE id = ?", (body.student_id,)).fetchone()
-            if row is None or not st.check_pin(body.pin, row["pin_hash"]):
-                if row is not None:
-                    limiter.failed(body.student_id)
-                raise HTTPException(401, "That PIN isn't right.")
-            limiter.succeeded(body.student_id)
-            start_session(conn, response, row["id"])
-        return st.public_profile(row)
+            row = student_by_email(conn, email)
+            right = st.check_password(body.password, row["password_hash"] if row else st.DUMMY_HASH)
+            if row is None or not right:
+                limiter.failed(email)
+                raise HTTPException(401, "That email or password isn't right.")
+            limiter.succeeded(email)
+            if not row["email_verified_at"]:
+                if mail.configured and resend_wait(conn, row["id"], "verify") == 0:
+                    code = issue_code(conn, row["id"], "verify")
+            else:
+                start_session(conn, response, row["id"])
+                return st.public_profile(row)
+        if code:
+            send_code(email, row["first_name"], "verify", code)
+        raise HTTPException(403, {
+            "message": "Please confirm your email first. We've sent a code to " + email + ".",
+            "code": "unverified",
+            "email": email,
+        })
 
     @app.delete("/api/session", status_code=204)
-    def sign_out(request: Request, response: Response) -> None:
+    def log_out(request: Request, response: Response) -> None:
         token = request.cookies.get(st.SESSION_COOKIE)
         if token:
             with db.session(settings.db_path) as conn:
                 conn.execute("DELETE FROM sessions WHERE token_hash = ?", (st.token_hash(token),))
         response.delete_cookie(st.SESSION_COOKIE, path="/")
+
+    @app.post("/api/password/forgot")
+    def forgot_password(body: EmailOnly) -> dict[str, Any]:
+        require_mail()
+        email = st.normalise_email(body.email)
+        code = None
+        with db.session(settings.db_path) as conn:
+            row = student_by_email(conn, email)
+            if row is not None and row["email_verified_at"]:
+                wait = resend_wait(conn, row["id"], "reset")
+                if wait:
+                    raise HTTPException(429, f"Please wait {wait} seconds before asking for another code.")
+                code = issue_code(conn, row["id"], "reset")
+        if code:
+            send_code(email, row["first_name"], "reset", code)
+        return {"ok": True}  # the same answer whether or not the email is registered
+
+    @app.post("/api/password/reset")
+    def reset_password(body: ResetIn) -> dict[str, Any]:
+        email = st.normalise_email(body.email)
+        problem = st.password_error(body.password, body.password_confirm, email)
+        if problem:
+            raise HTTPException(422, {
+                "message": "Please fix the highlighted fields.", "fields": {problem[0]: problem[1]},
+            })
+        error: str | None = BAD_CODE
+        with db.session(settings.db_path) as conn:
+            row = student_by_email(conn, email)
+            if row is not None and row["email_verified_at"]:
+                error = redeem_code(conn, row["id"], "reset", body.code)
+                if error is None:
+                    conn.execute(
+                        "UPDATE students SET password_hash = ? WHERE id = ?",
+                        (st.hash_password(body.password), row["id"]),
+                    )
+                    conn.execute("DELETE FROM sessions WHERE student_id = ?", (row["id"],))
+                    limiter.succeeded(email)
+        if error:
+            raise HTTPException(400, error)
+        return {"ok": True}
 
     @app.get("/api/me")
     def me(student: sqlite3.Row = Depends(current_student)) -> dict[str, Any]:

@@ -12,8 +12,9 @@ Everything runs on one Mac:
 - **SQLite** keeps attempts and answers in one file.
 - **The question bank is JSON** in [`data/`](../../data), checked against
   [`data/schemas/question.schema.json`](../../data/schemas/question.schema.json).
-- **No cloud, no network** needed to practise. Students register on the Mac and open their
-  profile with a 4-digit PIN (a family-Mac lock, not real security).
+- **No cloud, no network** needed to practise. Students register with their own email (confirmed
+  by a 6-digit code sent through a mailbox the parent configures) and log in with email and
+  password. That separates students on a shared Mac; it is not real security.
 
 The app lives in [`desktop/`](../../desktop). See its README to run it.
 
@@ -35,9 +36,10 @@ moving to the cloud later is a deploy decision, not a rewrite.
 
 ## Phase 1: chapter practice (built, not yet run in a browser)
 
-- **Students:** register (first and last name, school, board, grade; optional section, date of
-  birth, parent's email) with a 4-digit PIN. The app opens on "Who's practising?". Rounds and
-  progress are per student, and each student sees only their grade's chapters.
+- **Students:** register (first and last name, email, school, board, grade, password; optional
+  section, date of birth, parent's email). A 6-digit emailed code confirms the email. Log in and
+  log out; forgot-password by emailed code. Rounds and progress are per student, and each student
+  sees only their grade's chapters.
 - Pick a subject and chapter; practise its **MCQ and true/false** questions.
 - Feedback after each answer: right or wrong, the correct answer, and the explanation.
 - **Results screen** at the end: score, and each question with your answer.
@@ -47,7 +49,7 @@ moving to the cloud later is a deploy decision, not a rewrite.
 - **Backup**: download a copy of the SQLite file; backups are also kept in `desktop/var/backups/`.
 - Short, long and source-based questions are loaded and counted but not offered yet (Phase 3).
 
-**Done when:** it runs on the Mac, my son can register, finish a chapter round, see results, retry wrong
+**Done when:** it runs on the Mac, my son can register and confirm his email, log in, finish a chapter round, see results, retry wrong
 answers, and the progress page shows the rounds.
 
 ## Phase 2: more content

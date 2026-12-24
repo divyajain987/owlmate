@@ -99,14 +99,13 @@ def test_backup_is_a_working_copy(client, settings):
     assert client.get("/api/backups/owlmate.db").status_code == 404
 
 
-def test_progress_survives_restart(settings, client):
+def test_progress_survives_restart(settings, client, mailer):
     from fastapi.testclient import TestClient
 
     from owlmate_local.app import create_app
 
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
     client.post(f"/api/rounds/{r['round_id']}/finish")
-    fresh = TestClient(create_app(settings))
-    me = client.get("/api/me").json()
-    assert fresh.post("/api/session", json={"student_id": me["id"], "pin": "1234"}).status_code == 200
+    fresh = TestClient(create_app(settings, mailer=mailer))
+    assert fresh.post("/api/session", json={"email": "aarav@example.com", "password": "correct horse"}).status_code == 200
     assert fresh.get("/api/progress").json()["chapters"][0]["rounds"] == 1

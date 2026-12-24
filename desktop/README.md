@@ -22,23 +22,42 @@ cd desktop
 It opens <http://127.0.0.1:8765/> in your browser. Press Ctrl+C in the terminal to stop.
 It only listens on this Mac (127.0.0.1), not the home network.
 
+## Email setup (once)
+
+Registering sends a 6-digit code to the student's email, so the app needs a mailbox to send
+from. Nothing leaves this Mac except those emails, sent through your own mail account.
+
+1. Make a mail account for this (a free Gmail works) and, for Gmail, turn on 2-Step
+   Verification, then create an **App password** at <https://myaccount.google.com/apppasswords>.
+2. Create your settings file and fill it in. Open it in a text editor; the file explains each line:
+   ```bash
+   cd desktop
+   cp config.example.env config.env
+   chmod 600 config.env
+   ```
+3. Restart the app. The Register page warns you if email isn't set up.
+
+`config.env` holds the app password, so it is ignored by git: never commit it or paste it in a
+chat. If it leaks, revoke the app password on the Google page and make a new one.
+
 ## Students
 
-The first time, register a student: first name, last name, school, board (CBSE, ICSE, State
-board or Other) and grade, plus optional section, date of birth and parent's email, and a
-4-digit PIN. After that the app opens on **Who's practising?**: pick a name and type the PIN.
-Each student has their own rounds and progress, and sees only their own grade's chapters.
+Click **Register**: first name, last name, the student's email, school, board (CBSE, ICSE, State
+board or Other), grade and a password (8+ characters), plus optional section, date of birth and
+parent's email. We email a 6-digit code (valid 15 minutes, 5 tries); typing it confirms the email
+and logs in. After that, **Log in** with email and password, and **Log out** (top right) when done.
 
-The PIN keeps siblings out of each other's progress; it isn't real security (anyone using this
-Mac can read the database file). Nothing is sent anywhere.
+- **Forgot your password?** on the login page emails a code to choose a new one.
+- Wrong passwords lock that email out for a minute after 5 tries.
+- Each student has their own rounds and progress, and sees only their own grade's chapters.
+- If email isn't working, set a password directly from the `desktop` folder:
+  ```bash
+  .venv/bin/python -m owlmate_local reset-password
+  ```
+- Rounds played before registration existed go to the first student who confirms their email.
 
-Forgot a PIN? From the `desktop` folder:
-
-```bash
-.venv/bin/python -m owlmate_local reset-pin
-```
-
-Rounds played before registration existed are given to the first student who registers.
+This keeps siblings out of each other's progress. It isn't a defence against someone with full
+access to the Mac, who can read the database file.
 
 ## Where things are
 
@@ -46,6 +65,7 @@ Rounds played before registration existed are given to the first student who reg
 |---|---|
 | Questions | `data/grade<N>/<subject>/chNN.json`, checked against `data/schemas/question.schema.json` |
 | Students and progress | `desktop/var/owlmate.db` (SQLite, not in git) |
+| Mail login | `desktop/config.env` (not in git; copy of `config.example.env`) |
 | Backups | `desktop/var/backups/`, made from the Progress page; copy them somewhere safe |
 | Pages | `desktop/web/` (plain HTML, CSS and JavaScript, no build step) |
 
