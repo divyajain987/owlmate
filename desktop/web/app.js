@@ -1,9 +1,11 @@
 // OwlMate local app. Plain JavaScript, no build step. Routes:
-//   #/login            log in with email and password
-//   #/register         register a new student
+//   #/login            student login (username + password); #/login/parent for parents
+//   #/register         parent registration (email + password)
 //   #/verify/<email>   type the 6-digit code emailed to confirm the address
-//   #/forgot           ask for a password reset code
+//   #/forgot           ask for a parent password reset code
 //   #/reset/<email>    type the code and choose a new password
+// Students:  #/  #/play/<round>  #/results/<round>  #/progress
+// Parents:   #/parent  #/parent/add  #/parent/profile  #/parent/child/<id>[/edit|/login|/round/<r>]
 //   #/                 chapters to practise
 //   #/play/<round>     answer questions one at a time
 //   #/results/<round>  score and review
@@ -12,7 +14,7 @@
 
 const app = document.getElementById("app");
 const whoBox = document.getElementById("who");
-let me = null; // the signed-in student, or null
+let me = null; // {role: "parent"|"child", profile: {...}} when logged in, otherwise null
 
 // ---- helpers --------------------------------------------------------------------------------
 
@@ -62,15 +64,25 @@ function show(...nodes) {
 
 function showError(err) {
   show(h("p", { class: "error" }, err.message || String(err)),
-       h("p", {}, h("a", { href: "#/" }, "Back to chapters")));
+       h("p", {}, h("a", { href: me && me.role === "parent" ? "#/parent" : "#/" }, "Back")));
 }
 
 function renderWho() {
-  document.querySelector(".top nav").hidden = !me;
-  whoBox.replaceChildren(me
-    ? h("span", {}, h("span", { class: "who-name" }, `${me.first_name} · Grade ${me.grade}${me.section ? "-" + me.section : ""}`),
-        h("button", { class: "linkish", onclick: logOut }, "Log out"))
-    : "");
+  const nav = document.getElementById("nav");
+  nav.hidden = !me;
+  if (!me) { nav.replaceChildren(); whoBox.replaceChildren(); return; }
+  const p = me.profile;
+  const out = h("button", { class: "linkish", onclick: logOut }, "Log out");
+  if (me.role === "parent") {
+    nav.replaceChildren(h("a", { href: "#/parent", "data-nav": "family" }, "My family"));
+    whoBox.replaceChildren(h("span", { class: "badge" }, "Parent"), h("span", { class: "who-name" }, p.first_name), out);
+  } else {
+    nav.replaceChildren(
+      h("a", { href: "#/", "data-nav": "home" }, "Practice"),
+      h("a", { href: "#/progress", "data-nav": "progress" }, "Progress"));
+    whoBox.replaceChildren(
+      h("span", { class: "who-name" }, `${p.first_name} · Grade ${p.grade}${p.section ? "-" + p.section : ""}`), out);
+  }
 }
 
 async function logOut() {
@@ -113,8 +125,8 @@ async function homePage() {
   const [chapters, progress] = await Promise.all([api("/chapters"), api("/progress")]);
   const byKey = Object.fromEntries(progress.chapters.map((c) => [c.key, c]));
   if (!chapters.length) {
-    show(h("h1", {}, `No Grade ${me.grade} chapters yet`),
-         h("p", { class: "muted" }, `Add question files to data/grade${me.grade}/<subject>/chNN.json, then restart.`));
+    show(h("h1", {}, `No Grade ${me.profile.grade} chapters yet`),
+         h("p", { class: "muted" }, `Add question files to data/grade${me.profile.grade}/<subject>/chNN.json, then restart.`));
     return;
   }
   const groups = {};
@@ -143,7 +155,7 @@ async function homePage() {
           : h("span", { class: "muted small" }, "Not ready yet"));
     }),
   ]);
-  show(h("h1", {}, `Hi ${me.first_name}! What shall we practise today?`),
+  show(h("h1", {}, `Hi ${me.profile.first_name}! What shall we practise today?`),
        h("p", { class: "muted" }, "Pick a chapter. You'll see if each answer is right straight away."),
        sections);
 }
@@ -246,9 +258,11 @@ async function finishRound(roundId) {
   } catch (err) { showError(err); }
 }
 
-async function resultsPage(roundId) {
-  setNav("home");
-  const r = await api(`/rounds/${roundId}`);
+async function resultsPage(roundId, childId = null) {
+  const parentView = childId !== null;
+  setNav(parentView ? "family" : "home");
+  const r = await api(parentView ? `/parent/children/${childId}/rounds/${roundId}` : `/rounds/${roundId}`);
+  const who = parentView ? `${r.child.first_name}'s` : "Your";
   const retry = async (ev) => {
     ev.target.disabled = true;
     try {
@@ -265,12 +279,13 @@ async function resultsPage(roundId) {
   };
 
   show(
+    parentView ? h("p", {}, h("a", { href: `#/parent/child/${childId}` }, `← ${r.child.first_name}'s progress`)) : null,
     h("div", { class: "muted small" }, r.chapter.title, r.kind === "retry_wrong" ? " · Retry round" : ""),
     h("div", { class: "card" },
       h("p", { class: "score" }, `${r.correct} / ${r.total}`),
-      h("p", {}, `${r.percent}% · ${cheer(r.percent)}`),
+      h("p", {}, parentView ? `${r.percent}%` : `${r.percent}% · ${cheer(r.percent)}`),
       r.answered < r.total ? h("p", { class: "muted small" }, `${r.total - r.answered} skipped`) : null,
-      h("div", { class: "actions" },
+      parentView ? null : h("div", { class: "actions" },
         r.to_retry ? h("button", { onclick: retry }, `Retry wrong (${r.to_retry})`) : null,
         h("button", { class: "secondary", onclick: again }, "Practise whole chapter"),
         h("a", { class: "button secondary", href: "#/" }, "Choose another chapter"))),
@@ -278,38 +293,16 @@ async function resultsPage(roundId) {
     r.items.map((i) => h("div", { class: `card result-item ${i.is_correct ? "right" : "wrong"}` },
       h("div", {}, h("span", { class: "tag" }, i.sub_topic)),
       h("p", { class: "stem" }, i.stem),
-      h("p", {}, i.is_correct ? "✅ " : "❌ ", "Your answer: ",
+      h("p", {}, i.is_correct ? "✅ " : "❌ ", `${who} answer: `,
         i.chosen ? optionText(i, i.chosen) : h("em", {}, "skipped")),
       i.is_correct ? null : h("p", {}, "Correct answer: ", h("strong", {}, optionText(i, i.correct_answer))),
       h("p", { class: "muted small" }, i.explanation))));
 }
 
-async function progressPage() {
-  setNav("progress");
-  const [p, backups] = await Promise.all([api("/progress"), api("/backups")]);
+// The stats, chapter table and weak topics. `roundHref(id)` says where a round's results live.
+function progressView(p, roundHref) {
   const played = p.chapters.filter((c) => c.rounds);
-
-  const backupList = h("div");
-  function renderBackups(list) {
-    backupList.replaceChildren(list.length
-      ? h("ul", { class: "small" }, list.slice(0, 5).map((b) =>
-          h("li", {}, h("a", { href: `/api/backups/${encodeURIComponent(b.name)}` }, b.name),
-            ` (${Math.max(1, Math.round(b.bytes / 1024))} KB)`)))
-      : h("p", { class: "muted small" }, "No backups yet."));
-  }
-  renderBackups(backups);
-  const backupNow = async (ev) => {
-    ev.target.disabled = true;
-    try {
-      const b = await api("/backups", { method: "POST" });
-      renderBackups(await api("/backups"));
-      location.href = `/api/backups/${encodeURIComponent(b.name)}`;
-    } catch (err) { backupList.replaceChildren(h("p", { class: "error" }, err.message)); }
-    ev.target.disabled = false;
-  };
-
-  show(
-    h("h1", {}, "Progress"),
+  return [
     h("div", { class: "stats" },
       h("div", { class: "card stat" }, h("b", {}, p.days_practised), h("span", { class: "muted small" }, "days practised")),
       h("div", { class: "card stat" }, h("b", {}, p.answers), h("span", { class: "muted small" }, "answers given")),
@@ -321,24 +314,25 @@ async function progressPage() {
         h("td", {}, `${c.subject_name} ${c.chapter_no}: ${c.title}`),
         h("td", {}, c.rounds),
         h("td", {}, percentText(c.best_percent)),
-        h("td", {}, c.latest_round_id ? h("a", { href: `#/results/${c.latest_round_id}` }, percentText(c.latest_percent)) : "–"),
+        h("td", {}, c.latest_round_id ? h("a", { href: roundHref(c.latest_round_id) }, percentText(c.latest_percent)) : "–"),
         h("td", {}, `${c.mastered} / ${c.practice_count}`)))))) : null,
     h("h2", {}, "Needs more practice"),
     (() => {
       const weak = p.chapters.flatMap((c) => c.weak_sub_topics.map((w) => ({ ...w, chapter: c })));
       if (!weak.length) {
-        return h("p", { class: "muted" }, played.length ? "Nothing weak right now. Well done! 🌟" : "Play a round to see this.");
+        return h("p", { class: "muted" }, played.length ? "Nothing weak right now. Well done! 🌟" : "Nothing to show until a round is played.");
       }
       return h("div", { class: "card" }, h("ul", {}, weak.map((w) =>
         h("li", {}, h("strong", {}, w.sub_topic), ` (${w.chapter.subject_name} ch ${w.chapter.chapter_no}): `,
           `${w.right} of ${w.seen} right last time`))));
     })(),
-    h("h2", {}, "Backup"),
-    h("div", { class: "card" },
-      h("p", { class: "small" }, "All progress is in one file on this Mac. Make a backup now and then, and copy it somewhere safe (iCloud Drive, a USB stick)."),
-      h("button", { onclick: backupNow }, "Back up now"),
-      h("h3", { class: "small" }, "Recent backups"),
-      backupList));
+  ];
+}
+
+async function progressPage() {
+  setNav("progress");
+  const p = await api("/progress");
+  show(h("h1", {}, "Progress"), progressView(p, (id) => `#/results/${id}`));
 }
 
 // ---- login, registration and email codes ---------------------------------------------------
@@ -374,17 +368,26 @@ function pwInput(name, autocomplete) {
   return h("input", { id: name, name, type: "password", required: true, maxlength: "128", autocomplete });
 }
 
-function loginPage() {
+function loginPage(tab = "student") {
   setNav("");
+  const isParent = tab === "parent";
   const status = h("p", { class: "field-error", role: "alert" });
   const go = h("button", { type: "submit" }, "Log in");
-  const form = h("form", { class: "card narrow", novalidate: true },
-    h("h1", {}, "Log in 🦉"),
-    field("email", "Email", h("input", { id: "email", name: "email", type: "email", required: true, autocomplete: "username", maxlength: "254" })),
-    field("password", "Password", pwInput("password", "current-password")),
-    status,
-    h("div", { class: "actions" }, go),
-    h("p", { class: "small" }, h("a", { href: "#/forgot" }, "Forgot your password?")));
+  const form = isParent
+    ? h("form", { class: "card narrow", novalidate: true },
+        h("h1", {}, "Parent login"),
+        field("email", "Email", h("input", { id: "email", name: "email", type: "email", required: true, autocomplete: "username", maxlength: "254" })),
+        field("password", "Password", pwInput("password", "current-password")),
+        status,
+        h("div", { class: "actions" }, go),
+        h("p", { class: "small" }, h("a", { href: "#/forgot" }, "Forgot your password?")))
+    : h("form", { class: "card narrow", novalidate: true },
+        h("h1", {}, "Student login 🦉"),
+        field("username", "Username", h("input", { id: "username", name: "username", required: true, autocomplete: "username", maxlength: "60", autocapitalize: "none" })),
+        field("password", "Password", pwInput("password", "current-password")),
+        status,
+        h("div", { class: "actions" }, go),
+        h("p", { class: "small muted" }, "Forgot your password? Ask a parent to set a new one."));
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault();
     clearErrors(form);
@@ -392,9 +395,9 @@ function loginPage() {
     go.disabled = true;
     const body = Object.fromEntries(new FormData(form));
     try {
-      me = await api("/session", { method: "POST", body });
+      me = await api(isParent ? "/session/parent" : "/session/child", { method: "POST", body });
       renderWho();
-      location.hash = "#/";
+      location.hash = isParent ? "#/parent" : "#/";
     } catch (err) {
       if (err.status === 403 && err.code === "unverified") {
         location.hash = `#/verify/${encodeURIComponent(err.email)}`;
@@ -406,17 +409,17 @@ function loginPage() {
     }
     go.disabled = false;
   });
-  show(form, h("p", {}, "New here? ", h("a", { href: "#/register" }, "Register a student")));
-  form.querySelector("#email").focus();
+  show(
+    h("div", { class: "tabs", role: "tablist" },
+      h("a", { href: "#/login", role: "tab", "aria-selected": String(!isParent), class: isParent ? "" : "active" }, "I'm a student"),
+      h("a", { href: "#/login/parent", role: "tab", "aria-selected": String(isParent), class: isParent ? "active" : "" }, "I'm a parent")),
+    form,
+    h("p", {}, isParent ? "New here? " : "A parent needs to register first. ", h("a", { href: "#/register" }, "Register as a parent")));
+  form.querySelector(isParent ? "#email" : "#username").focus();
 }
 
 async function registerPage() {
   setNav("");
-  const select = (name, options, attrs = {}) => h("select", { id: name, name, ...attrs },
-    h("option", { value: "" }, "Choose…"),
-    options.map(([v, t]) => h("option", { value: v }, t)));
-  const grades = Array.from({ length: 12 }, (_, i) => [String(i + 1), `Grade ${i + 1}`]);
-  const today = new Date().toISOString().slice(0, 10);
   const status = h("p", { class: "field-error", role: "alert" });
   const save = h("button", { type: "submit" }, "Register");
   const health = await api("/health");
@@ -427,22 +430,13 @@ async function registerPage() {
     h("div", { class: "grid2" },
       field("first_name", "First name", h("input", { id: "first_name", name: "first_name", required: true, maxlength: "50", autocomplete: "given-name" })),
       field("last_name", "Last name", h("input", { id: "last_name", name: "last_name", required: true, maxlength: "50", autocomplete: "family-name" }))),
-    field("email", "Student's email", h("input", { id: "email", name: "email", type: "email", required: true, maxlength: "254", autocomplete: "username" }),
-      "We'll send a code to confirm it. It's also the login name."),
-    field("school", "School", h("input", { id: "school", name: "school", required: true, maxlength: "120" })),
-    h("div", { class: "grid3" },
-      field("board", "Board", select("board", [["CBSE", "CBSE"], ["ICSE", "ICSE"], ["STATE", "State board"], ["OTHER", "Other"]], { required: true })),
-      field("grade", "Grade", select("grade", grades, { required: true })),
-      field("section", "Section", h("input", { id: "section", name: "section", maxlength: "10", placeholder: "e.g. B" }))),
-    h("div", { class: "grid2" },
-      field("date_of_birth", "Date of birth", h("input", { id: "date_of_birth", name: "date_of_birth", type: "date", max: today })),
-      field("parent_email", "Parent's email", h("input", { id: "parent_email", name: "parent_email", type: "email", maxlength: "254" }),
-        "Kept on this Mac only.")),
+    field("email", "Your email", h("input", { id: "email", name: "email", type: "email", required: true, maxlength: "254", autocomplete: "username" }),
+      "We'll send a code to confirm it. It's your parent login name."),
     h("div", { class: "grid2" },
       field("password", "Choose a password", pwInput("password", "new-password"), "At least 8 characters."),
       field("password_confirm", "Type the password again", pwInput("password_confirm", "new-password"))),
     status,
-    h("div", { class: "actions" }, save, h("a", { class: "button secondary", href: "#/login" }, "Cancel")));
+    h("div", { class: "actions" }, save, h("a", { class: "button secondary", href: "#/login/parent" }, "Cancel")));
 
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault();
@@ -451,7 +445,7 @@ async function registerPage() {
     save.disabled = true;
     const body = Object.fromEntries(new FormData(form));
     try {
-      const r = await api("/students", { method: "POST", body });
+      const r = await api("/parents", { method: "POST", body });
       location.hash = `#/verify/${encodeURIComponent(r.email)}`;
       return;
     } catch (err) {
@@ -460,10 +454,10 @@ async function registerPage() {
     save.disabled = false;
   });
 
-  show(h("h1", {}, "Register a student"),
-       h("p", { class: "muted" }, "This stays on this Mac. Each student gets their own progress."),
+  show(h("h1", {}, "Register as a parent"),
+       h("p", { class: "muted" }, "You'll add your children (as many as you like) once your email is confirmed. They log in with a username and password you give them, so they don't need an email."),
        form,
-       h("p", {}, "Already registered? ", h("a", { href: "#/login" }, "Log in")));
+       h("p", {}, "Already registered? ", h("a", { href: "#/login/parent" }, "Parent login")));
   form.querySelector("#first_name").focus();
 }
 
@@ -484,7 +478,7 @@ function codeForm({ email, title, intro, button, onSubmit, resend, extra = [] })
     ...extra,
     status, notice,
     h("div", { class: "actions" }, go),
-    h("p", { class: "small" }, resendBtn, " · ", h("a", { href: "#/login" }, "Back to log in")));
+    h("p", { class: "small" }, resendBtn, " · ", h("a", { href: "#/login/parent" }, "Back to log in")));
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault();
     clearErrors(form);
@@ -523,7 +517,7 @@ function verifyPage(email) {
     onSubmit: async (value) => {
       me = await api("/verify", { method: "POST", body: { email, code: value } });
       renderWho();
-      location.hash = "#/";
+      location.hash = "#/parent";
     },
     resend: () => api("/verify/resend", { method: "POST", body: { email } }),
   });
@@ -538,10 +532,10 @@ function forgotPage() {
   const go = h("button", { type: "submit" }, "Send me a code");
   const form = h("form", { class: "card narrow", novalidate: true },
     h("h1", {}, "Forgot your password?"),
-    h("p", { class: "muted" }, "Type your email and we'll send a code to choose a new password."),
+    h("p", { class: "muted" }, "Parents: type your email and we'll send a code to choose a new password. (Students: ask a parent to set a new one.)"),
     field("email", "Email", h("input", { id: "email", name: "email", type: "email", required: true, maxlength: "254", autocomplete: "username" })),
     status,
-    h("div", { class: "actions" }, go, h("a", { class: "button secondary", href: "#/login" }, "Cancel")));
+    h("div", { class: "actions" }, go, h("a", { class: "button secondary", href: "#/login/parent" }, "Cancel")));
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault();
     clearErrors(form);
@@ -573,7 +567,7 @@ function resetPage(email) {
     onSubmit: async (value, values) => {
       await api("/password/reset", { method: "POST", body: { email, code: value, password: values.password, password_confirm: values.password_confirm } });
       flash = "Your password is changed. Please log in.";
-      location.hash = "#/login";
+      location.hash = "#/login/parent";
     },
     resend: () => api("/password/forgot", { method: "POST", body: { email } }),
   });
@@ -581,24 +575,224 @@ function resetPage(email) {
   code.focus();
 }
 
+// ---- parent area ----------------------------------------------------------------------------
+
+const childLabel = (c) => `Grade ${c.grade}${c.section ? "-" + c.section : ""}`;
+
+function backupsCard() {
+  const list = h("div");
+  const draw = (files) => list.replaceChildren(files.length
+    ? h("ul", { class: "small" }, files.slice(0, 5).map((b) =>
+        h("li", {}, h("a", { href: `/api/parent/backups/${encodeURIComponent(b.name)}` }, b.name),
+          ` (${Math.max(1, Math.round(b.bytes / 1024))} KB)`)))
+    : h("p", { class: "muted small" }, "No backups yet."));
+  const now = async (ev) => {
+    ev.target.disabled = true;
+    try {
+      const b = await api("/parent/backups", { method: "POST" });
+      draw(await api("/parent/backups"));
+      location.href = `/api/parent/backups/${encodeURIComponent(b.name)}`;
+    } catch (err) { list.replaceChildren(h("p", { class: "error" }, err.message)); }
+    ev.target.disabled = false;
+  };
+  api("/parent/backups").then(draw).catch((err) => list.replaceChildren(h("p", { class: "error" }, err.message)));
+  return h("div", { class: "card" },
+    h("p", { class: "small" }, "Everyone's progress and logins are in one file on this Mac. Make a backup now and then, and copy it somewhere safe (iCloud Drive, a USB stick). Backups contain every account, so keep them private."),
+    h("button", { onclick: now }, "Back up now"),
+    h("h3", { class: "small" }, "Recent backups"),
+    list);
+}
+
+async function parentHome() {
+  setNav("family");
+  const children = await api("/parent/children");
+  const p = me.profile;
+  show(
+    h("h1", {}, `Hi ${p.first_name}! 👋`),
+    h("p", { class: "muted" }, "Your children and how they're doing. To keep their practice private, this area locks after 20 minutes without use."),
+    h("h2", {}, children.length > 1 ? "Your children" : "Your child"),
+    children.length ? children.map((c) => h("div", { class: "card chapter" },
+      h("div", {},
+        h("h3", {}, `${c.first_name} ${c.last_name}`),
+        h("div", { class: "muted small" }, `${childLabel(c)} · ${c.school} · username: ${c.username || "not set"}`),
+        h("div", { class: "small" }, c.latest_round
+          ? `Latest: ${c.latest_round.percent}% in ${c.latest_round.chapter_title} · ${c.days_practised} day${c.days_practised === 1 ? "" : "s"} practised`
+          : c.answers ? `${c.answers} answer${c.answers === 1 ? "" : "s"} so far, round not finished yet`
+          : "Hasn't practised yet"),
+        c.has_password ? null : h("div", { class: "small", style: "color:var(--bad)" }, "No login yet: set a username and password.")),
+      h("a", { class: "button", href: `#/parent/child/${c.id}` }, "View progress")))
+      : h("p", { class: "muted" }, "No children yet."),
+    h("p", {}, h("a", { class: "button", href: "#/parent/add" }, "+ Add a child")),
+    h("h2", {}, "Backup"),
+    backupsCard(),
+    h("h2", {}, "Your account"),
+    h("div", { class: "card" },
+      h("p", { class: "small" }, `${p.first_name} ${p.last_name} · ${p.email}`),
+      h("a", { class: "button secondary", href: "#/parent/profile" }, "Edit my name")));
+}
+
+async function childPage(childId) {
+  setNav("family");
+  const p = await api(`/parent/children/${childId}/progress`);
+  const c = p.child;
+  show(
+    h("p", {}, h("a", { href: "#/parent" }, "← My family")),
+    h("h1", {}, `${c.first_name} ${c.last_name}`),
+    h("p", { class: "muted" }, `${childLabel(c)} · ${c.school} · ${c.board_name} · username: ${c.username || "not set"}`),
+    c.has_password ? null : h("p", { class: "error" }, "No login yet: choose a username and password so they can log in."),
+    h("div", { class: "actions" },
+      h("a", { class: "button secondary", href: `#/parent/child/${childId}/edit` }, "Edit details"),
+      h("a", { class: c.has_password ? "button secondary" : "button", href: `#/parent/child/${childId}/login` }, c.has_password ? "Change username or password" : "Set up their login")),
+    progressView(p, (id) => `#/parent/child/${childId}/round/${id}`));
+}
+
+// Add a child (childId null) or edit one's details.
+async function childFormPage(childId) {
+  setNav("family");
+  const editing = childId !== null;
+  const existing = editing ? (await api("/parent/children")).find((c) => c.id === childId) : null;
+  if (editing && !existing) { location.hash = "#/parent"; return; }
+  const val = (k) => (existing && existing[k] !== null && existing[k] !== undefined ? existing[k] : "");
+  const select = (name, options, attrs = {}) => h("select", { id: name, name, ...attrs },
+    h("option", { value: "" }, "Choose…"),
+    options.map(([v, t]) => h("option", { value: v, selected: String(val(name)) === v ? true : null }, t)));
+  const text = (name, attrs = {}) => h("input", { id: name, name, value: val(name), ...attrs });
+  const grades = Array.from({ length: 12 }, (_, i) => [String(i + 1), `Grade ${i + 1}`]);
+  const today = new Date().toISOString().slice(0, 10);
+  const status = h("p", { class: "field-error", role: "alert" });
+  const save = h("button", { type: "submit" }, editing ? "Save changes" : "Add child");
+
+  const form = h("form", { class: "card", novalidate: true },
+    h("div", { class: "grid2" },
+      field("first_name", "First name", text("first_name", { required: true, maxlength: "50" })),
+      field("last_name", "Last name", text("last_name", { required: true, maxlength: "50" }))),
+    field("school", "School", text("school", { required: true, maxlength: "120" })),
+    h("div", { class: "grid3" },
+      field("board", "Board", select("board", [["CBSE", "CBSE"], ["ICSE", "ICSE"], ["STATE", "State board"], ["OTHER", "Other"]], { required: true })),
+      field("grade", "Grade", select("grade", grades, { required: true })),
+      field("section", "Section", text("section", { maxlength: "10", placeholder: "e.g. B" }))),
+    field("date_of_birth", "Date of birth", text("date_of_birth", { type: "date", max: today })),
+    editing ? null : h("div", {},
+      h("h2", {}, "Their login"),
+      h("p", { class: "muted small" }, "They log in with this username and password, not an email, so they don't need one. You can change both later."),
+      h("div", { class: "grid2" },
+        field("username", "Username", h("input", { id: "username", name: "username", required: true, maxlength: "20", autocapitalize: "none", autocomplete: "off" }), "3 to 20 letters or numbers. It must be unique on this Mac."),
+        h("div")),
+      h("div", { class: "grid2" },
+        field("password", "Password", pwInput("password", "new-password"), "At least 6 characters."),
+        field("password_confirm", "Type it again", pwInput("password_confirm", "new-password")))),
+    status,
+    h("div", { class: "actions" }, save,
+      h("a", { class: "button secondary", href: editing ? `#/parent/child/${childId}` : "#/parent" }, "Cancel")));
+
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    clearErrors(form);
+    status.textContent = "";
+    save.disabled = true;
+    const body = Object.fromEntries(new FormData(form));
+    try {
+      const c = editing
+        ? await api(`/parent/children/${childId}`, { method: "PATCH", body })
+        : await api("/parent/children", { method: "POST", body });
+      flash = editing ? "Saved." : `${c.first_name} is added. They can log in as "${c.username}".`;
+      location.hash = `#/parent/child/${c.id}`;
+      return;
+    } catch (err) { showFieldErrors(form, status, err); }
+    save.disabled = false;
+  });
+
+  show(h("p", {}, h("a", { href: editing ? `#/parent/child/${childId}` : "#/parent" }, "← Back")),
+       h("h1", {}, editing ? `Edit ${existing.first_name}` : "Add a child"),
+       form);
+  form.querySelector("#first_name").focus();
+}
+
+async function childLoginPage(childId) {
+  setNav("family");
+  const c = (await api("/parent/children")).find((x) => x.id === childId);
+  if (!c) { location.hash = "#/parent"; return; }
+  const status = h("p", { class: "field-error", role: "alert" });
+  const save = h("button", { type: "submit" }, "Save login");
+  const form = h("form", { class: "card narrow", novalidate: true },
+    h("p", { class: "muted small" }, `${c.first_name} will be logged out everywhere and must use the new login.`),
+    field("username", "Username", h("input", { id: "username", name: "username", value: c.username || "", required: true, maxlength: "20", autocapitalize: "none", autocomplete: "off" })),
+    field("password", "New password", pwInput("password", "new-password"), "At least 6 characters."),
+    field("password_confirm", "Type it again", pwInput("password_confirm", "new-password")),
+    h("hr"),
+    field("parent_password", "Your own password", pwInput("parent_password", "current-password"), "To make sure it's you."),
+    status,
+    h("div", { class: "actions" }, save, h("a", { class: "button secondary", href: `#/parent/child/${childId}` }, "Cancel")));
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    clearErrors(form);
+    status.textContent = "";
+    save.disabled = true;
+    const body = Object.fromEntries(new FormData(form));
+    try {
+      await api(`/parent/children/${childId}/login`, { method: "POST", body });
+      flash = `${c.first_name}'s login is updated.`;
+      location.hash = `#/parent/child/${childId}`;
+      return;
+    } catch (err) { showFieldErrors(form, status, err); }
+    save.disabled = false;
+  });
+  show(h("p", {}, h("a", { href: `#/parent/child/${childId}` }, "← Back")),
+       h("h1", {}, `${c.first_name}'s login`), form);
+  form.querySelector("#password").focus();
+}
+
+function parentProfilePage() {
+  setNav("family");
+  const p = me.profile;
+  const status = h("p", { class: "field-error", role: "alert" });
+  const save = h("button", { type: "submit" }, "Save");
+  const form = h("form", { class: "card narrow", novalidate: true },
+    field("first_name", "First name", h("input", { id: "first_name", name: "first_name", value: p.first_name, required: true, maxlength: "50" })),
+    field("last_name", "Last name", h("input", { id: "last_name", name: "last_name", value: p.last_name, required: true, maxlength: "50" })),
+    h("p", { class: "muted small" }, `Login email: ${p.email}`),
+    status,
+    h("div", { class: "actions" }, save, h("a", { class: "button secondary", href: "#/parent" }, "Cancel")));
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    clearErrors(form);
+    status.textContent = "";
+    save.disabled = true;
+    try {
+      me = await api("/parent/profile", { method: "PATCH", body: Object.fromEntries(new FormData(form)) });
+      renderWho();
+      flash = "Saved.";
+      location.hash = "#/parent";
+      return;
+    } catch (err) { showFieldErrors(form, status, err); }
+    save.disabled = false;
+  });
+  show(h("p", {}, h("a", { href: "#/parent" }, "← Back")), h("h1", {}, "Your name"), form);
+  form.querySelector("#first_name").focus();
+}
+
 // ---- router ---------------------------------------------------------------------------------
 
 let flash = null; // a one-time message shown on the next page
 const OPEN_PAGES = new Set(["login", "register", "verify", "forgot", "reset"]);
 
+function showFlash() {
+  if (flash) { app.prepend(h("p", { class: "ok", role: "status" }, flash)); flash = null; }
+}
+
 async function route() {
   onKeys(null);
-  const [, page, id] = location.hash.split("/");
+  const [, page, a, b, c, d] = location.hash.split("/");
   try {
     if (OPEN_PAGES.has(page)) {
-      const arg = id ? decodeURIComponent(id) : "";
-      if (page === "login") loginPage();
+      const arg = a ? decodeURIComponent(a) : "";
+      if (page === "login") loginPage(arg === "parent" ? "parent" : "student");
       else if (page === "register") await registerPage();
       else if (page === "forgot") forgotPage();
       else if (!arg) { location.hash = "#/login"; return; }
       else if (page === "verify") verifyPage(arg);
       else resetPage(arg);
-      if (flash) { app.prepend(h("p", { class: "ok", role: "status" }, flash)); flash = null; }
+      showFlash();
       return;
     }
     if (!me) {
@@ -609,12 +803,37 @@ async function route() {
       }
       renderWho();
     }
-    if (page === "play" && id) await resumePage(Number(id));
-    else if (page === "results" && id) await resultsPage(Number(id));
+
+    if (me.role === "parent") {
+      if (page !== "parent") { location.hash = "#/parent"; return; }
+      if (a === "add") await childFormPage(null);
+      else if (a === "profile") parentProfilePage();
+      else if (a === "child" && b) {
+        const id = Number(b);
+        if (c === "edit") await childFormPage(id);
+        else if (c === "login") await childLoginPage(id);
+        else if (c === "round" && d) await resultsPage(Number(d), id);
+        else await childPage(id);
+      } else await parentHome();
+      showFlash();
+      return;
+    }
+
+    // a student: the parent area is not for them
+    if (page === "parent") { location.hash = "#/"; return; }
+    if (page === "play" && b === undefined && a) await resumePage(Number(a));
+    else if (page === "results" && a) await resultsPage(Number(a));
     else if (page === "progress") await progressPage();
     else await homePage();
   } catch (err) {
-    if (err.status === 401) { me = null; renderWho(); location.hash = "#/login"; return; }
+    if (err.status === 401) {  // never logged in, or the session ended (a parent's locks after 20 idle minutes)
+      const wasParent = me !== null && me.role === "parent";
+      if (wasParent) flash = "For safety, the parent area locks after 20 minutes without use. Please log in again.";
+      me = null;
+      renderWho();
+      location.hash = wasParent ? "#/login/parent" : "#/login";
+      return;
+    }
     showError(err);
   }
 }

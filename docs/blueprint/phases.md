@@ -15,9 +15,11 @@ Everything runs on one Mac:
 - **SQLite** keeps students, attempts and answers in one file.
 - **The question bank is JSON** in [`data/`](../../data), checked against
   [`data/schemas/question.schema.json`](../../data/schemas/question.schema.json).
-- **No cloud and no network** are needed to practise. Students register with their own email
-  (confirmed by a 6-digit code sent through a mailbox the parent configures) and log in with email
-  and password. That separates students on a shared Mac; it is not real security.
+- **No cloud and no network** are needed to practise. **Parents** register with their own email
+  (confirmed by a 6-digit code sent through a mailbox the parent configures) and add their
+  **children**, who log in with a username and password the parent creates, so a child needs no
+  email. Parent and child sessions are separate: a child can't open the parent area. That separates
+  family members on a shared Mac; it is not real security.
 
 The app lives in [`desktop/`](../../desktop). See its README to run it.
 
@@ -45,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 44 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 55 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -62,28 +64,31 @@ is a deploy decision, not a rewrite.
 
 ## Phase 1: Foundation (question bank and MCQ practice)
 
-Students register, confirm their email, log in, practise a chapter's MCQ and true/false questions
-with instant feedback, see results, retry wrong answers, and see their progress. Backups are one
-click.
+A parent registers and confirms their email, adds children, and each child logs in and practises a
+chapter's MCQ and true/false questions with instant feedback, sees results, retries wrong answers,
+and sees their progress. The parent sees each child's progress. Backups are one click.
 
-**Done when:** it runs on the Mac and a student can register, confirm their email, log in, finish a
-chapter round, see results, retry wrong answers, and see the round on the progress page.
-*Met, with one chapter of content.*
+**Done when:** it runs on the Mac and a parent can register, confirm their email and add a child; the
+child can log in, finish a chapter round, see results, retry wrong answers, and see the round on
+the progress page; and the parent can see it too. *Met, with one chapter of content.*
 
 | Feature | Status | Where | Notes |
 |---|---|---|---|
 | Repo structure | ✅ | Both | Split into 6 service repos plus this one, instead of one monorepo |
 | Question schema and validator | ✅ | Both | `python -m owlmate_local check` validates every file and the answer keys |
 | Question bank in JSON | 🟡 | Local | One chapter only (Social Science Ch 8, 13 questions; 7 playable now) |
-| Registration | ✅ | Local | First and last name, email, school, board, grade, password; optional section, date of birth, parent's email |
+| Parent registration | ✅ | Local | First and last name, email, password |
 | Email confirmation | ✅ | Local | 6-digit code, 15 minutes, 5 tries; confirmed on real Gmail |
-| Log in, log out, forgot password | ✅ | Local | Email and password; lockout after 5 wrong tries. Google login ⬜ |
+| Parent login, log out, forgot password | ✅ | Local | Email and password; lockout after 5 wrong tries. Google login ⬜ |
+| Several children per parent | ✅ | Local | Each child: name, school, board, grade, optional section and date of birth |
+| Child login (no email needed) | ✅ | Local | Username and password set by the parent; parent can reset them |
+| Parent area walled off from children | ✅ | Local | Separate session types; child sessions get "403" on every parent page; parent locks after 20 idle minutes |
 | Supabase auth | 🟡 | Cloud | Gateway verifies Supabase tokens; no live project confirmed |
 | Pick chapter, take MCQ quiz, see score | ✅ | Local | MCQ and true/false, instant feedback and explanation, results screen, Retry wrong |
 | Same, as a Next.js app | 🟡 | Cloud | `/practice` page exists, ran locally earlier |
 | Attempt logging | ✅ | Local | SQLite, per student |
 | Attempt logging in the cloud DB | 🟡 | Cloud | `POST /attempts` and an attempts table exist |
-| Backup and restore | ✅ | Local | One SQLite file; backups from the Progress page |
+| Backup and restore | ✅ | Local | One SQLite file; parents make and download backups |
 | Deploy to Vercel and Railway | ⏸ | Cloud | Replaced by AWS scripts (written, never run on real AWS). Parked for local-first |
 
 ## Phase 2: More content, progress dashboard and paper generator
@@ -108,7 +113,7 @@ paper can be generated for chosen chapters and downloaded.
 | Weak-topic list | ✅ | Local | Sub-topics under 60% |
 | Chapter bar chart | ⬜ | Local | Progress is a table for now |
 | Paper generator (Word/PDF) | ⬜ | | The paper-builder code isn't ported |
-| Parent account linking and view | ⬜ | | Only an optional parent-email field exists |
+| Parent account linking and view | ✅ | Local | Parent adds several children and sees each one's progress, rounds and weak topics (read only). Notifications and a parent dashboard with charts ⬜ |
 
 ## Phase 3: AI layer
 

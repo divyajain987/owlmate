@@ -40,24 +40,49 @@ from. Nothing leaves this Mac except those emails, sent through your own mail ac
 `config.env` holds the app password, so it is ignored by git: never commit it or paste it in a
 chat. If it leaks, revoke the app password on the Google page and make a new one.
 
-## Students
+## Accounts: parents and children
 
-Click **Register**: first name, last name, the student's email, school, board (CBSE, ICSE, State
-board or Other), grade and a password (8+ characters), plus optional section, date of birth and
-parent's email. We email a 6-digit code (valid 15 minutes, 5 tries); typing it confirms the email
-and logs in. After that, **Log in** with email and password, and **Log out** (top right) when done.
+There are two kinds of login, and they are kept apart:
 
-- **Forgot your password?** on the login page emails a code to choose a new one.
-- Wrong passwords lock that email out for a minute after 5 tries.
-- Each student has their own rounds and progress, and sees only their own grade's chapters.
+- **A parent** registers with their own email and a password (8+ characters). We email a 6-digit
+  code (valid 15 minutes, 5 tries); typing it confirms the email and logs in. The parent then
+  **adds their children**, as many as they like: name, school, board, grade, and a **username and
+  password** for each child. A parent logs in on the **"I'm a parent"** tab.
+- **A child** logs in on the **"I'm a student"** tab with the username and password their parent
+  made. A child needs **no email**, so a child and parent can share an address, or the child can
+  have none. Email is only ever a parent's login.
+
+What each can do:
+
+| | Parent | Child |
+|---|---|---|
+| Practise chapters, see their own results | no | yes |
+| See each child's progress, rounds and weak topics (read only) | yes | no |
+| Add children, edit their details, change a child's username or password | yes | no |
+| Back up the database | yes | no |
+
+- A child's login is refused by every parent page, and the other way round.
+- A parent session locks after **20 minutes without use**. Changing a child's login asks the
+  parent to type **their own password** again.
+- **Forgot password?** For a parent, the login page emails a code to choose a new one. A child who
+  forgets asks a parent, who sets a new one from the child's page.
+- Wrong passwords lock that login for a minute after 5 tries.
+- Each child sees only chapters for their own grade, and only their own rounds.
 - If email isn't working, set a password directly from the `desktop` folder:
   ```bash
   .venv/bin/python -m owlmate_local reset-password
   ```
-- Rounds played before registration existed go to the first student who confirms their email.
+- Rounds played before accounts existed go to the first child who is added.
 
-This keeps siblings out of each other's progress. It isn't a defence against someone with full
-access to the Mac, who can read the database file.
+This keeps family members apart on a shared Mac. It isn't a defence against someone with full
+access to the computer, who can read the database file. A parent who stays logged in and walks
+away leaves their area open until it locks, so use **Log out**.
+
+**Upgrading from the earlier version** (students who registered with their own email): the app
+saves a copy of the database first (`owlmate.db.before-v4-<time>.bak`). Each such account becomes a
+**parent** account (same email and password) plus a **child profile** with the same details. The
+child has no username yet, so the parent opens the child's page and chooses **Set up their login**.
+The parent's name is copied from the old record; fix it with **Edit my name**.
 
 ## Where things are
 

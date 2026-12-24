@@ -71,20 +71,28 @@ def settings(tmp_path: Path, data_dir: Path) -> Settings:
     )
 
 
-STUDENT = {
+PARENT = {
+    "first_name": "Priya",
+    "last_name": "Test",
+    "email": "priya@example.com",
+    "password": "correct horse",
+    "password_confirm": "correct horse",
+}
+PASSWORD = PARENT["password"]
+
+CHILD = {
     "first_name": "Aarav",
     "last_name": "Test",
-    "email": "aarav@example.com",
+    "username": "aarav",
+    "password": "secret1",
+    "password_confirm": "secret1",
     "school": "Test Public School",
     "board": "CBSE",
     "grade": "6",
     "section": "B",
     "date_of_birth": "2014-05-01",
-    "parent_email": "parent@example.com",
-    "password": "correct horse",
-    "password_confirm": "correct horse",
 }
-PASSWORD = STUDENT["password"]
+CHILD_PASSWORD = CHILD["password"]
 
 
 class FakeMailer:
@@ -111,17 +119,25 @@ class FakeMailer:
 
 
 def register(client: TestClient, **overrides):
-    """Register only (no code yet). Returns the response."""
-    return client.post("/api/students", json={**STUDENT, **overrides})
+    """Register a parent only (no code yet). Returns the response."""
+    return client.post("/api/parents", json={**PARENT, **overrides})
 
 
 def sign_up(client: TestClient, mailer: FakeMailer, **overrides) -> dict:
-    """Register, then confirm the email with the emailed code. Returns the profile (logged in)."""
-    data = {**STUDENT, **overrides}
-    r = client.post("/api/students", json=data)
+    """Register a parent, then confirm the email with the emailed code. Returns the session info
+    ({"role": "parent", "profile": ...}); the client is now logged in as that parent."""
+    data = {**PARENT, **overrides}
+    r = client.post("/api/parents", json=data)
     assert r.status_code == 201, r.text
-    r = client.post("/api/verify", json={"email": data["email"].lower(), "code": mailer.last_code(data["email"].lower())})
+    email = data["email"].strip().lower()
+    r = client.post("/api/verify", json={"email": email, "code": mailer.last_code(email)})
     assert r.status_code == 200, r.text
+    return r.json()
+
+
+def add_child(parent_client: TestClient, **overrides) -> dict:
+    r = parent_client.post("/api/parent/children", json={**CHILD, **overrides})
+    assert r.status_code == 201, r.text
     return r.json()
 
 
@@ -153,8 +169,18 @@ def anon(app) -> TestClient:
 
 
 @pytest.fixture
-def client(app, mailer) -> TestClient:
-    """A registered, verified, logged-in Grade 6 student."""
+def parent(app, mailer) -> TestClient:
+    """A registered, confirmed, logged-in parent with no children yet."""
     c = TestClient(app)
     sign_up(c, mailer)
+    return c
+
+
+@pytest.fixture
+def client(app, parent) -> TestClient:
+    """A logged-in Grade 6 child (username aarav), added by `parent`. Separate browser from `parent`."""
+    add_child(parent)
+    c = TestClient(app)
+    r = c.post("/api/session/child", json={"username": "aarav", "password": CHILD_PASSWORD})
+    assert r.status_code == 200, r.text
     return c

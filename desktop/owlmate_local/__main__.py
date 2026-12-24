@@ -36,31 +36,40 @@ def check(settings: Settings) -> int:
 
 
 def reset_password(settings: Settings) -> int:
-    """For when email isn't working: a parent, sitting at this Mac, sets a new password."""
+    """For when email isn't working: a parent, sitting at this Mac, sets a new password for a
+    parent account or a child's."""
     from . import db
-    from .students import hash_password, password_error
+    from .students import MIN_CHILD_PASSWORD, hash_password, password_error
 
     db.migrate(settings.db_path)
     with db.session(settings.db_path) as conn:
-        rows = conn.execute("SELECT id, email, first_name, last_name FROM students ORDER BY id").fetchall()
-        if not rows:
-            print("No students registered yet.")
+        parents = conn.execute("SELECT id, email, first_name, last_name FROM parents ORDER BY id").fetchall()
+        children = conn.execute(
+            "SELECT id, username, first_name, last_name, parent_id FROM students ORDER BY id"
+        ).fetchall()
+        if not parents:
+            print("No accounts yet.")
             return 1
-        for r in rows:
-            print(f"  {r['id']}: {r['first_name']} {r['last_name']} <{r['email']}>")
-        choice = input("Number of the student: ").strip()
-        row = next((r for r in rows if str(r["id"]) == choice), None)
-        if row is None:
-            print("No student with that number.")
+        for p in parents:
+            print(f"  p{p['id']}: parent {p['first_name']} {p['last_name']} <{p['email']}>")
+            for c in (c for c in children if c["parent_id"] == p["id"]):
+                print(f"    c{c['id']}: child {c['first_name']} {c['last_name']} (username: {c['username'] or 'not set'})")
+        choice = input("Which account? Type p1, c1 and so on: ").strip().lower()
+        kind, _, number = choice[:1], "", choice[1:]
+        table = {"p": "parents", "c": "students"}.get(kind)
+        row = next((r for r in (parents if kind == "p" else children) if str(r["id"]) == number), None)
+        if table is None or row is None:
+            print("No account with that name.")
             return 1
         password = getpass.getpass("New password (hidden): ")
         confirm = getpass.getpass("Type it again: ")
-        problem = password_error(password, confirm, row["email"])
+        login = row["email"] if kind == "p" else (row["username"] or "")
+        problem = password_error(password, confirm, login, MIN_CHILD_PASSWORD if kind == "c" else 8)
         if problem:
             print(f"Not changed: {problem[1]}")
             return 1
-        conn.execute("UPDATE students SET password_hash = ? WHERE id = ?", (hash_password(password), row["id"]))
-        conn.execute("DELETE FROM sessions WHERE student_id = ?", (row["id"],))
+        conn.execute(f"UPDATE {table} SET password_hash = ? WHERE id = ?", (hash_password(password), row["id"]))
+        conn.execute(f"DELETE FROM sessions WHERE {'parent_id' if kind == 'p' else 'student_id'} = ?", (row["id"],))
     print(f"Password changed for {row['first_name']}. They can log in with it now.")
     return 0
 

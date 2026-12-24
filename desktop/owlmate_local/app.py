@@ -36,8 +36,13 @@ class AnswerIn(BaseModel):
     chosen: str = Field(min_length=1, max_length=1)
 
 
-class Credentials(BaseModel):
+class ParentLogin(BaseModel):
     email: str = Field(max_length=254)
+    password: str = Field(max_length=st.MAX_PASSWORD)
+
+
+class ChildLogin(BaseModel):
+    username: str = Field(max_length=60)
     password: str = Field(max_length=st.MAX_PASSWORD)
 
 
@@ -55,6 +60,13 @@ class ResetIn(BaseModel):
     code: str = Field(max_length=12)
     password: str = Field(max_length=st.MAX_PASSWORD)
     password_confirm: str = Field(max_length=st.MAX_PASSWORD)
+
+
+class ChildLoginIn(BaseModel):
+    username: str = Field(max_length=60)
+    password: str = Field(max_length=st.MAX_PASSWORD)
+    password_confirm: str = Field(max_length=st.MAX_PASSWORD)
+    parent_password: str = Field(max_length=st.MAX_PASSWORD)  # the parent proves it's them again
 
 
 BAD_CODE = "That code isn't right or has expired. Ask for a new one."
@@ -80,35 +92,69 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     def bank() -> QuestionBank:
         return state["bank"]
 
-    # ---- who is signed in --------------------------------------------------------------------
+    # ---- who is logged in --------------------------------------------------------------------
+    # Two kinds of session: "parent" and "child". Every page asks for the kind it is for, so a
+    # child's session is refused by every parent page (and the other way round).
 
-    def start_session(conn: sqlite3.Connection, response: Response, student_id: int) -> None:
+    def start_session(
+        conn: sqlite3.Connection, response: Response, *, parent_id: int | None = None,
+        student_id: int | None = None,
+    ) -> None:
         token, hashed = st.new_session_token()
+        stamp = db.now()
         conn.execute(
-            "INSERT INTO sessions (token_hash, student_id, created_at) VALUES (?, ?, ?)",
-            (hashed, student_id, db.now()),
+            "INSERT INTO sessions (token_hash, role, parent_id, student_id, created_at, last_seen)"
+            " VALUES (?, ?, ?, ?, ?, ?)",
+            (hashed, "parent" if parent_id else "child", parent_id, student_id, stamp, stamp),
         )
         response.set_cookie(
             st.SESSION_COOKIE, token, httponly=True, samesite="strict", path="/",
             max_age=st.SESSION_HOURS * 3600,
         )
 
-    def current_student(request: Request) -> sqlite3.Row:
+    def current_principal(request: Request) -> tuple[str, sqlite3.Row]:
         token = request.cookies.get(st.SESSION_COOKIE)
         if not token:
-            raise HTTPException(401, "Please choose who is practising")
-        oldest = (datetime.now(timezone.utc) - timedelta(hours=st.SESSION_HOURS)).isoformat(
-            timespec="seconds"
-        )
+            raise HTTPException(401, "Please log in")
+        now = datetime.now(timezone.utc)
+        too_old = st.iso(now - timedelta(hours=st.SESSION_HOURS))
+        idle = st.iso(now - timedelta(minutes=st.PARENT_IDLE_MINUTES))
+        found: tuple[str, sqlite3.Row] | None = None
         with db.session(settings.db_path) as conn:
-            conn.execute("DELETE FROM sessions WHERE created_at < ?", (oldest,))
-            row = conn.execute(
-                "SELECT s.* FROM sessions x JOIN students s ON s.id = x.student_id"
-                " WHERE x.token_hash = ? AND s.email_verified_at IS NOT NULL",
-                (st.token_hash(token),),
+            conn.execute("DELETE FROM sessions WHERE created_at < ?", (too_old,))
+            conn.execute("DELETE FROM sessions WHERE role = 'parent' AND last_seen < ?", (idle,))
+            sess = conn.execute(
+                "SELECT * FROM sessions WHERE token_hash = ?", (st.token_hash(token),)
             ).fetchone()
-        if row is None:
-            raise HTTPException(401, "Please choose who is practising")
+            if sess is not None and sess["role"] == "parent":
+                row = conn.execute(
+                    "SELECT * FROM parents WHERE id = ? AND email_verified_at IS NOT NULL",
+                    (sess["parent_id"],),
+                ).fetchone()
+                if row is not None:
+                    conn.execute(
+                        "UPDATE sessions SET last_seen = ? WHERE token_hash = ?",
+                        (st.iso(now), sess["token_hash"]),
+                    )
+                    found = ("parent", row)
+            elif sess is not None:
+                row = conn.execute("SELECT * FROM students WHERE id = ?", (sess["student_id"],)).fetchone()
+                if row is not None:
+                    found = ("child", row)
+        if found is None:
+            raise HTTPException(401, "Please log in")
+        return found
+
+    def current_parent(request: Request) -> sqlite3.Row:
+        role, row = current_principal(request)
+        if role != "parent":
+            raise HTTPException(403, "This page is for parents.")
+        return row
+
+    def current_child(request: Request) -> sqlite3.Row:
+        role, row = current_principal(request)
+        if role != "child":
+            raise HTTPException(403, "This page is for students. Log in as a student to practise.")
         return row
 
     # ---- rounds ------------------------------------------------------------------------------
@@ -175,46 +221,46 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         state["bank"] = load_bank(settings.data_dir, settings.schema_path)
         return health()
 
-    # ---- API: registration, email codes, login ----------------------------------------------
+    # ---- API: parent registration, email codes, login ---------------------------------------
 
-    def student_by_email(conn: sqlite3.Connection, email: str) -> sqlite3.Row | None:
-        return conn.execute("SELECT * FROM students WHERE email = ?", (email,)).fetchone()
+    def parent_by_email(conn: sqlite3.Connection, email: str) -> sqlite3.Row | None:
+        return conn.execute("SELECT * FROM parents WHERE email = ?", (email,)).fetchone()
 
-    def issue_code(conn: sqlite3.Connection, student_id: int, purpose: str) -> str:
+    def issue_code(conn: sqlite3.Connection, parent_id: int, purpose: str) -> str:
         """Make a new code, replacing any earlier unused one. Returns the code to email."""
         code, salt = st.new_code(), secrets.token_hex(8)
         stamp = db.now()
         conn.execute(
-            "UPDATE email_codes SET used_at = ? WHERE student_id = ? AND purpose = ? AND used_at IS NULL",
-            (stamp, student_id, purpose),
+            "UPDATE email_codes SET used_at = ? WHERE parent_id = ? AND purpose = ? AND used_at IS NULL",
+            (stamp, parent_id, purpose),
         )
         conn.execute(
-            "INSERT INTO email_codes (student_id, purpose, salt, code_hash, created_at, expires_at)"
+            "INSERT INTO email_codes (parent_id, purpose, salt, code_hash, created_at, expires_at)"
             " VALUES (?, ?, ?, ?, ?, ?)",
-            (student_id, purpose, salt, st.hash_code(code, salt), stamp, st.code_expiry()),
+            (parent_id, purpose, salt, st.hash_code(code, salt), stamp, st.code_expiry()),
         )
         return code
 
-    def resend_wait(conn: sqlite3.Connection, student_id: int, purpose: str) -> int:
+    def resend_wait(conn: sqlite3.Connection, parent_id: int, purpose: str) -> int:
         """Seconds until another code may be sent (0 = now)."""
         row = conn.execute(
-            "SELECT created_at FROM email_codes WHERE student_id = ? AND purpose = ?"
+            "SELECT created_at FROM email_codes WHERE parent_id = ? AND purpose = ?"
             " ORDER BY id DESC LIMIT 1",
-            (student_id, purpose),
+            (parent_id, purpose),
         ).fetchone()
         if row is None:
             return 0
         age = st.seconds_since(row["created_at"])
         return int(st.RESEND_SECONDS - age) + 1 if age < st.RESEND_SECONDS else 0
 
-    def redeem_code(conn: sqlite3.Connection, student_id: int, purpose: str, code: str) -> str | None:
+    def redeem_code(conn: sqlite3.Connection, parent_id: int, purpose: str, code: str) -> str | None:
         """Check a typed code. Returns an error message, or None when it was right (and is now used).
         Wrong guesses are counted and committed, so the caller must raise only after the
         transaction ends."""
         row = conn.execute(
-            "SELECT * FROM email_codes WHERE student_id = ? AND purpose = ? AND used_at IS NULL"
+            "SELECT * FROM email_codes WHERE parent_id = ? AND purpose = ? AND used_at IS NULL"
             " ORDER BY id DESC LIMIT 1",
-            (student_id, purpose),
+            (parent_id, purpose),
         ).fetchone()
         if row is None or st.is_expired(row["expires_at"]):
             return BAD_CODE
@@ -237,73 +283,66 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         if not mail.configured:
             raise HTTPException(503, NO_MAIL)
 
-    @app.post("/api/students", status_code=201)
-    def register(body: dict[str, Any]) -> dict[str, Any]:
-        """Create the account (not yet usable) and email a code to confirm the address."""
+    def parent_session_info(row: sqlite3.Row) -> dict[str, Any]:
+        return {"role": "parent", "profile": st.public_parent(row)}
+
+    def child_session_info(row: sqlite3.Row) -> dict[str, Any]:
+        return {"role": "child", "profile": st.public_child(row)}
+
+    @app.post("/api/parents", status_code=201)
+    def register_parent(body: dict[str, Any]) -> dict[str, Any]:
+        """Create the parent account (not yet usable) and email a code to confirm the address."""
         require_mail()
-        values, errors = st.validate_registration(body)
+        values, errors = st.validate_parent(body)
         if errors:
             raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
         code: str | None = None
         with db.session(settings.db_path) as conn:
-            existing = student_by_email(conn, values["email"])
+            existing = parent_by_email(conn, values["email"])
             if existing is not None and existing["email_verified_at"]:
                 raise HTTPException(409, {
                     "message": "That email is already registered.",
                     "fields": {"email": "That email is already registered. Please log in instead."},
                 })
-            columns = (
-                values["first_name"], values["last_name"], values["school"], values["board"],
-                values["grade"], values["section"], values["date_of_birth"], values["parent_email"],
-                st.hash_password(values["password"]),
-            )
+            columns = (values["first_name"], values["last_name"], st.hash_password(values["password"]))
             if existing is None:
                 cur = conn.execute(
-                    "INSERT INTO students (first_name, last_name, school, board, grade, section,"
-                    " date_of_birth, parent_email, password_hash, email, created_at)"
-                    " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                    "INSERT INTO parents (first_name, last_name, password_hash, email, created_at)"
+                    " VALUES (?, ?, ?, ?, ?)",
                     (*columns, values["email"], db.now()),
                 )
-                student_id = cur.lastrowid
+                parent_id = cur.lastrowid
             else:  # an earlier, never-confirmed attempt with this email: replace its details
-                student_id = existing["id"]
+                parent_id = existing["id"]
                 conn.execute(
-                    "UPDATE students SET first_name = ?, last_name = ?, school = ?, board = ?, grade = ?,"
-                    " section = ?, date_of_birth = ?, parent_email = ?, password_hash = ? WHERE id = ?",
-                    (*columns, student_id),
+                    "UPDATE parents SET first_name = ?, last_name = ?, password_hash = ? WHERE id = ?",
+                    (*columns, parent_id),
                 )
-            if resend_wait(conn, student_id, "verify") == 0:
-                code = issue_code(conn, student_id, "verify")
+            if resend_wait(conn, parent_id, "verify") == 0:
+                code = issue_code(conn, parent_id, "verify")
         if code:
             send_code(values["email"], values["first_name"], "verify", code)
         return {"pending_verification": True, "email": values["email"]}
 
     @app.post("/api/verify")
     def verify(body: VerifyIn, response: Response) -> dict[str, Any]:
-        """Confirm the email with the emailed code, and log in."""
+        """Confirm the parent's email with the emailed code, and log in."""
         email = st.normalise_email(body.email)
         error: str | None = BAD_CODE
-        profile = None
+        info = None
         with db.session(settings.db_path) as conn:
-            row = student_by_email(conn, email)
+            row = parent_by_email(conn, email)
             if row is not None and not row["email_verified_at"]:
                 error = redeem_code(conn, row["id"], "verify", body.code)
                 if error is None:
-                    first = conn.execute(
-                        "SELECT COUNT(*) FROM students WHERE email_verified_at IS NOT NULL"
-                    ).fetchone()[0] == 0
                     conn.execute(
-                        "UPDATE students SET email_verified_at = ? WHERE id = ?", (db.now(), row["id"])
+                        "UPDATE parents SET email_verified_at = ? WHERE id = ?", (db.now(), row["id"])
                     )
-                    if first:  # rounds played before students existed belong to the first student
-                        conn.execute(
-                            "UPDATE rounds SET student_id = ? WHERE student_id IS NULL", (row["id"],)
-                        )
-                    start_session(conn, response, row["id"])
-                    profile = st.public_profile(student_by_email(conn, email))
+                    start_session(conn, response, parent_id=row["id"])
+                    info = parent_session_info(parent_by_email(conn, email))
         if error:
             raise HTTPException(400, error)
-        return profile
+        return info
 
     @app.post("/api/verify/resend")
     def resend_verification(body: EmailOnly) -> dict[str, Any]:
@@ -311,7 +350,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         email = st.normalise_email(body.email)
         code = None
         with db.session(settings.db_path) as conn:
-            row = student_by_email(conn, email)
+            row = parent_by_email(conn, email)
             if row is not None and not row["email_verified_at"]:
                 wait = resend_wait(conn, row["id"], "verify")
                 if wait:
@@ -321,26 +360,27 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             send_code(email, row["first_name"], "verify", code)
         return {"ok": True}  # the same answer whether or not the email is registered
 
-    @app.post("/api/session")
-    def log_in(body: Credentials, response: Response) -> dict[str, Any]:
+    @app.post("/api/session/parent")
+    def parent_log_in(body: ParentLogin, response: Response) -> dict[str, Any]:
         email = st.normalise_email(body.email)
-        wait = limiter.wait_seconds(email)
+        key = f"parent:{email}"
+        wait = limiter.wait_seconds(key)
         if wait:
             raise HTTPException(429, f"Too many wrong tries. Try again in {wait} seconds.")
         code = None
         with db.session(settings.db_path) as conn:
-            row = student_by_email(conn, email)
+            row = parent_by_email(conn, email)
             right = st.check_password(body.password, row["password_hash"] if row else st.DUMMY_HASH)
             if row is None or not right:
-                limiter.failed(email)
+                limiter.failed(key)
                 raise HTTPException(401, "That email or password isn't right.")
-            limiter.succeeded(email)
+            limiter.succeeded(key)
             if not row["email_verified_at"]:
                 if mail.configured and resend_wait(conn, row["id"], "verify") == 0:
                     code = issue_code(conn, row["id"], "verify")
             else:
-                start_session(conn, response, row["id"])
-                return st.public_profile(row)
+                start_session(conn, response, parent_id=row["id"])
+                return parent_session_info(row)
         if code:
             send_code(email, row["first_name"], "verify", code)
         raise HTTPException(403, {
@@ -348,6 +388,25 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             "code": "unverified",
             "email": email,
         })
+
+    @app.post("/api/session/child")
+    def child_log_in(body: ChildLogin, response: Response) -> dict[str, Any]:
+        username = st.normalise_username(body.username)
+        key = f"child:{username}"
+        wait = limiter.wait_seconds(key)
+        if wait:
+            raise HTTPException(429, f"Too many wrong tries. Try again in {wait} seconds.")
+        with db.session(settings.db_path) as conn:
+            row = conn.execute("SELECT * FROM students WHERE username = ?", (username,)).fetchone()
+            right = st.check_password(
+                body.password, (row["password_hash"] if row else None) or st.DUMMY_HASH
+            )
+            if row is None or not right:
+                limiter.failed(key)
+                raise HTTPException(401, "That username or password isn't right. Ask a parent if you've forgotten it.")
+            limiter.succeeded(key)
+            start_session(conn, response, student_id=row["id"])
+            return child_session_info(row)
 
     @app.delete("/api/session", status_code=204)
     def log_out(request: Request, response: Response) -> None:
@@ -359,11 +418,12 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
 
     @app.post("/api/password/forgot")
     def forgot_password(body: EmailOnly) -> dict[str, Any]:
+        """For parents. A child who forgets their password asks a parent to set a new one."""
         require_mail()
         email = st.normalise_email(body.email)
         code = None
         with db.session(settings.db_path) as conn:
-            row = student_by_email(conn, email)
+            row = parent_by_email(conn, email)
             if row is not None and row["email_verified_at"]:
                 wait = resend_wait(conn, row["id"], "reset")
                 if wait:
@@ -383,32 +443,33 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             })
         error: str | None = BAD_CODE
         with db.session(settings.db_path) as conn:
-            row = student_by_email(conn, email)
+            row = parent_by_email(conn, email)
             if row is not None and row["email_verified_at"]:
                 error = redeem_code(conn, row["id"], "reset", body.code)
                 if error is None:
                     conn.execute(
-                        "UPDATE students SET password_hash = ? WHERE id = ?",
+                        "UPDATE parents SET password_hash = ? WHERE id = ?",
                         (st.hash_password(body.password), row["id"]),
                     )
-                    conn.execute("DELETE FROM sessions WHERE student_id = ?", (row["id"],))
-                    limiter.succeeded(email)
+                    conn.execute("DELETE FROM sessions WHERE parent_id = ?", (row["id"],))
+                    limiter.succeeded(f"parent:{email}")
         if error:
             raise HTTPException(400, error)
         return {"ok": True}
 
     @app.get("/api/me")
-    def me(student: sqlite3.Row = Depends(current_student)) -> dict[str, Any]:
-        return st.public_profile(student)
+    def me(request: Request) -> dict[str, Any]:
+        role, row = current_principal(request)
+        return parent_session_info(row) if role == "parent" else child_session_info(row)
 
     # ---- API: practice (signed in) -----------------------------------------------------------
 
     @app.get("/api/chapters")
-    def chapters(student: sqlite3.Row = Depends(current_student)) -> list[dict[str, Any]]:
+    def chapters(student: sqlite3.Row = Depends(current_child)) -> list[dict[str, Any]]:
         return [ch.summary() for ch in bank().chapters.values() if ch.grade == student["grade"]]
 
     @app.post("/api/rounds", status_code=201)
-    def start_round(body: NewRound, student: sqlite3.Row = Depends(current_student)) -> dict[str, Any]:
+    def start_round(body: NewRound, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
             if body.kind == "retry_wrong":
                 if body.from_round_id is None:
@@ -444,7 +505,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
 
     @app.post("/api/rounds/{round_id}/answers")
     def answer(
-        round_id: int, body: AnswerIn, student: sqlite3.Row = Depends(current_student)
+        round_id: int, body: AnswerIn, student: sqlite3.Row = Depends(current_child)
     ) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
             row = get_round(conn, round_id, student)
@@ -474,7 +535,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         }
 
     @app.post("/api/rounds/{round_id}/finish")
-    def finish(round_id: int, student: sqlite3.Row = Depends(current_student)) -> dict[str, Any]:
+    def finish(round_id: int, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
             row = get_round(conn, round_id, student)
             if not row["finished_at"]:
@@ -483,12 +544,12 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             return round_results(conn, row)
 
     @app.get("/api/rounds/{round_id}")
-    def results(round_id: int, student: sqlite3.Row = Depends(current_student)) -> dict[str, Any]:
+    def results(round_id: int, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
             return round_results(conn, get_round(conn, round_id, student))
 
-    @app.get("/api/progress")
-    def progress(student: sqlite3.Row = Depends(current_student)) -> dict[str, Any]:
+    def build_progress(student: sqlite3.Row) -> dict[str, Any]:
+        """One student's progress. Used by the student's own page and by their parent's view."""
         sid = student["id"]
         with db.session(settings.db_path) as conn:
             rounds = conn.execute(
@@ -545,22 +606,187 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             )
         return {"days_practised": days, "answers": total_answers, "chapters": out}
 
-    # ---- API: backups (signed in; a backup holds every student on this Mac) -------------------
+    @app.get("/api/progress")
+    def progress(student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
+        return build_progress(student)
 
-    @app.get("/api/backups")
-    def list_backups(_: sqlite3.Row = Depends(current_student)) -> list[dict[str, Any]]:
+    # ---- API: parent area --------------------------------------------------------------------
+    # Everything here needs a parent session. A child's session gets "403 This page is for parents".
+
+    def child_of(conn: sqlite3.Connection, parent: sqlite3.Row, child_id: int) -> sqlite3.Row:
+        row = conn.execute(
+            "SELECT * FROM students WHERE id = ? AND parent_id = ?", (child_id, parent["id"])
+        ).fetchone()
+        if row is None:  # also when it's another family's child: don't reveal it exists
+            raise HTTPException(404, "No such child")
+        return row
+
+    def child_summary(conn: sqlite3.Connection, child: sqlite3.Row) -> dict[str, Any]:
+        mine = "FROM answers a JOIN rounds r ON r.id = a.round_id WHERE r.student_id = ?"
+        answers, days, last = conn.execute(
+            f"SELECT COUNT(*), COUNT(DISTINCT substr(a.answered_at, 1, 10)), MAX(a.answered_at) {mine}",
+            (child["id"],),
+        ).fetchone()
+        latest = conn.execute(
+            "SELECT * FROM rounds WHERE student_id = ? AND finished_at IS NOT NULL"
+            " ORDER BY finished_at DESC LIMIT 1",
+            (child["id"],),
+        ).fetchone()
+        last_round = None
+        if latest is not None:
+            r = round_results(conn, latest)
+            last_round = {
+                "round_id": r["round_id"], "chapter_title": r["chapter"].get("title"),
+                "percent": r["percent"], "finished_at": r["finished_at"],
+            }
+        return {
+            **st.public_child(child), "answers": answers, "days_practised": days,
+            "last_practised": last, "latest_round": last_round,
+        }
+
+    @app.get("/api/parent/children")
+    def list_children(parent: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
+        with db.session(settings.db_path) as conn:
+            rows = conn.execute(
+                "SELECT * FROM students WHERE parent_id = ? ORDER BY first_name, id", (parent["id"],)
+            ).fetchall()
+            return [child_summary(conn, c) for c in rows]
+
+    @app.post("/api/parent/children", status_code=201)
+    def add_child(body: dict[str, Any], parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        values, errors = st.validate_child(body, creating=True)
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        taken = HTTPException(409, {
+            "message": "That username is taken.",
+            "fields": {"username": "That username is taken. Please choose another."},
+        })
+        with db.session(settings.db_path) as conn:
+            first_child = conn.execute("SELECT COUNT(*) FROM students").fetchone()[0] == 0
+            try:
+                cur = conn.execute(
+                    "INSERT INTO students (parent_id, username, password_hash, first_name, last_name,"
+                    " school, board, grade, section, date_of_birth, created_at)"
+                    " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                    (
+                        parent["id"], values["username"], st.hash_password(values["password"]),
+                        values["first_name"], values["last_name"], values["school"], values["board"],
+                        values["grade"], values["section"], values["date_of_birth"], db.now(),
+                    ),
+                )
+            except sqlite3.IntegrityError:
+                raise taken from None
+            if first_child:  # rounds played before accounts existed belong to the first child
+                conn.execute("UPDATE rounds SET student_id = ? WHERE student_id IS NULL", (cur.lastrowid,))
+            return child_summary(conn, child_of(conn, parent, cur.lastrowid))
+
+    @app.patch("/api/parent/children/{child_id}")
+    def edit_child(
+        child_id: int, body: dict[str, Any], parent: sqlite3.Row = Depends(current_parent)
+    ) -> dict[str, Any]:
+        values, errors = st.validate_child(body, creating=False)
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        with db.session(settings.db_path) as conn:
+            child_of(conn, parent, child_id)
+            conn.execute(
+                "UPDATE students SET first_name = ?, last_name = ?, school = ?, board = ?, grade = ?,"
+                " section = ?, date_of_birth = ? WHERE id = ?",
+                (
+                    values["first_name"], values["last_name"], values["school"], values["board"],
+                    values["grade"], values["section"], values["date_of_birth"], child_id,
+                ),
+            )
+            return child_summary(conn, child_of(conn, parent, child_id))
+
+    @app.post("/api/parent/children/{child_id}/login")
+    def set_child_login(
+        child_id: int, body: ChildLoginIn, parent: sqlite3.Row = Depends(current_parent)
+    ) -> dict[str, Any]:
+        """Set a child's username and password (new child, reset, or a profile that has none yet).
+        The parent types their own password too, so someone at a parent's left-open screen can't
+        change a child's login."""
+        key = f"parent:{parent['email']}"
+        wait = limiter.wait_seconds(key)
+        if wait:
+            raise HTTPException(429, f"Too many wrong tries. Try again in {wait} seconds.")
+        if not st.check_password(body.parent_password, parent["password_hash"]):
+            limiter.failed(key)
+            raise HTTPException(422, {
+                "message": "Your own password isn't right.",
+                "fields": {"parent_password": "That isn't your password."},
+            })
+        username = st.normalise_username(body.username)
+        errors: dict[str, str] = {}
+        if msg := st.username_error(username):
+            errors["username"] = msg
+        elif problem := st.password_error(
+            body.password, body.password_confirm, username, st.MIN_CHILD_PASSWORD
+        ):
+            errors[problem[0]] = problem[1]
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        with db.session(settings.db_path) as conn:
+            child_of(conn, parent, child_id)
+            limiter.succeeded(key)
+            try:
+                conn.execute(
+                    "UPDATE students SET username = ?, password_hash = ? WHERE id = ?",
+                    (username, st.hash_password(body.password), child_id),
+                )
+            except sqlite3.IntegrityError:
+                raise HTTPException(409, {
+                    "message": "That username is taken.",
+                    "fields": {"username": "That username is taken. Please choose another."},
+                }) from None
+            conn.execute("DELETE FROM sessions WHERE student_id = ?", (child_id,))
+            return child_summary(conn, child_of(conn, parent, child_id))
+
+    @app.get("/api/parent/children/{child_id}/progress")
+    def child_progress(child_id: int, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            child = child_of(conn, parent, child_id)
+        return {"child": st.public_child(child), **build_progress(child)}
+
+    @app.get("/api/parent/children/{child_id}/rounds/{round_id}")
+    def child_round(
+        child_id: int, round_id: int, parent: sqlite3.Row = Depends(current_parent)
+    ) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            child = child_of(conn, parent, child_id)
+            return {"child": st.public_child(child), **round_results(conn, get_round(conn, round_id, child))}
+
+    @app.patch("/api/parent/profile")
+    def edit_parent(body: dict[str, Any], parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        values: dict[str, Any] = {}
+        errors: dict[str, str] = {}
+        st._names(body, st.NAME_FIELDS, values, errors)
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        with db.session(settings.db_path) as conn:
+            conn.execute(
+                "UPDATE parents SET first_name = ?, last_name = ? WHERE id = ?",
+                (values["first_name"], values["last_name"], parent["id"]),
+            )
+            row = conn.execute("SELECT * FROM parents WHERE id = ?", (parent["id"],)).fetchone()
+        return parent_session_info(row)
+
+    # Backups hold every account on this Mac (including password hashes), so parents only.
+
+    @app.get("/api/parent/backups")
+    def list_backups(_: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
         if not settings.backup_dir.exists():
             return []
         files = sorted(settings.backup_dir.glob("owlmate-*.db"), reverse=True)
         return [{"name": f.name, "bytes": f.stat().st_size} for f in files]
 
-    @app.post("/api/backups", status_code=201)
-    def make_backup(_: sqlite3.Row = Depends(current_student)) -> dict[str, Any]:
+    @app.post("/api/parent/backups", status_code=201)
+    def make_backup(_: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
         path = db.backup(settings.db_path, settings.backup_dir)
         return {"name": path.name, "bytes": path.stat().st_size, "folder": str(settings.backup_dir)}
 
-    @app.get("/api/backups/{name}")
-    def download_backup(name: str, _: sqlite3.Row = Depends(current_student)) -> FileResponse:
+    @app.get("/api/parent/backups/{name}")
+    def download_backup(name: str, _: sqlite3.Row = Depends(current_parent)) -> FileResponse:
         path = settings.backup_dir / name
         if Path(name).name != name or not name.startswith("owlmate-") or not path.is_file():
             raise HTTPException(404, "No such backup")

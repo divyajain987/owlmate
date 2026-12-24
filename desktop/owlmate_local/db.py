@@ -89,6 +89,66 @@ MIGRATIONS = [
     );
     CREATE INDEX email_codes_student ON email_codes(student_id, purpose, created_at);
     """,
+    # v4: parents and children. A parent has the email, password and emailed-code login; children are
+    # profiles under a parent with their own username + password (set by the parent), so a parent
+    # and child can share an email address, or the child can have none. Sessions now carry a role.
+    # A student made under v3 becomes a parent account (their email and password) plus a child
+    # profile with the same details and no password until the parent sets one. Pending sign-ups
+    # (email never confirmed) are dropped, and everyone is logged out.
+    """
+    DROP TABLE sessions;
+    DROP TABLE email_codes;
+
+    CREATE TABLE parents (
+        id                INTEGER PRIMARY KEY,
+        email             TEXT NOT NULL UNIQUE,       -- lower case; the parent's login name
+        email_verified_at TEXT,
+        password_hash     TEXT NOT NULL,
+        first_name        TEXT NOT NULL,
+        last_name         TEXT NOT NULL,
+        created_at        TEXT NOT NULL
+    );
+    INSERT INTO parents (email, email_verified_at, password_hash, first_name, last_name, created_at)
+        SELECT email, email_verified_at, password_hash, first_name, last_name, created_at
+        FROM students
+        WHERE email_verified_at IS NOT NULL AND email IS NOT NULL AND password_hash IS NOT NULL;
+
+    ALTER TABLE students ADD COLUMN parent_id INTEGER REFERENCES parents(id);
+    ALTER TABLE students ADD COLUMN username TEXT;   -- lower case; the child's login name
+    UPDATE students SET parent_id = (SELECT p.id FROM parents p WHERE p.email = students.email);
+    UPDATE students SET password_hash = NULL;        -- the old password now belongs to the parent
+    DELETE FROM students WHERE parent_id IS NULL;
+    DROP INDEX students_email;
+    ALTER TABLE students DROP COLUMN email;
+    ALTER TABLE students DROP COLUMN email_verified_at;
+    ALTER TABLE students DROP COLUMN parent_email;
+    CREATE UNIQUE INDEX students_username ON students(username);
+    CREATE INDEX students_parent ON students(parent_id);
+
+    CREATE TABLE sessions (
+        token_hash  TEXT PRIMARY KEY,
+        role        TEXT NOT NULL CHECK (role IN ('parent', 'child')),
+        parent_id   INTEGER REFERENCES parents(id) ON DELETE CASCADE,
+        student_id  INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        created_at  TEXT NOT NULL,
+        last_seen   TEXT NOT NULL,
+        CHECK ((role = 'parent' AND parent_id IS NOT NULL AND student_id IS NULL)
+            OR (role = 'child' AND student_id IS NOT NULL AND parent_id IS NULL))
+    );
+
+    CREATE TABLE email_codes (
+        id          INTEGER PRIMARY KEY,
+        parent_id   INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        purpose     TEXT NOT NULL CHECK (purpose IN ('verify', 'reset')),
+        salt        TEXT NOT NULL,
+        code_hash   TEXT NOT NULL,
+        created_at  TEXT NOT NULL,
+        expires_at  TEXT NOT NULL,
+        attempts    INTEGER NOT NULL DEFAULT 0,
+        used_at     TEXT
+    );
+    CREATE INDEX email_codes_parent ON email_codes(parent_id, purpose, created_at);
+    """,
 ]
 
 

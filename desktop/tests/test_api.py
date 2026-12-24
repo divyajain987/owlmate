@@ -85,18 +85,18 @@ def test_unknown_chapter_and_round(client):
     assert client.get("/api/rounds/999").status_code == 404
 
 
-def test_backup_is_a_working_copy(client, settings):
+def test_backup_is_a_working_copy(parent, client, settings):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
     client.post(f"/api/rounds/{r['round_id']}/answers", json={"question_id": r["questions"][0]["id"], "chosen": "A"})
-    made = client.post("/api/backups").json()
-    assert client.get("/api/backups").json()[0]["name"] == made["name"]
-    dl = client.get(f"/api/backups/{made['name']}")
+    made = parent.post("/api/parent/backups").json()
+    assert parent.get("/api/parent/backups").json()[0]["name"] == made["name"]
+    dl = parent.get(f"/api/parent/backups/{made['name']}")
     assert dl.status_code == 200
     copy = sqlite3.connect(settings.backup_dir / made["name"])
     assert copy.execute("SELECT COUNT(*) FROM answers").fetchone()[0] == 1
     copy.close()
-    assert client.get("/api/backups/..%2Fowlmate.db").status_code == 404
-    assert client.get("/api/backups/owlmate.db").status_code == 404
+    assert parent.get("/api/parent/backups/..%2Fowlmate.db").status_code == 404
+    assert parent.get("/api/parent/backups/owlmate.db").status_code == 404
 
 
 def test_progress_survives_restart(settings, client, mailer):
@@ -107,5 +107,5 @@ def test_progress_survives_restart(settings, client, mailer):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
     client.post(f"/api/rounds/{r['round_id']}/finish")
     fresh = TestClient(create_app(settings, mailer=mailer))
-    assert fresh.post("/api/session", json={"email": "aarav@example.com", "password": "correct horse"}).status_code == 200
+    assert fresh.post("/api/session/child", json={"username": "aarav", "password": "secret1"}).status_code == 200
     assert fresh.get("/api/progress").json()["chapters"][0]["rounds"] == 1
