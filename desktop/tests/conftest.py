@@ -54,6 +54,15 @@ def data_dir(tmp_path: Path) -> Path:
         q(1, type_="true_false", answer="B", sub_topic="Topic Two"),
         q(1, type_="short", answer="A model answer for the short question."),
     ]
+    # A chapter made only of drafted questions: hidden from students until a parent approves them.
+    drafts = [
+        q(n, answer=a, id=f"g6-ss-ch05-mcq-{n:03d}", chapter_no=5, chapter_title="Draft Chapter",
+          sub_topic="Drafted topic", source="pending_review")
+        for n, a in [(1, "A"), (2, "B"), (3, "C")]
+    ]
+    (d / "grade6" / "social-science" / "ch05.json").write_text(
+        json.dumps({"meta": {"total_questions": len(drafts)}, "questions": drafts})
+    )
     (d / "grade6" / "social-science" / "ch01.json").write_text(
         json.dumps({"meta": {"total_questions": len(questions)}, "questions": questions})
     )

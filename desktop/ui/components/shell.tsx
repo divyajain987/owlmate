@@ -22,6 +22,7 @@ const STUDENT_NAV: NavItem[] = [
 
 const PARENT_NAV: NavItem[] = [
   { href: "/parent/", label: "My family" },
+  { href: "/parent/review/", label: "Review questions" },
   { href: "/parent/papers/", label: "Papers", soon: true },
   { href: "/parent/study-plans/", label: "Study plans", soon: true },
   { href: "/parent/answer-sheets/", label: "Answer sheets", soon: true },

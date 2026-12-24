@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 68 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 78 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -108,8 +108,8 @@ paper can be generated for chosen chapters and downloaded.
 
 | Feature | Status | Where | Notes |
 |---|---|---|---|
-| More chapters, all four subjects | ⬜ | Local | |
-| Sanskrit papers | ⬜ | Local | |
+| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), all hidden until a parent approves them. See `data/grade6/DRAFTS.md` |
+| Sanskrit papers | 🟡 | Local | Eight basics chapters drafted (alphabet, numbers, pronouns, verbs, cases, vocabulary, gender and number, question words). Real school papers ⬜ |
 | `fill_blank` and `match` question types | ⬜ | Local | Deterministic grading, no AI |
 | Mastery scores | 🟡 | Local | "Mastered" = latest answer was right. Not yet a 0–100% score per sub-topic |
 | Mastery scores in the cloud DB | 🟡 | Cloud | `mastery_scores` table and a `/mastery` route exist |
@@ -151,8 +151,8 @@ paper can be generated for chosen chapters and downloaded.
 | PDF upload, camera OCR, QR scan | ⬜ | | |
 | Topic weightage settings | ⬜ | | |
 | AI question generation | 🟡 | Cloud | `/v1/generate` and an admin route exist; no quality filter |
-| Admin review queue | ⬜ | | |
-| Question states (pending, reviewed, live, featured, under review, retired) | ⬜ | | Schema only knows curated, ai_reviewed and featured |
+| Parent review of drafted questions | ✅ | Local | Approve or reject each question, or the rest of a chapter; an approval is tied to the exact question text. No in-app editing yet |
+| Question states (pending, reviewed, live, featured, under review, retired) | 🟡 | Local | `pending_review` then approved or rejected is built; featured, under review and retired are not |
 
 AI-written questions never reach students until a person approves them.
 

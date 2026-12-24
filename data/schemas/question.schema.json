@@ -102,9 +102,9 @@
     },
     "source": {
       "type": "string",
-      "enum": ["curated", "ai_reviewed", "featured"],
+      "enum": ["curated", "pending_review", "ai_reviewed", "featured"],
       "default": "curated",
-      "description": "Question origin and review status. 'curated' = manually written, highest trust."
+      "description": "Question origin and review status. 'curated' = manually written, highest trust. 'pending_review' = drafted (e.g. by AI) and hidden from students until a parent approves it in the app."
     },
     "ncert_ref": {
       "type": "string",

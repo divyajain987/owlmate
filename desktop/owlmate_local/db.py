@@ -168,6 +168,17 @@ MIGRATIONS = [
     CREATE INDEX email_codes_parent ON email_codes(parent_id, purpose, created_at);
     ALTER TABLE parents ADD COLUMN pending_email TEXT;
     """,
+    # v6: a parent's decision on each drafted question. It is tied to a fingerprint of the question,
+    # so an approval stops counting if the question is edited afterwards.
+    """
+    CREATE TABLE question_reviews (
+        question_id  TEXT PRIMARY KEY,
+        status       TEXT NOT NULL CHECK (status IN ('approved', 'rejected')),
+        content_hash TEXT NOT NULL,
+        parent_id    INTEGER REFERENCES parents(id) ON DELETE SET NULL,
+        decided_at   TEXT NOT NULL
+    );
+    """,
 ]
 
 

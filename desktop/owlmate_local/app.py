@@ -20,7 +20,7 @@ from . import students as st
 from .config import Settings
 from .grading import NotGradable, grade
 from .mailer import MailError, Mailer, SmtpMailer
-from .qbank import QuestionBank, load_bank, public_question
+from .qbank import PENDING_REVIEW, QuestionBank, is_draft, load_bank, public_question
 
 WEAK_BELOW = 0.6  # a sub-topic is "weak" when under 60% of its questions were last answered right
 
@@ -67,6 +67,10 @@ class ChildLoginIn(BaseModel):
     password: str = Field(max_length=st.MAX_PASSWORD)
     password_confirm: str = Field(max_length=st.MAX_PASSWORD)
     parent_password: str = Field(max_length=st.MAX_PASSWORD)  # the parent proves it's them again
+
+
+class DecisionIn(BaseModel):
+    decision: Literal["approve", "reject", "reset"]
 
 
 class EmailChangeIn(BaseModel):
@@ -127,6 +131,23 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
 
     def bank() -> QuestionBank:
         return state["bank"]
+
+    def review_state(conn: sqlite3.Connection) -> tuple[dict[str, str], set[str]]:
+        """(decision by question id, ids whose approval no longer counts because the question changed)."""
+        decided: dict[str, str] = {}
+        stale: set[str] = set()
+        for r in conn.execute("SELECT question_id, status, content_hash FROM question_reviews"):
+            current = bank().hashes.get(r["question_id"])
+            if current is None:
+                continue  # the question has been removed from the bank
+            if current == r["content_hash"]:
+                decided[r["question_id"]] = r["status"]
+            else:
+                stale.add(r["question_id"])
+        return decided, stale
+
+    def approved_ids(conn: sqlite3.Connection) -> set[str]:
+        return {qid for qid, status in review_state(conn)[0].items() if status == "approved"}
 
     # ---- who is logged in --------------------------------------------------------------------
     # Two kinds of session: "parent" and "child". Every page asks for the kind it is for, so a
@@ -227,7 +248,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         ch = bank().chapter(row["chapter_key"])
         return {
             "round_id": row["id"],
-            "chapter": ch.summary() if ch else {"key": row["chapter_key"], "title": row["chapter_key"]},
+            "chapter": ch.summary(approved_ids(conn)) if ch else {"key": row["chapter_key"], "title": row["chapter_key"]},
             "kind": row["kind"],
             "started_at": row["started_at"],
             "finished_at": row["finished_at"],
@@ -502,7 +523,10 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
 
     @app.get("/api/chapters")
     def chapters(student: sqlite3.Row = Depends(current_child)) -> list[dict[str, Any]]:
-        return [ch.summary() for ch in bank().chapters.values() if ch.grade == student["grade"]]
+        with db.session(settings.db_path) as conn:
+            approved = approved_ids(conn)
+        out = [ch.summary(approved) for ch in bank().chapters.values() if ch.grade == student["grade"]]
+        return [c for c in out if c["practice_count"] > 0]  # nothing to practise yet (e.g. all drafts): hidden
 
     @app.post("/api/rounds", status_code=201)
     def start_round(body: NewRound, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
@@ -520,7 +544,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                 ch = bank().chapter(body.chapter_key or "")
                 if ch is None:
                     raise HTTPException(404, "No such chapter")
-                qids = [q["id"] for q in ch.practice_questions]
+                qids = [q["id"] for q in ch.live_questions(approved_ids(conn))]
                 chapter_key = ch.key
                 if not qids:
                     raise HTTPException(409, "This chapter has no MCQ or true/false questions yet")
@@ -532,10 +556,12 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             )
             round_id = cur.lastrowid
         ch = bank().chapter(chapter_key)
+        with db.session(settings.db_path) as conn:
+            approved = approved_ids(conn)
         return {
             "round_id": round_id,
             "kind": body.kind,
-            "chapter": ch.summary() if ch else None,
+            "chapter": ch.summary(approved) if ch else None,
             "questions": [public_question(bank().questions[q]) for q in qids],
         }
 
@@ -613,6 +639,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             ).fetchone()[0]
             total_answers = conn.execute(f"SELECT COUNT(*) {mine}", (sid,)).fetchone()[0]
             stamps = [r[0] for r in conn.execute(f"SELECT a.answered_at {mine}", (sid,))]
+            approved = approved_ids(conn)
             by_chapter: dict[str, list[dict[str, Any]]] = defaultdict(list)
             history: list[dict[str, Any]] = []
             for r in rounds:
@@ -627,12 +654,13 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         out = []
         for ch in bank().chapters.values():
             played = by_chapter.get(ch.key, [])
-            if ch.grade != student["grade"] and not played:
+            live = ch.live_questions(approved)
+            if (ch.grade != student["grade"] or not live) and not played:
                 continue
             full = [r for r in played if r["kind"] == "chapter"]
             topics: dict[str, list[bool]] = defaultdict(list)
             totals: dict[str, int] = defaultdict(int)
-            for q in ch.practice_questions:
+            for q in live:
                 totals[q["sub_topic"]] += 1
                 if q["id"] in latest:
                     topics[q["sub_topic"]].append(latest[q["id"]])
@@ -646,13 +674,13 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             )
             out.append(
                 {
-                    **ch.summary(),
+                    **ch.summary(approved),
                     "rounds": len(played),
                     "best_percent": max((r["percent"] for r in full), default=None),
                     "latest_percent": full[-1]["percent"] if full else None,
                     "latest_round_id": played[-1]["round_id"] if played else None,
-                    "mastered": sum(1 for q in ch.practice_questions if latest.get(q["id"])),
-                    "seen": sum(1 for q in ch.practice_questions if q["id"] in latest),
+                    "mastered": sum(1 for q in live if latest.get(q["id"])),
+                    "seen": sum(1 for q in live if q["id"] in latest),
                     "weak_sub_topics": weak,
                     # every sub-topic with how much of it has been seen, and how much of that was
                     # right the last time: what the mastery heat map is drawn from
@@ -931,6 +959,85 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         except MailError:
             pass
         return parent_session_info(updated)
+
+    # ---- parent area: reviewing drafted questions --------------------------------------------
+    # Questions marked "pending_review" are hidden from students until a parent approves them here.
+    # An approval is stored with a fingerprint of the question, so changing the question undoes it.
+
+    def draft_view(q: dict[str, Any], decided: dict[str, str], stale: set[str]) -> dict[str, Any]:
+        return {
+            "id": q["id"], "type": q["type"], "stem": q["stem"], "options": q.get("options", []),
+            "correct_answer": q["correct_answer"], "explanation": q["explanation"],
+            "sub_topic": q["sub_topic"], "difficulty": q["difficulty"],
+            "status": decided.get(q["id"], "pending"),
+            "changed_since_approved": q["id"] in stale,
+        }
+
+    def chapter_drafts(ch: Any) -> list[dict[str, Any]]:
+        return [q for q in ch.questions if is_draft(q)]
+
+    @app.get("/api/parent/review")
+    def review_overview(_: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            decided, _stale = review_state(conn)
+        chapters_out = []
+        for ch in bank().chapters.values():
+            drafts = chapter_drafts(ch)
+            if not drafts:
+                continue
+            counts = {"pending": 0, "approved": 0, "rejected": 0}
+            for q in drafts:
+                counts[decided.get(q["id"], "pending")] += 1
+            chapters_out.append({**ch.summary(), "drafts": len(drafts), **counts})
+        return {"pending_total": sum(c["pending"] for c in chapters_out), "chapters": chapters_out}
+
+    @app.get("/api/parent/review/chapters/{key}")
+    def review_chapter(key: str, _: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        ch = bank().chapter(key)
+        if ch is None or not chapter_drafts(ch):
+            raise HTTPException(404, "No drafted questions in that chapter")
+        with db.session(settings.db_path) as conn:
+            decided, stale = review_state(conn)
+        return {"chapter": ch.summary(), "questions": [draft_view(q, decided, stale) for q in chapter_drafts(ch)]}
+
+    def record_decision(conn: sqlite3.Connection, parent: sqlite3.Row, qid: str, decision: str) -> None:
+        if decision == "reset":
+            conn.execute("DELETE FROM question_reviews WHERE question_id = ?", (qid,))
+            return
+        conn.execute(
+            "INSERT INTO question_reviews (question_id, status, content_hash, parent_id, decided_at)"
+            " VALUES (?, ?, ?, ?, ?)"
+            " ON CONFLICT(question_id) DO UPDATE SET status = excluded.status,"
+            " content_hash = excluded.content_hash, parent_id = excluded.parent_id, decided_at = excluded.decided_at",
+            (qid, "approved" if decision == "approve" else "rejected", bank().hashes[qid], parent["id"], db.now()),
+        )
+
+    @app.post("/api/parent/review/questions/{question_id}")
+    def decide_question(
+        question_id: str, body: DecisionIn, parent: sqlite3.Row = Depends(current_parent)
+    ) -> dict[str, Any]:
+        q = bank().questions.get(question_id)
+        if q is None or not is_draft(q):
+            raise HTTPException(404, "That question isn't waiting for review")
+        with db.session(settings.db_path) as conn:
+            record_decision(conn, parent, question_id, body.decision)
+            decided, stale = review_state(conn)
+        return draft_view(q, decided, stale)
+
+    @app.post("/api/parent/review/chapters/{key}/approve-pending")
+    def approve_pending(key: str, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        """Approve every question in the chapter that has no decision yet (rejected ones stay rejected)."""
+        ch = bank().chapter(key)
+        if ch is None or not chapter_drafts(ch):
+            raise HTTPException(404, "No drafted questions in that chapter")
+        approved_now = 0
+        with db.session(settings.db_path) as conn:
+            decided, _stale = review_state(conn)
+            for q in chapter_drafts(ch):
+                if q["id"] not in decided:
+                    record_decision(conn, parent, q["id"], "approve")
+                    approved_now += 1
+        return {"approved": approved_now}
 
     @app.patch("/api/parent/profile")
     def edit_parent(body: dict[str, Any], parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:

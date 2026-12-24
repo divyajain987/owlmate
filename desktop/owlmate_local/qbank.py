@@ -6,16 +6,31 @@ The app only reads these files; it never changes them.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
+from collections.abc import Set as AbstractSet
 from typing import Any
 
 from jsonschema import Draft7Validator
 
 # Question types the app can grade without AI (principle: deterministic grading first).
 PRACTICE_TYPES = frozenset({"mcq", "true_false"})
+
+# A drafted question (for example written by AI) stays hidden from students until a parent approves it.
+PENDING_REVIEW = "pending_review"
+
+
+def content_hash(q: dict[str, Any]) -> str:
+    """A fingerprint of the whole question. An approval only counts while this still matches, so
+    editing a question's text or answer sends it back for review."""
+    return hashlib.sha256(json.dumps(q, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def is_draft(q: dict[str, Any]) -> bool:
+    return q.get("source") == PENDING_REVIEW and q["type"] in PRACTICE_TYPES
 
 SUBJECT_NAMES = {
     "social-science": "Social Science",
@@ -39,12 +54,19 @@ class Chapter:
     source_file: str
     questions: list[dict[str, Any]] = field(default_factory=list)
 
-    @property
-    def practice_questions(self) -> list[dict[str, Any]]:
-        return [q for q in self.questions if q["type"] in PRACTICE_TYPES]
+    def live_questions(self, approved: AbstractSet[str] = frozenset()) -> list[dict[str, Any]]:
+        """What students can practise: playable types, and drafts only once approved."""
+        return [
+            q for q in self.questions
+            if q["type"] in PRACTICE_TYPES and (not is_draft(q) or q["id"] in approved)
+        ]
 
-    def summary(self) -> dict[str, Any]:
-        later = len(self.questions) - len(self.practice_questions)
+    def awaiting_review(self, approved: AbstractSet[str] = frozenset()) -> list[dict[str, Any]]:
+        return [q for q in self.questions if is_draft(q) and q["id"] not in approved]
+
+    def summary(self, approved: AbstractSet[str] = frozenset()) -> dict[str, Any]:
+        playable_types = sum(1 for q in self.questions if q["type"] in PRACTICE_TYPES)
+        later = len(self.questions) - playable_types
         return {
             "key": self.key,
             "grade": self.grade,
@@ -52,8 +74,9 @@ class Chapter:
             "subject_name": SUBJECT_NAMES.get(self.subject, self.subject),
             "chapter_no": self.chapter_no,
             "title": self.title,
-            "practice_count": len(self.practice_questions),
+            "practice_count": len(self.live_questions(approved)),
             "later_count": later,
+            "pending_count": len(self.awaiting_review(approved)),
         }
 
 
@@ -62,6 +85,7 @@ class QuestionBank:
     chapters: dict[str, Chapter]
     questions: dict[str, dict[str, Any]]
     problems: list[str]  # files or questions that were skipped, with the reason
+    hashes: dict[str, str] = field(default_factory=dict)  # question id -> content_hash
 
     def chapter(self, key: str) -> Chapter | None:
         return self.chapters.get(key)
@@ -103,6 +127,7 @@ def load_bank(data_dir: Path, schema_path: Path) -> QuestionBank:
     validator = Draft7Validator(json.loads(schema_path.read_text(encoding="utf-8")))
     chapters: dict[str, Chapter] = {}
     questions: dict[str, dict[str, Any]] = {}
+    hashes: dict[str, str] = {}
     problems: list[str] = []
 
     for path in sorted(data_dir.glob("grade*/*/ch*.json")):
@@ -148,6 +173,7 @@ def load_bank(data_dir: Path, schema_path: Path) -> QuestionBank:
                 chapters[key] = ch
             ch.questions.append(q)
             questions[q["id"]] = q
+            hashes[q["id"]] = content_hash(q)
 
         declared = meta.get("total_questions")
         if isinstance(declared, int) and declared != len(doc["questions"]):
@@ -158,4 +184,4 @@ def load_bank(data_dir: Path, schema_path: Path) -> QuestionBank:
     ordered = dict(
         sorted(chapters.items(), key=lambda kv: (kv[1].grade, kv[1].subject, kv[1].chapter_no))
     )
-    return QuestionBank(chapters=ordered, questions=questions, problems=problems)
+    return QuestionBank(chapters=ordered, questions=questions, problems=problems, hashes=hashes)

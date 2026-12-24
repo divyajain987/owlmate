@@ -135,6 +135,22 @@ To restore a backup: stop the app, copy the backup over `desktop/var/owlmate.db`
 Only `mcq` and `true_false` questions are practised for now. Written types (`short`, `long`,
 `source_based`) are loaded and counted, and will be graded by AI in Phase 3.
 
+### Drafted questions and the parent review
+
+A question with `"source": "pending_review"` is a **draft** (for example, written by AI). Children
+**cannot see it** until a parent approves it: log in as a parent and open **Review questions**.
+Each question is shown with its correct answer and explanation; you **Approve** or **Reject** it, or
+approve the rest of a chapter at once after reading them.
+
+- An approval is saved in the database together with a fingerprint of the exact question. **If you
+  later change the question's text or answer in the JSON file, the approval stops counting** and the
+  question goes back to "to review", so a corrected question is always looked at again.
+- The app never edits the JSON files. To fix a question, edit its file and run `check`; then reload.
+- Rejected questions stay hidden. Chapters where nothing is approved yet don't appear for children.
+- Curated questions (`"source": "curated"`) need no review.
+- The first drafts are listed in [`data/grade6/DRAFTS.md`](../data/grade6/DRAFTS.md), with what to
+  check in each subject.
+
 ## Tests
 
 ```bash

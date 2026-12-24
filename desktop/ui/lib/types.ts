@@ -32,6 +32,7 @@ export interface ChildSummary extends Child {
 export type Me = { role: "parent"; profile: Parent } | { role: "child"; profile: Child };
 
 export interface Chapter {
+  pending_count?: number;
   key: string;
   grade: number;
   subject: string;
@@ -40,6 +41,32 @@ export interface Chapter {
   title: string;
   practice_count: number;
   later_count: number;
+}
+
+export interface ReviewChapter extends Chapter {
+  pending_count: number;
+  drafts: number;
+  pending: number;
+  approved: number;
+  rejected: number;
+}
+
+export interface ReviewOverview {
+  pending_total: number;
+  chapters: ReviewChapter[];
+}
+
+export interface DraftQuestion {
+  id: string;
+  type: string;
+  stem: string;
+  options: Option[];
+  correct_answer: string;
+  explanation: string;
+  sub_topic: string;
+  difficulty: string;
+  status: "pending" | "approved" | "rejected";
+  changed_since_approved: boolean;
 }
 
 export interface Option {

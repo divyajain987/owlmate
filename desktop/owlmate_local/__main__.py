@@ -24,7 +24,8 @@ def check(settings: Settings) -> int:
         s = ch.summary()
         print(
             f"  {ch.source_file}: {len(ch.questions)} questions "
-            f"({s['practice_count']} practice now, {s['later_count']} need AI grading later)"
+            f"({s['practice_count']} practice now, {s['pending_count']} awaiting a parent's review, "
+            f"{s['later_count']} need AI grading later)"
         )
     if bank.problems:
         print(f"\n{len(bank.problems)} problem(s):")
