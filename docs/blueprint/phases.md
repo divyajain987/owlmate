@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 104 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 112 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -153,7 +153,7 @@ paper can be generated for chosen chapters and downloaded.
 | QR scan | ⬜ | | |
 | Topic weightage settings | ⬜ | | |
 | AI question generation | 🟡 | Cloud | `/v1/generate` and an admin route exist; no quality filter |
-| Owner review of drafted questions | ✅ | Local | The app owner approves or rejects each question, or the rest of a chapter; an approval is tied to the exact question text. Parents can't see or approve drafts. No in-app editing yet |
+| Owner review of drafted questions | ✅ | Local | The app owner approves or rejects each question, a whole chapter, or everything at once ("mark all as reviewed"); bulk approvals are flagged as not read and can be re-read later. An approval is tied to the exact question text. Parents can't see or approve drafts. No in-app editing yet |
 | App owner (admin) role | ✅ | Local | Separate login, created only at the terminal (`create-admin`); locks after 20 idle minutes; refused by every parent and child page, and the other way round |
 | Content library | ✅ | Local | The owner uploads books, question papers, worksheets and notes (PDF, PNG, JPG or text, up to 60 MB, type checked from the file itself) and saves links. Kept on this computer, not in git. PDF text is extracted. Turning sources into questions ⬜ |
 | Question states (pending, reviewed, live, featured, under review, retired) | 🟡 | Local | `pending_review` then approved or rejected is built; featured, under review and retired are not |

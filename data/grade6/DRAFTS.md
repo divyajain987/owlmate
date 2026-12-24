@@ -35,6 +35,12 @@ Science (13 questions) is separate: it was written by hand and is already live.
 - Correct answers are spread across A to D (98, 87, 81 and 88), and true/false is 59 true, 59 false.
 - The correct option is the longest one in 20% of multiple-choice questions, which is about chance.
 
+## Reviewing in bulk
+
+If you decide to approve questions without reading them all, the app records those approvals as
+**bulk** and keeps them visible as "Approved in bulk, not read", so they can be found and checked later.
+A question that was never read has not been checked against the textbook: the list above still applies.
+
 ## After you review
 
 Approved questions go live straight away. When you are happy with a whole chapter, you can change
