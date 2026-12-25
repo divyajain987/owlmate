@@ -32,8 +32,17 @@ The screens are a [Next.js](https://nextjs.org) + Tailwind app in [`ui/`](ui). `
 it into plain static files in `ui/out/`, which the Python app serves, so OwlMate is still **one
 process**: Node is only needed to build the screens, never to run them.
 
-- **Student:** Practice, Progress (score by chapter, score over time, topic mastery, activity),
-  plus *Written answers*, *Study plan* and *Ask Maa* as "Soon" placeholders.
+- **Student:** Practice, Progress, plus *Written answers*, *Study plan* and *Ask Maa* as "Soon"
+  placeholders.
+  - **Practice** is two steps: pick a subject, then tick one or more topics (chapters) of it. A pasted
+    or uploaded list of test topics is matched to chapters (no AI) and the student confirms. Difficulty
+    is Any (the default, shown in random order), Easy, Medium or Hard, and a round can be 5 to 50
+    questions or all of them.
+  - Every question has emoji marks (important, revisit, favourite, don't know, not in syllabus,
+    incorrect). "Incorrect" opens a box to say what is wrong; the report goes to the owner's
+    *Student reports* page.
+  - **Progress** has a tab for each subject and an overall tab: score by chapter, score over time,
+    topic mastery and activity for that subject.
 - **Parent:** My family (each child's latest score, activity and weak topics), each child's full
   progress and review of any round, add/edit/remove a child, set their login, Account (name and
   login email), plus *Papers*, *Study plans* and *Answer sheets* as "Soon" placeholders.

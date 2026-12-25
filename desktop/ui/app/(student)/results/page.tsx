@@ -23,7 +23,10 @@ export default function ResultsPage() {
     if (!r) return;
     setBusy(kind);
     try {
-      const body = kind === "retry" ? { kind: "retry_wrong", from_round_id: r.round_id } : { chapter_key: r.chapter.key };
+      const again = r.chapter.chapters
+        ? { chapter_keys: r.chapter.chapters, difficulty: r.chapter.difficulty, count: r.chapter.count }
+        : { chapter_key: r.chapter.key };
+      const body = kind === "retry" ? { kind: "retry_wrong", from_round_id: r.round_id } : again;
       const round = await api.post<RoundStart>("/rounds", body);
       router.push(`/practice/play/?round=${round.round_id}`);
     } catch (e) {
@@ -39,12 +42,12 @@ export default function ResultsPage() {
     <>
       {error && <Alert tone="error" className="mb-4">{error}</Alert>}
       <ResultsView
-        r={r} whose="Your" showCheer
+        r={r} whose="Your" showCheer markable
         actions={
           <>
             {r.to_retry > 0 && <Button onClick={() => startRound("retry")} loading={busy === "retry"}>Retry wrong ({r.to_retry})</Button>}
-            <Button variant="secondary" onClick={() => startRound("again")} loading={busy === "again"}>Practise whole chapter</Button>
-            <LinkButton href="/practice/" variant="secondary">Choose another chapter</LinkButton>
+            <Button variant="secondary" onClick={() => startRound("again")} loading={busy === "again"}>{r.chapter.chapters ? "Practise these again" : "Practise whole chapter"}</Button>
+            <LinkButton href="/practice/" variant="secondary">Choose other topics</LinkButton>
           </>
         }
       />

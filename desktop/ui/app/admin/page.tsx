@@ -71,6 +71,15 @@ export default function AdminHome() {
         </Card>
 
         <Card className="flex flex-col gap-3">
+          <h2 className="font-semibold text-slate-900">Student reports</h2>
+          <p className="text-sm text-slate-600">Students can say a question looks wrong or isn't in their syllabus.</p>
+          <p className="flex flex-wrap gap-2">
+            <Badge tone={s.reports.open ? "amber" : "emerald"}>{s.reports.open} to look at</Badge>
+          </p>
+          <div className="mt-auto"><LinkButton href="/admin/reports/">Read the reports</LinkButton></div>
+        </Card>
+
+        <Card className="flex flex-col gap-3">
           <h2 className="font-semibold text-slate-900">Content library</h2>
           <p className="text-sm text-slate-600">Books, question papers, worksheets and links used to improve the questions.</p>
           <p className="flex flex-wrap gap-2">

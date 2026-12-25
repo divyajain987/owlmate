@@ -17,7 +17,7 @@ export class ApiError extends Error {
 
 export const UNAUTHORIZED_EVENT = "owlmate:unauthorized";
 
-type Method = "GET" | "POST" | "PATCH" | "DELETE";
+type Method = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 
 async function request<T>(method: Method, path: string, body?: unknown): Promise<T> {
   const res = await fetch(`/api${path}`, {
@@ -63,6 +63,7 @@ export const api = {
   upload,
   get: <T,>(path: string) => request<T>("GET", path),
   post: <T,>(path: string, body: unknown = {}) => request<T>("POST", path, body),
+  put: <T,>(path: string, body: unknown = {}) => request<T>("PUT", path, body),
   patch: <T,>(path: string, body: unknown) => request<T>("PATCH", path, body),
   delete: <T,>(path: string) => request<T>("DELETE", path),
 };

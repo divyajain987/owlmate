@@ -58,7 +58,7 @@ def test_round_hides_answers_until_answered(client):
 
 def test_full_round_results_and_retry_wrong(client):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
-    ids = [x["id"] for x in r["questions"]]
+    ids = sorted(x["id"] for x in r["questions"])  # the order shown is random
     # Right on mcq-001 and tf-001; wrong on mcq-002 and mcq-003.
     choices = dict(zip(ids, ["A", "A", "A", "B"]))
     res = play(client, r, choices)
@@ -68,7 +68,7 @@ def test_full_round_results_and_retry_wrong(client):
     assert all(i["explanation"] for i in res["items"])
 
     retry = client.post("/api/rounds", json={"kind": "retry_wrong", "from_round_id": r["round_id"]}).json()
-    assert [x["id"] for x in retry["questions"]] == [ids[1], ids[2]]
+    assert sorted(x["id"] for x in retry["questions"]) == [ids[1], ids[2]]
     res2 = play(client, retry, {ids[1]: "C", ids[2]: "B"})
     assert res2["percent"] == 100 and res2["to_retry"] == 0
 
@@ -86,7 +86,7 @@ def test_full_round_results_and_retry_wrong(client):
 
 def test_weak_sub_topics(client):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
-    ids = [x["id"] for x in r["questions"]]
+    ids = sorted(x["id"] for x in r["questions"])  # the order shown is random
     play(client, r, dict(zip(ids, ["A", "C", "A", "A"])))  # Topic Two: both wrong
     [ch] = client.get("/api/progress").json()["chapters"]
     assert ch["weak_sub_topics"] == [{"sub_topic": "Topic Two", "right": 0, "seen": 2}]
@@ -94,7 +94,8 @@ def test_weak_sub_topics(client):
 
 def test_answer_rules(client):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
-    rid, qid = r["round_id"], r["questions"][0]["id"]
+    ids = sorted(x["id"] for x in r["questions"])  # the order shown is random; mcq-001's answer is A
+    rid, qid = r["round_id"], ids[0]
     url = f"/api/rounds/{rid}/answers"
     assert client.post(url, json={"question_id": qid, "chosen": "Z"}).status_code == 422
     assert client.post(url, json={"question_id": "g6-ss-ch99-mcq-001", "chosen": "A"}).status_code == 404
@@ -102,7 +103,7 @@ def test_answer_rules(client):
     assert client.post(url, json={"question_id": qid, "chosen": "B"}).status_code == 409
     finished = client.post(f"/api/rounds/{rid}/finish").json()
     assert finished["answered"] == 1 and finished["to_retry"] == 3  # skipped ones count for retry
-    assert client.post(url, json={"question_id": r["questions"][1]["id"], "chosen": "A"}).status_code == 409
+    assert client.post(url, json={"question_id": ids[1], "chosen": "A"}).status_code == 409
 
 
 def test_unknown_chapter_and_round(client):
@@ -149,7 +150,7 @@ def test_progress_survives_restart(settings, client, mailer):
 
 def test_progress_has_what_the_charts_need(client):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
-    ids = [q["id"] for q in r["questions"]]
+    ids = sorted(q["id"] for q in r["questions"])  # the order shown is random
     for qid, choice in zip(ids, ["A", "A", "A", "B"]):  # Topic One: right, wrong; Topic Two: wrong, right
         client.post(f"/api/rounds/{r['round_id']}/answers", json={"question_id": qid, "chosen": choice})
     client.post(f"/api/rounds/{r['round_id']}/finish")

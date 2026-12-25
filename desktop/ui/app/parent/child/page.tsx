@@ -39,7 +39,11 @@ export default function ChildPage() {
         }
       />
       {!c.has_password && <Alert tone="warning" className="mb-4">No login yet. Choose a username and password so they can log in.</Alert>}
-      <ProgressView p={p} roundHref={(rid) => `/parent/child/round/?id=${id}&round=${rid}`} />
+      <ProgressView
+        p={p}
+        roundHref={(rid) => `/parent/child/round/?id=${id}&round=${rid}`}
+        load={(subject) => api.get<ChildProgress>(`/parent/children/${id}/progress${subject ? `?subject=${subject}` : ""}`)}
+      />
     </>
   );
 }

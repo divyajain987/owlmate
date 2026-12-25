@@ -2,7 +2,7 @@
 
 The single plan for OwlMate: what it is, the rules every phase follows, the six phases, and the
 status of every feature. It merges the original architecture blueprint (six phases, cloud-first)
-with the local-first decision made since. **Last updated: 2026-12-24.**
+with the local-first decision made since. **Last updated: 2026-12-25.**
 
 OwlMate is CBSE Grade 6 exam practice for one student at home, designed to grow to other grades,
 subjects and families.
@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 112 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 149 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -61,6 +61,55 @@ is a deploy decision, not a rewrite.
 | [5](#phase-5-feedback-loop) | 15–18 | Feedback loop and self-improving question bank | ⬜ |
 | [6](#phase-6-multi-grade-open-source-schools) | Month 5+ | More grades, open source, schools, payments | ⬜ |
 | [Extras](#extras) | | "Maa" oral-exam bot, handwritten answer-sheet marking | ⬜ |
+
+## Your requests, in the order made
+
+The running list of what the app owner has asked for, with where each stands. Every new request goes
+here first. **Built** means it works and has automated tests; where it has screens, it has also been
+tried in a browser.
+
+| # | Request | Status | Notes |
+|---|---|---|---|
+| 1 | Parents register with email confirmation, log in and out | ✅ | Real Gmail delivery confirmed |
+| 2 | Several children per parent; parent and child views kept apart; a parent and child may share an email | ✅ | Children log in with a username, not an email |
+| 3 | Remove a child; change a parent's email | ✅ | |
+| 4 | An owner (super admin) login for review, uploads of books, papers and links, and backups | ✅ | Created only at the terminal |
+| 5 | "Mark all as reviewed" | ✅ | Bulk approvals stay flagged as not read |
+| 6 | The whole interface rebuilt in Next.js and Tailwind | ✅ | Clean and neutral, with charts and "Soon" screens |
+| 7 | A question bank of tens of thousands of questions, easy, medium and hard, for every topic of every subject | 🟡 | See [the question bank](#the-question-bank-request) below |
+| 8 | Practice: choose a subject, then topics | ✅ | Subject cards, then topics |
+| 9 | Practice: select several topics (not several subjects) | ✅ | Tick one or more topics from the subject |
+| 10 | Practice: paste or upload a list of topics for a test | ✅ | Paste or upload a .txt list; matched to topics without AI; you confirm or untick. PDFs and photos ⬜ |
+| 11 | Practice: difficulty Easy, Medium, Hard or Any (default); "Any" shows questions in random order | ✅ | Any is the default and shows a random order; Easy, Medium and Hard show the chosen level in book order |
+| 12 | Practice: choose how many questions in a round | ✅ | 5, 10, 20, 30, 50 or All; a random sample when there are more |
+| 13 | Emoji marks on each question: important, revisit, favourite, don't know, out of syllabus, incorrect | ✅ | Six emoji buttons on every question while practising and in the results review; a parent sees them read only |
+| 14 | "Incorrect" opens a box for detailed feedback | ✅ | Opens a box; the report goes to the owner. Short reports are refused and a student can send at most three per question |
+| 15 | The owner reads and resolves reports | ✅ | Owner's "Student reports" page: read, see the question and its answer, add a note, mark as dealt with |
+| 16 | Progress page by subject and overall | ✅ | Overall plus one tab per subject, with the charts and tables for that subject. The parent's view has the same tabs |
+| 17 | Topic mastery by subject and overall | ✅ | Subject tab: every topic's colour. Overall tab: per subject, how many topics are strong or need practice |
+| 18 | A parent uploads an academic calendar per child (exam dates, holidays) | ⬜ | Needs the file formats you'll use (PDF, photo, spreadsheet) |
+| 19 | An editable calendar view to build a whole academic year | ⬜ | |
+| 20 | Parents can enter holidays | ⬜ | |
+| 21 | Students can view the calendar | ⬜ | Read only |
+| 22 | Reminders to parent and child before an exam, and when the student hasn't prepared or practised enough | ⬜ | Email first; WhatsApp needs a paid business account (see open points) |
+| 23 | The same alerts shown inside the app when a parent or child logs in | ⬜ | |
+| 24 | From the email or WhatsApp message: snooze, or turn off, until the event has passed | ⬜ | The link has to be reachable from a phone (see open points) |
+| 25 | A rewards system for students | ⬜ | Needs a design conversation first |
+
+### The question bank request
+
+| Piece | Status | Notes |
+|---|---|---|
+| Grade 6 books received (Maths, Science, Social Science, English, Hindi, Sanskrit) | ✅ | Kept outside git; Maths, Science, Social Science and English extract cleanly |
+| Hindi and Sanskrit text from the books | ⬜ | The extracted text is garbled (old font encoding); needs reading the pages as images |
+| Skill map: skills, difficulty guide, common wrong ideas, target counts | 🟡 | **Maths done: 69 skills, 3,035 target questions**, checked by the app. Other five subjects ⬜ |
+| Questions tagged to skills and wrong options tagged with the mistake behind them | 🟡 | Format and checks built and tested; no question uses them yet |
+| Maths questions made by program (answers right by construction) | ⬜ | |
+| Questions written from book text for the other subjects | ⬜ | Needs a Claude API key you enter yourself |
+| Automatic checks (duplicates, independent solver, reading level) | ⬜ | |
+| Sampled owner review with an error-rate bar | ⬜ | Replaces approving in bulk |
+| English, Hindi and Sanskrit questions re-done from the real lessons | ⬜ | The 192 drafted so far are grammar topics, not the books' lessons |
+| Richer answer logging (time taken, hints, option chosen) | ⬜ | Needed to tune difficulty from real answers |
 
 ## Phase 1: Foundation (question bank and MCQ practice)
 
@@ -76,7 +125,7 @@ the progress page; and the parent can see it too. *Met, with one chapter of cont
 |---|---|---|---|
 | Repo structure | ✅ | Both | Split into 6 service repos plus this one, instead of one monorepo |
 | Question schema and validator | ✅ | Both | `python -m owlmate_local check` validates every file and the answer keys |
-| Question bank in JSON | 🟡 | Local | One chapter only (Social Science Ch 8, 13 questions; 7 playable now) |
+| Question bank in JSON | 🟡 | Local | Social Science Ch 8 is hand-written (13 questions); 472 more were drafted by AI and approved in bulk on the owner's Mac, **not yet checked against the books** |
 | Parent registration | ✅ | Local | First and last name, email, password |
 | Email confirmation | ✅ | Local | 6-digit code, 15 minutes, 5 tries; confirmed on real Gmail |
 | Parent login, log out, forgot password | ✅ | Local | Email and password; lockout after 5 wrong tries. Google login ⬜ |
@@ -108,7 +157,7 @@ paper can be generated for chosen chapters and downloaded.
 
 | Feature | Status | Where | Notes |
 |---|---|---|---|
-| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), all hidden until the app owner approves them. See `data/grade6/DRAFTS.md` |
+| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), approved in bulk and live. English, Hindi and Sanskrit don't follow the books' lessons. See `data/grade6/DRAFTS.md` |
 | Sanskrit papers | 🟡 | Local | Eight basics chapters drafted (alphabet, numbers, pronouns, verbs, cases, vocabulary, gender and number, question words). Real school papers ⬜ |
 | `fill_blank` and `match` question types | ⬜ | Local | Deterministic grading, no AI |
 | Mastery scores | 🟡 | Local | "Mastered" = latest answer was right. Not yet a 0–100% score per sub-topic |
@@ -164,7 +213,7 @@ AI-written questions never reach students until a person approves them.
 
 | Feature | Status | Where |
 |---|---|---|
-| "Unclear / wrong answer / helpful" buttons | ⬜ | |
+| "Unclear / wrong answer / helpful" buttons | 🟡 | Marks and "incorrect" reports work and reach the owner (requests 13–15); "helpful" and automatic quality scoring ⬜ |
 | Parent override of AI marks | ⬜ | |
 | Nightly question quality scoring and quarantine | ⬜ | |
 | Prompt versioning | ⬜ | |
@@ -177,7 +226,7 @@ AI-written questions never reach students until a person approves them.
 |---|---|---|---|
 | More grades | 🟡 | Local | Groundwork done: each student sees only their grade. No Grade 7 content |
 | Open-source basics | 🟡 | Repo | MIT licence, CC BY-SA data licence and CONTRIBUTING exist |
-| Notifications | ⬜ | | |
+| Notifications | ⬜ | | Planned with the calendar (requests 18–24) |
 | School admin and class analytics | ⬜ | | |
 | Payments | ⬜ | | |
 
@@ -194,10 +243,26 @@ AI-written questions never reach students until a person approves them.
 |---|---|
 | Backup and restore of progress | ✅ |
 | Safe database upgrades, with an automatic backup first | ✅ |
+| Skill map for Maths, and the checks that tie questions to it | ✅ |
+| Topic-list matching (no AI) | ✅ |
+| Practice over several topics with difficulty, count and random order | ✅ |
+| Emoji marks and mistake reports, with the owner's reports page | ✅ |
+| Progress and mastery by subject | ✅ |
 | AWS deploy and teardown scripts, with skills | 🟡 (never run on real AWS) |
 
 ## Open points
 
 - **Biggest Phase 1 gap:** only one chapter of content exists. More chapters, including Sanskrit,
   would make the biggest practical difference.
-- **Next up:** Phase 2 content, since it needs no new code for plain MCQ and true/false chapters.
+- **Next up:** the calendar and reminders (requests 18–24), once the questions above are answered; then rewards (25).
+- **Content found wrong while testing:** a drafted Maths question uses "HCF" (highest common factor), which the Grade 6 book never uses; it says "common factors". Questions drafted from memory need checking against the books, and the new student reports are the way for you and Aarav to catch more.
+- **Reminders need decisions from you before any code:**
+  - **WhatsApp** needs a WhatsApp Business account through a provider such as Twilio or Meta. It costs
+    money, messages sent first must use pre-approved templates, and each parent has to agree to receive
+    them. Email works with the mailbox you already set up.
+  - **Snooze and turn-off links** only work if the phone can reach the app. This app runs on one Mac, so
+    a link in an email can't open from outside the home network unless the Mac is reachable (same Wi-Fi,
+    a tunnel, or later the cloud). Replying "SNOOZE" by WhatsApp or email needs the same.
+  - **Reminders only go out while the Mac is on and the app is running.**
+- **Rewards** need a design first: what earns them (days practised, answers, improvement), what they
+  are (badges, points, streaks, a parent-set treat), and how to avoid rewarding quick guessing.

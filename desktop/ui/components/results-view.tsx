@@ -1,13 +1,17 @@
 import { CheckCircle2, MinusCircle, XCircle } from "lucide-react";
 import type { ReactNode } from "react";
-import type { RoundResults } from "@/lib/types";
+import { useState } from "react";
+import type { Mark, RoundResults } from "@/lib/types";
 import { cheer, optionText } from "@/lib/format";
 import { Badge, Card, SectionTitle } from "./ui";
+import { MarkChips, QuestionMarks } from "./question-marks";
 
 /** The score and a question-by-question review. `whose` is "Your" for a student, "Aarav's" for a parent. */
 export function ResultsView({
-  r, whose, showCheer, actions,
-}: { r: RoundResults; whose: string; showCheer: boolean; actions?: ReactNode }) {
+  r, whose, showCheer, actions, markable = false,
+}: { r: RoundResults; whose: string; showCheer: boolean; actions?: ReactNode; markable?: boolean }) {
+  // The student can mark or report a question after seeing the answer; a parent only sees the marks.
+  const [marks, setMarks] = useState<Record<string, Mark[]>>(() => Object.fromEntries(r.items.map((i) => [i.id, i.my_marks ?? []])));
   return (
     <>
       <Card>
@@ -35,7 +39,7 @@ export function ResultsView({
               <Card>
                 <div className="flex gap-3">
                   <Icon className={`mt-0.5 h-5 w-5 shrink-0 ${tone}`} aria-label={skipped ? "Skipped" : i.is_correct ? "Correct" : "Wrong"} />
-                  <div className="min-w-0">
+                  <div className="min-w-0 flex-1">
                     <Badge tone="indigo">{i.sub_topic}</Badge>
                     <p className="mt-2 font-medium text-slate-900">{i.stem}</p>
                     <p className="mt-2 text-sm text-slate-700">
@@ -45,6 +49,11 @@ export function ResultsView({
                       <p className="mt-1 text-sm text-slate-700">Correct answer: <strong>{optionText(i.options, i.correct_answer)}</strong></p>
                     )}
                     <p className="mt-2 text-sm text-slate-500">{i.explanation}</p>
+                    {markable ? (
+                      <QuestionMarks questionId={i.id} marks={marks[i.id] ?? []} onChange={(m) => setMarks((all) => ({ ...all, [i.id]: m }))} />
+                    ) : (
+                      <MarkChips marks={marks[i.id] ?? []} />
+                    )}
                   </div>
                 </div>
               </Card>

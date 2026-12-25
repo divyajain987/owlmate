@@ -242,6 +242,61 @@ MIGRATIONS = [
     ALTER TABLE question_reviews ADD COLUMN method TEXT NOT NULL DEFAULT 'reviewed'
         CHECK (method IN ('reviewed', 'bulk'));
     """,
+    # v9: practice rounds over several chapters (kind 'custom'), and what a student says about a question.
+    # The rounds table is rebuilt because SQLite can't change a CHECK in place. The whole step runs in
+    # one transaction, so a failure leaves the database as it was.
+    # scope (custom rounds only) is JSON: {"subject", "chapters": [keys], "difficulty", "label"}.
+    # question_marks are the student's own emoji marks. question_feedback is what the owner reads:
+    # an "incorrect" report with the student's words, or an "out of syllabus" note. content_hash says
+    # which version of the question was reported, so a later edit doesn't hide that it was reported.
+    """
+    BEGIN;
+    CREATE TABLE rounds_v9 (
+        id              INTEGER PRIMARY KEY,
+        chapter_key     TEXT NOT NULL,
+        kind            TEXT NOT NULL CHECK (kind IN ('chapter', 'retry_wrong', 'custom')),
+        parent_round_id INTEGER REFERENCES rounds(id),
+        question_ids    TEXT NOT NULL,
+        started_at      TEXT NOT NULL,
+        finished_at     TEXT,
+        student_id      INTEGER REFERENCES students(id),
+        scope           TEXT
+    );
+    INSERT INTO rounds_v9 (id, chapter_key, kind, parent_round_id, question_ids, started_at, finished_at, student_id)
+        SELECT id, chapter_key, kind, parent_round_id, question_ids, started_at, finished_at, student_id
+        FROM rounds;
+    DROP TABLE rounds;
+    ALTER TABLE rounds_v9 RENAME TO rounds;
+    CREATE INDEX rounds_chapter ON rounds(chapter_key, started_at);
+    CREATE INDEX rounds_student ON rounds(student_id, chapter_key);
+
+    CREATE TABLE question_marks (
+        student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        question_id TEXT NOT NULL,
+        mark        TEXT NOT NULL CHECK (mark IN
+                        ('important', 'revisit', 'favourite', 'dont_know', 'out_of_syllabus', 'incorrect')),
+        created_at  TEXT NOT NULL,
+        PRIMARY KEY (student_id, question_id, mark)
+    );
+    CREATE INDEX question_marks_question ON question_marks(question_id, mark);
+
+    CREATE TABLE question_feedback (
+        id           INTEGER PRIMARY KEY,
+        student_id   INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        question_id  TEXT NOT NULL,
+        content_hash TEXT NOT NULL,
+        kind         TEXT NOT NULL CHECK (kind IN ('incorrect', 'out_of_syllabus')),
+        text         TEXT NOT NULL,
+        created_at   TEXT NOT NULL,
+        status       TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open', 'resolved')),
+        resolved_at  TEXT,
+        resolved_by  INTEGER REFERENCES admins(id) ON DELETE SET NULL,
+        owner_note   TEXT
+    );
+    CREATE INDEX question_feedback_status ON question_feedback(status, created_at);
+    CREATE INDEX question_feedback_question ON question_feedback(question_id);
+    COMMIT;
+    """,
 ]
 
 
@@ -281,10 +336,19 @@ def migrate(db_path: Path) -> int:
             )
         if 0 < version < len(MIGRATIONS):
             _backup_before_upgrade(conn, db_path, version)
-        for i in range(version, len(MIGRATIONS)):
-            with conn:
-                conn.executescript(MIGRATIONS[i])
-                conn.execute(f"PRAGMA user_version = {i + 1}")
+        # Foreign keys are off while the layout changes (rebuilding a table other tables point at needs
+        # that), and checked afterwards so a broken link is caught rather than carried on.
+        conn.execute("PRAGMA foreign_keys = OFF")
+        try:
+            for i in range(version, len(MIGRATIONS)):
+                with conn:
+                    conn.executescript(MIGRATIONS[i])
+                    conn.execute(f"PRAGMA user_version = {i + 1}")
+                broken = conn.execute("PRAGMA foreign_key_check").fetchall()
+                if broken:
+                    raise RuntimeError(f"Upgrade to v{i + 1} left {len(broken)} broken link(s) in the database")
+        finally:
+            conn.execute("PRAGMA foreign_keys = ON")
         return len(MIGRATIONS)
     finally:
         conn.close()

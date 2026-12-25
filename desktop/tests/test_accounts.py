@@ -332,7 +332,7 @@ def test_a_parent_only_sees_their_own_children(app, parent, client, mailer):
 
 def test_parent_sees_the_childs_progress_and_rounds(parent, client):
     r = client.post("/api/rounds", json={"chapter_key": CH}).json()
-    ids = [q["id"] for q in r["questions"]]
+    ids = sorted(q["id"] for q in r["questions"])  # the order shown is random
     for qid, choice in zip(ids, ["A", "A", "A", "B"]):
         client.post(f"/api/rounds/{r['round_id']}/answers", json={"question_id": qid, "chosen": choice})
     client.post(f"/api/rounds/{r['round_id']}/finish")

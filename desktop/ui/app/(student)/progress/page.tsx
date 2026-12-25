@@ -14,8 +14,12 @@ export default function ProgressPage() {
   if (!p) return <Loading />;
   return (
     <>
-      <PageHeader title="My progress" description="How practice is going, chapter by chapter and topic by topic." />
-      <ProgressView p={p} roundHref={(id) => `/results/?round=${id}`} />
+      <PageHeader title="My progress" description="How practice is going: overall, subject by subject, and topic by topic." />
+      <ProgressView
+        p={p}
+        roundHref={(id) => `/results/?round=${id}`}
+        load={(subject) => api.get<Progress>(`/progress${subject ? `?subject=${subject}` : ""}`)}
+      />
     </>
   );
 }

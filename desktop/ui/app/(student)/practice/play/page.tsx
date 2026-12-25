@@ -4,9 +4,10 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import clsx from "clsx";
 import { api } from "@/lib/api";
-import type { AnswerResult, ResultItem, RoundResults } from "@/lib/types";
+import type { AnswerResult, Mark, ResultItem, RoundResults } from "@/lib/types";
 import { optionText } from "@/lib/format";
 import { Alert, Badge, Button, Card, Loading, ProgressBar } from "@/components/ui";
+import { QuestionMarks } from "@/components/question-marks";
 
 export default function PlayPage() {
   const roundId = Number(useSearchParams().get("round"));
@@ -19,6 +20,7 @@ export default function PlayPage() {
   const [result, setResult] = useState<AnswerResult | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [marks, setMarks] = useState<Record<string, Mark[]>>({});
   const nextRef = useRef<HTMLButtonElement>(null);
 
   const finish = useCallback(async () => {
@@ -39,6 +41,7 @@ export default function PlayPage() {
         const pending = r.items.filter((i) => i.chosen === null);
         setRound(r);
         setTodo(pending);
+        setMarks(Object.fromEntries(r.items.map((i) => [i.id, i.my_marks ?? []])));
         if (!pending.length) finish();
       })
       .catch((e) => setError(e.message));
@@ -75,6 +78,9 @@ export default function PlayPage() {
   useEffect(() => {
     const onKey = (ev: KeyboardEvent) => {
       if (ev.metaKey || ev.ctrlKey || ev.altKey || !q) return;
+      // typing in the report box must not pick answers or move on
+      const t = ev.target;
+      if (t instanceof HTMLTextAreaElement || t instanceof HTMLInputElement || t instanceof HTMLSelectElement) return;
       const k = ev.key.toUpperCase();
       if (!result && q.options.some((o) => o.key === k)) { ev.preventDefault(); choose(k); }
       else if (result && ev.key === "Enter" && !(document.activeElement instanceof HTMLButtonElement) && !ev.repeat) {
@@ -154,6 +160,13 @@ export default function PlayPage() {
             <Button ref={nextRef} onClick={next} className="mt-4">{last ? "See my results" : "Next question"}</Button>
           </div>
         )}
+
+        <QuestionMarks
+          key={q.id}
+          questionId={q.id}
+          marks={marks[q.id] ?? []}
+          onChange={(m) => setMarks((all) => ({ ...all, [q.id]: m }))}
+        />
       </Card>
 
       <p className="mt-3 text-xs text-slate-500">

@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import random
 import re
 import secrets
 import sqlite3
@@ -24,15 +25,37 @@ from . import students as st
 from .config import Settings
 from .grading import NotGradable, grade
 from .mailer import MailError, Mailer, SmtpMailer
-from .qbank import PENDING_REVIEW, SUBJECT_NAMES, QuestionBank, is_draft, load_bank, public_question
+from .qbank import (
+    PENDING_REVIEW, PRACTICE_TYPES, SUBJECT_NAMES, QuestionBank, chapter_key, is_draft, load_bank, public_question,
+)
+from .topics import MAX_TEXT_CHARS, match_topics
 
+# What a student can mark a question with. "incorrect" is not set directly: it comes with a written report.
+MARKS = ("important", "revisit", "favourite", "dont_know", "out_of_syllabus", "incorrect")
+DIFFICULTIES = ("easy", "medium", "hard")
 WEAK_BELOW = 0.6  # a sub-topic is "weak" when under 60% of its questions were last answered right
 
 
 class NewRound(BaseModel):
-    chapter_key: str | None = None
+    chapter_key: str | None = None  # one chapter (older clients); chapter_keys is the general form
+    chapter_keys: list[str] | None = Field(default=None, max_length=60)
     kind: Literal["chapter", "retry_wrong"] = "chapter"
     from_round_id: int | None = None  # required for retry_wrong
+    difficulty: Literal["any", "easy", "medium", "hard"] = "any"
+    count: int | None = Field(default=None, ge=1, le=100)  # how many questions; None = every one
+
+
+class TopicsMatchIn(BaseModel):
+    subject: str = Field(max_length=30)
+    text: str = Field(max_length=MAX_TEXT_CHARS)
+
+
+class ReportIn(BaseModel):
+    text: str = Field(max_length=2000)
+
+
+class ResolveReportIn(BaseModel):
+    note: str = Field(default="", max_length=1000)
 
 
 class AnswerIn(BaseModel):
@@ -289,11 +312,28 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                     "explanation": q["explanation"],
                 }
             )
+        marks: dict[str, list[str]] = defaultdict(list)
+        if row["student_id"] is not None:
+            for m in conn.execute(
+                "SELECT question_id, mark FROM question_marks WHERE student_id = ? ORDER BY mark",
+                (row["student_id"],),
+            ):
+                marks[m["question_id"]].append(m["mark"])
+        for item in items:  # (item["marks"] is how many points the question is worth)
+            item["my_marks"] = marks.get(item["id"], [])
         correct = sum(1 for i in items if i["is_correct"])
         ch = bank().chapter(row["chapter_key"])
+        scope = json.loads(row["scope"]) if row["scope"] else None
+        if scope:  # a round over several chapters: one label for all of them
+            chapter_info: dict[str, Any] = {
+                "key": "custom", "title": scope["label"], "subject": scope["subject"],
+                "chapters": scope["chapters"], "difficulty": scope["difficulty"], "count": scope.get("count"),
+            }
+        else:
+            chapter_info = ch.summary(approved_ids(conn)) if ch else {"key": row["chapter_key"], "title": row["chapter_key"]}
         return {
             "round_id": row["id"],
-            "chapter": ch.summary(approved_ids(conn)) if ch else {"key": row["chapter_key"], "title": row["chapter_key"]},
+            "chapter": chapter_info,
             "kind": row["kind"],
             "started_at": row["started_at"],
             "finished_at": row["finished_at"],
@@ -593,43 +633,88 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     def chapters(student: sqlite3.Row = Depends(current_child)) -> list[dict[str, Any]]:
         with db.session(settings.db_path) as conn:
             approved = approved_ids(conn)
-        out = [ch.summary(approved) for ch in bank().chapters.values() if ch.grade == student["grade"]]
+        out = []
+        for ch in bank().chapters.values():
+            if ch.grade != student["grade"]:
+                continue
+            live = ch.live_questions(approved)
+            out.append({
+                **ch.summary(approved),
+                "by_difficulty": {d: sum(1 for q in live if q["difficulty"] == d) for d in DIFFICULTIES},
+            })
         return [c for c in out if c["practice_count"] > 0]  # nothing to practise yet (e.g. all drafts): hidden
 
     @app.post("/api/rounds", status_code=201)
     def start_round(body: NewRound, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
+        scope: dict[str, Any] | None = None
         with db.session(settings.db_path) as conn:
+            approved = approved_ids(conn)
             if body.kind == "retry_wrong":
                 if body.from_round_id is None:
                     raise HTTPException(422, "from_round_id is needed to retry wrong answers")
                 parent = get_round(conn, body.from_round_id, student)
                 results = round_results(conn, parent)
                 qids = [i["id"] for i in results["items"] if not i["is_correct"]]
-                chapter_key = parent["chapter_key"]
+                chapter_key_ = parent["chapter_key"]
+                scope = json.loads(parent["scope"]) if parent["scope"] else None
+                kind = "retry_wrong"
                 if not qids:
                     raise HTTPException(409, "Nothing to retry: every answer in that round was right")
             else:
-                ch = bank().chapter(body.chapter_key or "")
-                if ch is None:
-                    raise HTTPException(404, "No such chapter")
-                qids = [q["id"] for q in ch.live_questions(approved_ids(conn))]
-                chapter_key = ch.key
-                if not qids:
-                    raise HTTPException(409, "This chapter has no MCQ or true/false questions yet")
+                keys = list(dict.fromkeys(body.chapter_keys or ([body.chapter_key] if body.chapter_key else [])))
+                if not keys:
+                    raise HTTPException(422, "Pick at least one topic")
+                picked = []
+                for key in keys:
+                    ch = bank().chapter(key)
+                    if ch is None or ch.grade != student["grade"]:
+                        raise HTTPException(404, "No such chapter")
+                    picked.append(ch)
+                if len({c.subject for c in picked}) > 1:
+                    raise HTTPException(422, "Pick topics from one subject at a time")
+                picked.sort(key=lambda c: c.chapter_no)
+                pool = [q for c in picked for q in c.live_questions(approved)]
+                if body.difficulty != "any":
+                    pool = [q for q in pool if q["difficulty"] == body.difficulty]
+                if not pool:
+                    raise HTTPException(409, (
+                        "These topics have no MCQ or true/false questions yet" if body.difficulty == "any"
+                        else f"These topics have no {body.difficulty} questions yet. Try another level or Any."))
+                everything = body.count is None or body.count >= len(pool)
+                if body.count is not None and body.count < len(pool):
+                    # a random sample, so repeat rounds don't always start with the same questions
+                    keep = sorted(random.sample(range(len(pool)), body.count))
+                    pool = [pool[i] for i in keep]
+                if body.difficulty == "any":
+                    random.shuffle(pool)  # "Any" shows the questions in random order
+                qids = [q["id"] for q in pool]
+                chapter_key_ = picked[0].key
+                single_full = len(picked) == 1 and body.difficulty == "any" and everything
+                kind = "chapter" if single_full else "custom"
+                if kind == "custom":
+                    subject_name = SUBJECT_NAMES.get(picked[0].subject, picked[0].subject)
+                    names = ", ".join(c.title for c in picked) if len(picked) <= 2 else f"{len(picked)} topics"
+                    label = f"{subject_name}: {names}" + ("" if body.difficulty == "any" else f" · {body.difficulty}")
+                    scope = {"subject": picked[0].subject, "chapters": [c.key for c in picked],
+                             "difficulty": body.difficulty, "count": body.count, "label": label}
 
             cur = conn.execute(
                 "INSERT INTO rounds (chapter_key, kind, parent_round_id, question_ids, started_at,"
-                " student_id) VALUES (?, ?, ?, ?, ?, ?)",
-                (chapter_key, body.kind, body.from_round_id, json.dumps(qids), db.now(), student["id"]),
+                " student_id, scope) VALUES (?, ?, ?, ?, ?, ?, ?)",
+                (chapter_key_, kind, body.from_round_id, json.dumps(qids), db.now(), student["id"],
+                 json.dumps(scope) if scope else None),
             )
             round_id = cur.lastrowid
-        ch = bank().chapter(chapter_key)
-        with db.session(settings.db_path) as conn:
-            approved = approved_ids(conn)
+            ch = bank().chapter(chapter_key_)
+            chapter_info = (
+                {"key": "custom", "title": scope["label"], "subject": scope["subject"],
+                 "chapters": scope["chapters"], "difficulty": scope["difficulty"], "count": scope.get("count")}
+                if scope else (ch.summary(approved) if ch else None)
+            )
         return {
             "round_id": round_id,
-            "kind": body.kind,
-            "chapter": ch.summary(approved) if ch else None,
+            "kind": kind,
+            "chapter": chapter_info,
             "questions": [public_question(bank().questions[q]) for q in qids],
         }
 
@@ -684,8 +769,15 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                     item["explanation"] = None
         return r
 
-    def build_progress(student: sqlite3.Row) -> dict[str, Any]:
-        """One student's progress. Used by the student's own page and by their parent's view."""
+    def question_subject(qid: str) -> str | None:
+        q = bank().questions.get(qid)
+        return q["subject"] if q else None
+
+    def build_progress(student: sqlite3.Row, subject: str | None = None) -> dict[str, Any]:
+        """One student's progress. Used by the student's own page and by their parent's view.
+
+        With a subject, everything (answers, days, rounds, chapters, mastery) is about that subject only.
+        The `subjects` list is always for all subjects, so a page can offer the tabs."""
         sid = student["id"]
         with db.session(settings.db_path) as conn:
             rounds = conn.execute(
@@ -693,39 +785,62 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                 " ORDER BY finished_at, id",
                 (sid,),
             ).fetchall()
-            mine = "FROM answers a JOIN rounds r ON r.id = a.round_id WHERE r.student_id = ?"
-            # Latest answer per question, across all of this student's rounds.
-            latest = {
-                r["question_id"]: bool(r["is_correct"])
-                for r in conn.execute(
-                    f"SELECT a.question_id, a.is_correct {mine} ORDER BY a.answered_at, a.rowid",
-                    (sid,),
-                )
-            }
-            days = conn.execute(
-                f"SELECT COUNT(DISTINCT substr(a.answered_at, 1, 10)) {mine}", (sid,)
-            ).fetchone()[0]
-            total_answers = conn.execute(f"SELECT COUNT(*) {mine}", (sid,)).fetchone()[0]
-            stamps = [r[0] for r in conn.execute(f"SELECT a.answered_at {mine}", (sid,))]
+            answers_all = conn.execute(
+                "SELECT a.question_id, a.is_correct, a.answered_at FROM answers a"
+                " JOIN rounds r ON r.id = a.round_id WHERE r.student_id = ?"
+                " ORDER BY a.answered_at, a.rowid",
+                (sid,),
+            ).fetchall()
             approved = approved_ids(conn)
-            by_chapter: dict[str, list[dict[str, Any]]] = defaultdict(list)
-            history: list[dict[str, Any]] = []
-            for r in rounds:
-                res = round_results(conn, r)
+            finished = [(r, round_results(conn, r)) for r in rounds]
+
+        # Latest answer per question, across all of this student's rounds.
+        latest_all = {a["question_id"]: bool(a["is_correct"]) for a in answers_all}
+        scoped = [a for a in answers_all if subject is None or question_subject(a["question_id"]) == subject]
+        latest = {a["question_id"]: bool(a["is_correct"]) for a in scoped}
+        days = len({a["answered_at"][:10] for a in scoped})
+        stamps = [a["answered_at"] for a in scoped]
+
+        by_chapter: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        history: list[dict[str, Any]] = []
+        for r, res in finished:
+            scope = json.loads(r["scope"]) if r["scope"] else None
+            home = bank().chapter(r["chapter_key"])
+            round_subject = scope["subject"] if scope else (home.subject if home else None)
+            if subject is not None and round_subject != subject:
+                continue
+            if scope:
+                # A round over several chapters counts for each chapter by the questions it had from it.
+                per: dict[str, list[int]] = defaultdict(lambda: [0, 0])
+                for item in res["items"]:
+                    q = bank().questions.get(item["id"])
+                    if q is not None:
+                        key = chapter_key(q["grade"], q["subject"], q["chapter_no"])
+                        per[key][1] += 1
+                        per[key][0] += 1 if item["is_correct"] else 0
+                for key, (right, total) in per.items():
+                    by_chapter[key].append({
+                        "round_id": res["round_id"], "kind": r["kind"],
+                        "percent": round(100 * right / total) if total else 0,
+                    })
+            else:
                 by_chapter[r["chapter_key"]].append(res)
-                history.append({
-                    "round_id": res["round_id"], "finished_at": res["finished_at"], "kind": res["kind"],
-                    "chapter_key": r["chapter_key"], "chapter_title": res["chapter"].get("title"),
-                    "correct": res["correct"], "total": res["total"], "percent": res["percent"],
-                })
+            history.append({
+                "round_id": res["round_id"], "finished_at": res["finished_at"], "kind": res["kind"],
+                "chapter_key": r["chapter_key"], "chapter_title": res["chapter"].get("title"),
+                "subject": round_subject,
+                "correct": res["correct"], "total": res["total"], "percent": res["percent"],
+            })
 
         out = []
         for ch in bank().chapters.values():
+            if subject is not None and ch.subject != subject:
+                continue
             played = by_chapter.get(ch.key, [])
             live = ch.live_questions(approved)
             if (ch.grade != student["grade"] or not live) and not played:
                 continue
-            full = [r for r in played if r["kind"] == "chapter"]
+            full = [r for r in played if r["kind"] in ("chapter", "custom")]
             topics: dict[str, list[bool]] = defaultdict(list)
             totals: dict[str, int] = defaultdict(int)
             for q in live:
@@ -759,15 +874,160 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                     ],
                 }
             )
+
+        subjects = []
+        for subj in dict.fromkeys(c.subject for c in bank().chapters.values() if c.grade == student["grade"]):
+            live = [q for c in bank().chapters.values() if c.subject == subj and c.grade == student["grade"]
+                    for q in c.live_questions(approved)]
+            if not live:
+                continue
+            subjects.append({
+                "subject": subj,
+                "subject_name": SUBJECT_NAMES.get(subj, subj),
+                "topics": len({q["chapter_no"] for q in live}),
+                "practice_count": len(live),
+                "seen": sum(1 for q in live if q["id"] in latest_all),
+                "mastered": sum(1 for q in live if latest_all.get(q["id"])),
+                "answers": sum(1 for a in answers_all if question_subject(a["question_id"]) == subj),
+            })
         return {
-            "days_practised": days, "answers": total_answers, "chapters": out,
+            "subject": subject,
+            "subjects": subjects,
+            "days_practised": days, "answers": len(scoped), "chapters": out,
             "history": history[-60:],  # finished rounds, oldest first: the score-over-time chart
             "activity": daily_activity(stamps, 28),
         }
 
+    def subject_filter(subject: str | None) -> str | None:
+        if subject is not None and subject not in SUBJECT_NAMES:
+            raise HTTPException(422, "No such subject")
+        return subject
+
     @app.get("/api/progress")
-    def progress(student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
-        return build_progress(student)
+    def progress(subject: str | None = None, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
+        return build_progress(student, subject_filter(subject))
+
+    # ---- API: marks and reports on questions (students) ---------------------------------------
+
+    def marks_of(conn: sqlite3.Connection, student_id: int, qid: str) -> list[str]:
+        return [
+            r["mark"] for r in conn.execute(
+                "SELECT mark FROM question_marks WHERE student_id = ? AND question_id = ? ORDER BY mark",
+                (student_id, qid),
+            )
+        ]
+
+    def markable_question(conn: sqlite3.Connection, student: sqlite3.Row, qid: str) -> dict[str, Any]:
+        """A question this student could be shown: right grade, practice type, approved if it was a draft."""
+        q = bank().questions.get(qid)
+        if (
+            q is None or q["grade"] != student["grade"] or q["type"] not in PRACTICE_TYPES
+            or (is_draft(q) and qid not in approved_ids(conn))
+        ):
+            raise HTTPException(404, "No such question")
+        return q
+
+    def known_mark(mark: str) -> str:
+        if mark not in MARKS:
+            raise HTTPException(404, "No such mark")
+        return mark
+
+    @app.put("/api/questions/{question_id}/marks/{mark}")
+    def set_mark(
+        question_id: str, mark: str, student: sqlite3.Row = Depends(current_child)
+    ) -> dict[str, Any]:
+        known_mark(mark)
+        if mark == "incorrect":
+            raise HTTPException(422, "To say a question is wrong, send a report that says what is wrong")
+        with db.session(settings.db_path) as conn:
+            markable_question(conn, student, question_id)
+            conn.execute(
+                "INSERT OR IGNORE INTO question_marks (student_id, question_id, mark, created_at)"
+                " VALUES (?, ?, ?, ?)",
+                (student["id"], question_id, mark, db.now()),
+            )
+            if mark == "out_of_syllabus" and conn.execute(
+                "SELECT 1 FROM question_feedback WHERE student_id = ? AND question_id = ?"
+                " AND kind = 'out_of_syllabus' AND status = 'open'",
+                (student["id"], question_id),
+            ).fetchone() is None:
+                conn.execute(
+                    "INSERT INTO question_feedback (student_id, question_id, content_hash, kind, text, created_at)"
+                    " VALUES (?, ?, ?, 'out_of_syllabus', '', ?)",
+                    (student["id"], question_id, bank().hashes[question_id], db.now()),
+                )
+            return {"marks": marks_of(conn, student["id"], question_id)}
+
+    @app.delete("/api/questions/{question_id}/marks/{mark}")
+    def clear_mark(
+        question_id: str, mark: str, student: sqlite3.Row = Depends(current_child)
+    ) -> dict[str, Any]:
+        known_mark(mark)
+        with db.session(settings.db_path) as conn:
+            markable_question(conn, student, question_id)
+            conn.execute(
+                "DELETE FROM question_marks WHERE student_id = ? AND question_id = ? AND mark = ?",
+                (student["id"], question_id, mark),
+            )
+            if mark == "out_of_syllabus":  # they changed their mind before the owner looked
+                conn.execute(
+                    "DELETE FROM question_feedback WHERE student_id = ? AND question_id = ?"
+                    " AND kind = 'out_of_syllabus' AND status = 'open'",
+                    (student["id"], question_id),
+                )
+            # An "incorrect" report that was already sent stays on record for the owner.
+            return {"marks": marks_of(conn, student["id"], question_id)}
+
+    @app.post("/api/questions/{question_id}/report", status_code=201)
+    def report_question(
+        question_id: str, body: ReportIn, student: sqlite3.Row = Depends(current_child)
+    ) -> dict[str, Any]:
+        text = body.text.strip()
+        if len(text) < 5:
+            raise HTTPException(422, "Please say what is wrong, in a few words at least.")
+        with db.session(settings.db_path) as conn:
+            markable_question(conn, student, question_id)
+            open_reports = conn.execute(
+                "SELECT COUNT(*) FROM question_feedback WHERE student_id = ? AND question_id = ?"
+                " AND kind = 'incorrect' AND status = 'open'",
+                (student["id"], question_id),
+            ).fetchone()[0]
+            if open_reports >= 3:
+                raise HTTPException(409, "You have already sent a few reports about this question. Thank you!")
+            conn.execute(
+                "INSERT OR IGNORE INTO question_marks (student_id, question_id, mark, created_at)"
+                " VALUES (?, ?, 'incorrect', ?)",
+                (student["id"], question_id, db.now()),
+            )
+            conn.execute(
+                "INSERT INTO question_feedback (student_id, question_id, content_hash, kind, text, created_at)"
+                " VALUES (?, ?, ?, 'incorrect', ?, ?)",
+                (student["id"], question_id, bank().hashes[question_id], text, db.now()),
+            )
+            return {"marks": marks_of(conn, student["id"], question_id)}
+
+    # ---- API: a pasted list of topics ----------------------------------------------------------
+
+    @app.post("/api/topics/match")
+    def topics_match(body: TopicsMatchIn, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
+        """Which of one subject's chapters a pasted or uploaded list of topics is about. It only
+        suggests: the student sees the result and chooses. No AI, and nothing is saved."""
+        if body.subject not in SUBJECT_NAMES:
+            raise HTTPException(422, "No such subject")
+        if not body.text.strip():
+            raise HTTPException(422, "Paste or upload the topics first")
+        with db.session(settings.db_path) as conn:
+            approved = approved_ids(conn)
+        chapters = []
+        for ch in bank().chapters.values():
+            if ch.grade == student["grade"] and ch.subject == body.subject:
+                live = ch.live_questions(approved)
+                if live:
+                    chapters.append({
+                        "key": ch.key, "chapter_no": ch.chapter_no, "title": ch.title,
+                        "sub_topics": sorted({q["sub_topic"] for q in live}),
+                    })
+        return match_topics(body.text, chapters)
 
     # ---- API: parent area --------------------------------------------------------------------
     # Everything here needs a parent session. A child's session gets "403 This page is for parents".
@@ -902,10 +1162,12 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             return child_summary(conn, child_of(conn, parent, child_id))
 
     @app.get("/api/parent/children/{child_id}/progress")
-    def child_progress(child_id: int, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+    def child_progress(
+        child_id: int, subject: str | None = None, parent: sqlite3.Row = Depends(current_parent)
+    ) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
             child = child_of(conn, parent, child_id)
-        return {"child": st.public_child(child), **build_progress(child)}
+        return {"child": st.public_child(child), **build_progress(child, subject_filter(subject))}
 
     @app.get("/api/parent/children/{child_id}/rounds/{round_id}")
     def child_round(
@@ -1286,7 +1548,10 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             counts[decided.get(q["id"], "pending")] += 1
         with db.session(settings.db_path) as conn:
             in_bulk = len({q["id"] for q in drafts} & bulk_ids(conn))
+        with db.session(settings.db_path) as conn:
+            open_reports = conn.execute("SELECT COUNT(*) FROM question_feedback WHERE status = 'open'").fetchone()[0]
         return {
+            "reports": {"open": open_reports},
             "review": {"drafts": len(drafts), **counts, "approved_in_bulk": in_bulk},
             "library": {
                 "total": sum(r["n"] for r in sources),
@@ -1294,6 +1559,58 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
                 "by_kind": {k: sum(r["n"] for r in sources if r["kind"] == k) for k in LIBRARY_KINDS},
             },
         }
+
+    def report_view(conn: sqlite3.Connection, row: sqlite3.Row) -> dict[str, Any]:
+        q = bank().questions.get(row["question_id"])
+        who = conn.execute("SELECT first_name, grade FROM students WHERE id = ?", (row["student_id"],)).fetchone()
+        ch = bank().chapter(chapter_key(q["grade"], q["subject"], q["chapter_no"])) if q else None
+        same = conn.execute(
+            "SELECT COUNT(*) FROM question_feedback WHERE question_id = ? AND kind = ? AND status = 'open'",
+            (row["question_id"], row["kind"]),
+        ).fetchone()[0]
+        return {
+            "id": row["id"], "kind": row["kind"], "text": row["text"], "status": row["status"],
+            "created_at": row["created_at"], "resolved_at": row["resolved_at"], "owner_note": row["owner_note"],
+            "reporter": {"first_name": who["first_name"], "grade": who["grade"]} if who else None,
+            "open_for_question": same,
+            "changed_since": q is not None and bank().hashes.get(row["question_id"]) != row["content_hash"],
+            "question": None if q is None else {
+                "id": q["id"], "stem": q["stem"], "options": q.get("options", []),
+                "correct_answer": q["correct_answer"], "explanation": q["explanation"],
+                "sub_topic": q["sub_topic"], "difficulty": q["difficulty"],
+                "subject_name": SUBJECT_NAMES.get(q["subject"], q["subject"]),
+                "chapter_no": q["chapter_no"], "chapter_title": ch.title if ch else None,
+                "chapter_key": ch.key if ch else None,
+            },
+        }
+
+    @app.get("/api/admin/reports")
+    def reports_list(
+        status: Literal["open", "resolved", "all"] = "open", _: sqlite3.Row = Depends(current_admin)
+    ) -> list[dict[str, Any]]:
+        where = "" if status == "all" else "WHERE status = ?"
+        with db.session(settings.db_path) as conn:
+            rows = conn.execute(
+                f"SELECT * FROM question_feedback {where} ORDER BY (kind = 'incorrect') DESC, id DESC LIMIT 500",
+                () if status == "all" else (status,),
+            ).fetchall()
+            return [report_view(conn, r) for r in rows]
+
+    @app.post("/api/admin/reports/{report_id}/resolve")
+    def report_resolve(
+        report_id: int, body: ResolveReportIn, admin: sqlite3.Row = Depends(current_admin)
+    ) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            row = conn.execute("SELECT * FROM question_feedback WHERE id = ?", (report_id,)).fetchone()
+            if row is None:
+                raise HTTPException(404, "No such report")
+            if row["status"] == "open":
+                conn.execute(
+                    "UPDATE question_feedback SET status = 'resolved', resolved_at = ?, resolved_by = ?,"
+                    " owner_note = ? WHERE id = ?",
+                    (db.now(), admin["id"], body.note.strip() or None, report_id),
+                )
+            return report_view(conn, conn.execute("SELECT * FROM question_feedback WHERE id = ?", (report_id,)).fetchone())
 
     @app.get("/api/admin/library")
     def library_list(_: sqlite3.Row = Depends(current_admin)) -> list[dict[str, Any]]:

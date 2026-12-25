@@ -62,6 +62,7 @@ export interface Source {
 }
 
 export interface AdminSummary {
+  reports: { open: number };
   review: { drafts: number; pending: number; approved: number; rejected: number; approved_in_bulk: number };
   library: { total: number; needs_ocr: number; by_kind: Record<string, number> };
 }
@@ -76,6 +77,37 @@ export interface Chapter {
   title: string;
   practice_count: number;
   later_count: number;
+  by_difficulty?: Record<Difficulty, number>; // only from /chapters
+}
+
+export type Difficulty = "easy" | "medium" | "hard";
+export type DifficultyChoice = "any" | Difficulty;
+
+/** What a student can mark a question with. "incorrect" comes with a written report. */
+export type Mark = "important" | "revisit" | "favourite" | "dont_know" | "out_of_syllabus" | "incorrect";
+
+export interface TopicMatch {
+  matched: { key: string; chapter_no: number; title: string; because: string[] }[];
+  ambiguous: { text: string; candidates: { key: string; chapter_no: number; title: string }[] }[];
+  not_found: string[];
+}
+
+export interface Report {
+  id: number;
+  kind: "incorrect" | "out_of_syllabus";
+  text: string;
+  status: "open" | "resolved";
+  created_at: string;
+  resolved_at: string | null;
+  owner_note: string | null;
+  reporter: { first_name: string; grade: number } | null;
+  open_for_question: number;
+  changed_since: boolean;
+  question: {
+    id: string; stem: string; options: Option[]; correct_answer: string; explanation: string;
+    sub_topic: string; difficulty: string; subject_name: string; chapter_no: number;
+    chapter_title: string | null; chapter_key: string | null;
+  } | null;
 }
 
 export interface ReviewChapter extends Chapter {
@@ -122,9 +154,11 @@ export interface Question {
   marks: number;
 }
 
+export type RoundKind = "chapter" | "retry_wrong" | "custom";
+
 export interface RoundStart {
   round_id: number;
-  kind: "chapter" | "retry_wrong";
+  kind: RoundKind;
   chapter: Chapter | null;
   questions: Question[];
 }
@@ -136,6 +170,7 @@ export interface AnswerResult {
 }
 
 export interface ResultItem extends Question {
+  my_marks: Mark[]; // the student's emoji marks (marks, from Question, is the points it is worth)
   chosen: string | null;
   is_correct: boolean | null;
   correct_answer: string;
@@ -144,8 +179,11 @@ export interface ResultItem extends Question {
 
 export interface RoundResults {
   round_id: number;
-  chapter: Partial<Chapter> & { key: string; title: string };
-  kind: "chapter" | "retry_wrong";
+  chapter: Partial<Chapter> & {
+    key: string; title: string;
+    chapters?: string[]; difficulty?: DifficultyChoice; count?: number | null; // a round over several topics
+  };
+  kind: RoundKind;
   started_at: string;
   finished_at: string | null;
   total: number;
@@ -178,15 +216,28 @@ export interface ChapterProgress extends Chapter {
 export interface HistoryItem {
   round_id: number;
   finished_at: string;
-  kind: "chapter" | "retry_wrong";
+  kind: RoundKind;
   chapter_key: string;
   chapter_title: string;
+  subject: string | null;
   correct: number;
   total: number;
   percent: number;
 }
 
+export interface SubjectSummary {
+  subject: string;
+  subject_name: string;
+  topics: number;
+  practice_count: number;
+  seen: number;
+  mastered: number;
+  answers: number;
+}
+
 export interface Progress {
+  subject: string | null; // the subject this view is limited to, or null for everything
+  subjects: SubjectSummary[]; // always every subject, so a page can offer tabs
   days_practised: number;
   answers: number;
   chapters: ChapterProgress[];
