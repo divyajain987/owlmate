@@ -261,3 +261,88 @@ export interface BackupFile {
   name: string;
   bytes: number;
 }
+
+// ---- the academic calendar (part of the Study plan), alerts and reminders ----------------------
+
+export type EventKind = "exam" | "holiday" | "event";
+export type MuteAction = "snooze_1" | "snooze_3" | "snooze_7" | "disable" | "enable";
+
+export interface ReminderState {
+  state: "on" | "snoozed" | "off";
+  snoozed_until: string | null;
+}
+
+export interface CalendarEvent {
+  id: number;
+  kind: EventKind;
+  kind_name: string;
+  title: string;
+  start_date: string; // 2026-03-05
+  end_date: string;
+  student_id: number | null; // null: every child
+  child_name: string | null;
+  subject: string | null;
+  subject_name: string | null;
+  chapters: { key: string; chapter_no: number; title: string }[];
+  notes: string | null;
+  reminders?: ReminderState; // exams, in the parent's view only
+}
+
+export interface EventForm {
+  kind: EventKind;
+  title: string;
+  start_date: string;
+  end_date: string;
+  student_id: number | null;
+  subject: string | null;
+  chapter_keys: string[];
+  notes: string;
+}
+
+export interface Topic {
+  key: string;
+  grade: number;
+  subject: string;
+  subject_name: string;
+  chapter_no: number;
+  title: string;
+}
+
+export interface ImportPreview {
+  events: { kind: EventKind; title: string; start_date: string; end_date: string; subject: string | null; notes: string | null }[];
+  problems: { row: number; message: string }[];
+  duplicates: number;
+  created: number;
+}
+
+export interface AlertItem {
+  id: number;
+  kind: "exam_soon" | "low_preparation" | "no_practice";
+  title: string;
+  body: string;
+  read: boolean;
+  created_at: string;
+  event_id: number;
+  event_title: string;
+  event_start: string;
+  child_name: string;
+}
+
+export interface NotifySettings {
+  phone: string | null;
+  notify_email: boolean;
+  notify_whatsapp: boolean;
+  email_configured: boolean;
+  whatsapp_configured: boolean;
+  public_url: string;
+  links_only_work_on_this_computer: boolean;
+}
+
+export interface LinkInfo extends ReminderState {
+  title: string;
+  start_date: string;
+  end_date: string;
+  subject_name: string | null;
+  children: string[];
+  expired: boolean;
+}

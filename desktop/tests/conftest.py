@@ -78,6 +78,8 @@ def settings(tmp_path: Path, data_dir: Path) -> Settings:
         backup_dir=tmp_path / "var" / "backups",
         ui_dir=tmp_path / "no-ui",  # never the real build, so tests don't depend on having run npm
         library_dir=tmp_path / "library",  # never the real library of uploaded books
+        secret_path=tmp_path / "var" / "secret.key",  # never the real key that signs reminder links
+        public_url="http://owlmate.test",
     )
 
 

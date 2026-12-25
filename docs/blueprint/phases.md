@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 149 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 203 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -87,13 +87,13 @@ tried in a browser.
 | 15 | The owner reads and resolves reports | ✅ | Owner's "Student reports" page: read, see the question and its answer, add a note, mark as dealt with |
 | 16 | Progress page by subject and overall | ✅ | Overall plus one tab per subject, with the charts and tables for that subject. The parent's view has the same tabs |
 | 17 | Topic mastery by subject and overall | ✅ | Subject tab: every topic's colour. Overall tab: per subject, how many topics are strong or need practice |
-| 18 | A parent uploads an academic calendar per child (exam dates, holidays) | ⬜ | Needs the file formats you'll use (PDF, photo, spreadsheet) |
-| 19 | An editable calendar view to build a whole academic year | ⬜ | |
-| 20 | Parents can enter holidays | ⬜ | |
-| 21 | Students can view the calendar | ⬜ | Read only |
-| 22 | Reminders to parent and child before an exam, and when the student hasn't prepared or practised enough | ⬜ | Email first; WhatsApp needs a paid business account (see open points) |
-| 23 | The same alerts shown inside the app when a parent or child logs in | ⬜ | |
-| 24 | From the email or WhatsApp message: snooze, or turn off, until the event has passed | ⬜ | The link has to be reachable from a phone (see open points) |
+| 18 | A parent uploads an academic calendar per child (exam dates, holidays) | ✅ | Upload as CSV (a spreadsheet saved as CSV, or pasted), with a preview that names each bad row; day/month/year dates. A PDF or photo of a calendar ⬜ (needs OCR) |
+| 19 | An editable calendar view to build a whole academic year | ✅ | Month calendar with a date picker; click a day to add, edit or delete. Lives in **Study plan** for parents. Exams name the chapters they cover |
+| 20 | Parents can enter holidays | ✅ | Holidays and other dates, for one child or every child |
+| 21 | Students can view the calendar | ✅ | Read only, in the student's **Study plan** page |
+| 22 | Reminders to parent and child before an exam, and when the student hasn't prepared or practised enough | 🟡 | Email ✅: 7, 3, 1 days and the day before, plus "needs practice" messages (rules in the README). WhatsApp via Twilio is written and tested with a stand-in but **not tried on a real account**. The child gets in-app reminders only: children have no email or phone |
+| 23 | The same alerts shown inside the app when a parent or child logs in | ✅ | A reminders box at the top of every page after login, for parent and child |
+| 24 | From the email or WhatsApp message: snooze, or turn off, until the event has passed | 🟡 | Works: snooze 1, 3 or 7 days or turn off, from the email, the WhatsApp message or the app. The link only opens from a phone if the phone can reach this Mac (README, Reminders). Reminders go out only while the app is running |
 | 25 | A rewards system for students | ⬜ | Needs a design conversation first |
 
 ### The question bank request
@@ -191,7 +191,7 @@ paper can be generated for chosen chapters and downloaded.
 | Weakness diagnosis: AI explanation and reading suggestions | ⬜ | | |
 | NCERT scraper | ⬜ | | |
 | Textbook chunking and embeddings | ⬜ | | |
-| Study plan generator | ⬜ | | Cloud table exists, no code. "Soon" screens exist for students and parents |
+| Study plan generator | 🟡 | | The **academic calendar** half of Study plan is built (requests 18–24). The AI day-by-day plan ⬜; the cloud table exists, no code |
 
 ## Phase 4: Multimodal ingest and growing question bank
 
@@ -226,7 +226,7 @@ AI-written questions never reach students until a person approves them.
 |---|---|---|---|
 | More grades | 🟡 | Local | Groundwork done: each student sees only their grade. No Grade 7 content |
 | Open-source basics | 🟡 | Repo | MIT licence, CC BY-SA data licence and CONTRIBUTING exist |
-| Notifications | ⬜ | | Planned with the calendar (requests 18–24) |
+| Notifications | 🟡 | Local | Exam reminders by email and in the app work; WhatsApp is written but untried; no other kinds yet |
 | School admin and class analytics | ⬜ | | |
 | Payments | ⬜ | | |
 
@@ -245,6 +245,7 @@ AI-written questions never reach students until a person approves them.
 | Safe database upgrades, with an automatic backup first | ✅ |
 | Skill map for Maths, and the checks that tie questions to it | ✅ |
 | Topic-list matching (no AI) | ✅ |
+| Academic calendar, exam reminders and alerts (inside Study plan) | ✅ |
 | Practice over several topics with difficulty, count and random order | ✅ |
 | Emoji marks and mistake reports, with the owner's reports page | ✅ |
 | Progress and mastery by subject | ✅ |
@@ -254,15 +255,10 @@ AI-written questions never reach students until a person approves them.
 
 - **Biggest Phase 1 gap:** only one chapter of content exists. More chapters, including Sanskrit,
   would make the biggest practical difference.
-- **Next up:** the calendar and reminders (requests 18–24), once the questions above are answered; then rewards (25).
+- **Next up:** rewards (25), then the question bank (7). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
 - **Content found wrong while testing:** a drafted Maths question uses "HCF" (highest common factor), which the Grade 6 book never uses; it says "common factors". Questions drafted from memory need checking against the books, and the new student reports are the way for you and Aarav to catch more.
-- **Reminders need decisions from you before any code:**
-  - **WhatsApp** needs a WhatsApp Business account through a provider such as Twilio or Meta. It costs
-    money, messages sent first must use pre-approved templates, and each parent has to agree to receive
-    them. Email works with the mailbox you already set up.
-  - **Snooze and turn-off links** only work if the phone can reach the app. This app runs on one Mac, so
-    a link in an email can't open from outside the home network unless the Mac is reachable (same Wi-Fi,
-    a tunnel, or later the cloud). Replying "SNOOZE" by WhatsApp or email needs the same.
-  - **Reminders only go out while the Mac is on and the app is running.**
+- **Reminders were built with defaults you can change:** email first (WhatsApp built, off until set up),
+  reminders only while the app runs, and snooze links that use `OWLMATE_PUBLIC_URL` (this Mac only, unless
+  you set it up for your Wi-Fi). Say if you want a different choice.
 - **Rewards** need a design first: what earns them (days practised, answers, improvement), what they
   are (badges, points, streaks, a parent-set treat), and how to avoid rewarding quick guessing.

@@ -11,7 +11,7 @@ import secrets
 import sqlite3
 from urllib.parse import urlsplit
 from collections import defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Literal
 
@@ -20,7 +20,7 @@ from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import db
+from . import academic, db, reminders
 from . import students as st
 from .config import Settings
 from .grading import NotGradable, grade
@@ -29,6 +29,7 @@ from .qbank import (
     PENDING_REVIEW, PRACTICE_TYPES, SUBJECT_NAMES, QuestionBank, chapter_key, is_draft, load_bank, public_question,
 )
 from .topics import MAX_TEXT_CHARS, match_topics
+from .whatsapp import TwilioWhatsApp, WhatsApp
 
 # What a student can mark a question with. "incorrect" is not set directly: it comes with a written report.
 MARKS = ("important", "revisit", "favourite", "dont_know", "out_of_syllabus", "incorrect")
@@ -52,6 +53,33 @@ class TopicsMatchIn(BaseModel):
 
 class ReportIn(BaseModel):
     text: str = Field(max_length=2000)
+
+
+class EventIn(BaseModel):
+    kind: str = Field(max_length=20)
+    title: str = Field(max_length=300)
+    start_date: str = Field(max_length=20)
+    end_date: str | None = Field(default=None, max_length=20)
+    student_id: int | None = None  # None: every one of this parent's children
+    subject: str | None = Field(default=None, max_length=40)
+    chapter_keys: list[str] | None = Field(default=None, max_length=60)
+    notes: str | None = Field(default=None, max_length=2000)
+
+
+class ImportIn(BaseModel):
+    text: str = Field(max_length=academic.MAX_IMPORT_CHARS + 1000)
+    student_id: int | None = None
+    dry_run: bool = True
+
+
+class MuteIn(BaseModel):
+    action: Literal["snooze_1", "snooze_3", "snooze_7", "disable", "enable"]
+
+
+class NotifyPrefsIn(BaseModel):
+    phone: str | None = Field(default=None, max_length=30)
+    notify_email: bool = True
+    notify_whatsapp: bool = False
 
 
 class ResolveReportIn(BaseModel):
@@ -155,12 +183,16 @@ def daily_activity(stamps: list[str], days: int) -> list[dict[str, Any]]:
     return out
 
 
-def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -> FastAPI:
+def create_app(
+    settings: Settings | None = None, mailer: Mailer | None = None, whatsapp: WhatsApp | None = None,
+) -> FastAPI:
     settings = settings or Settings.from_env()
     db.migrate(settings.db_path)
     state: dict[str, QuestionBank] = {"bank": load_bank(settings.data_dir, settings.schema_path)}
     limiter = st.AttemptLimiter()
     mail: Mailer = mailer or SmtpMailer(settings.smtp)
+    chat: WhatsApp = whatsapp or TwilioWhatsApp(settings.whatsapp)
+    keys: dict[str, bytes] = {}
 
     app = FastAPI(title="OwlMate (local)", docs_url="/api/docs", openapi_url="/api/openapi.json")
 
@@ -1289,6 +1321,320 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         except MailError:
             pass
         return parent_session_info(updated)
+
+    # ---- API: academic calendar (part of the Study plan), reminders and alerts ------------------
+
+    def signing_key() -> bytes:
+        if "k" not in keys:
+            keys["k"] = reminders.load_secret(settings.secret_path)
+        return keys["k"]
+
+    def today() -> date:
+        return app.state.today()
+
+    def field_error(field: str, message: str) -> HTTPException:
+        return HTTPException(422, {"message": message, "fields": {field: message}})
+
+    def event_view(conn: sqlite3.Connection, e: sqlite3.Row, *, reminders_too: bool) -> dict[str, Any]:
+        chapter_keys = json.loads(e["chapter_keys"]) if e["chapter_keys"] else []
+        chapters = []
+        for k in chapter_keys:
+            ch = bank().chapter(k)
+            if ch is not None:
+                chapters.append({"key": k, "chapter_no": ch.chapter_no, "title": ch.title})
+        who = None
+        if e["student_id"] is not None:
+            row = conn.execute("SELECT first_name FROM students WHERE id = ?", (e["student_id"],)).fetchone()
+            who = row["first_name"] if row else None
+        out = {
+            "id": e["id"], "kind": e["kind"], "kind_name": academic.KIND_NAMES[e["kind"]], "title": e["title"],
+            "start_date": e["start_date"], "end_date": e["end_date"], "student_id": e["student_id"],
+            "child_name": who, "subject": e["subject"],
+            "subject_name": SUBJECT_NAMES.get(e["subject"]) if e["subject"] else None,
+            "chapters": chapters, "notes": e["notes"],
+        }
+        if reminders_too and e["kind"] == "exam":
+            out["reminders"] = reminders.mute_state(conn, e["id"], today())
+        return out
+
+    def checked_event(conn: sqlite3.Connection, parent: sqlite3.Row, body: EventIn) -> dict[str, Any]:
+        try:
+            values = academic.clean_event(body.model_dump())
+        except academic.EventError as exc:
+            raise field_error(exc.field, exc.message) from None
+        if body.student_id is not None:
+            if conn.execute("SELECT 1 FROM students WHERE id = ? AND parent_id = ?", (body.student_id, parent["id"])).fetchone() is None:
+                raise field_error("student_id", "Choose one of your children, or all of them.")
+        values["student_id"] = body.student_id
+        chapter_keys = None
+        if values["kind"] == "exam" and body.chapter_keys:
+            if values["subject"] is None:
+                raise field_error("subject", "Choose the subject before choosing its chapters.")
+            for key in body.chapter_keys:
+                ch = bank().chapter(key)
+                if ch is None or ch.subject != values["subject"]:
+                    raise field_error("chapter_keys", "Those chapters aren't all in the chosen subject.")
+            chapter_keys = json.dumps(list(dict.fromkeys(body.chapter_keys)))
+        values["chapter_keys"] = chapter_keys
+        return values
+
+    def own_event(conn: sqlite3.Connection, parent: sqlite3.Row, event_id: int) -> sqlite3.Row:
+        row = conn.execute(
+            "SELECT * FROM calendar_events WHERE id = ? AND parent_id = ?", (event_id, parent["id"])
+        ).fetchone()
+        if row is None:
+            raise HTTPException(404, "No such calendar entry")
+        return row
+
+    def insert_event(conn: sqlite3.Connection, parent: sqlite3.Row, values: dict[str, Any]) -> int:
+        count = conn.execute("SELECT COUNT(*) FROM calendar_events WHERE parent_id = ?", (parent["id"],)).fetchone()[0]
+        if count >= academic.MAX_EVENTS_PER_PARENT:
+            raise HTTPException(409, f"The calendar is full ({academic.MAX_EVENTS_PER_PARENT} entries).")
+        stamp = db.now()
+        cur = conn.execute(
+            "INSERT INTO calendar_events (parent_id, student_id, kind, title, start_date, end_date, subject,"
+            " chapter_keys, notes, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (parent["id"], values["student_id"], values["kind"], values["title"], values["start_date"],
+             values["end_date"], values["subject"], values["chapter_keys"], values["notes"], stamp, stamp),
+        )
+        return int(cur.lastrowid)
+
+    @app.get("/api/parent/calendar")
+    def parent_calendar(
+        student_id: int | None = None, parent: sqlite3.Row = Depends(current_parent)
+    ) -> list[dict[str, Any]]:
+        with db.session(settings.db_path) as conn:
+            if student_id is not None:
+                child_of(conn, parent, student_id)
+                rows = conn.execute(
+                    "SELECT * FROM calendar_events WHERE parent_id = ? AND (student_id = ? OR student_id IS NULL)"
+                    " ORDER BY start_date, id", (parent["id"], student_id)).fetchall()
+            else:
+                rows = conn.execute(
+                    "SELECT * FROM calendar_events WHERE parent_id = ? ORDER BY start_date, id", (parent["id"],)).fetchall()
+            return [event_view(conn, r, reminders_too=True) for r in rows]
+
+    @app.get("/api/parent/topics")
+    def parent_topics(parent: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
+        """Chapters of the grades this parent's children are in, for choosing what an exam covers."""
+        with db.session(settings.db_path) as conn:
+            grades = {r["grade"] for r in conn.execute("SELECT grade FROM students WHERE parent_id = ?", (parent["id"],))}
+        return [
+            {"key": c.key, "grade": c.grade, "subject": c.subject, "subject_name": SUBJECT_NAMES.get(c.subject, c.subject),
+             "chapter_no": c.chapter_no, "title": c.title}
+            for c in bank().chapters.values() if c.grade in grades
+        ]
+
+    @app.post("/api/parent/calendar/events", status_code=201)
+    def add_event(body: EventIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            values = checked_event(conn, parent, body)
+            event_id = insert_event(conn, parent, values)
+            return event_view(conn, own_event(conn, parent, event_id), reminders_too=True)
+
+    @app.patch("/api/parent/calendar/events/{event_id}")
+    def change_event(event_id: int, body: EventIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            own_event(conn, parent, event_id)
+            v = checked_event(conn, parent, body)
+            conn.execute(
+                "UPDATE calendar_events SET student_id = ?, kind = ?, title = ?, start_date = ?, end_date = ?,"
+                " subject = ?, chapter_keys = ?, notes = ?, updated_at = ? WHERE id = ?",
+                (v["student_id"], v["kind"], v["title"], v["start_date"], v["end_date"], v["subject"],
+                 v["chapter_keys"], v["notes"], db.now(), event_id),
+            )
+            return event_view(conn, own_event(conn, parent, event_id), reminders_too=True)
+
+    @app.delete("/api/parent/calendar/events/{event_id}")
+    def delete_event(event_id: int, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            own_event(conn, parent, event_id)
+            conn.execute("DELETE FROM calendar_events WHERE id = ?", (event_id,))
+        return {"ok": True}
+
+    @app.post("/api/parent/calendar/import")
+    def import_calendar(body: ImportIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        """Read a calendar from CSV text. With dry_run it only says what it found; otherwise it adds the
+        entries that are valid and not already there."""
+        events, problems = academic.parse_csv(body.text)
+        with db.session(settings.db_path) as conn:
+            if body.student_id is not None:
+                child_of(conn, parent, body.student_id)
+            fresh, duplicates = [], 0
+            for ev in events:
+                same = conn.execute(
+                    "SELECT 1 FROM calendar_events WHERE parent_id = ? AND student_id IS ? AND kind = ? AND title = ?"
+                    " AND start_date = ? AND end_date = ?",
+                    (parent["id"], body.student_id, ev["kind"], ev["title"], ev["start_date"], ev["end_date"]),
+                ).fetchone()
+                if same:
+                    duplicates += 1
+                else:
+                    fresh.append(ev)
+            created = 0
+            if not body.dry_run:
+                for ev in fresh:
+                    insert_event(conn, parent, {**ev, "student_id": body.student_id, "chapter_keys": None})
+                    created += 1
+        return {"events": fresh, "problems": problems, "duplicates": duplicates, "created": created}
+
+    @app.post("/api/parent/calendar/events/{event_id}/reminders")
+    def mute_reminders(event_id: int, body: MuteIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            ev = own_event(conn, parent, event_id)
+            if ev["kind"] != "exam":
+                raise HTTPException(422, "Only exams have reminders")
+            return reminders.set_mute(conn, event_id, body.action, today())
+
+    @app.get("/api/calendar")
+    def student_calendar(student: sqlite3.Row = Depends(current_child)) -> list[dict[str, Any]]:
+        """The child's own calendar, read only: their entries and the family's holidays."""
+        with db.session(settings.db_path) as conn:
+            return [event_view(conn, r, reminders_too=False) for r in reminders.events_for_student(conn, student)]
+
+    # -- alerts: what a parent or child sees when they log in --
+
+    def alert_owner(request: Request) -> tuple[str, sqlite3.Row]:
+        role, row = current_principal(request)
+        if role == "admin":
+            raise HTTPException(403, "Alerts are for parents and students.")
+        return role, row
+
+    @app.get("/api/alerts")
+    def list_alerts(request: Request) -> list[dict[str, Any]]:
+        role, row = alert_owner(request)
+        with db.session(settings.db_path) as conn:
+            approved = approved_ids(conn)
+            if role == "parent":
+                reminders.generate_alerts(conn, bank(), approved, today(), parent_id=row["id"])
+                return reminders.visible_alerts(conn, today(), recipient="parent", parent_id=row["id"])
+            reminders.generate_alerts(conn, bank(), approved, today(), student_id=row["id"])
+            return reminders.visible_alerts(conn, today(), recipient="child", student_id=row["id"])
+
+    def own_alert_clause(role: str, row: sqlite3.Row) -> tuple[str, list[Any]]:
+        if role == "parent":
+            return "recipient = 'parent' AND student_id IN (SELECT id FROM students WHERE parent_id = ?)", [row["id"]]
+        return "recipient = 'child' AND student_id = ?", [row["id"]]
+
+    @app.post("/api/alerts/{alert_id}/read")
+    def read_alert(alert_id: int, request: Request) -> dict[str, Any]:
+        role, row = alert_owner(request)
+        clause, args = own_alert_clause(role, row)
+        with db.session(settings.db_path) as conn:
+            cur = conn.execute(
+                f"UPDATE alerts SET read_at = COALESCE(read_at, ?) WHERE id = ? AND {clause}", [db.now(), alert_id, *args])
+            if cur.rowcount == 0:
+                raise HTTPException(404, "No such alert")
+        return {"ok": True}
+
+    @app.post("/api/alerts/read-all")
+    def read_all_alerts(request: Request) -> dict[str, Any]:
+        role, row = alert_owner(request)
+        clause, args = own_alert_clause(role, row)
+        with db.session(settings.db_path) as conn:
+            conn.execute(f"UPDATE alerts SET read_at = ? WHERE read_at IS NULL AND {clause}", [db.now(), *args])
+        return {"ok": True}
+
+    # -- the snooze / turn-off link in an email or WhatsApp message (no login: the link is the key) --
+
+    def linked_event(conn: sqlite3.Connection, token: str) -> tuple[sqlite3.Row, date]:
+        parsed = reminders.read_token(signing_key(), token)
+        if parsed is None:
+            raise HTTPException(404, "This link isn't valid. Open the latest reminder and use the link in it.")
+        event_id, parent_id, expires = parsed
+        ev = conn.execute("SELECT * FROM calendar_events WHERE id = ? AND parent_id = ?", (event_id, parent_id)).fetchone()
+        if ev is None:
+            raise HTTPException(404, "That exam is no longer in the calendar, so there is nothing to change.")
+        return ev, expires
+
+    def link_view(conn: sqlite3.Connection, ev: sqlite3.Row, expires: date) -> dict[str, Any]:
+        who = [r["first_name"] for r in conn.execute(
+            "SELECT first_name FROM students WHERE parent_id = ? AND (id = ? OR ? IS NULL) ORDER BY id",
+            (ev["parent_id"], ev["student_id"], ev["student_id"]))]
+        return {
+            "title": ev["title"], "start_date": ev["start_date"], "end_date": ev["end_date"],
+            "subject_name": SUBJECT_NAMES.get(ev["subject"]) if ev["subject"] else None, "children": who,
+            "expired": today() > expires, **reminders.mute_state(conn, ev["id"], today()),
+        }
+
+    @app.get("/api/alert-action/{token}")
+    def alert_action_info(token: str) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            ev, expires = linked_event(conn, token)
+            return link_view(conn, ev, expires)
+
+    @app.post("/api/alert-action/{token}")
+    def alert_action_do(token: str, body: MuteIn) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            ev, expires = linked_event(conn, token)
+            if today() > expires:
+                raise HTTPException(409, "That exam is over, so its reminders have already stopped.")
+            reminders.set_mute(conn, ev["id"], body.action, today())
+            return link_view(conn, ev, expires)
+
+    # -- a parent's notification settings --
+
+    def notify_view(row: sqlite3.Row) -> dict[str, Any]:
+        local = urlsplit(settings.public_url).hostname in {"127.0.0.1", "localhost", "::1"}
+        return {
+            "phone": row["phone"], "notify_email": bool(row["notify_email"]),
+            "notify_whatsapp": bool(row["notify_whatsapp"]),
+            "email_configured": bool(mail.configured), "whatsapp_configured": bool(chat.configured),
+            "public_url": settings.public_url, "links_only_work_on_this_computer": local,
+        }
+
+    @app.get("/api/parent/notifications")
+    def get_notifications(parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        return notify_view(parent)
+
+    @app.patch("/api/parent/notifications")
+    def set_notifications(body: NotifyPrefsIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        phone = re.sub(r"[\s-]", "", body.phone or "") or None
+        if phone and not re.fullmatch(r"\+[1-9]\d{7,14}", phone):
+            raise field_error("phone", "Write the number with its country code, like +919876543210.")
+        if body.notify_whatsapp and not phone:
+            raise field_error("phone", "Add the WhatsApp number to turn WhatsApp reminders on.")
+        with db.session(settings.db_path) as conn:
+            conn.execute(
+                "UPDATE parents SET phone = ?, notify_email = ?, notify_whatsapp = ? WHERE id = ?",
+                (phone, int(body.notify_email), int(body.notify_whatsapp), parent["id"]),
+            )
+            return notify_view(conn.execute("SELECT * FROM parents WHERE id = ?", (parent["id"],)).fetchone())
+
+    @app.post("/api/parent/notifications/test")
+    def test_notifications(parent: sqlite3.Row = Depends(current_parent)) -> dict[str, str]:
+        """Send one test message on each channel that is on, so a parent can check it works."""
+        text = "This is a test reminder from OwlMate. If you can read this, reminders will reach you here."
+        out = {"email": "off", "whatsapp": "off"}
+        if parent["notify_email"]:
+            try:
+                if not mail.configured:
+                    raise MailError("Email isn't set up yet. See desktop/README.md, 'Email setup'.")
+                mail.send(parent["email"], "OwlMate test reminder", text)
+                out["email"] = "sent"
+            except Exception as exc:  # noqa: BLE001
+                out["email"] = f"failed: {exc}"
+        if parent["notify_whatsapp"]:
+            try:
+                if not (chat.configured and parent["phone"]):
+                    raise MailError("WhatsApp isn't set up yet. See desktop/README.md, 'Reminders'.")
+                chat.send(parent["phone"], text)
+                out["whatsapp"] = "sent"
+            except Exception as exc:  # noqa: BLE001
+                out["whatsapp"] = f"failed: {exc}"
+        return out
+
+    def run_reminders() -> dict[str, Any]:
+        """Raise what is due for every child and send the emails and WhatsApp messages. Called every
+        half hour while the app runs, and by `python -m owlmate_local send-reminders`."""
+        with db.session(settings.db_path) as conn:
+            made = reminders.generate_alerts(conn, bank(), approved_ids(conn), today())
+            sent = reminders.deliver(conn, public_url=settings.public_url, secret=signing_key(), mail=mail,
+                                     whatsapp=chat, today=today())
+        return {"alerts_made": len(made), **sent}
+
+    app.state.today = date.today  # tests replace this with a fixed day
+    app.state.run_reminders = run_reminders
 
     # ---- owner area: reviewing drafted questions ---------------------------------------------
     # Questions marked "pending_review" are hidden from students until the app owner approves them

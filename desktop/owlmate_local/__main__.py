@@ -158,11 +158,34 @@ def reset_password(settings: Settings) -> int:
     return 0
 
 
+def start_reminder_loop(app, every_seconds: int = 30 * 60) -> threading.Thread:
+    """While the app is running, raise exam reminders and send the emails every half hour."""
+    import time
+
+    def loop() -> None:
+        time.sleep(20)  # let the app finish starting
+        while True:
+            try:
+                app.state.run_reminders()
+            except Exception as exc:  # noqa: BLE001  (a bad run must not stop the next one)
+                print(f"Reminders: this run failed ({type(exc).__name__}). Trying again later.")
+            time.sleep(every_seconds)
+
+    t = threading.Thread(target=loop, name="owlmate-reminders", daemon=True)
+    t.start()
+    return t
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="owlmate_local", description="OwlMate on this Mac")
-    parser.add_argument("command", nargs="?", default="serve", choices=["serve", "check", "create-admin", "approve-all", "reset-password"])
+    parser.add_argument("command", nargs="?", default="serve", choices=["serve", "check", "create-admin", "approve-all", "reset-password", "send-reminders"])
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-open", action="store_true", help="don't open the browser")
+    parser.add_argument(
+        "--host", default="127.0.0.1",
+        help="who can reach the app. The default, 127.0.0.1, is this computer only. Use 0.0.0.0 to let a phone "
+             "on the same Wi-Fi open reminder links; see desktop/README.md, 'Reminders', before you do.",
+    )
     args = parser.parse_args(argv)
     settings = Settings.from_env()
 
@@ -174,6 +197,15 @@ def main(argv: list[str] | None = None) -> int:
         return approve_all(settings)
     if args.command == "reset-password":
         return reset_password(settings)
+    if args.command == "send-reminders":
+        from .app import create_app
+
+        result = create_app(settings).state.run_reminders()
+        print(f"Reminders: {result['alerts_made']} new alert(s), {result['email']} email(s), "
+              f"{result['whatsapp']} WhatsApp message(s) sent.")
+        for failure in result["failed"]:
+            print(f"  could not send: {failure}")
+        return 1 if result["failed"] else 0
 
     import uvicorn
 
@@ -188,8 +220,11 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Progress is saved in {settings.db_path}")
     if not args.no_open:
         threading.Timer(1.0, webbrowser.open, args=(url,)).start()
-    # 127.0.0.1 only: the app has no sign-in, so it must not be reachable from the network.
-    uvicorn.run(app, host="127.0.0.1", port=args.port, log_level="warning")
+    if args.host != "127.0.0.1":
+        print(f"\nWARNING: anyone on your network can open OwlMate at http://<this computer>:{args.port}/.")
+        print("Pages use plain http, so passwords can be read by others on the same Wi-Fi.\n")
+    start_reminder_loop(app)
+    uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
     return 0
 
 

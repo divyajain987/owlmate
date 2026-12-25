@@ -9,6 +9,7 @@ import { useAuth, useRequireRole } from "@/lib/auth";
 import { takeFlash } from "@/lib/flash";
 import { gradeLabel } from "@/lib/format";
 import { Alert, Loading } from "./ui";
+import { AlertsBanner } from "./alerts";
 
 interface NavItem { href: string; label: string; soon?: boolean }
 
@@ -16,7 +17,7 @@ const STUDENT_NAV: NavItem[] = [
   { href: "/practice/", label: "Practice" },
   { href: "/progress/", label: "Progress" },
   { href: "/written/", label: "Written answers", soon: true },
-  { href: "/study-plan/", label: "Study plan", soon: true },
+  { href: "/study-plan/", label: "Study plan" },
   { href: "/oral/", label: "Ask Maa", soon: true },
 ];
 
@@ -30,7 +31,7 @@ const ADMIN_NAV: NavItem[] = [
 const PARENT_NAV: NavItem[] = [
   { href: "/parent/", label: "My family" },
   { href: "/parent/papers/", label: "Papers", soon: true },
-  { href: "/parent/study-plans/", label: "Study plans", soon: true },
+  { href: "/parent/study-plans/", label: "Study plan" },
   { href: "/parent/answer-sheets/", label: "Answer sheets", soon: true },
   { href: "/parent/account/", label: "Account" },
 ];
@@ -115,6 +116,7 @@ export function AppShell({ role, children }: { role: "parent" | "child" | "admin
       <main className="mx-auto max-w-5xl px-4 py-8">
         <Suspense fallback={<Loading />}>
           <FlashBanner />
+          {role !== "admin" && <AlertsBanner role={role} />}
           {children}
         </Suspense>
       </main>

@@ -33,3 +33,12 @@ export function timeAgo(iso: string | null | undefined): string {
   if (days === 1) return "yesterday";
   return `${days} days ago`;
 }
+
+/** 5 Mar 2026, from 2026-03-05 (read as a plain date, not shifted by time zone). */
+export function dayLabel(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+}
+
+export const isoDay = (d: Date) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;

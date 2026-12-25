@@ -7,6 +7,7 @@ import { formValues, useSubmit } from "@/lib/forms";
 import type { Me } from "@/lib/types";
 import { Alert, Button, Card, FormError, LinkButton, Loading, PageHeader, SectionTitle, TextField } from "@/components/ui";
 import { useState } from "react";
+import { NotificationSettings } from "@/components/notification-settings";
 
 export default function AccountPage() {
   const { me, setMe } = useAuth();
@@ -44,6 +45,9 @@ export default function AccountPage() {
           {p.pending_email ? "Finish changing email" : "Change email"}
         </LinkButton>
       </Card>
+
+      <SectionTitle hint="Exam reminders">Reminders</SectionTitle>
+      <NotificationSettings />
 
       <p className="mt-8 max-w-md text-sm text-slate-500">
         Backups of the whole app are made by the app owner, because a backup holds every family&apos;s accounts.

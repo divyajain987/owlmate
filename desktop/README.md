@@ -43,6 +43,9 @@ process**: Node is only needed to build the screens, never to run them.
     *Student reports* page.
   - **Progress** has a tab for each subject and an overall tab: score by chapter, score over time,
     topic mastery and activity for that subject.
+- **Study plan** (parent and student): the academic calendar. A parent adds exams, holidays and other dates
+  (click a day, or use the date picker), says which chapters an exam covers, or uploads a calendar as
+  CSV. Students see the same calendar read only. See "Reminders" below.
 - **Parent:** My family (each child's latest score, activity and weak topics), each child's full
   progress and review of any round, add/edit/remove a child, set their login, Account (name and
   login email), plus *Papers*, *Study plans* and *Answer sheets* as "Soon" placeholders.
@@ -73,6 +76,38 @@ from. Nothing leaves this Mac except those emails, sent through your own mail ac
 
 `config.env` holds the app password, so it is ignored by git: never commit it or paste it in a
 chat. If it leaks, revoke the app password on the Google page and make a new one.
+
+## Reminders
+
+Exams in the Study plan calendar trigger reminders, for the parent and the child:
+
+- **When:** 7 days, 3 days, 1 day and on the morning of an exam. Within 14 days of an exam, if the
+  student has tried less of the exam's questions than expected by then (30% at 14 days, rising to 80% on
+  the day) or has not practised those topics for 3 days, an extra "needs more practice" reminder, at most
+  every 2 days. A student who has tried 80% and got 70% right is left alone.
+- **Where:** inside the app when a parent or child logs in (always); by email to the parent (on by
+  default); by WhatsApp to the parent (off until set up). A child has no email or phone of their own, so
+  their reminders are in the app only.
+- **Snooze or turn off:** every email and WhatsApp message has a link, and the same choice is in the app.
+  Snoozing (1 day, 3 days, a week) or turning off covers the app, email and WhatsApp for that exam, for
+  parent and child, until the exam is over.
+- **Only while the app is running.** Reminders are checked every 30 minutes while OwlMate is open. To
+  check by hand, or from a scheduled job: `python -m owlmate_local send-reminders`.
+- **Settings:** the parent's Account page has the email and WhatsApp choices, the WhatsApp number and a
+  "Send me a test" button.
+
+**Links from a phone.** The link in a reminder opens a page on this app, which runs on this Mac. By
+default it uses `http://127.0.0.1:8765`, which only opens on this computer. To open it from a phone on the
+same Wi-Fi: set `OWLMATE_PUBLIC_URL` in `config.env` to this Mac's address (for example
+`http://192.168.1.20:8765`) and start with `--host 0.0.0.0`. That lets **anyone on the network** open
+OwlMate over plain http, so only do it on a network you trust. The links are signed and only snooze or
+turn off one exam's reminders; they can't log anyone in. A tunnel or the cloud version would be safer.
+
+**WhatsApp.** Uses a Twilio account (`OWLMATE_TWILIO_SID`, `OWLMATE_TWILIO_TOKEN`,
+`OWLMATE_TWILIO_WHATSAPP_FROM` in `config.env`). Twilio's sandbox is free for testing: each parent first
+sends its join phrase from their phone. A real sender needs a WhatsApp Business setup and approved message
+templates, and costs money per message. This is written and tested with a stand-in, **not tried against a
+real Twilio account**. A parent's phone number is sent to Twilio only if WhatsApp is on and configured.
 
 ## Accounts: the owner, parents and children
 

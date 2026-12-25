@@ -297,6 +297,64 @@ MIGRATIONS = [
     CREATE INDEX question_feedback_question ON question_feedback(question_id);
     COMMIT;
     """,
+    # v10: the academic calendar (part of the Study plan), reminders and alerts.
+    # calendar_events: a parent's exams, holidays and other dates. student_id NULL = every child of that
+    #   parent. For an exam, chapter_keys (JSON) are the chapters it covers; they drive "prepared enough?".
+    # alerts: what a parent or child sees when they log in. One per event, child, recipient, kind and day.
+    # event_mutes: a parent's snooze or turn-off of one event's reminders, until the event is over.
+    # reminder_log: which emails and WhatsApp messages went out, so none is sent twice.
+    # parents.phone: optional, for WhatsApp only (E.164, like +919876543210).
+    """
+    ALTER TABLE parents ADD COLUMN phone TEXT;
+    ALTER TABLE parents ADD COLUMN notify_email INTEGER NOT NULL DEFAULT 1 CHECK (notify_email IN (0, 1));
+    ALTER TABLE parents ADD COLUMN notify_whatsapp INTEGER NOT NULL DEFAULT 0 CHECK (notify_whatsapp IN (0, 1));
+
+    CREATE TABLE calendar_events (
+        id          INTEGER PRIMARY KEY,
+        parent_id   INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        student_id  INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        kind        TEXT NOT NULL CHECK (kind IN ('exam', 'holiday', 'event')),
+        title       TEXT NOT NULL,
+        start_date  TEXT NOT NULL,
+        end_date    TEXT NOT NULL,
+        subject     TEXT,
+        chapter_keys TEXT,
+        notes       TEXT,
+        created_at  TEXT NOT NULL,
+        updated_at  TEXT NOT NULL
+    );
+    CREATE INDEX calendar_events_parent ON calendar_events(parent_id, start_date);
+    CREATE INDEX calendar_events_student ON calendar_events(student_id, start_date);
+
+    CREATE TABLE alerts (
+        id         INTEGER PRIMARY KEY,
+        event_id   INTEGER NOT NULL REFERENCES calendar_events(id) ON DELETE CASCADE,
+        student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        recipient  TEXT NOT NULL CHECK (recipient IN ('parent', 'child')),
+        kind       TEXT NOT NULL CHECK (kind IN ('exam_soon', 'low_preparation', 'no_practice')),
+        day        TEXT NOT NULL,
+        title      TEXT NOT NULL,
+        body       TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        read_at    TEXT,
+        UNIQUE (event_id, student_id, recipient, kind, day)
+    );
+    CREATE INDEX alerts_inbox ON alerts(recipient, student_id, read_at);
+
+    CREATE TABLE event_mutes (
+        event_id      INTEGER PRIMARY KEY REFERENCES calendar_events(id) ON DELETE CASCADE,
+        snoozed_until TEXT,
+        disabled      INTEGER NOT NULL DEFAULT 0 CHECK (disabled IN (0, 1)),
+        updated_at    TEXT NOT NULL
+    );
+
+    CREATE TABLE reminder_log (
+        alert_id INTEGER NOT NULL REFERENCES alerts(id) ON DELETE CASCADE,
+        channel  TEXT NOT NULL CHECK (channel IN ('email', 'whatsapp')),
+        sent_at  TEXT NOT NULL,
+        PRIMARY KEY (alert_id, channel)
+    );
+    """,
 ]
 
 
