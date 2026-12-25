@@ -64,7 +64,12 @@
         "required": ["key", "text"],
         "properties": {
           "key": { "type": "string", "maxLength": 1, "description": "Option label: A, B, C, D" },
-          "text": { "type": "string", "description": "Option text" }
+          "text": { "type": "string", "description": "Option text" },
+          "misconception": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "On a wrong option: the id of the misconception (listed under the question's skill) that makes a student pick it."
+          }
         }
       },
       "minItems": 2,
@@ -105,6 +110,21 @@
       "enum": ["curated", "pending_review", "ai_reviewed", "featured"],
       "default": "curated",
       "description": "Question origin and review status. 'curated' = manually written, highest trust. 'pending_review' = drafted (e.g. by AI) and hidden from students until a parent approves it in the app."
+    },
+    "skill_id": {
+      "type": "string",
+      "pattern": "^g\\d+-[a-z]+-ch\\d+-s\\d+$",
+      "description": "The skill this question practises, from the subject's skills.json. It must exist there and belong to the same chapter."
+    },
+    "batch": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$",
+      "description": "Which generation batch made this question, so a sample of the batch can be reviewed and a bad batch withdrawn together."
+    },
+    "generator": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$",
+      "description": "For questions made by a program, the name of the generator. The program works out the answer."
     },
     "ncert_ref": {
       "type": "string",

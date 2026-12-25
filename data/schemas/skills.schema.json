@@ -1,0 +1,82 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OwlMate skill map",
+  "description": "The skills a subject teaches, chapter by chapter. Questions point to a skill with skill_id. The map is written from the textbook and checked by the app owner.",
+  "type": "object",
+  "required": ["grade", "subject", "textbook", "status", "difficulty_mix", "chapters"],
+  "additionalProperties": false,
+  "properties": {
+    "grade": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "subject": { "type": "string", "enum": ["social-science", "science", "maths", "english", "hindi", "sanskrit"] },
+    "textbook": { "type": "string", "minLength": 3 },
+    "status": { "type": "string", "minLength": 3 },
+    "last_updated": { "type": "string", "format": "date" },
+    "difficulty_mix": {
+      "type": "object",
+      "description": "Share of each difficulty a skill's target is split into. Must add up to 1.",
+      "required": ["easy", "medium", "hard"],
+      "additionalProperties": false,
+      "properties": {
+        "easy": { "type": "number", "minimum": 0, "maximum": 1 },
+        "medium": { "type": "number", "minimum": 0, "maximum": 1 },
+        "hard": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["chapter_no", "title", "skills"],
+        "additionalProperties": false,
+        "properties": {
+          "chapter_no": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "minLength": 2 },
+          "start_page": { "type": "integer", "minimum": 1, "description": "Page in the printed book where the chapter starts (from its contents page)." },
+          "skills": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "name", "section", "summary", "difficulty_guide", "question_types", "prerequisites", "misconceptions", "target"],
+              "additionalProperties": false,
+              "properties": {
+                "id": { "type": "string", "pattern": "^g\\d+-[a-z]+-ch\\d+-s\\d+$" },
+                "name": { "type": "string", "minLength": 3 },
+                "section": { "type": "string", "description": "Textbook section number(s), such as 7.6 or 2.8, 2.11." },
+                "summary": { "type": "string", "minLength": 10 },
+                "difficulty_guide": {
+                  "type": "object",
+                  "description": "What easy, medium and hard mean for this skill. Questions are written and checked against this.",
+                  "required": ["easy", "medium", "hard"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "easy": { "type": "string", "minLength": 5 },
+                    "medium": { "type": "string", "minLength": 5 },
+                    "hard": { "type": "string", "minLength": 5 }
+                  }
+                },
+                "question_types": { "type": "array", "minItems": 1, "items": { "type": "string", "enum": ["mcq", "true_false", "short", "long", "fill_blank", "match", "diagram", "source_based"] } },
+                "prerequisites": { "type": "array", "items": { "type": "string", "pattern": "^g\\d+-[a-z]+-ch\\d+-s\\d+$" } },
+                "misconceptions": {
+                  "type": "array",
+                  "description": "Common wrong ideas. A wrong option can carry one of these ids so a wrong answer shows what the student probably thinks.",
+                  "items": {
+                    "type": "object",
+                    "required": ["id", "text"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+                      "text": { "type": "string", "minLength": 10 }
+                    }
+                  }
+                },
+                "target": { "type": "integer", "minimum": 1, "maximum": 2000, "description": "How many questions we aim to have for this skill." }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

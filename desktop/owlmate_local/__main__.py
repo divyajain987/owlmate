@@ -29,6 +29,11 @@ def check(settings: Settings) -> int:
             f"({s['practice_count']} practice now, {s['pending_count']} awaiting a parent's review, "
             f"{s['later_count']} need AI grading later)"
         )
+    for subject in sorted({sk["subject"] for sk in bank.skills.values()}):
+        rows = bank.skill_coverage(subject)
+        target = sum(r["target"] for r in rows)
+        have = sum(sum(r["have"].values()) for r in rows)
+        print(f"  {subject} skill map: {len(rows)} skills, {have} of {target} target questions made so far")
     if bank.problems:
         print(f"\n{len(bank.problems)} problem(s):")
         for p in bank.problems:

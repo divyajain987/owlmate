@@ -86,9 +86,31 @@ class QuestionBank:
     questions: dict[str, dict[str, Any]]
     problems: list[str]  # files or questions that were skipped, with the reason
     hashes: dict[str, str] = field(default_factory=dict)  # question id -> content_hash
+    skills: dict[str, dict[str, Any]] = field(default_factory=dict)  # skill id -> skill (from skills.json)
+    skill_maps: list[dict[str, Any]] = field(default_factory=list)  # the loaded skills.json documents
 
     def chapter(self, key: str) -> Chapter | None:
         return self.chapters.get(key)
+
+    def skill_coverage(self, subject: str, grade: int = 6) -> list[dict[str, Any]]:
+        """For each skill: the target and how many live questions exist, by difficulty."""
+        rows: list[dict[str, Any]] = []
+        for doc in self.skill_maps:
+            if doc["subject"] != subject or doc["grade"] != grade:
+                continue
+            mix = doc["difficulty_mix"]
+            for ch in doc["chapters"]:
+                for sk in ch["skills"]:
+                    have = {"easy": 0, "medium": 0, "hard": 0}
+                    for q in self.questions.values():
+                        if q.get("skill_id") == sk["id"] and not is_draft(q):
+                            have[q["difficulty"]] += 1
+                    want = {d: round(sk["target"] * mix[d]) for d in have}
+                    rows.append({
+                        "skill_id": sk["id"], "name": sk["name"], "chapter_no": ch["chapter_no"],
+                        "target": sk["target"], "have": have, "want": want,
+                    })
+        return rows
 
 
 def chapter_key(grade: int, subject: str, chapter_no: int) -> str:
@@ -123,12 +145,122 @@ def _check_practice_question(q: dict[str, Any]) -> str | None:
     return None
 
 
+_SKILL_PREFIX = re.compile(r"^g(\d+)-[a-z]+-ch(\d+)-s\d+$")
+
+
+def _load_skill_maps(
+    data_dir: Path, schema_path: Path, problems: list[str]
+) -> tuple[dict[str, dict[str, Any]], list[dict[str, Any]]]:
+    """Read every data/grade*/<subject>/skills.json and check it, including the links between skills."""
+    skills_schema = schema_path.parent / "skills.schema.json"
+    paths = sorted(data_dir.glob("grade*/*/skills.json"))
+    if not paths:
+        return {}, []
+    if not skills_schema.exists():
+        problems.append(f"{skills_schema.name} is missing, so no skill map was loaded")
+        return {}, []
+    validator = Draft7Validator(json.loads(skills_schema.read_text(encoding="utf-8")))
+    skills: dict[str, dict[str, Any]] = {}
+    maps: list[dict[str, Any]] = []
+    for path in paths:
+        rel = str(path.relative_to(data_dir))
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            problems.append(f"{rel}: can't read: {exc}")
+            continue
+        errors = sorted(validator.iter_errors(doc), key=lambda e: list(e.path))
+        if errors:
+            where = "/".join(str(x) for x in errors[0].path) or "top level"
+            problems.append(f"{rel}: {where}: {errors[0].message}")
+            continue
+        mix = doc["difficulty_mix"]
+        if abs(sum(mix.values()) - 1) > 0.001:
+            problems.append(f"{rel}: difficulty_mix adds up to {sum(mix.values()):g}, not 1")
+            continue
+        found: dict[str, dict[str, Any]] = {}
+        bad: str | None = None
+        for ch in doc["chapters"]:
+            for sk in ch["skills"]:
+                m = _SKILL_PREFIX.match(sk["id"])
+                if not m or int(m.group(1)) != doc["grade"] or int(m.group(2)) != ch["chapter_no"]:
+                    bad = f"skill {sk['id']} does not belong to grade {doc['grade']} chapter {ch['chapter_no']}"
+                elif sk["id"] in found or sk["id"] in skills:
+                    bad = f"duplicate skill id {sk['id']}"
+                else:
+                    ids = [x["id"] for x in sk["misconceptions"]]
+                    if len(set(ids)) != len(ids):
+                        bad = f"skill {sk['id']} lists a misconception twice"
+                if bad:
+                    break
+                found[sk["id"]] = {**sk, "chapter_no": ch["chapter_no"], "subject": doc["subject"],
+                                   "grade": doc["grade"]}
+            if bad:
+                break
+        if not bad:
+            for sk in found.values():
+                for pre in sk["prerequisites"]:
+                    if pre not in found:
+                        bad = f"skill {sk['id']} needs unknown skill {pre}"
+                    elif pre == sk["id"]:
+                        bad = f"skill {sk['id']} needs itself"
+        if not bad:
+            bad = _prerequisite_cycle(found)
+        if bad:
+            problems.append(f"{rel}: {bad}")
+            continue
+        skills.update(found)
+        maps.append(doc)
+    return skills, maps
+
+
+def _prerequisite_cycle(found: dict[str, dict[str, Any]]) -> str | None:
+    state: dict[str, int] = {}  # 1 = in progress, 2 = done
+
+    def visit(sid: str) -> bool:
+        if state.get(sid) == 2:
+            return False
+        if state.get(sid) == 1:
+            return True
+        state[sid] = 1
+        if any(visit(p) for p in found[sid]["prerequisites"]):
+            return True
+        state[sid] = 2
+        return False
+
+    for sid in found:
+        if visit(sid):
+            return f"skill {sid} is part of a prerequisite loop"
+    return None
+
+
+def _check_skill_link(q: dict[str, Any], skills: dict[str, dict[str, Any]]) -> str | None:
+    """A question's skill_id and its options' misconception ids must point at real entries."""
+    sid = q.get("skill_id")
+    tagged = [o for o in q.get("options", []) if "misconception" in o]
+    if sid is None:
+        return "an option has a misconception but the question has no skill_id" if tagged else None
+    sk = skills.get(sid)
+    if sk is None:
+        return f"skill_id {sid} is not in any skills.json"
+    if sk["subject"] != q["subject"] or sk["grade"] != q["grade"] or sk["chapter_no"] != q["chapter_no"]:
+        return f"skill_id {sid} belongs to a different chapter"
+    allowed = {m["id"] for m in sk["misconceptions"]}
+    for o in tagged:
+        if o["key"] == q["correct_answer"]:
+            return f"option {o['key']} is the correct answer but is tagged with a misconception"
+        if o["misconception"] not in allowed:
+            return f"option {o['key']} uses misconception {o['misconception']}, which {sid} does not list"
+    return None
+
+
 def load_bank(data_dir: Path, schema_path: Path) -> QuestionBank:
     validator = Draft7Validator(json.loads(schema_path.read_text(encoding="utf-8")))
     chapters: dict[str, Chapter] = {}
     questions: dict[str, dict[str, Any]] = {}
     hashes: dict[str, str] = {}
     problems: list[str] = []
+    skills, skill_maps = _load_skill_maps(data_dir, schema_path, problems)
 
     for path in sorted(data_dir.glob("grade*/*/ch*.json")):
         rel = str(path.relative_to(data_dir))
@@ -151,7 +283,7 @@ def load_bank(data_dir: Path, schema_path: Path) -> QuestionBank:
                 qid = q.get("id", "?") if isinstance(q, dict) else "?"
                 problems.append(f"{where} ({qid}): {errors[0].message}")
                 continue
-            extra = _check_practice_question(q)
+            extra = _check_practice_question(q) or _check_skill_link(q, skills)
             if extra:
                 problems.append(f"{where} ({q['id']}): {extra}")
                 continue
@@ -184,4 +316,7 @@ def load_bank(data_dir: Path, schema_path: Path) -> QuestionBank:
     ordered = dict(
         sorted(chapters.items(), key=lambda kv: (kv[1].grade, kv[1].subject, kv[1].chapter_no))
     )
-    return QuestionBank(chapters=ordered, questions=questions, problems=problems, hashes=hashes)
+    return QuestionBank(
+        chapters=ordered, questions=questions, problems=problems, hashes=hashes,
+        skills=skills, skill_maps=skill_maps,
+    )
