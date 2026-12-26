@@ -5,6 +5,7 @@ import { Download, ExternalLink, Trash2 } from "lucide-react";
 import { api } from "@/lib/api";
 import { formValues, useSubmit } from "@/lib/forms";
 import { PaperUploadForm } from "@/components/paper-upload";
+import { KnowledgeButton, reading } from "@/components/knowledge";
 import type { Source, SourceStatus } from "@/lib/types";
 import {
   Alert, Badge, Button, Card, EmptyState, FormError, Loading, PageHeader, SectionTitle, SelectField, TextField,
@@ -48,6 +49,13 @@ export default function LibraryPage() {
 
   const reload = () => api.get<Source[]>("/admin/library").then(setItems).catch((e) => setError(e.message));
   useEffect(() => { reload(); }, []);
+  // While something is being read, check again every few seconds.
+  useEffect(() => {
+    if (!items?.some(reading)) return;
+    const t = setInterval(() => { reload(); }, 3000);
+    return () => clearInterval(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [items]);
 
   async function remove(id: number) {
     setError("");
@@ -168,6 +176,7 @@ export default function LibraryPage() {
                     </Button>
                   )}
                 </div>
+                <KnowledgeButton item={it} onChanged={reload} />
               </Card>
             </li>
           ))}

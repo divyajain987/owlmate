@@ -26,6 +26,7 @@ const ADMIN_NAV: NavItem[] = [
   { href: "/admin/review/", label: "Review questions" },
   { href: "/admin/reports/", label: "Student reports" },
   { href: "/admin/library/", label: "Content library" },
+  { href: "/admin/knowledge/", label: "Knowledge base" },
   { href: "/admin/sharing/", label: "Library access" },
 ];
 

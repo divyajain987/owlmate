@@ -15,13 +15,14 @@ import getpass
 import sys
 import threading
 import webbrowser
+from pathlib import Path
 
 from .config import Settings
 from .qbank import load_bank
 
 
 def check(settings: Settings) -> int:
-    bank = load_bank(settings.data_dir, settings.schema_path)
+    bank = load_bank(settings.data_dir, settings.schema_path, settings.kb_dir)
     for ch in bank.chapters.values():
         s = ch.summary()
         print(
@@ -176,9 +177,53 @@ def start_reminder_loop(app, every_seconds: int = 30 * 60) -> threading.Thread:
     return t
 
 
+def eval_extract(settings: Settings, golden: str | None) -> int:
+    """Read each hand-marked paper with the real AI and report how well it did (costs a little per paper)."""
+    import json
+    from datetime import datetime
+
+    from . import knowledge
+    from .ai import AiError, ClaudeClient
+    from .config import DESKTOP_DIR
+    from .qbank import SUBJECT_NAMES
+
+    folder = Path(golden) if golden else DESKTOP_DIR / "evals" / "golden" / "papers"
+    client = ClaudeClient(settings.ai)
+    if not client.configured:
+        print("The Claude API key isn't set. Add OWLMATE_ANTHROPIC_KEY to desktop/config.env first.")
+        return 1
+    if not any(folder.glob("*.expected.json")):
+        print(f"No hand-marked papers in {folder}. See desktop/evals/golden/README.md.")
+        return 1
+    bank = load_bank(settings.data_dir, settings.schema_path, settings.kb_dir)
+
+    def chapters_for(grade: int, subject: str) -> list[tuple[int, str]]:
+        return [(c.chapter_no, c.title) for c in bank.chapters.values() if c.grade == grade and c.subject == subject]
+
+    try:
+        result = knowledge.evaluate(client, folder, chapters_for=chapters_for, subject_names=SUBJECT_NAMES, max_pages=settings.ai.max_pages)
+    except AiError as exc:
+        print(f"Stopped: {exc}")
+        return 1
+    print(f"Model {result['model']}, prompt {result['prompt_version']}\n")
+    for p in result["papers"]:
+        print(f"  {p['paper']}: " + (p["error"] if "error" in p else
+              f"found {p['matched']} of {p['expected']} (recall {p['recall']}, precision {p['precision']}), "
+              f"answers {p['answer_agreement']}, difficulty {p['difficulty_exact']} (within one {p['difficulty_within_one']}), "
+              f"marks {p['marks_agreement']}, chapter {p['chapter_agreement']}"))
+    print(f"\nOverall: {json.dumps(result['overall'])}")
+    out = DESKTOP_DIR / "evals" / "results"
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / f"extract-{datetime.now():%Y%m%d-%H%M%S}.json"
+    path.write_text(json.dumps(result, indent=2), encoding="utf-8")
+    print(f"Saved to {path}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="owlmate_local", description="OwlMate on this Mac")
-    parser.add_argument("command", nargs="?", default="serve", choices=["serve", "check", "create-admin", "approve-all", "reset-password", "send-reminders"])
+    parser.add_argument("command", nargs="?", default="serve", choices=["serve", "check", "create-admin", "approve-all", "reset-password", "send-reminders", "eval-extract"])
+    parser.add_argument("--golden", default=None, help="eval-extract: the folder of hand-marked papers (default: evals/golden/papers)")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-open", action="store_true", help="don't open the browser")
     parser.add_argument(
@@ -197,6 +242,8 @@ def main(argv: list[str] | None = None) -> int:
         return approve_all(settings)
     if args.command == "reset-password":
         return reset_password(settings)
+    if args.command == "eval-extract":
+        return eval_extract(settings, args.golden)
     if args.command == "send-reminders":
         from .app import create_app
 

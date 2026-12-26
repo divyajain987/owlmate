@@ -10,7 +10,7 @@ from owlmate_local import consent, db
 from .conftest import sign_up
 from .test_admin import make_pdf
 
-BOTH = ["may_share", "may_use"]
+BOTH = ["may_share", "may_use", "may_ai"]
 
 
 def png(n: int = 0) -> bytes:
@@ -52,7 +52,7 @@ def test_a_new_parent_sees_the_consent_wording_and_cannot_upload(parent, client)
     assert upload(parent, png()).status_code == 403
 
 
-@pytest.mark.parametrize("agreed", [[], ["may_share"], ["may_use"], ["something_else"]])
+@pytest.mark.parametrize("agreed", [[], ["may_share"], ["may_use"], ["may_share", "may_use"], ["may_ai"], ["something_else"]])
 def test_both_boxes_must_be_ticked(parent, client, agreed):
     r = ask(parent, agreed)
     assert r.status_code == 422 and "agreed" in r.json()["detail"]["fields"]

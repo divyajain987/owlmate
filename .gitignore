@@ -69,3 +69,10 @@ desktop/config.env
 # (The question bank in data/ is JSON; upload documents through the owner's content library instead.)
 data/**/*.pdf
 data/*.pdf
+
+# Hand-marked papers used to measure AI reading (other people's papers) and the run results
+desktop/evals/golden/papers/*.pdf
+desktop/evals/golden/papers/*.png
+desktop/evals/golden/papers/*.jpg
+desktop/evals/golden/papers/*.jpeg
+desktop/evals/results/

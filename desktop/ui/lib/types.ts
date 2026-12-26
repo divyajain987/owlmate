@@ -69,6 +69,70 @@ export interface Source {
   page_no: number | null;
   parent_id: number | null;
   from_parent: string | null; // who shared it, when a parent did
+  knowledge?: KbJob | null; // the latest "Add to knowledge base" job that covered this item
+}
+
+export interface KbJob {
+  id: number;
+  source_id: number;
+  source_ids: number[];
+  mode: "extract" | "material";
+  status: "queued" | "running" | "done" | "failed";
+  step: string | null;
+  grade: number | null;
+  subject: string | null;
+  pages_sent: number | null;
+  model: string | null;
+  prompt_version: string | null;
+  input_tokens: number | null;
+  output_tokens: number | null;
+  found: number;
+  error: string | null;
+  profile: {
+    title: string; language: string; total_marks: number | null; duration_minutes: number | null; has_answer_key: boolean;
+    marking_notes: string; difficulty_overview: string;
+    sections: { name: string; question_type: string; count: number | null; marks_each: number | null; instructions: string }[];
+  } | null;
+  created_at: string;
+  finished_at: string | null;
+  counts: { pending: number; approved: number; rejected: number };
+}
+
+export interface KbCandidate {
+  id: number;
+  job_id: number;
+  source_id: number;
+  status: "pending" | "approved" | "rejected";
+  number: string | null;
+  page: number | null;
+  qtype: string;
+  stem: string;
+  options: { key: string; text: string }[];
+  answer: string | null;
+  rubric: { point: string; marks: number }[];
+  answer_from_paper: boolean;
+  explanation: string;
+  marks: number | null;
+  difficulty: "easy" | "medium" | "hard";
+  difficulty_reason: string;
+  bloom_level: string;
+  chapter_no: number | null;
+  sub_topic: string;
+  needs_figure: boolean;
+  confidence: number;
+  edited: boolean;
+  question_id: string | null;
+  problem: string | null; // why it can't be approved yet, or null when it can
+}
+
+export interface KbGroup {
+  job: KbJob;
+  source_title: string;
+  grade: number;
+  subject: string;
+  subject_name: string;
+  chapters: { no: number; title: string }[];
+  candidates: KbCandidate[];
 }
 
 export interface AdminSummary {

@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 291 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 338 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -100,8 +100,8 @@ tried in a browser.
 | 28 | Owner picks the grade and subject for what is uploaded | ✅ | Grade and subject pickers on every upload; a parent must choose both |
 | 29 | A specific way to upload previous-year papers and worksheets | ✅ | "Previous-year or question paper" and "Worksheet" uploads take the year, exam name, school, total marks and whether answers are included. Several files or pictures are kept together as pages |
 | 30 | A parent can ask to add to the Content Library; the owner decides who may | ✅ | A parent asks on their **Content library** page (they can add papers, worksheets, PDF books and notes); the owner approves, declines, or stops access on **Library access** |
-| 31 | Read the papers: extract the questions, judge their difficulty, learn how they are worded and marked | ⬜ | Needs OCR for scans and photos, and AI (a Claude API key you enter yourself), measured against papers you mark by hand first |
-| 32 | Put the extracted questions into the question bank by difficulty | ⬜ | They would enter as drafts, and only go live when the owner approves them |
+| 31 | Read the papers: extract the questions, judge their difficulty, learn how they are worded and marked | 🟡 | Built, **not yet run on a real paper**: Claude reads a PDF, picture or text file (pages are looked at, so scans, tables and Hindi/Sanskrit fonts work without separate OCR), and records every question with its type, options, answer, marks, difficulty and why, thinking level and chapter, plus how the paper is set out and marked. Needs your Claude API key. `eval-extract` measures it against papers you mark by hand: ⬜ until you mark a few |
+| 32 | Put the extracted questions into the question bank by difficulty | ✅ | They wait on the **Knowledge base** page (owner area). The owner fixes any wrong field, then approves or rejects each one (or approves all that are ready); an approved question goes into the bank in its chapter, at its difficulty, and can be taken back out. They are kept outside git, in `desktop/var/knowledge` |
 | 33 | Later: make more questions and sample papers in the same style and marking | ⬜ | Depends on 31 and 32 |
 | 34 | Ask the parent for consent before the feature works: their data may be used to improve the question bank and the app's learning. Save the answer, so the owner can decide who has access | ✅ | The parent must tick two boxes (they may share the papers; OwlMate may use them to improve the question bank and its learning). The app saves the answer, the date, the version and the exact wording, plus a history of every step, so the owner can see it later. Nothing can be shared until the parent agrees and the owner approves. A parent can withdraw at any time; if the wording changes, they are asked again |
 | 35 | When a child marks a question incorrect or out of syllabus, it goes to the owner with all the details: grade, school, board, subject, the question's level, the topics and difficulty the child had chosen, any exam syllabus, and the child's words | ✅ | Saved as a snapshot at that moment. If the child marked it from the results page, the same details are included |
@@ -109,6 +109,7 @@ tried in a browser.
 | 37 | The owner is notified when this happens, in the app and by email | ✅ | A bell beside the owner's name, and an email with the same details (at most 5 an hour; the rest wait and are counted in the next email). Needs email set up |
 | 38 | The student is notified in the app: that the report was sent, and what the owner decided | ✅ | In the bell beside their name, with the owner's note |
 | 39 | When adding to the Content Library, allow several files at a time, and a zip file | ✅ | Choose as many files as you like: each is added as its own item (tick "pages of one paper" to keep them together). A zip is opened safely: every PDF, picture or text file in it becomes its own item, and anything left out (wrong type, password-protected, already added, over the size limit) is listed with the reason. Up to 200 files per zip. Same for the owner and for approved parents |
+| 40 | For each uploaded content, a button "Add to knowledge base" that starts the flow | ✅ | On every item of the owner's Content library (not links). It asks for the grade and subject if missing, an optional page range for a PDF, and a tick to confirm the pages are sent to Anthropic's Claude; then shows progress, how many questions were found, and the tokens used. Pictures of one paper taken in parts are read together. A parent's file can only be sent if that parent agreed to AI reading in the current wording (the consent now has a third box, so parents are asked again) |
 
 ### The question bank request
 

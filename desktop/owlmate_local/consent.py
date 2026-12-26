@@ -7,7 +7,7 @@ agreed to the old wording is asked again before they can share anything more.
 
 from __future__ import annotations
 
-VERSION = "2026-12-25.2"
+VERSION = "2026-12-26.1"
 
 TITLE = "Add to OwlMate's content library"
 
@@ -18,15 +18,17 @@ PARAGRAPHS = [
     "every question before a child sees it), and to learn how questions are worded, how hard they are and how "
     "they are marked, so it can make more questions and sample papers in the same style. Questions made this "
     "way are new questions, not copies of the paper.",
-    "Your original files stay on the computer that runs OwlMate and are seen only by the app owner. When "
-    "automatic reading is switched on, the text of a file may be sent to an AI service (Anthropic's "
-    "Claude) so it can be read. That is not switched on yet, and you will be asked again if it changes.",
+    "Your original files stay on the computer that runs OwlMate and are seen only by the app owner. When the "
+    "app owner chooses to add a file to the knowledge base, its pages (text and pictures) are sent to an AI "
+    "service (Anthropic's Claude) so they can be read. Nothing is sent unless the app owner makes that choice, "
+    "and the questions it finds are checked by the app owner before any child sees them.",
     "Adding to the library is optional. You can withdraw your consent at any time, and that stops any new "
     "uploads. Things "
     "already turned into questions may stay in the question bank unless the app owner removes them.",
 ]
 
 CHECKS = [
+    # (the third box covers sending to the AI service; "may_ai" below)
     {
         "id": "may_share",
         "text": "I am allowed to share these files (they are my own child's, or the school, board or publisher "
@@ -36,6 +38,11 @@ CHECKS = [
         "id": "may_use",
         "text": "I agree that OwlMate may use what I add to improve its question bank and its learning, as "
                 "described above.",
+    },
+    {
+        "id": "may_ai",
+        "text": "I agree that the pages of what I add may be sent to an AI service (Anthropic's Claude) to be "
+                "read, as described above.",
     },
 ]
 

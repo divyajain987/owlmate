@@ -153,8 +153,29 @@ can't be added (other types, password-protected, duplicates, too big) are listed
 Uploads (parents' and the owner's) take the grade and subject, and for a paper or worksheet its year, exam,
 school, total marks and whether answers are included. A parent's files are visible only to the owner and
 are kept in `desktop/var/library`, which is never uploaded to GitHub. Photos need OCR before they can be
-read, which isn't built yet; so far the app stores them and marks them "needs OCR". **Reading papers,
-finding their questions and difficulty, and making new questions from them is not built yet.**
+read by the app's own text step, so they are marked "needs OCR"; the AI below reads the pages by looking at them.
+**Making new questions and sample papers in the style of the papers is not built yet.**
+
+## Add to knowledge base (reading papers with the AI)
+
+Every item in the owner's **Content library** has an **Add to knowledge base** button. It sends the file's pages to
+Anthropic's Claude, which writes down each question (type, options, answer, marks, difficulty with a reason,
+thinking level, chapter) and how the paper is set out and marked. For a book or notes it drafts new practice
+questions instead. Pictures of one paper photographed in parts are read together.
+
+1. **Set your key once.** Get a key at console.anthropic.com and add `OWLMATE_ANTHROPIC_KEY=...` to
+   `desktop/config.env` (see `config.example.env`), then restart. The key stays on this Mac and is only sent to Anthropic.
+   Each run is limited to 40 pages (`OWLMATE_AI_MAX_PAGES`), and the screen shows the tokens it used.
+2. **Press the button.** Confirm that the pages will be sent over the internet. A parent's file can be sent only if that
+   parent agreed to AI reading in the current wording of the Content library agreement.
+3. **Review.** What was found waits on **Knowledge base**. Fix what is wrong, then approve or reject each question.
+   Questions marked "answer worked out by the AI" or "needs a picture" need a careful look. Approved questions
+   go into the question bank, in `desktop/var/knowledge` (never in git).
+4. **Measure.** Mark a few papers by hand and run `python -m owlmate_local eval-extract` after any change to the model or
+   the prompt; see `evals/golden/README.md`.
+
+The AI can misread print, make up an answer when the paper has none, or pick the wrong chapter. That is why nothing
+goes live without you, and why the answers it worked out itself are flagged.
 
 The camera needs a secure page: `http://127.0.0.1` and `localhost` count, a plain `http://192.168...`
 address does not. In that case the buttons use the phone's or computer's own camera app instead.

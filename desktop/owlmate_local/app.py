@@ -22,6 +22,7 @@ from pydantic import BaseModel, Field
 
 from . import academic, consent, db, reminders
 from . import students as st
+from .ai import AiClient, ClaudeClient
 from .config import Settings
 from .grading import NotGradable, grade
 from .mailer import MailError, Mailer, SmtpMailer
@@ -205,10 +206,11 @@ def daily_activity(stamps: list[str], days: int) -> list[dict[str, Any]]:
 
 def create_app(
     settings: Settings | None = None, mailer: Mailer | None = None, whatsapp: WhatsApp | None = None,
+    ai: AiClient | None = None,
 ) -> FastAPI:
     settings = settings or Settings.from_env()
     db.migrate(settings.db_path)
-    state: dict[str, QuestionBank] = {"bank": load_bank(settings.data_dir, settings.schema_path)}
+    state: dict[str, QuestionBank] = {"bank": load_bank(settings.data_dir, settings.schema_path, settings.kb_dir)}
     limiter = st.AttemptLimiter()
     mail: Mailer = mailer or SmtpMailer(settings.smtp)
     chat: WhatsApp = whatsapp or TwilioWhatsApp(settings.whatsapp)
@@ -419,7 +421,7 @@ def create_app(
     @app.post("/api/reload")
     def reload_bank() -> dict[str, Any]:
         """Re-read data/ after adding or editing chapter files, without restarting."""
-        state["bank"] = load_bank(settings.data_dir, settings.schema_path)
+        state["bank"] = load_bank(settings.data_dir, settings.schema_path, settings.kb_dir)
         return health()
 
     # ---- API: parent registration, email codes, login ---------------------------------------
@@ -2337,7 +2339,8 @@ def create_app(
             rows = conn.execute(
                 "SELECT cs.*, p.first_name AS parent_first, p.last_name AS parent_last FROM content_sources cs"
                 " LEFT JOIN parents p ON p.id = cs.parent_id ORDER BY cs.id DESC").fetchall()
-        return [source_view(r) for r in rows]
+            reading = app.state.kb_status(conn)
+        return [{**source_view(r), "knowledge": reading.get(r["id"])} for r in rows]
 
     def paper_details(
         exam_year: str, exam_name: str, school: str, total_marks: str, has_answer_key: str, via: str,
@@ -2872,6 +2875,14 @@ def create_app(
             log_access(conn, parent_id, {"approve": "approved", "deny": "denied", "revoke": "revoked"}[body.action],
                        version=row["consent_version"], admin_id=admin["id"], note=note)
         return {"parent_id": parent_id, "status": new_status}
+
+    # ---- the owner's "Add to knowledge base" ---------------------------------------------------
+    from . import knowledge_routes
+
+    knowledge_routes.register(
+        app, settings=settings, state=state, ai_client=ai or ClaudeClient(settings.ai),
+        current_admin=current_admin, stored_path=stored_path,
+    )
 
     # ---- Pages -------------------------------------------------------------------------------
     # The screens are the Next.js app built into desktop/ui/out (static files), served from "/".

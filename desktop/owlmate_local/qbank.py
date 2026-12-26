@@ -262,7 +262,9 @@ def _check_skill_link(q: dict[str, Any], skills: dict[str, dict[str, Any]]) -> s
     return None
 
 
-def load_bank(data_dir: Path, schema_path: Path) -> QuestionBank:
+def load_bank(data_dir: Path, schema_path: Path, extra_dir: Path | None = None) -> QuestionBank:
+    """Read data/ and, if given, a second folder of the same layout (the owner's approved questions from
+    uploaded papers). Questions from both are merged into the same chapters."""
     validator = Draft7Validator(json.loads(schema_path.read_text(encoding="utf-8")))
     chapters: dict[str, Chapter] = {}
     questions: dict[str, dict[str, Any]] = {}
@@ -270,8 +272,11 @@ def load_bank(data_dir: Path, schema_path: Path) -> QuestionBank:
     problems: list[str] = []
     skills, skill_maps = _load_skill_maps(data_dir, schema_path, problems)
 
-    for path in sorted(data_dir.glob("grade*/*/ch*.json")):
-        rel = str(path.relative_to(data_dir))
+    files = [(data_dir, p) for p in sorted(data_dir.glob("grade*/*/ch*.json"))]
+    if extra_dir is not None and extra_dir.is_dir():
+        files += [(extra_dir, p) for p in sorted(extra_dir.glob("grade*/*/ch*.json"))]
+    for root, path in files:
+        rel = str(path.relative_to(root)) if root is data_dir else f"knowledge/{path.relative_to(root)}"
         if not _CHAPTER_FILE.match(path.name):
             continue
         try:

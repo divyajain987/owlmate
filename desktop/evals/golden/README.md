@@ -20,3 +20,31 @@ An eval script will grade each answer with every grader (Claude API, Ollama), th
 agreement with the teacher's marks per grader and prompt version.
 
 Use real answers with names removed. Don't put anything here that identifies the student.
+
+
+---
+
+# Papers marked by hand (reading papers into questions)
+
+"Add to knowledge base" reads a paper with the Claude API. To know how well it does, mark a few papers by
+hand once, and run `python -m owlmate_local eval-extract` after any change (a new model, a new prompt version).
+It prints recall (how many of your questions it found), precision, and how often its answer, difficulty,
+marks and chapter agree with yours, and saves the result in `desktop/evals/results/` so runs can be compared.
+
+Put each paper in `desktop/evals/golden/papers/` with a file named `NAME.expected.json` beside it:
+
+```json
+{
+  "file": "maths-half-yearly-2025.pdf",
+  "grade": 6,
+  "subject": "maths",
+  "questions": [
+    {"stem": "The question as printed", "type": "mcq", "answer": "B", "difficulty": "easy", "marks": 1, "chapter_no": 3}
+  ]
+}
+```
+
+`type` is one of mcq, true_false, short, long, fill_blank, match, diagram, source_based. `answer` is only compared
+for mcq and true_false (A or B for true/false: A is True). Leave out a field you don't want to measure. Use papers
+with names and marks removed. The papers themselves (PDF, PNG, JPG) are ignored by git, because they are other
+people's; the `.expected.json` files may be committed.

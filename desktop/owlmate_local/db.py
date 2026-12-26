@@ -436,6 +436,64 @@ MIGRATIONS = [
     );
     CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
     """,
+    # v14: reading uploaded material into the knowledge base. A job is one press of "Add to knowledge
+    # base" (it may cover several pages of one paper); its candidates are the questions found, waiting for
+    # the owner. The model, prompt version and token counts are kept so results can be measured.
+    """
+    CREATE TABLE ingest_jobs (
+        id             INTEGER PRIMARY KEY,
+        source_id      INTEGER NOT NULL REFERENCES content_sources(id) ON DELETE CASCADE,
+        source_ids     TEXT NOT NULL,
+        admin_id       INTEGER REFERENCES admins(id),
+        mode           TEXT NOT NULL CHECK (mode IN ('extract', 'material')),
+        status         TEXT NOT NULL CHECK (status IN ('queued', 'running', 'done', 'failed')),
+        step           TEXT,
+        grade          INTEGER,
+        subject        TEXT,
+        page_from      INTEGER,
+        page_to        INTEGER,
+        pages_sent     INTEGER,
+        model          TEXT,
+        prompt_version TEXT,
+        input_tokens   INTEGER,
+        output_tokens  INTEGER,
+        found          INTEGER NOT NULL DEFAULT 0,
+        profile        TEXT,
+        error          TEXT,
+        created_at     TEXT NOT NULL,
+        started_at     TEXT,
+        finished_at    TEXT
+    );
+    CREATE INDEX ingest_jobs_source ON ingest_jobs(source_id);
+    CREATE TABLE kb_candidates (
+        id                INTEGER PRIMARY KEY,
+        job_id            INTEGER NOT NULL REFERENCES ingest_jobs(id) ON DELETE CASCADE,
+        source_id         INTEGER NOT NULL REFERENCES content_sources(id) ON DELETE CASCADE,
+        status            TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending', 'approved', 'rejected')),
+        number            TEXT,
+        page              INTEGER,
+        qtype             TEXT NOT NULL,
+        stem              TEXT NOT NULL,
+        options           TEXT,
+        answer            TEXT,
+        rubric            TEXT,
+        answer_from_paper INTEGER NOT NULL DEFAULT 0,
+        explanation       TEXT,
+        marks             REAL,
+        difficulty        TEXT,
+        difficulty_reason TEXT,
+        bloom_level       TEXT,
+        chapter_no        INTEGER,
+        sub_topic         TEXT,
+        needs_figure      INTEGER NOT NULL DEFAULT 0,
+        confidence        REAL,
+        edited            INTEGER NOT NULL DEFAULT 0,
+        question_id       TEXT,
+        decided_at        TEXT,
+        decided_by        INTEGER REFERENCES admins(id)
+    );
+    CREATE INDEX kb_candidates_job ON kb_candidates(job_id, status);
+    """,
 ]
 
 
