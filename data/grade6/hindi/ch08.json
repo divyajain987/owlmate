@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 8,
+    "chapter_title": "सत्रिया और बिहू नृत्य",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch08-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "पाठ में एंजेला किस शहर में रहती थी?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुवाहाटी"
+        },
+        {
+          "key": "B",
+          "text": "माजुली"
+        },
+        {
+          "key": "C",
+          "text": "लंदन"
+        },
+        {
+          "key": "D",
+          "text": "नई दिल्ली"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पाठ की शुरुआत में बताया गया है कि एंजेला लंदन के एक जाने-माने इलाके में रहती थी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "एंजेला की माँ एलेसेंड्रा का काम क्या था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चाय के बागान चलाना"
+        },
+        {
+          "key": "B",
+          "text": "नृत्य सिखाना"
+        },
+        {
+          "key": "C",
+          "text": "स्कूल में पढ़ाना"
+        },
+        {
+          "key": "D",
+          "text": "डॉक्यूमेंट्री फ़िल्म बनाना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "वे डॉक्यूमेंट्री फ़िल्म निर्माता थीं और असम की नृत्य परंपरा पर फ़िल्म बनाने भारत आई थीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "पाठ के अनुसार असम भारत के किस क्षेत्र में स्थित है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दक्षिणी क्षेत्र में"
+        },
+        {
+          "key": "B",
+          "text": "उत्तर-पूर्वी क्षेत्र में"
+        },
+        {
+          "key": "C",
+          "text": "मध्य क्षेत्र में"
+        },
+        {
+          "key": "D",
+          "text": "पश्चिमी क्षेत्र में"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ में बताया गया है कि असम भारत के उत्तर-पूर्वी क्षेत्र में है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "असम किन चीज़ों के लिए जाना जाता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नमक, मोती और समुद्र के बड़े बंदरगाह"
+        },
+        {
+          "key": "B",
+          "text": "पहाड़ों की बर्फ़ और सेब के बगीचे"
+        },
+        {
+          "key": "C",
+          "text": "रेगिस्तान, ऊँट और रेत के टीले"
+        },
+        {
+          "key": "D",
+          "text": "वन्य-जीवन, रेशम और चाय के बागान"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "यात्रा के दौरान माँ ने बताया कि असम वन्य-जीवन, रेशम और चाय के बागानों के लिए जाना जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "बिहू",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ के अनुसार बिहू किस प्रकार का त्योहार है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शिकार का त्योहार"
+        },
+        {
+          "key": "B",
+          "text": "दीपों का त्योहार"
+        },
+        {
+          "key": "C",
+          "text": "कृषि पर आधारित त्योहार"
+        },
+        {
+          "key": "D",
+          "text": "सेना का त्योहार"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "भारत में जनसंख्या का बड़ा हिस्सा किसानों का है। असम में बिहू खेती से जुड़ा त्योहार है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "बिहू",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "असम में बिहू साल में कितनी बार मनाया जाता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक बार"
+        },
+        {
+          "key": "B",
+          "text": "दो बार"
+        },
+        {
+          "key": "C",
+          "text": "छह बार"
+        },
+        {
+          "key": "D",
+          "text": "तीन बार"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "बीज बोने के समय, धान रोपने के समय और अनाज तैयार होने पर, इस प्रकार बिहू साल में तीन बार मनाया जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "बिहू",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एंजेला ने जो बिहू देखा, वह किस मौसम के आगमन का उत्सव था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शीत ऋतु का"
+        },
+        {
+          "key": "B",
+          "text": "बसंत ऋतु का"
+        },
+        {
+          "key": "C",
+          "text": "ग्रीष्म ऋतु का"
+        },
+        {
+          "key": "D",
+          "text": "वर्षा ऋतु का"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अप्रैल में असम में नया साल और बसंत का आगमन होता है। उसी की खुशी में बिहू मनाया जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "बिहू",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "बिहू नृत्य में लड़कियों की पोशाक किन रंगों की थी?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सफ़ेद और काली"
+        },
+        {
+          "key": "B",
+          "text": "लाल और बादामी"
+        },
+        {
+          "key": "C",
+          "text": "नीली और हरी"
+        },
+        {
+          "key": "D",
+          "text": "पीली और गुलाबी"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ में लिखा है कि लड़कियों ने लाल और बादामी रंग की गहरी डिज़ाइन वाली खूबसूरत पोशाक पहनी थी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "सत्रिया नृत्य",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ में 'सत्र' का क्या अर्थ बताया गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़िल्म का नाम"
+        },
+        {
+          "key": "B",
+          "text": "वैष्णव मठों की पीठ"
+        },
+        {
+          "key": "C",
+          "text": "त्योहार का नाम"
+        },
+        {
+          "key": "D",
+          "text": "नृत्य का एक प्रकार"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'सत्र' का अर्थ है मठों की पीठ। 'दक्षिणपथ सत्र' ऐसा ही एक मठ था, जो माजुली में है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "रीना सेन कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "असम की जानी-मानी लेखिका"
+        },
+        {
+          "key": "B",
+          "text": "एंजेला की शिक्षिका"
+        },
+        {
+          "key": "C",
+          "text": "एलेसेंड्रा की बहन"
+        },
+        {
+          "key": "D",
+          "text": "एक नृत्यांगना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "रीना सेन असम की जानी-मानी लेखिका थीं। उनके घर पर ही एंजेला का परिवार रुका था।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "सत्रिया नृत्य",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "सत्रिया नृत्य में बीसवीं शताब्दी के मध्य में क्या परिवर्तन आया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साधु मठों से बाहर आकर पुरुषों-महिलाओं को यह नृत्य सिखाने लगे"
+        },
+        {
+          "key": "B",
+          "text": "यह नृत्य केवल विदेशियों को ही सिखाया जाने लगा"
+        },
+        {
+          "key": "C",
+          "text": "यह नृत्य केवल त्योहारों में ही किया जाने लगा"
+        },
+        {
+          "key": "D",
+          "text": "मठों ने इस नृत्य को पूरी तरह बंद करवा दिया"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पहले यह नृत्य मठों के साधु करते थे। बाद में यह मठों से बाहर आया और आज महिला कलाकार भी मंच पर इसे करती हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ का संदेश",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "माँ ने एंजेला को संगीत और नृत्य के बारे में क्या समझाया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नृत्य और संगीत केवल त्योहारों के अवसर पर होते हैं"
+        },
+        {
+          "key": "B",
+          "text": "नृत्य केवल छोटे बच्चों के मनोरंजन के लिए होता है"
+        },
+        {
+          "key": "C",
+          "text": "संगीत केवल असम राज्य में ही सुना जाता है"
+        },
+        {
+          "key": "D",
+          "text": "संस्कृतियों में लोग नृत्य और संगीत से अपनी भावनाएँ प्रकट करते हैं"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "माँ ने बताया कि भारत में ही नहीं, पूरी दुनिया में लोग नृत्य और संगीत के ज़रिए भावनाएँ व्यक्त करते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: एंजेला की माँ ने स्कूल से उसकी बसंत की छुट्टियाँ एक सप्ताह और बढ़वा ली थीं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ताकि एंजेला और उसके पिता भी उनके साथ जा सकें, माँ ने छुट्टियाँ एक हफ़्ते और बढ़वा लीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "बिहू",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: बिहू असम में केवल एक बार, बसंत में मनाया जाता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "असम में बिहू साल में तीन बार मनाया जाता है: बीज बोते समय, धान रोपते समय और फ़सल तैयार होने पर।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "सत्रिया नृत्य",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: पहले सत्रिया नृत्य मठों के साधु किया करते थे।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में बताया गया है कि वैष्णव मठों में युवा साधु सत्रिया नृत्य करते थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: असम भारत के दक्षिणी भाग में है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "असम भारत के उत्तर-पूर्वी भाग में स्थित है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

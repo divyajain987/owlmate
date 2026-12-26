@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 14,
+    "chapter_title": "Economic Activities Around Us",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch14-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Primary activities",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Farming, fishing and mining are examples of ... activities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "household"
+        },
+        {
+          "key": "B",
+          "text": "secondary"
+        },
+        {
+          "key": "C",
+          "text": "primary"
+        },
+        {
+          "key": "D",
+          "text": "tertiary"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Primary activities use natural resources directly.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Secondary activities",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Making cloth in a factory is a ... activity.",
+      "options": [
+        {
+          "key": "A",
+          "text": "tertiary"
+        },
+        {
+          "key": "B",
+          "text": "secondary"
+        },
+        {
+          "key": "C",
+          "text": "primary"
+        },
+        {
+          "key": "D",
+          "text": "household"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Secondary activities turn raw materials into finished goods.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Tertiary activities",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Teaching, banking and transport are examples of ... activities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "secondary"
+        },
+        {
+          "key": "B",
+          "text": "primary"
+        },
+        {
+          "key": "C",
+          "text": "household"
+        },
+        {
+          "key": "D",
+          "text": "tertiary"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Tertiary activities provide services to people.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Barter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Exchanging goods for other goods, without using money, is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "taxation"
+        },
+        {
+          "key": "B",
+          "text": "shopping"
+        },
+        {
+          "key": "C",
+          "text": "barter"
+        },
+        {
+          "key": "D",
+          "text": "banking"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Before money was used, a farmer might exchange grain for cloth.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Goods and services",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a service?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a bottle of fresh milk"
+        },
+        {
+          "key": "B",
+          "text": "a pair of leather shoes"
+        },
+        {
+          "key": "C",
+          "text": "a doctor treating patients"
+        },
+        {
+          "key": "D",
+          "text": "a bag of rice grown on a farm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Goods are things you can touch. A service is work done for someone.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Consumers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A person who buys and uses goods and services is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "manufacturer"
+        },
+        {
+          "key": "B",
+          "text": "seller"
+        },
+        {
+          "key": "C",
+          "text": "consumer"
+        },
+        {
+          "key": "D",
+          "text": "producer"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A producer makes or grows things, and a consumer uses them.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Primary activities",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A farmer who grows wheat is doing a primary activity.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Growing crops uses the land, which is a natural resource.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Money",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: People have always used money and never used barter.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Barter came first. Money was invented later to make exchange easier.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

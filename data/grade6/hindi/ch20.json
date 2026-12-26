@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 20,
+    "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+    "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch20-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सूर्य' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तारा"
+        },
+        {
+          "key": "B",
+          "text": "चाँद"
+        },
+        {
+          "key": "C",
+          "text": "दिनकर"
+        },
+        {
+          "key": "D",
+          "text": "निशाकर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "समान अर्थ वाले शब्दों को पर्यायवाची कहते हैं। सूर्य के पर्यायवाची हैं रवि, भानु, दिनकर।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'जल' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पानी"
+        },
+        {
+          "key": "B",
+          "text": "आग"
+        },
+        {
+          "key": "C",
+          "text": "धरती"
+        },
+        {
+          "key": "D",
+          "text": "हवा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जल, पानी, नीर और वारि एक ही अर्थ के शब्द हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पृथ्वी' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पवन"
+        },
+        {
+          "key": "B",
+          "text": "धरती"
+        },
+        {
+          "key": "C",
+          "text": "सागर"
+        },
+        {
+          "key": "D",
+          "text": "आकाश"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पृथ्वी, धरती, धरा और भूमि समान अर्थ वाले शब्द हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'हाथी' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सिंह"
+        },
+        {
+          "key": "B",
+          "text": "गज"
+        },
+        {
+          "key": "C",
+          "text": "मोर"
+        },
+        {
+          "key": "D",
+          "text": "अश्व"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "हाथी के पर्यायवाची हैं गज, कुंजर और द्विप। अश्व का अर्थ घोड़ा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पक्षी' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मीन"
+        },
+        {
+          "key": "B",
+          "text": "कुंजर"
+        },
+        {
+          "key": "C",
+          "text": "भुजंग"
+        },
+        {
+          "key": "D",
+          "text": "खग"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पक्षी के पर्यायवाची हैं खग, विहग और चिड़िया। मीन का अर्थ मछली है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'चंद्रमा' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शशि"
+        },
+        {
+          "key": "B",
+          "text": "दिनकर"
+        },
+        {
+          "key": "C",
+          "text": "रवि"
+        },
+        {
+          "key": "D",
+          "text": "भानु"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "चंद्रमा के पर्यायवाची हैं शशि, चाँद और निशाकर। रवि, दिनकर और भानु सूर्य के नाम हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch20-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'आकाश' और 'गगन' पर्यायवाची शब्द हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "दोनों का अर्थ आसमान है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch20-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'पुष्प' का पर्यायवाची शब्द 'पत्ता' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'पुष्प' का पर्यायवाची 'फूल' है। 'पत्ता' एक अलग चीज़ है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

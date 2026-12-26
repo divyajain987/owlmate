@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 12,
+    "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch12-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A big city is governed by a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Municipal Corporation"
+        },
+        {
+          "key": "B",
+          "text": "Gram Panchayat"
+        },
+        {
+          "key": "C",
+          "text": "Zila Parishad"
+        },
+        {
+          "key": "D",
+          "text": "Gram Sabha"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Large cities such as Mumbai, Chennai and Surat have Municipal Corporations.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The head of a Municipal Corporation is called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Governor"
+        },
+        {
+          "key": "B",
+          "text": "Prime Minister"
+        },
+        {
+          "key": "C",
+          "text": "Sarpanch"
+        },
+        {
+          "key": "D",
+          "text": "Mayor"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Mayor is elected from among the councillors.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A smaller town is governed by a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Zila Parishad"
+        },
+        {
+          "key": "B",
+          "text": "Gram Panchayat"
+        },
+        {
+          "key": "C",
+          "text": "Vidhan Sabha"
+        },
+        {
+          "key": "D",
+          "text": "Municipal Council"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Smaller towns have a Municipal Council, and big cities have a Municipal Corporation.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Councillors",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "People elected from each ward to a municipality are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "governors"
+        },
+        {
+          "key": "B",
+          "text": "councillors"
+        },
+        {
+          "key": "C",
+          "text": "sarpanches"
+        },
+        {
+          "key": "D",
+          "text": "ministers"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Every ward elects one councillor to speak for its people.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is usually the work of an urban local body?",
+      "options": [
+        {
+          "key": "A",
+          "text": "defending the borders"
+        },
+        {
+          "key": "B",
+          "text": "collecting and managing garbage"
+        },
+        {
+          "key": "C",
+          "text": "making laws for the country"
+        },
+        {
+          "key": "D",
+          "text": "printing money"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "City governments look after waste, water supply, roads, street lights and public health.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Wards",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "For elections, a city is divided into smaller areas called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "states"
+        },
+        {
+          "key": "B",
+          "text": "wards"
+        },
+        {
+          "key": "C",
+          "text": "villages"
+        },
+        {
+          "key": "D",
+          "text": "tiers"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Each ward has about the same number of people and elects one councillor.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch12-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Councillors",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Councillors are elected by the people living in their ward.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Every adult in the ward who is on the voters' list can vote.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch12-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban government",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A Municipal Corporation looks after villages only.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A Municipal Corporation looks after a city. Villages are looked after by Gram Panchayats.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 16,
+    "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch16-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "पाठ के आरंभ में विद्यालय में किस विषय पर प्रदर्शनी आयोजित की गई थी?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पर्यावरण संरक्षण"
+        },
+        {
+          "key": "B",
+          "text": "खेल-कूद"
+        },
+        {
+          "key": "C",
+          "text": "विज्ञान के प्रयोग"
+        },
+        {
+          "key": "D",
+          "text": "संगीत"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ का आरंभ है 'पर्यावरणसंरक्षणस्य विषये एका प्रदर्शनी विद्यालये आयोजिता अस्ति।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "शिक्षक के अनुसार वृक्ष हमें क्या-क्या देते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "केवल छाया"
+        },
+        {
+          "key": "B",
+          "text": "शुद्ध वायु, फल और फूल"
+        },
+        {
+          "key": "C",
+          "text": "केवल धन"
+        },
+        {
+          "key": "D",
+          "text": "बस्ता और पुस्तकें"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शिक्षक ने कहा 'वृक्षाः शुद्धं वायुं, फलानि, पुष्पाणि च सर्वम् अपि यच्छन्ति। अतः ते पूज्याः।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "पहला श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'छायामन्यस्य कुर्वन्ति' श्लोक में वृक्ष किनके समान कहे गए हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "योद्धा"
+        },
+        {
+          "key": "B",
+          "text": "व्यापारी"
+        },
+        {
+          "key": "C",
+          "text": "राजा"
+        },
+        {
+          "key": "D",
+          "text": "सत्पुरुष (सज्जन)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "श्लोक के अंत में 'वृक्षाः सत्पुरुषा इव' कहा है। वृक्ष स्वयं धूप में रहकर दूसरों को छाया देते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "पहला श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पहले श्लोक के अनुसार वृक्ष अपने फल किसके लिए देते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "केवल पक्षियों के लिए"
+        },
+        {
+          "key": "B",
+          "text": "दूसरों के लिए"
+        },
+        {
+          "key": "C",
+          "text": "केवल बच्चों के लिए"
+        },
+        {
+          "key": "D",
+          "text": "अपने लिए"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'फलान्यपि परार्थाय' का अर्थ है फल भी दूसरों के लिए। वृक्ष अपने फल स्वयं नहीं खाते।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "दूसरा श्लोक",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'दशकूपसमा वापी' श्लोक के अनुसार एक वृक्ष कितने पुत्रों के समान है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाँच पुत्रों के"
+        },
+        {
+          "key": "B",
+          "text": "दो पुत्रों के"
+        },
+        {
+          "key": "C",
+          "text": "दस पुत्रों के"
+        },
+        {
+          "key": "D",
+          "text": "सौ पुत्रों के"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "श्लोक है 'दशकूपसमा वापी दशवापीसमो ह्रदः। दशह्रदसमः पुत्रः दशपुत्रसमो द्रुमः॥' यानी एक वृक्ष दस पुत्रों के समान है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "दूसरा श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "इस श्लोक का मुख्य संदेश क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सबको वृक्षारोपण करना चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "सबको तालाब बनाने चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "सबको पुत्र चाहिए"
+        },
+        {
+          "key": "D",
+          "text": "सबको कुएँ खुदवाने चाहिए"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "भावार्थ के अंत में लिखा है 'अतः सर्वे वृक्षारोपणं कुर्वन्तु'। वृक्ष सबसे अधिक उपकार करने वाला है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "परोपकार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'परोपकाराय फलन्ति वृक्षाः' श्लोक में 'परोपकार' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपना लाभ सोचना"
+        },
+        {
+          "key": "B",
+          "text": "आराम करना"
+        },
+        {
+          "key": "C",
+          "text": "दूसरों का भला करना"
+        },
+        {
+          "key": "D",
+          "text": "धन जोड़ना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पर (दूसरा) + उपकार (भला) = परोपकार। यह श्लोक वृक्ष, नदी और गाय तीनों के परोपकारी होने की बात करता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "परोपकार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'परोपकाराय दुहन्ति गावः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गायें जंगल में रहती हैं"
+        },
+        {
+          "key": "B",
+          "text": "गायें दूसरों के कल्याण के लिए दूध देती हैं"
+        },
+        {
+          "key": "C",
+          "text": "गायें अपने बछड़ों के लिए ही दूध देती हैं"
+        },
+        {
+          "key": "D",
+          "text": "गायें घास खाती हैं"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'दुहन्ति' का अर्थ दुहना है। भावार्थ में बताया है कि गायें भी अन्य प्राणियों के लिए ही दूध देती हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "परोपकार",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'पिबन्ति नद्यः स्वयमेव' श्लोक के अनुसार वारिवाह (बादल) क्या नहीं खाते?",
+      "options": [
+        {
+          "key": "A",
+          "text": "फल"
+        },
+        {
+          "key": "B",
+          "text": "सस्य (अपने उगाए फसल)"
+        },
+        {
+          "key": "C",
+          "text": "जल"
+        },
+        {
+          "key": "D",
+          "text": "फूल"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'नादन्ति सस्यं खलु वारिवाहाः' — बादल जल बरसाते हैं, पर उससे उत्पन्न अनाज स्वयं नहीं खाते।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'महीरुहाः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नदियाँ"
+        },
+        {
+          "key": "B",
+          "text": "बादल"
+        },
+        {
+          "key": "C",
+          "text": "वृक्ष"
+        },
+        {
+          "key": "D",
+          "text": "पर्वत"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'पुष्पपत्रफलच्छाया...' श्लोक में महीरुहाः का अर्थ वृक्ष है। (मही = पृथ्वी, रुह = उगने वाला।)",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'अहो एषां वरं जन्म' श्लोक में वृक्षों का जन्म श्रेष्ठ क्यों कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वे सबसे ऊँचे होते हैं"
+        },
+        {
+          "key": "B",
+          "text": "उनकी आयु सबसे अधिक होती है"
+        },
+        {
+          "key": "C",
+          "text": "उनका जन्म सभी प्राणियों के काम आता है"
+        },
+        {
+          "key": "D",
+          "text": "वे सदा हरे रहते हैं"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "भावार्थ में कहा है कि वृक्षों का जन्म श्रेष्ठ है क्योंकि वह सब जीवों के उपकार के लिए होता है और उनके पास से कोई याचक निराश नहीं जाता।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "पहला श्लोक",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: वृक्ष स्वयं धूप में खड़े रहकर दूसरों को छाया देते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'तिष्ठन्ति स्वयमातपे' अर्थात् वे स्वयं धूप में खड़े रहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "दूसरा श्लोक",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: श्लोक के अनुसार एक कुएँ के समान एक वृक्ष होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "श्लोक के अनुसार एक वृक्ष दस पुत्रों के समान होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "परोपकार",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: नदियाँ स्वयं अपना जल नहीं पीतीं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'पिबन्ति नद्यः स्वयमेव नाम्भः' — नदियाँ अपना जल स्वयं नहीं पीतीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "परोपकार",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'परोपकारार्थमिदं शरीरम्' का अर्थ है कि यह शरीर दूसरों के उपकार के लिए है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "श्लोक के अंत में कहा है कि हमारा जीवन भी दूसरों के उपकार के लिए होना चाहिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

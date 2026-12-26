@@ -59,3 +59,20 @@ data/grade6/**/*.embeddings.json
 # AWS deploy settings (deploy/aws/config.example.env)
 deploy/aws/config.env
 deploy/ec2/config.env
+
+# Local-first app: the student's progress database and backups stay on this Mac
+desktop/var/
+# Mail login (an app password): never commit
+desktop/config.env
+
+# Books, papers and circulars are copyrighted and this repository is public: never commit them.
+# (The question bank in data/ is JSON; upload documents through the owner's content library instead.)
+data/**/*.pdf
+data/*.pdf
+
+# Hand-marked papers used to measure AI reading (other people's papers) and the run results
+desktop/evals/golden/papers/*.pdf
+desktop/evals/golden/papers/*.png
+desktop/evals/golden/papers/*.jpg
+desktop/evals/golden/papers/*.jpeg
+desktop/evals/results/

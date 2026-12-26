@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 3,
+    "chapter_title": "Landforms and Life",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch03-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which mountain range lies along the north of India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Vindhyas"
+        },
+        {
+          "key": "B",
+          "text": "the Himalayas"
+        },
+        {
+          "key": "C",
+          "text": "the Western Ghats"
+        },
+        {
+          "key": "D",
+          "text": "the Aravallis"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Himalayas are the highest mountain range in the world.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plateaus",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A flat, raised area of land with steep sides is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "plateau"
+        },
+        {
+          "key": "B",
+          "text": "delta"
+        },
+        {
+          "key": "C",
+          "text": "plain"
+        },
+        {
+          "key": "D",
+          "text": "valley"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A plateau is a table-like highland. Plains are low, flat lands.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plateaus",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a plateau in peninsular India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Indo-Gangetic Plain"
+        },
+        {
+          "key": "B",
+          "text": "the Himalayas"
+        },
+        {
+          "key": "C",
+          "text": "the Thar Desert"
+        },
+        {
+          "key": "D",
+          "text": "the Deccan Plateau"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Deccan Plateau covers much of southern India.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "River plains are good for farming because ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "they are covered in snow"
+        },
+        {
+          "key": "B",
+          "text": "it never rains in them at all"
+        },
+        {
+          "key": "C",
+          "text": "the land is high and rocky"
+        },
+        {
+          "key": "D",
+          "text": "rivers bring fertile soil"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Rivers carry soil from the mountains and spread it over the plains, making them very fertile.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Deltas",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The triangle-shaped land formed where a river meets the sea is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "delta"
+        },
+        {
+          "key": "B",
+          "text": "island"
+        },
+        {
+          "key": "C",
+          "text": "plateau"
+        },
+        {
+          "key": "D",
+          "text": "peninsula"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A river drops soil as it slows near the sea, which builds up a delta. The Sundarbans is one.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Deserts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "In which part of India is the Thar Desert?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the west (Rajasthan)"
+        },
+        {
+          "key": "B",
+          "text": "the north-east"
+        },
+        {
+          "key": "C",
+          "text": "the far south"
+        },
+        {
+          "key": "D",
+          "text": "the east coast"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Most of the Thar Desert lies in Rajasthan.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Life and landforms",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Life in the mountains is exactly the same as life in the plains.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Landforms shape how people live: the food they grow, their houses, clothes and work.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Rivers",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Rivers carry soil and deposit it to form fertile plains.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Indo-Gangetic Plain was formed in this way by the Indus, Ganga and Brahmaputra.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

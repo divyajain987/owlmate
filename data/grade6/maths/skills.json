@@ -1,0 +1,1904 @@
+{
+ "grade": 6,
+ "subject": "maths",
+ "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+ "status": "draft: written from the textbook, awaiting a check by the app owner",
+ "last_updated": "2026-12-25",
+ "difficulty_mix": {
+  "easy": 0.4,
+  "medium": 0.4,
+  "hard": 0.2
+ },
+ "chapters": [
+  {
+   "chapter_no": 1,
+   "title": "Patterns in Mathematics",
+   "start_page": 1,
+   "skills": [
+    {
+     "id": "g6-math-ch01-s01",
+     "name": "Continue a number sequence",
+     "section": "1.2",
+     "summary": "Find the next terms of the book's sequences: counting, odd, even, triangular, square, cube, Virahanka (1, 2, 3, 5, 8, 13...), powers of 2 and powers of 3.",
+     "difficulty_guide": {
+      "easy": "Next term of a short, familiar sequence such as odd or even numbers.",
+      "medium": "Next term where the gap grows (triangular) or each term doubles or is a sum of the previous two.",
+      "hard": "Several missing terms, or a term far along the sequence, or which of two sequences a list belongs to."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "constant-gap",
+       "text": "Assumes the same gap every time, even where the gap grows (1, 3, 6, 10 -> 14)."
+      },
+      {
+       "id": "double-for-square",
+       "text": "Treats squares like doubling (1, 4, 9 -> 18)."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch01-s02",
+     "name": "State the rule of a sequence",
+     "section": "1.2",
+     "summary": "Say in words how each term is made from the one before, or from its position.",
+     "difficulty_guide": {
+      "easy": "Pick the rule for an odd or even sequence.",
+      "medium": "Pick the rule for doubling, tripling or Virahanka sequences.",
+      "hard": "Tell two sequences apart that begin the same way."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch01-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "rule-from-first-pair-only",
+       "text": "Decides the rule from the first two terms and ignores the rest."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch01-s03",
+     "name": "Picture a number sequence",
+     "section": "1.3",
+     "summary": "Draw square, triangular and cube numbers as dots or blocks and read the pattern from the picture.",
+     "difficulty_guide": {
+      "easy": "Match a picture of dots to its sequence name.",
+      "medium": "Count the dots in the next picture of a square or triangular pattern.",
+      "hard": "Explain why a picture shows a given number or sum."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch01-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "count-rows-not-total",
+       "text": "Counts the number of rows instead of the total number of dots."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch01-s04",
+     "name": "Relations among sequences",
+     "section": "1.4",
+     "summary": "Adding the first few odd numbers gives square numbers: 1 + 3 + 5 + 7 = 16 = 4 x 4.",
+     "difficulty_guide": {
+      "easy": "Complete the sum of the first 2 or 3 odd numbers.",
+      "medium": "Use the pattern to find the sum of the first 6 to 10 odd numbers.",
+      "hard": "Decide how many odd numbers add up to a given square number."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch01-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "sum-equals-last-term",
+       "text": "Thinks the sum of the first n odd numbers is the last odd number added."
+      },
+      {
+       "id": "sum-equals-double",
+       "text": "Thinks the sum of the first n odd numbers is 2 x n."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch01-s05",
+     "name": "Patterns in shapes",
+     "section": "1.5",
+     "summary": "Shape sequences in one, two or three dimensions, and the shapes in a growing pattern.",
+     "difficulty_guide": {
+      "easy": "Describe the next shape in a simple growing pattern.",
+      "medium": "Count parts (sides, dots or sticks) in a later shape of the pattern.",
+      "hard": "Find which shape in the pattern has a given count."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "add-one-always",
+       "text": "Adds one part each step even when the pattern adds more."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch01-s06",
+     "name": "Shape sequences and number sequences",
+     "section": "1.6",
+     "summary": "The number of sides of regular polygons follows the counting numbers starting at 3.",
+     "difficulty_guide": {
+      "easy": "Number of sides of a named regular polygon.",
+      "medium": "Which regular polygon is next in the sequence, and how many sides.",
+      "hard": "Find a polygon with a given number of sides in the pattern."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch01-s05"
+     ],
+     "misconceptions": [
+      {
+       "id": "starts-at-one",
+       "text": "Thinks the polygon sequence starts at one side, not three."
+      }
+     ],
+     "target": 35
+    }
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "title": "Lines and Angles",
+   "start_page": 13,
+   "skills": [
+    {
+     "id": "g6-math-ch02-s01",
+     "name": "Point, line segment, line and ray",
+     "section": "2.1-2.4",
+     "summary": "A point has a position only. A line segment has two end points. A line goes on forever in both directions. A ray starts at a point and goes on in one direction.",
+     "difficulty_guide": {
+      "easy": "Name each object from its description.",
+      "medium": "Pick which of segment, ray or line a picture shows.",
+      "hard": "Pick the true statement about naming, for example that ray OA is not ray AO."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "ray-has-two-ends",
+       "text": "Thinks a ray has two end points."
+      },
+      {
+       "id": "line-has-ends",
+       "text": "Thinks a line can be measured because it ends."
+      },
+      {
+       "id": "ray-name-order-free",
+       "text": "Thinks ray OA and ray AO are the same ray."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch02-s02",
+     "name": "Lines through one and two points",
+     "section": "2.3",
+     "summary": "Many lines pass through one point, but only one line passes through two given points.",
+     "difficulty_guide": {
+      "easy": "How many lines through two given points.",
+      "medium": "How many lines through one point, or through three points not on a line.",
+      "hard": "Count lines or segments made by joining several marked points."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch02-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "two-lines-through-two-points",
+       "text": "Thinks two different lines can pass through the same two points."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch02-s03",
+     "name": "Parts and naming of an angle",
+     "section": "2.5",
+     "summary": "An angle is formed by two rays with a common starting point, called the vertex. The rays are its arms. An angle is named with its vertex in the middle, such as angle ABC.",
+     "difficulty_guide": {
+      "easy": "Name the vertex or an arm of a given angle.",
+      "medium": "Choose the correct way to name an angle from a figure.",
+      "hard": "Count the angles in a figure with several rays from one point."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch02-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "vertex-not-middle",
+       "text": "Writes the vertex at the end of the angle name."
+      },
+      {
+       "id": "longer-arm-bigger",
+       "text": "Thinks an angle with longer arms is a bigger angle."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch02-s04",
+     "name": "Compare angles as amounts of turn",
+     "section": "2.6-2.7",
+     "summary": "The size of an angle is the amount of turn from one arm to the other, not the length of the arms.",
+     "difficulty_guide": {
+      "easy": "Which of two clearly different angles is bigger.",
+      "medium": "Compare angles made by rotating arms or clock hands.",
+      "hard": "Order several angles, or explain why arm length does not matter."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch02-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "longer-arm-bigger",
+       "text": "Thinks an angle with longer arms is a bigger angle."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch02-s05",
+     "name": "Types of angles and their measures",
+     "section": "2.8, 2.11",
+     "summary": "Right (90 degrees), straight (180 degrees), acute (less than 90), obtuse (between 90 and 180), reflex (more than 180) and the complete turn (360).",
+     "difficulty_guide": {
+      "easy": "Name the type from a measure like 45 or 120 degrees.",
+      "medium": "Name the type from a figure, or use quarter and half turns.",
+      "hard": "Decide the type of a combined or reflex angle, or which statements about types are true."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch02-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "obtuse-is-over-180",
+       "text": "Thinks every angle larger than 90 degrees is obtuse, including reflex angles."
+      },
+      {
+       "id": "right-angle-is-45",
+       "text": "Mixes up the measures of right angles and half right angles."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch02-s06",
+     "name": "Measure an angle with a protractor",
+     "section": "2.9",
+     "summary": "Place the centre at the vertex, line up one arm with zero and read the scale that starts from that zero.",
+     "difficulty_guide": {
+      "easy": "Read a measure when one arm is on the zero line.",
+      "medium": "Choose the correct scale (inner or outer) and read the angle.",
+      "hard": "Spot the mistake in how a protractor was used."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch02-s03",
+      "g6-math-ch02-s05"
+     ],
+     "misconceptions": [
+      {
+       "id": "wrong-scale",
+       "text": "Reads the scale that does not start at zero on the arm."
+      },
+      {
+       "id": "centre-off-vertex",
+       "text": "Places the protractor so that its centre is not on the vertex."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch02-s07",
+     "name": "Draw an angle of a given measure",
+     "section": "2.10",
+     "summary": "Draw one arm, mark the vertex, then mark the measure on the protractor and join.",
+     "difficulty_guide": {
+      "easy": "Choose the first step to draw a given angle.",
+      "medium": "Choose the correct drawing for a stated measure such as 75 degrees.",
+      "hard": "Draw an angle equal to a given angle and name the steps."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch02-s06"
+     ],
+     "misconceptions": [
+      {
+       "id": "draw-supplement",
+       "text": "Marks the measure on the wrong scale and draws the supplement."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch02-s08",
+     "name": "Fold to make angles and bisect",
+     "section": "2.7-2.8",
+     "summary": "Folding a circle in half and in quarters gives 180 and 90 degrees. Folding again gives 45 degrees. Bisecting an angle halves it.",
+     "difficulty_guide": {
+      "easy": "Angle obtained by one fold of a half or quarter turn.",
+      "medium": "Angle obtained after two or three folds.",
+      "hard": "Find an angle after bisecting a given angle, or which fold gives a stated measure."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch02-s05"
+     ],
+     "misconceptions": [
+      {
+       "id": "half-of-90-is-30",
+       "text": "Thinks half of 90 degrees is 30 degrees."
+      }
+     ],
+     "target": 40
+    }
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "title": "Number Play",
+   "start_page": 55,
+   "skills": [
+    {
+     "id": "g6-math-ch03-s01",
+     "name": "Compare and order numbers; supercells",
+     "section": "3.1-3.2",
+     "summary": "A supercell is a number larger than the cells next to it. Compare, order and find the largest and smallest numbers.",
+     "difficulty_guide": {
+      "easy": "Which of two or three numbers is largest.",
+      "medium": "Which cells in a small table are supercells.",
+      "hard": "Arrange numbers to make the largest or the smallest number, or count supercells."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "compares-first-digit-only",
+       "text": "Compares only the first digit of numbers with different numbers of digits."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch03-s02",
+     "name": "Place numbers on the number line",
+     "section": "3.3",
+     "summary": "Place numbers between 1000 and 10,000 at about the right spot between marked thousands.",
+     "difficulty_guide": {
+      "easy": "Between which two thousands a number lies.",
+      "medium": "Which of several numbers is nearest to a marked point.",
+      "hard": "Order numbers placed on a number line, or pick the best position for a number."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch03-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "misread-scale",
+       "text": "Reads each division as one unit when it stands for hundreds."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch03-s03",
+     "name": "Count numbers by digits; digit sums",
+     "section": "3.4",
+     "summary": "There are nine 1-digit numbers, ninety 2-digit numbers and so on. A digit sum adds up the digits.",
+     "difficulty_guide": {
+      "easy": "Digit sum of a 2- or 3-digit number.",
+      "medium": "How many 2- or 3-digit numbers there are.",
+      "hard": "How many numbers in a range have a stated digit sum, or the count of 4- and 5-digit numbers."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "count-99-two-digit",
+       "text": "Says there are 99 two-digit numbers instead of 90."
+      },
+      {
+       "id": "off-by-one-range",
+       "text": "Subtracts the end points without adding one when counting a range."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch03-s04",
+     "name": "Palindromic numbers",
+     "section": "3.5",
+     "summary": "A palindromic number reads the same left to right and right to left, such as 66, 848 or 1111.",
+     "difficulty_guide": {
+      "easy": "Which number is a palindrome.",
+      "medium": "Make a palindrome from digits, or the next palindrome after a given number.",
+      "hard": "Count palindromes with given digits, or a reverse-and-add palindrome pattern."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch03-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "first-and-last-only",
+       "text": "Checks only that the first and last digits match."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch03-s05",
+     "name": "The Kaprekar routine (6174)",
+     "section": "3.6",
+     "summary": "Arrange the four digits to make the largest and the smallest numbers, subtract, and repeat. The routine reaches 6174.",
+     "difficulty_guide": {
+      "easy": "Largest and smallest numbers that can be made from four digits.",
+      "medium": "One step of the routine.",
+      "hard": "Number of steps to reach 6174 for a given start, or why some starts fail."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch03-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "subtract-wrong-order",
+       "text": "Subtracts the larger number from the smaller one."
+      },
+      {
+       "id": "zero-first-lost",
+       "text": "Drops a leading zero when making the smallest number."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch03-s06",
+     "name": "Clock and calendar number patterns",
+     "section": "3.7",
+     "summary": "Times like 4:44 and 12:21 and dates like 20/12/2012 follow digit patterns.",
+     "difficulty_guide": {
+      "easy": "Spot the pattern in a given time or date.",
+      "medium": "Find times of a stated pattern on a 12-hour clock.",
+      "hard": "Count all times or dates of a pattern."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch03-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "invalid-time",
+       "text": "Accepts a time such as 4:64."
+      }
+     ],
+     "target": 30
+    },
+    {
+     "id": "g6-math-ch03-s07",
+     "name": "Mental maths with number patterns",
+     "section": "3.8-3.9",
+     "summary": "Break numbers into friendly parts and use patterns to add quickly.",
+     "difficulty_guide": {
+      "easy": "Add two numbers by splitting into tens and ones.",
+      "medium": "Use rounding or splitting to add several numbers quickly.",
+      "hard": "Find the sum of numbers arranged in a pattern without adding one by one."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "carry-forgotten",
+       "text": "Forgets to carry when adding split parts."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch03-s08",
+     "name": "The Collatz sequence",
+     "section": "3.10",
+     "summary": "If the number is even, halve it. If it is odd, multiply by 3 and add 1. The sequences in the book all reach 1.",
+     "difficulty_guide": {
+      "easy": "Apply the rule once to an even or odd number.",
+      "medium": "Write the first terms of the sequence from a start such as 12 or 17.",
+      "hard": "Count the steps to reach 1, or find a start that gives a stated length."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "odd-times-three-only",
+       "text": "Multiplies odd numbers by 3 but forgets to add 1."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch03-s09",
+     "name": "Estimation",
+     "section": "3.11",
+     "summary": "When an exact count is not needed, a close estimate is enough.",
+     "difficulty_guide": {
+      "easy": "Round a number to the nearest ten or hundred.",
+      "medium": "Estimate a sum or a count of objects.",
+      "hard": "Decide whether an estimate is reasonable, or which estimate is best."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "round-down-always",
+       "text": "Always rounds down."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch03-s10",
+     "name": "Games and winning strategies",
+     "section": "3.12",
+     "summary": "In the game of 21, players add 1, 2 or 3 in turn. Working backwards finds numbers a player must reach to win.",
+     "difficulty_guide": {
+      "easy": "Who says the next number in a given position.",
+      "medium": "Which numbers a player must say to win.",
+      "hard": "A winning first move, or how the strategy changes with different rules."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "target-is-21-only",
+       "text": "Aims for the last number only and ignores the numbers before it."
+      }
+     ],
+     "target": 30
+    }
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "title": "Data Handling and Presentation",
+   "start_page": 74,
+   "skills": [
+    {
+     "id": "g6-math-ch04-s01",
+     "name": "Collect and organise data; tally marks and frequency tables",
+     "section": "4.1",
+     "summary": "Count responses with tally marks and put them in a frequency table to find the most popular choice.",
+     "difficulty_guide": {
+      "easy": "Read a count from tally marks.",
+      "medium": "Complete a frequency table from a list of responses.",
+      "hard": "Find the total, the most or least popular, or a missing frequency."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "tally-fifth-stroke",
+       "text": "Counts the crossing fifth stroke as a separate group."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch04-s02",
+     "name": "Read a pictograph",
+     "section": "4.2",
+     "summary": "A pictograph uses pictures or symbols, with a key that says how many each picture stands for.",
+     "difficulty_guide": {
+      "easy": "Read the count when each symbol stands for 1.",
+      "medium": "Read the count when each symbol stands for more than 1.",
+      "hard": "Compare categories or find a total from a pictograph with a key."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch04-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "ignore-key",
+       "text": "Counts symbols without using the number each stands for."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch04-s03",
+     "name": "Make a pictograph with a scale",
+     "section": "4.2",
+     "summary": "Choose a key so that the pictograph is easy to draw and read.",
+     "difficulty_guide": {
+      "easy": "How many symbols are needed with a key of 1.",
+      "medium": "How many symbols for a number when a key stands for 2, 5 or 10.",
+      "hard": "Choose the best key for a set of numbers, or draw part of a symbol."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch04-s02"
+     ],
+     "misconceptions": [
+      {
+       "id": "symbols-equal-count",
+       "text": "Draws as many symbols as the number even when the key says otherwise."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch04-s04",
+     "name": "Read a bar graph",
+     "section": "4.3",
+     "summary": "Bars show how much for each category. The height or length is read against the scale.",
+     "difficulty_guide": {
+      "easy": "Read the value for the tallest bar.",
+      "medium": "Find a difference or a total of two bars.",
+      "hard": "Answer a question that needs several bars, such as how many more than the average choice."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch04-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "read-label-not-scale",
+       "text": "Reads the number printed on the bar without checking the scale."
+      },
+      {
+       "id": "compare-heights-only",
+       "text": "Says which bar is higher but cannot find how much higher."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch04-s05",
+     "name": "Draw a bar graph",
+     "section": "4.4",
+     "summary": "Draw two axes, space the bars equally, choose a scale and mark the heights.",
+     "difficulty_guide": {
+      "easy": "Name the parts of a bar graph (axes, bars, title).",
+      "medium": "Choose a suitable scale for given data.",
+      "hard": "Find what is wrong with a given bar graph."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch04-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "uneven-scale",
+       "text": "Marks the scale with unequal steps."
+      },
+      {
+       "id": "bars-touching-axis-label",
+       "text": "Leaves out labels on the axes."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch04-s06",
+     "name": "Choose how to present data",
+     "section": "4.5",
+     "summary": "Titles, labels, colours and the choice between a pictograph and a bar graph make data clear and attractive.",
+     "difficulty_guide": {
+      "easy": "Which part a bar graph must have.",
+      "medium": "Pick pictograph or bar graph for given data and say why.",
+      "hard": "Judge which presentation answers a question best."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch04-s02",
+      "g6-math-ch04-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "pictograph-for-big-numbers",
+       "text": "Prefers a pictograph for very large data."
+      }
+     ],
+     "target": 30
+    }
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "title": "Prime Time",
+   "start_page": 107,
+   "skills": [
+    {
+     "id": "g6-math-ch05-s01",
+     "name": "Multiples and common multiples",
+     "section": "5.1",
+     "summary": "A multiple of a number is got by multiplying it by 1, 2, 3 and so on. A common multiple is a multiple of two or more numbers.",
+     "difficulty_guide": {
+      "easy": "List the first multiples of a number.",
+      "medium": "Find a common multiple of two numbers.",
+      "hard": "Find the first time two patterns meet, as in the idli-vada game."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "multiple-is-smaller",
+       "text": "Confuses multiples with factors and lists smaller numbers."
+      },
+      {
+       "id": "zero-first-multiple",
+       "text": "Treats zero as the first multiple to list."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch05-s02",
+     "name": "Factors and common factors",
+     "section": "5.1",
+     "summary": "A factor divides a number exactly. A common factor divides two or more numbers.",
+     "difficulty_guide": {
+      "easy": "List the factors of a small number.",
+      "medium": "Find the common factors of two numbers.",
+      "hard": "Find a number from clues about its factors."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch05-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "factor-misses-itself",
+       "text": "Leaves out 1 or the number itself when listing factors."
+      },
+      {
+       "id": "factor-is-bigger",
+       "text": "Confuses factors with multiples and lists larger numbers."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch05-s03",
+     "name": "Prime and composite numbers",
+     "section": "5.2",
+     "summary": "A prime number has exactly two factors, 1 and itself. A composite number has more. The number 1 is neither.",
+     "difficulty_guide": {
+      "easy": "Which of several numbers is prime.",
+      "medium": "Count primes or composites in a range such as 21 to 30.",
+      "hard": "Use the Sieve of Eratosthenes, or find consecutive composite numbers."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch05-s02"
+     ],
+     "misconceptions": [
+      {
+       "id": "one-is-prime",
+       "text": "Thinks 1 is a prime number."
+      },
+      {
+       "id": "two-not-prime",
+       "text": "Thinks 2 is not prime because it is even."
+      },
+      {
+       "id": "odd-means-prime",
+       "text": "Thinks every odd number is prime."
+      }
+     ],
+     "target": 60
+    },
+    {
+     "id": "g6-math-ch05-s04",
+     "name": "Co-prime numbers",
+     "section": "5.3",
+     "summary": "Two numbers are co-prime if their only common factor is 1.",
+     "difficulty_guide": {
+      "easy": "Which pair of small numbers is co-prime.",
+      "medium": "Decide if a pair such as 56 and 63 is co-prime.",
+      "hard": "Find a number that is co-prime to a given number, or why a pair is not."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch05-s02",
+      "g6-math-ch05-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "coprime-both-prime",
+       "text": "Thinks both numbers must be prime to be co-prime."
+      },
+      {
+       "id": "coprime-means-odd",
+       "text": "Thinks co-prime numbers cannot be even."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch05-s05",
+     "name": "Prime factorisation",
+     "section": "5.4",
+     "summary": "Write a number as a product of primes, for example 56 = 2 x 2 x 2 x 7.",
+     "difficulty_guide": {
+      "easy": "Complete a factor tree for a small number.",
+      "medium": "Write the prime factorisation of a number up to 100.",
+      "hard": "Use prime factorisation to compare two numbers or find common factors."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch05-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "stops-at-composite",
+       "text": "Stops the factorisation at a composite factor."
+      },
+      {
+       "id": "factor-with-one",
+       "text": "Includes 1 as a prime factor."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch05-s06",
+     "name": "Divisibility tests",
+     "section": "5.5",
+     "summary": "Rules to tell if a number is divisible by 2, 3, 4, 5, 6, 8, 9, 10 and 11 without dividing.",
+     "difficulty_guide": {
+      "easy": "Apply the test for 2, 5 or 10.",
+      "medium": "Apply the test for 3, 4 or 9.",
+      "hard": "Combine tests, for example for 6 or 12, or find a missing digit."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch05-s02"
+     ],
+     "misconceptions": [
+      {
+       "id": "digit-sum-for-4",
+       "text": "Uses the sum of the digits to test divisibility by 4."
+      },
+      {
+       "id": "last-digit-for-3",
+       "text": "Uses the last digit to test divisibility by 3."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch05-s07",
+     "name": "Special numbers and number puzzles",
+     "section": "5.2, 5.6",
+     "summary": "Twin primes differ by 2. Numbers can be special in different ways, so the reason matters.",
+     "difficulty_guide": {
+      "easy": "Name a twin prime pair.",
+      "medium": "Find twin primes up to 100.",
+      "hard": "Give a reason that makes a number special in a group."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch05-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "twin-primes-both-odd-not-required",
+       "text": "Thinks twin primes are any two primes next to each other in the list."
+      }
+     ],
+     "target": 30
+    }
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "title": "Perimeter and Area",
+   "start_page": 129,
+   "skills": [
+    {
+     "id": "g6-math-ch06-s01",
+     "name": "Perimeter of a polygon",
+     "section": "6.1",
+     "summary": "The perimeter of a closed figure is the distance round its boundary. For a polygon it is the sum of its sides.",
+     "difficulty_guide": {
+      "easy": "Perimeter of a shape with all sides given.",
+      "medium": "Perimeter of a polygon with some equal sides.",
+      "hard": "Find a missing side from the perimeter."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "adds-two-sides-of-rectangle",
+       "text": "Adds only length and breadth to get a rectangle's perimeter."
+      },
+      {
+       "id": "perimeter-in-square-units",
+       "text": "Writes the perimeter in square units."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch06-s02",
+     "name": "Perimeter of rectangles and squares",
+     "section": "6.1",
+     "summary": "Rectangle: twice the sum of length and breadth. Square: four times the side.",
+     "difficulty_guide": {
+      "easy": "Perimeter of a rectangle or square with whole-number sides.",
+      "medium": "Perimeter of a rectangular path or fence.",
+      "hard": "Missing side, or cost of fencing a rectangle."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch06-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "adds-two-sides-of-rectangle",
+       "text": "Adds only length and breadth to get a rectangle's perimeter."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch06-s03",
+     "name": "Area of rectangles and squares",
+     "section": "6.2",
+     "summary": "Area is the amount of region enclosed. For a rectangle it is length times breadth, and for a square side times side. It is measured in square units.",
+     "difficulty_guide": {
+      "easy": "Area of a rectangle on a grid or with whole-number sides.",
+      "medium": "Area of a square, or of a combined rectangle shape.",
+      "hard": "Missing side from the area, or the area of an L-shaped figure."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "area-in-units",
+       "text": "Writes the area in plain units instead of square units."
+      },
+      {
+       "id": "area-by-adding-sides",
+       "text": "Adds the sides to find the area."
+      },
+      {
+       "id": "perimeter-for-area",
+       "text": "Uses the perimeter formula when asked for area."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch06-s04",
+     "name": "Area of irregular figures by counting squares",
+     "section": "6.2",
+     "summary": "Place the figure on square grid paper and count whole squares, then combine parts to estimate.",
+     "difficulty_guide": {
+      "easy": "Count whole squares in a simple shape.",
+      "medium": "Estimate by counting whole and part squares.",
+      "hard": "Compare the areas of two irregular shapes."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch06-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "part-squares-ignored",
+       "text": "Ignores the squares that are only partly covered."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch06-s05",
+     "name": "Area of a triangle",
+     "section": "6.3",
+     "summary": "A rectangle cut along a diagonal gives two triangles of equal area, so a right triangle's area is half that of the rectangle.",
+     "difficulty_guide": {
+      "easy": "Area of the triangle made by cutting a rectangle on its diagonal.",
+      "medium": "Area of a right triangle from its sides.",
+      "hard": "Area of a figure made from rectangles and triangles."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch06-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "forgets-half",
+       "text": "Gives the area of the whole rectangle instead of half."
+      },
+      {
+       "id": "uses-slant-side",
+       "text": "Uses the slanted side in place of the height."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch06-s06",
+     "name": "Compare perimeter and area",
+     "section": "6.1-6.2",
+     "summary": "Figures with the same perimeter can have different areas and the other way round.",
+     "difficulty_guide": {
+      "easy": "Which statement about perimeter and area is true.",
+      "medium": "Compare two rectangles with the same perimeter.",
+      "hard": "Find rectangles that have the same area but different perimeters."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch06-s02",
+      "g6-math-ch06-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "same-perimeter-same-area",
+       "text": "Thinks shapes with the same perimeter must have the same area."
+      }
+     ],
+     "target": 35
+    }
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "title": "Fractions",
+   "start_page": 151,
+   "skills": [
+    {
+     "id": "g6-math-ch07-s01",
+     "name": "Unit fractions and equal shares",
+     "section": "7.1",
+     "summary": "Sharing one roti among 5 children gives each 1/5. The more children sharing, the smaller each share.",
+     "difficulty_guide": {
+      "easy": "Which share is larger when the same thing is shared among 2 or 4.",
+      "medium": "Compare unit fractions such as 1/5 and 1/9.",
+      "hard": "Explain the share each person gets in a sharing story."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "bigger-denominator-bigger-fraction",
+       "text": "Thinks 1/9 is greater than 1/5 because 9 is greater than 5."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch07-s02",
+     "name": "Fractions as parts of a whole",
+     "section": "7.2",
+     "summary": "Equal parts need not have the same shape. A fraction counts equal parts out of the whole.",
+     "difficulty_guide": {
+      "easy": "Write the fraction for shaded equal parts.",
+      "medium": "Decide whether parts are equal-sized when they have different shapes.",
+      "hard": "Pick the picture that shows a stated fraction."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch07-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "unequal-parts-counted",
+       "text": "Counts shaded parts out of all parts even when the parts are unequal."
+      },
+      {
+       "id": "equal-means-same-shape",
+       "text": "Thinks equal parts must look exactly alike."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch07-s03",
+     "name": "Measure with fractional units",
+     "section": "7.3",
+     "summary": "Fold a strip to make halves, quarters and eighths and use them to measure lengths.",
+     "difficulty_guide": {
+      "easy": "Length of a half or a quarter of a strip.",
+      "medium": "How many fractional units make a given length.",
+      "hard": "Combine different folds to make a length."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch07-s02"
+     ],
+     "misconceptions": [
+      {
+       "id": "quarter-is-two",
+       "text": "Thinks a quarter strip is 1/2 of the strip."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch07-s04",
+     "name": "Fractions on the number line",
+     "section": "7.4",
+     "summary": "Divide the space between 0 and 1 into equal parts and mark each fraction.",
+     "difficulty_guide": {
+      "easy": "Read the fraction at a marked point between 0 and 1.",
+      "medium": "Mark or read a fraction beyond 1.",
+      "hard": "Choose the right division of the number line for a fraction."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch07-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "count-marks-not-gaps",
+       "text": "Counts the marks instead of the gaps when naming the denominator."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch07-s05",
+     "name": "Mixed fractions",
+     "section": "7.5",
+     "summary": "Fractions greater than 1 can be written as a whole number and a fraction, such as 3 and 1/2.",
+     "difficulty_guide": {
+      "easy": "Write a picture's amount as a mixed fraction.",
+      "medium": "Change between a mixed fraction and the fraction form.",
+      "hard": "Place a mixed fraction between two whole numbers on the number line."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch07-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "add-numerator-whole",
+       "text": "Writes 2 and 3/4 as 5/4."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch07-s06",
+     "name": "Equivalent fractions",
+     "section": "7.6",
+     "summary": "Fractions that mark the same length, found with a fraction wall or by multiplying the top and bottom by the same number.",
+     "difficulty_guide": {
+      "easy": "Complete 1/2 = ?/4.",
+      "medium": "Find an equivalent fraction with a given denominator.",
+      "hard": "Check whether two fractions are equivalent, or find all equivalents under a limit."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch07-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "add-same-to-both",
+       "text": "Adds the same number to the top and bottom to make an equivalent fraction."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch07-s07",
+     "name": "Compare fractions",
+     "section": "7.7",
+     "summary": "Make the denominators the same using a common multiple, then compare numerators.",
+     "difficulty_guide": {
+      "easy": "Compare fractions with the same denominator.",
+      "medium": "Compare fractions with different denominators such as 4/5 and 7/9.",
+      "hard": "Arrange several fractions in order."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch07-s06"
+     ],
+     "misconceptions": [
+      {
+       "id": "bigger-denominator-bigger-fraction",
+       "text": "Thinks the fraction with the larger denominator is larger."
+      },
+      {
+       "id": "compare-numerators-only",
+       "text": "Compares only the numerators when denominators differ."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch07-s08",
+     "name": "Add and subtract fractions",
+     "section": "7.8",
+     "summary": "Fractions with the same denominator add by adding numerators. Otherwise use equivalent fractions with a common denominator first.",
+     "difficulty_guide": {
+      "easy": "Add or subtract fractions with the same denominator.",
+      "medium": "Add or subtract fractions with different denominators.",
+      "hard": "Word problems with more than one step, or mixed fractions."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch07-s06",
+      "g6-math-ch07-s07"
+     ],
+     "misconceptions": [
+      {
+       "id": "add-denominators",
+       "text": "Adds the denominators as well as the numerators."
+      },
+      {
+       "id": "add-across",
+       "text": "Adds numerators and denominators separately (1/2 + 1/4 = 2/6)."
+      }
+     ],
+     "target": 60
+    }
+   ]
+  },
+  {
+   "chapter_no": 8,
+   "title": "Playing with Constructions",
+   "start_page": 187,
+   "skills": [
+    {
+     "id": "g6-math-ch08-s01",
+     "name": "Use a ruler and compass",
+     "section": "8.1",
+     "summary": "A compass draws circles and arcs. Its opening is the radius.",
+     "difficulty_guide": {
+      "easy": "Name the parts of a circle drawn with a compass.",
+      "medium": "Choose the steps to draw a circle of a stated radius.",
+      "hard": "Decide what can be made with a compass and ruler."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "diameter-for-radius",
+       "text": "Sets the compass to the diameter instead of the radius."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch08-s02",
+     "name": "Properties of rectangles",
+     "section": "8.2",
+     "summary": "A rectangle has opposite sides equal and all four angles 90 degrees. Its corners are labelled and its sides are named.",
+     "difficulty_guide": {
+      "easy": "Which statement is true of a rectangle.",
+      "medium": "Name opposite sides, corners and angles in a labelled rectangle.",
+      "hard": "Decide whether a given four-sided figure is a rectangle."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "all-sides-equal",
+       "text": "Thinks all four sides of a rectangle are equal."
+      },
+      {
+       "id": "adjacent-sides-equal",
+       "text": "Thinks adjacent sides of a rectangle are equal."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch08-s03",
+     "name": "Properties of squares",
+     "section": "8.2",
+     "summary": "A square has all sides equal and all angles 90 degrees, so every square is a rectangle.",
+     "difficulty_guide": {
+      "easy": "Which statement is true of a square.",
+      "medium": "Compare squares and rectangles.",
+      "hard": "Decide whether every square is a rectangle and why."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch08-s02"
+     ],
+     "misconceptions": [
+      {
+       "id": "square-not-rectangle",
+       "text": "Thinks a square is not a rectangle."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch08-s04",
+     "name": "Construct rectangles and squares",
+     "section": "8.3",
+     "summary": "Draw a square or rectangle of given sides using a ruler and a compass or set square.",
+     "difficulty_guide": {
+      "easy": "Order the first steps of a construction.",
+      "medium": "Choose the sides needed to construct a stated rectangle.",
+      "hard": "Find the error in a described construction."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch08-s01",
+      "g6-math-ch08-s02",
+      "g6-math-ch08-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "skip-right-angle",
+       "text": "Skips checking that the corners are right angles."
+      }
+     ],
+     "target": 35
+    },
+    {
+     "id": "g6-math-ch08-s05",
+     "name": "Diagonals of rectangles and squares",
+     "section": "8.5",
+     "summary": "Join opposite corners to draw the diagonals and compare their lengths.",
+     "difficulty_guide": {
+      "easy": "Name the diagonals of a labelled rectangle.",
+      "medium": "Compare the lengths of the two diagonals in a rectangle.",
+      "hard": "Predict and justify properties of diagonals of squares and rectangles."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch08-s02",
+      "g6-math-ch08-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "diagonal-equals-side",
+       "text": "Thinks a diagonal is the same length as a side."
+      }
+     ],
+     "target": 35
+    }
+   ]
+  },
+  {
+   "chapter_no": 9,
+   "title": "Symmetry",
+   "start_page": 217,
+   "skills": [
+    {
+     "id": "g6-math-ch09-s01",
+     "name": "Line of symmetry",
+     "section": "9.1",
+     "summary": "A line of symmetry folds a figure into two mirror halves that cover each other exactly.",
+     "difficulty_guide": {
+      "easy": "Which dotted line is a line of symmetry.",
+      "medium": "Whether a figure has a line of symmetry.",
+      "hard": "Explain why a line is not a line of symmetry."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "any-line-through-middle",
+       "text": "Thinks any line through the middle is a line of symmetry."
+      },
+      {
+       "id": "halves-must-be-same-colour",
+       "text": "Thinks halves must be the same colour only, not the same shape."
+      }
+     ],
+     "target": 50
+    },
+    {
+     "id": "g6-math-ch09-s02",
+     "name": "Count lines of symmetry",
+     "section": "9.1",
+     "summary": "Some shapes and letters have no line of symmetry, one, two, or many.",
+     "difficulty_guide": {
+      "easy": "Lines of symmetry of a rectangle, square or equilateral triangle.",
+      "medium": "Lines of symmetry of letters or regular polygons.",
+      "hard": "Which figure in a group has the most lines of symmetry."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch09-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "rectangle-has-four",
+       "text": "Thinks a rectangle has four lines of symmetry."
+      },
+      {
+       "id": "parallelogram-has-lines",
+       "text": "Thinks a parallelogram has a line of symmetry."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch09-s03",
+     "name": "Complete a symmetrical figure",
+     "section": "9.1",
+     "summary": "Reflect part of a figure across a line to complete it.",
+     "difficulty_guide": {
+      "easy": "Which picture completes a symmetrical figure.",
+      "medium": "The mirror position of a point or square.",
+      "hard": "Complete a figure about two lines of symmetry."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch09-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "same-side-copy",
+       "text": "Copies the part on the same side instead of the mirror side."
+      }
+     ],
+     "target": 30
+    },
+    {
+     "id": "g6-math-ch09-s04",
+     "name": "Rotational symmetry",
+     "section": "9.2",
+     "summary": "A figure has rotational symmetry if it looks the same after being turned about a point by less than a full turn.",
+     "difficulty_guide": {
+      "easy": "Which figure has rotational symmetry.",
+      "medium": "Whether a shape has rotational symmetry but no line of symmetry.",
+      "hard": "Explain with an example, such as a windmill."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "needs-a-line",
+       "text": "Thinks a figure must have a line of symmetry to have rotational symmetry."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch09-s05",
+     "name": "Angle and order of rotation",
+     "section": "9.2",
+     "summary": "The smallest angle that brings a figure back to its position and how many times it matches in a full turn (its order).",
+     "difficulty_guide": {
+      "easy": "Order of rotational symmetry of a simple shape.",
+      "medium": "Angle of rotation for a shape of known order.",
+      "hard": "Find the order from an angle of 90 or 120 degrees, or the reverse."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch09-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "order-is-angle",
+       "text": "Gives the angle as the order."
+      },
+      {
+       "id": "full-turn-not-counted",
+       "text": "Forgets that a full 360 degree turn is also a match."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch09-s06",
+     "name": "Both kinds of symmetry",
+     "section": "9.1-9.2",
+     "summary": "Compare line symmetry and rotational symmetry for the same figure.",
+     "difficulty_guide": {
+      "easy": "Whether a regular shape has both kinds.",
+      "medium": "Classify figures as having line, rotational, both or neither.",
+      "hard": "Find a figure with a given pair of orders and number of lines."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch09-s02",
+      "g6-math-ch09-s05"
+     ],
+     "misconceptions": [
+      {
+       "id": "lines-equal-order-always",
+       "text": "Thinks lines of symmetry and order of rotation are always equal."
+      }
+     ],
+     "target": 35
+    }
+   ]
+  },
+  {
+   "chapter_no": 10,
+   "title": "The Other Side of Zero",
+   "start_page": 242,
+   "skills": [
+    {
+     "id": "g6-math-ch10-s01",
+     "name": "Integers in real life",
+     "section": "10.1",
+     "summary": "Floors above and below the ground floor can be shown with positive and negative integers.",
+     "difficulty_guide": {
+      "easy": "Which integer shows a floor below ground.",
+      "medium": "Move a stated number of floors up or down from a floor.",
+      "hard": "Say where a lift ends after several stops."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [],
+     "misconceptions": [
+      {
+       "id": "negative-bigger-is-bigger",
+       "text": "Thinks -7 is above -3 because 7 is more than 3."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch10-s02",
+     "name": "Compare and order integers on a number line",
+     "section": "10.1, 10.3",
+     "summary": "On the number line, numbers to the right are larger. Negative numbers lie to the left of zero.",
+     "difficulty_guide": {
+      "easy": "Which of two integers is greater.",
+      "medium": "Order three or more integers.",
+      "hard": "Find integers between two given integers, or opposites."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch10-s01"
+     ],
+     "misconceptions": [
+      {
+       "id": "bigger-magnitude-bigger",
+       "text": "Thinks a negative number with a bigger digit is the larger number."
+      },
+      {
+       "id": "zero-is-negative",
+       "text": "Thinks zero is a negative number."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch10-s03",
+     "name": "The token model and zero pairs",
+     "section": "10.2",
+     "summary": "A positive token and a negative token cancel to make a zero pair.",
+     "difficulty_guide": {
+      "easy": "Value of a set of equal positive and negative tokens.",
+      "medium": "Value of a set of mixed tokens.",
+      "hard": "Which sets of tokens give the same value."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch10-s02"
+     ],
+     "misconceptions": [
+      {
+       "id": "tokens-add-not-cancel",
+       "text": "Adds the numbers of tokens without cancelling positive and negative ones."
+      }
+     ],
+     "target": 40
+    },
+    {
+     "id": "g6-math-ch10-s04",
+     "name": "Add integers",
+     "section": "10.2",
+     "summary": "Move right to add a positive number and left to add a negative number, or use tokens.",
+     "difficulty_guide": {
+      "easy": "Add two integers with the same sign.",
+      "medium": "Add two integers with different signs.",
+      "hard": "Add three integers, or find a missing integer in an addition."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch10-s03"
+     ],
+     "misconceptions": [
+      {
+       "id": "sign-of-bigger-ignored",
+       "text": "Takes the sign of the first number when signs differ."
+      },
+      {
+       "id": "add-then-keep-negative",
+       "text": "Subtracts the numbers but always writes a negative sign."
+      }
+     ],
+     "target": 60
+    },
+    {
+     "id": "g6-math-ch10-s05",
+     "name": "Subtract integers",
+     "section": "10.2",
+     "summary": "Subtraction can mean take away, or comparison to find which button to press.",
+     "difficulty_guide": {
+      "easy": "Subtract a positive from a positive.",
+      "medium": "Subtract a negative number from an integer.",
+      "hard": "Use subtraction to find the change between two floors or temperatures."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch10-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "minus-negative-more-negative",
+       "text": "Thinks subtracting a negative number makes the result smaller."
+      }
+     ],
+     "target": 55
+    },
+    {
+     "id": "g6-math-ch10-s06",
+     "name": "Integers in other places",
+     "section": "10.3",
+     "summary": "Credits and debits in a bank account, temperatures and heights above or below sea level are integers.",
+     "difficulty_guide": {
+      "easy": "Write a situation as an integer.",
+      "medium": "Balance after a credit and a debit.",
+      "hard": "Change in temperature or height between two readings."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch10-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "debit-adds",
+       "text": "Adds a debit to the balance."
+      }
+     ],
+     "target": 45
+    },
+    {
+     "id": "g6-math-ch10-s07",
+     "name": "Explore integer patterns",
+     "section": "10.4",
+     "summary": "Hollow integer grids where each row and column adds to zero; patterns in sums of integers.",
+     "difficulty_guide": {
+      "easy": "Complete a missing number in a row that sums to zero.",
+      "medium": "Complete a grid where rows and columns sum to zero.",
+      "hard": "Reason about why a grid works."
+     },
+     "question_types": [
+      "mcq",
+      "true_false"
+     ],
+     "prerequisites": [
+      "g6-math-ch10-s04"
+     ],
+     "misconceptions": [
+      {
+       "id": "row-only",
+       "text": "Fixes the row sum but ignores the column sum."
+      }
+     ],
+     "target": 30
+    }
+   ]
+  }
+ ]
+}

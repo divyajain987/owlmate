@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 21,
+    "chapter_title": "विभक्तयः",
+    "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch21-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृत में कर्ता (करने वाले) के लिए कौन-सी विभक्ति आती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तृतीया"
+        },
+        {
+          "key": "B",
+          "text": "द्वितीया"
+        },
+        {
+          "key": "C",
+          "text": "चतुर्थी"
+        },
+        {
+          "key": "D",
+          "text": "प्रथमा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'बालकः पठति' में बालकः कर्ता है और प्रथमा विभक्ति में है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch21-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "कर्म के लिए कौन-सी विभक्ति आती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सप्तमी"
+        },
+        {
+          "key": "B",
+          "text": "द्वितीया"
+        },
+        {
+          "key": "C",
+          "text": "षष्ठी"
+        },
+        {
+          "key": "D",
+          "text": "प्रथमा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'बालकः फलं खादति' में 'फलम्' कर्म है और द्वितीया विभक्ति में है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch21-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सम्बन्ध ('का, के, की') के लिए कौन-सी विभक्ति आती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रथमा"
+        },
+        {
+          "key": "B",
+          "text": "चतुर्थी"
+        },
+        {
+          "key": "C",
+          "text": "षष्ठी"
+        },
+        {
+          "key": "D",
+          "text": "पञ्चमी"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'बालकस्य पुस्तकम्' यानी बालक की पुस्तक, यहाँ षष्ठी है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch21-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "अधिकरण ('में, पर') के लिए कौन-सी विभक्ति आती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "षष्ठी"
+        },
+        {
+          "key": "B",
+          "text": "तृतीया"
+        },
+        {
+          "key": "C",
+          "text": "सप्तमी"
+        },
+        {
+          "key": "D",
+          "text": "पञ्चमी"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'गृहे' यानी घर में, यहाँ सप्तमी है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch21-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "संस्कृत में (सम्बोधन को छोड़कर) कितनी विभक्तियाँ होती हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "छह"
+        },
+        {
+          "key": "B",
+          "text": "सात"
+        },
+        {
+          "key": "C",
+          "text": "नौ"
+        },
+        {
+          "key": "D",
+          "text": "पाँच"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "प्रथमा से सप्तमी तक सात विभक्तियाँ हैं। आठवीं सम्बोधन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch21-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'बालकः' किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वितीया, एकवचन"
+        },
+        {
+          "key": "B",
+          "text": "प्रथमा, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "प्रथमा, बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "षष्ठी, एकवचन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बालकः (एक बालक) प्रथमा एकवचन है। बालकौ द्विवचन और बालकाः बहुवचन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch21-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'बालकाः' बहुवचन का रूप है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बालकाः का अर्थ है बहुत से बालक।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch21-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'बालकौ' एकवचन का रूप है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'बालकौ' द्विवचन है, यानी दो बालक।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

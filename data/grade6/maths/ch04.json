@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 4,
+    "chapter_title": "Data Handling and Presentation",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch04-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Tally marks",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "In tally marks, the fifth stroke is drawn ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "as another straight line beside them"
+        },
+        {
+          "key": "B",
+          "text": "below them"
+        },
+        {
+          "key": "C",
+          "text": "as a small circle"
+        },
+        {
+          "key": "D",
+          "text": "across the first four strokes"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Tally marks are counted in fives: four straight strokes, then one stroke across them.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch04-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A graph that uses pictures or symbols to show data is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tally chart"
+        },
+        {
+          "key": "B",
+          "text": "pictograph"
+        },
+        {
+          "key": "C",
+          "text": "bar graph"
+        },
+        {
+          "key": "D",
+          "text": "number line"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A pictograph uses pictures or symbols, and a key says how many items each one stands for.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch04-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In a bar graph, the height (or length) of a bar shows ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the name of the item"
+        },
+        {
+          "key": "B",
+          "text": "the date of the survey"
+        },
+        {
+          "key": "C",
+          "text": "how many or how much"
+        },
+        {
+          "key": "D",
+          "text": "the colour of the item"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The bar's size matches the number it stands for, so longer bars mean larger values.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch04-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Mean",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the mean (average) of 4, 6 and 8?",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "6"
+        },
+        {
+          "key": "C",
+          "text": "18"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Add them: 4 + 6 + 8 = 18. Divide by how many numbers there are: 18 ÷ 3 = 6.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch04-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Range",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the range of the data 3, 9, 5, 12, 7?",
+      "options": [
+        {
+          "key": "A",
+          "text": "9"
+        },
+        {
+          "key": "B",
+          "text": "36"
+        },
+        {
+          "key": "C",
+          "text": "12"
+        },
+        {
+          "key": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The range is the greatest value minus the smallest: 12 − 3 = 9.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch04-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Mode",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the mode of the data 2, 3, 3, 5, 3, 7?",
+      "options": [
+        {
+          "key": "A",
+          "text": "7"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The mode is the value that appears most often. 3 appears three times.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch04-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Data is information collected for a purpose, often as numbers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "For example, the heights of children in a class, or the number of books read each month.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch04-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: In a pictograph, each picture must always stand for exactly one item.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A key can say that one picture stands for more than one item, such as 5 or 10, so that large numbers fit.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

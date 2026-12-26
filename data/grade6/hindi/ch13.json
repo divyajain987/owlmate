@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 13,
+    "chapter_title": "पेड़ की बात",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch13-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पेड़ की बात' पाठ के लेखक कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुदर्शन"
+        },
+        {
+          "key": "B",
+          "text": "रामधारी सिंह 'दिनकर'"
+        },
+        {
+          "key": "C",
+          "text": "जगदीशचंद्र बसु"
+        },
+        {
+          "key": "D",
+          "text": "प्रेमचंद"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "यह पाठ प्रसिद्ध वैज्ञानिक जगदीशचंद्र बसु ने लिखा है। उन्होंने पेड़-पौधों के जीवन पर बहुत काम किया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पेड़ की बात' का हिंदी में अनुवाद किसने किया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूरदास ने"
+        },
+        {
+          "key": "B",
+          "text": "प्रेमचंद ने"
+        },
+        {
+          "key": "C",
+          "text": "जगदीशचंद्र बसु ने"
+        },
+        {
+          "key": "D",
+          "text": "शंकर सेन ने"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पाठ मूल रूप से बांग्ला में लिखा गया था। शंकर सेन ने इसका हिंदी में अनुवाद किया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "जगदीशचंद्र बसु ने सबसे पहले किस माध्यम से संचार स्थापित किया था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कबूतरों से"
+        },
+        {
+          "key": "B",
+          "text": "टेलीफ़ोन के तारों से"
+        },
+        {
+          "key": "C",
+          "text": "रेडियो तरंगों से"
+        },
+        {
+          "key": "D",
+          "text": "प्रकाश की किरणों से"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "लेखक-परिचय में लिखा है कि उन्होंने सर्वप्रथम रेडियो तरंगों के द्वारा संचार स्थापित करके बड़ी वैज्ञानिक खोज की थी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ के भाग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "बीज से निकले अंकुर का जो भाग मिट्टी के भीतर जाता है, उसे क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तना"
+        },
+        {
+          "key": "B",
+          "text": "पत्ता"
+        },
+        {
+          "key": "C",
+          "text": "फल"
+        },
+        {
+          "key": "D",
+          "text": "जड़"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अंकुर का नीचे वाला भाग जड़ है और ऊपर वाला भाग तना कहलाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ के भाग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "गमले में लगे पौधे को उल्टा लटका देने पर कुछ दिन बाद क्या हुआ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पौधा उल्टा लटका हुआ ही बढ़ता रहा"
+        },
+        {
+          "key": "B",
+          "text": "पत्तियाँ-डालियाँ ऊपर की ओर और जड़ नीचे की ओर मुड़ गईं"
+        },
+        {
+          "key": "C",
+          "text": "सारी पत्तियाँ मुरझाकर नीचे झड़ गईं"
+        },
+        {
+          "key": "D",
+          "text": "पौधा उसी दिन बुरी तरह सूख गया"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "प्रयोग से पता चला कि पौधे को सब भेद मालूम हैं। जड़ नीचे की ओर और तना ऊपर की ओर ही बढ़ता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ का भोजन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पेड़-पौधे भोजन कैसे ग्रहण करते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपने दाँतों से कठोर चीज़ें चबाकर"
+        },
+        {
+          "key": "B",
+          "text": "केवल पानी के अंदर रहकर साँस लेकर"
+        },
+        {
+          "key": "C",
+          "text": "जड़ों से तरल द्रव्य और पत्तों से वायु लेकर"
+        },
+        {
+          "key": "D",
+          "text": "छोटे जानवरों और कीड़ों को खाकर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पेड़-पौधों के दाँत नहीं होते, इसलिए वे केवल तरल द्रव्य या वायु से भोजन ग्रहण करते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ का भोजन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पत्तों के अनगिनत छोटे-छोटे 'मुँह' किस यंत्र से देखे जा सकते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूक्ष्मदर्शी से"
+        },
+        {
+          "key": "B",
+          "text": "दूरबीन से"
+        },
+        {
+          "key": "C",
+          "text": "घड़ी से"
+        },
+        {
+          "key": "D",
+          "text": "थर्मामीटर से"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सूक्ष्मदर्शी से अत्यंत सूक्ष्म पदार्थ स्पष्ट देखे जा सकते हैं। पत्तों में अनगिनत मुँह और उनके होंठ दिखाई देते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ का भोजन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ में साँस के साथ बाहर निकलने वाली विषैली वायु को क्या कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्राणवायु"
+        },
+        {
+          "key": "B",
+          "text": "वसंत वायु"
+        },
+        {
+          "key": "C",
+          "text": "अंगारक वायु"
+        },
+        {
+          "key": "D",
+          "text": "मलय पवन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "प्रश्वास के साथ जो विषाक्त वायु बाहर निकलती है, उसे पाठ में 'अंगारक' वायु कहा गया है। पेड़ उसे ग्रहण करके शुद्ध कर देते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "प्रकाश का महत्त्व",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "पाठ में 'प्रकाश ही जीवन का मूलमंत्र है' क्यों कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्योंकि सब जीव-जंतु रात में ही सोते रहते हैं"
+        },
+        {
+          "key": "B",
+          "text": "क्योंकि केवल मनुष्यों को ही प्रकाश की ज़रूरत है"
+        },
+        {
+          "key": "C",
+          "text": "क्योंकि तेज़ रोशनी से पेड़ों को गर्मी लगती है"
+        },
+        {
+          "key": "D",
+          "text": "क्योंकि सूर्य के प्रकाश से ही पेड़ों को और उनसे सबको भोजन मिलता है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पेड़-पौधे सूर्य की ऊर्जा से अंगारक वायु से भोजन बनाते हैं। हम और अन्य जंतु अनाज और सब्ज़ी खाकर इसी प्रकाश की खुराक पाते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "फूल और बीज",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "मधुमक्खियाँ फूलों के लिए कौन-सा उपयोगी काम करती हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पेड़ की जड़ों को खोदकर ढीला करती हैं"
+        },
+        {
+          "key": "B",
+          "text": "फल को सुखाकर उसे गिरा देती हैं"
+        },
+        {
+          "key": "C",
+          "text": "एक फूल के पराग-कण दूसरे फूल तक ले जाती हैं"
+        },
+        {
+          "key": "D",
+          "text": "फूलों को रोज़ पानी देकर सींचती हैं"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पाठ के अनुसार पराग-कण के बिना बीज पक नहीं सकता। मधुमक्खियों के आने से पेड़ का भी उपकार होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पाठ का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ में पेड़ की संतान किसे कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जड़ को"
+        },
+        {
+          "key": "B",
+          "text": "छाया को"
+        },
+        {
+          "key": "C",
+          "text": "पत्ते को"
+        },
+        {
+          "key": "D",
+          "text": "बीज को"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "लेखक कहते हैं कि सब पेड़ मरने से पहले संतान छोड़ जाने के लिए व्यग्र हैं। बीज ही उनकी संतान हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पाठ का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंतिम अनुच्छेद 'संतान के लिए अपना जीवन न्योछावर करके वृक्ष समाप्त हो जाता है' से क्या संदेश मिलता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पेड़ भी माता-पिता की तरह संतान के लिए सब कुछ लुटा देता है"
+        },
+        {
+          "key": "B",
+          "text": "पेड़ों को किसी भी हाल में नहीं काटना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "बीज कभी भी उगकर पौधे नहीं बनते हैं"
+        },
+        {
+          "key": "D",
+          "text": "पेड़ बहुत जल्दी बूढ़े होकर मर जाते हैं"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "लेखक ने पेड़ को माता-पिता की तरह दिखाया है, जो संतान के लिए अपना सब कुछ दे देते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ के भाग",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: पेड़ का तना ऊपर की ओर बढ़ता है और जड़ नीचे की ओर।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "यह प्रकृति का आश्चर्य है कि जड़ नीचे जाती है और तना ऊपर उठता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ का भोजन",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: पेड़-पौधों के भी दाँत होते हैं, जिनसे वे भोजन चबाते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पेड़-पौधों के दाँत नहीं होते। वे केवल तरल पदार्थ और वायु से भोजन ग्रहण करते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "लेखक परिचय",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: जगदीशचंद्र बसु ने सिद्ध किया कि पौधे अपने परिवेश के प्रति जागरूक होते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "लेखक-परिचय के अनुसार उन्होंने दिखाया कि पौधे भी अपने परिवेश के प्रति जागरूक होते हैं और जीवित प्राणी की तरह व्यवहार करते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "फूल और बीज",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: रंग-बिरंगे फूल मधुमक्खियों और तितलियों को अपनी ओर बुलाने का काम करते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में कहा गया है कि रंग-बिरंगे फूल मानो निशान लगाते हैं, जिससे मधुमक्खियाँ और तितलियाँ दूर से पहचान लें।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

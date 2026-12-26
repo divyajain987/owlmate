@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 7,
+    "chapter_title": "जलाते चलो",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch07-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कवि परिचय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'जलाते चलो' कविता के कवि कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गोपालकृष्ण कौल"
+        },
+        {
+          "key": "B",
+          "text": "सोहनलाल द्विवेदी"
+        },
+        {
+          "key": "C",
+          "text": "द्वारिका प्रसाद माहेश्वरी"
+        },
+        {
+          "key": "D",
+          "text": "रहीम"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "यह कविता हिंदी के प्रसिद्ध कवि द्वारिका प्रसाद माहेश्वरी ने लिखी है। उनका गीत 'हम सब सुमन एक उपवन के' आज भी लोकप्रिय है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'तिमिर' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंधकार"
+        },
+        {
+          "key": "B",
+          "text": "प्रकाश"
+        },
+        {
+          "key": "C",
+          "text": "सवेरा"
+        },
+        {
+          "key": "D",
+          "text": "तूफ़ान"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कविता में 'तिमिर' का अर्थ अँधेरा है, जिसे दीपक की रोशनी मिटाती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'निशा' शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शाम"
+        },
+        {
+          "key": "B",
+          "text": "दोपहर"
+        },
+        {
+          "key": "C",
+          "text": "सुबह"
+        },
+        {
+          "key": "D",
+          "text": "रात"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'निशा' रात का दूसरा नाम है। 'निशा को सवेरा मिलेगा' का अर्थ है रात के बाद सुबह होगी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "अमावस की रात की क्या पहचान है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकाश में चंद्रमा दिखाई नहीं देता"
+        },
+        {
+          "key": "B",
+          "text": "आकाश में तारे नहीं होते"
+        },
+        {
+          "key": "C",
+          "text": "बहुत तेज़ हवा चलती है"
+        },
+        {
+          "key": "D",
+          "text": "चंद्रमा पूरा दिखाई देता है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अमावस वह रात है जिसमें चंद्रमा दिखाई नहीं देता, इसलिए बहुत अँधेरा होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पूर्णिमा' किसे कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जब सूर्य सबसे ऊपर होता है"
+        },
+        {
+          "key": "B",
+          "text": "जब दीपावली मनाई जाती है"
+        },
+        {
+          "key": "C",
+          "text": "जिस रात चंद्रमा नहीं दिखता"
+        },
+        {
+          "key": "D",
+          "text": "जिस रात चंद्रमा पूरा दिखाई देता है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पूर्णिमा की रात चंद्रमा पूरा दिखता है और उजाला रहता है। यह अमावस का उलटा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "भारतीय परंपरा में 'युग' कितने माने गए हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चार"
+        },
+        {
+          "key": "B",
+          "text": "तीन"
+        },
+        {
+          "key": "C",
+          "text": "दो"
+        },
+        {
+          "key": "D",
+          "text": "पाँच"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "चार युग माने गए हैं: सतयुग, त्रेता युग, द्वापर युग और कलियुग।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'विद्युत-दिये' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मोम से बनी हुई सफ़ेद मोमबत्तियाँ"
+        },
+        {
+          "key": "B",
+          "text": "बिजली से जलने वाले दीपक या बल्ब"
+        },
+        {
+          "key": "C",
+          "text": "घी से जलने वाले मिट्टी के दीपक"
+        },
+        {
+          "key": "D",
+          "text": "तेल से भरे हुए बड़े-बड़े दीपक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "विद्युत यानी बिजली। विद्युत-दिये का अर्थ है बल्ब आदि बिजली के उपकरण।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता के अनुसार 'दीप की नाव' क्यों बनाई गई?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नदी में मछली पकड़ने के लिए"
+        },
+        {
+          "key": "B",
+          "text": "अंधकार की नदी पार करने के लिए"
+        },
+        {
+          "key": "C",
+          "text": "दीपावली में नाव चलाने के लिए"
+        },
+        {
+          "key": "D",
+          "text": "तूफ़ान से बचने के लिए"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कवि ने अँधेरे को नदी और दीपक को नाव माना है, जो उस नदी को पार कराती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'जलाते चलो ये दिये स्नेह भर-भर' में 'स्नेह' के कौन-से दो अर्थ हो सकते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाती और रोशनी"
+        },
+        {
+          "key": "B",
+          "text": "आग और धुआँ"
+        },
+        {
+          "key": "C",
+          "text": "पानी और हवा"
+        },
+        {
+          "key": "D",
+          "text": "तेल और प्रेम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "दीपक में स्नेह (तेल) भरकर ही वह जलता है। मन में स्नेह (प्रेम) भरकर ही दुनिया का अँधेरा मिट सकता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "कवि किन दीयों को बुझाने की बात कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जिनमें तेल भरा है"
+        },
+        {
+          "key": "B",
+          "text": "जो पहली बार जले हैं"
+        },
+        {
+          "key": "C",
+          "text": "जो बिना स्नेह के केवल बिजली से जल रहे हैं"
+        },
+        {
+          "key": "D",
+          "text": "जिन्हें तूफ़ान ने बुझा दिया है"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कवि कहते हैं कि स्नेह के बिना जलते विद्युत-दिये मार्ग नहीं दिखा सकते, इसलिए सच्चा उजाला स्नेहपूर्ण दीपों से आता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"रहेगा धरा पर दिया एक भी यदि, कभी तो निशा को सवेरा मिलेगा।\" पंक्ति का क्या संदेश है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीपक सबसे बड़ी शक्ति नहीं, तूफ़ान बड़ा है"
+        },
+        {
+          "key": "B",
+          "text": "सवेरा केवल दीपक जलाने से ही हो जाता है"
+        },
+        {
+          "key": "C",
+          "text": "एक भी आशा का दीप जलता रहे तो अँधेरा मिट जाएगा"
+        },
+        {
+          "key": "D",
+          "text": "रात कभी खत्म नहीं होती, वह हमेशा रहती है"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कविता आशा और उत्साह जगाती है। जब तक एक भी दीप जल रहा है, अँधेरे का अंत होगा।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता का मुख्य संदेश क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अँधेरी रातों में कभी बाहर नहीं निकलना चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "निराशा के अँधेरे में भी आशा का दीप जलाए रखना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "हर साल दीपावली का त्योहार धूमधाम से मनाना चाहिए"
+        },
+        {
+          "key": "D",
+          "text": "बिजली का अधिक से अधिक उपयोग करना चाहिए"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कवि हमें अँधेरे और कठिनाइयों से घबराए बिना आशा और उत्साह के दीप जलाते रहने को कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कवि परिचय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: द्वारिका प्रसाद माहेश्वरी ने बच्चों के लिए बहुत-सी रचनाएँ लिखी हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कवि-परिचय में उन्हें बाल साहित्य के चर्चित रचनाकारों में गिना गया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: अमावस की रात आकाश में पूरा चाँद दिखाई देता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अमावस की रात चाँद दिखाई नहीं देता। पूरा चाँद पूर्णिमा की रात दिखता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: कविता में अँधेरे को हराने वाले दीपों को बहुत सराहा गया है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कविता दीपकों के निरंतर जलने और तूफ़ान से न हारने की प्रशंसा करती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'तिमिर' का अर्थ प्रकाश होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "तिमिर का अर्थ अँधेरा या अंधकार है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

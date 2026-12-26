@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 8,
+    "chapter_title": "Playing with Constructions",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch08-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The distance from the centre of a circle to any point on the circle is called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "arc"
+        },
+        {
+          "key": "B",
+          "text": "circumference"
+        },
+        {
+          "key": "C",
+          "text": "radius"
+        },
+        {
+          "key": "D",
+          "text": "diameter"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The radius joins the centre to the circle. The diameter passes through the centre and is twice the radius.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch08-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "If the radius of a circle is 5 cm, what is its diameter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 cm"
+        },
+        {
+          "key": "B",
+          "text": "25 cm"
+        },
+        {
+          "key": "C",
+          "text": "2.5 cm"
+        },
+        {
+          "key": "D",
+          "text": "5 cm"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Diameter = 2 × radius = 2 × 5 = 10 cm.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch08-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Geometry tools",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which instrument is used to draw a circle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a set square"
+        },
+        {
+          "key": "B",
+          "text": "a ruler (scale)"
+        },
+        {
+          "key": "C",
+          "text": "a protractor"
+        },
+        {
+          "key": "D",
+          "text": "a compass"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A compass keeps a fixed distance between its point and its pencil, so it draws a circle.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch08-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Perpendicular bisector",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The perpendicular bisector of a line segment ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "cuts it into two unequal parts"
+        },
+        {
+          "key": "B",
+          "text": "cuts it into two equal parts at a right angle"
+        },
+        {
+          "key": "C",
+          "text": "is parallel to it"
+        },
+        {
+          "key": "D",
+          "text": "is twice as long as it"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Bisector means it divides into two equal halves, and perpendicular means it meets at 90°.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch08-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Squares",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Each angle of a square measures ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "90°"
+        },
+        {
+          "key": "B",
+          "text": "180°"
+        },
+        {
+          "key": "C",
+          "text": "45°"
+        },
+        {
+          "key": "D",
+          "text": "60°"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A square has four equal sides and four right angles.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch08-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Triangles",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "In an equilateral triangle, the three sides are ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "parallel to one another"
+        },
+        {
+          "key": "B",
+          "text": "all equal"
+        },
+        {
+          "key": "C",
+          "text": "twice as long as one another"
+        },
+        {
+          "key": "D",
+          "text": "all different"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Equi means equal, and lateral means side. All three sides, and all three angles, are equal.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch08-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: The diameter is the longest chord of a circle.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A chord joins two points on a circle. The longest one passes through the centre, and that is the diameter.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch08-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Rectangles",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: The two diagonals of a rectangle are always unequal in length.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The diagonals of a rectangle are always equal. You can check it by measuring them.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

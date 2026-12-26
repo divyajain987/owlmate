@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 1,
+    "chapter_title": "वयं वर्णमालां पठामः",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch01-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "वर्ण के भेद",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृत में वर्ण कितने प्रकार के होते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चार: ह्रस्व, दीर्घ, प्लुत और संयुक्त"
+        },
+        {
+          "key": "B",
+          "text": "पाँच: क, च, ट, त और प वर्ग"
+        },
+        {
+          "key": "C",
+          "text": "दो: स्वर और व्यञ्जन"
+        },
+        {
+          "key": "D",
+          "text": "तीन: स्वर, मात्रा और बिंदु"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पाठ के आरंभ में कहा गया है: 'वर्णाः द्विविधाः भवन्ति — स्वराः व्यञ्जनानि च।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा वर्ण स्वर है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ए"
+        },
+        {
+          "key": "B",
+          "text": "म"
+        },
+        {
+          "key": "C",
+          "text": "श"
+        },
+        {
+          "key": "D",
+          "text": "क"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ए, ऐ, ओ, औ सन्ध्यक्षर स्वर हैं। क और म व्यञ्जन हैं और श ऊष्म वर्ण है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सन्ध्यक्षर स्वर कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "य, र, ल, व"
+        },
+        {
+          "key": "B",
+          "text": "अ, आ, इ, ई"
+        },
+        {
+          "key": "C",
+          "text": "ए, ऐ, ओ, औ"
+        },
+        {
+          "key": "D",
+          "text": "उ, ऊ, ऋ, ॠ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "दो निश्चित स्वरों के सन्धि से जो नए स्वर बनते हैं, वे सन्ध्यक्षर हैं: ए, ऐ, ओ, औ।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'अ' और 'इ' के योग से कौन-सा स्वर बनता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऐ"
+        },
+        {
+          "key": "B",
+          "text": "ए"
+        },
+        {
+          "key": "C",
+          "text": "ओ"
+        },
+        {
+          "key": "D",
+          "text": "औ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ में दिखाया गया है कि अ + इ = ए और अ + उ = ओ।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'अ' और 'ओ' के योग से कौन-सा स्वर बनता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऐ"
+        },
+        {
+          "key": "B",
+          "text": "ए"
+        },
+        {
+          "key": "C",
+          "text": "औ"
+        },
+        {
+          "key": "D",
+          "text": "ओ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पाठ के अनुसार अ + ओ = औ और अ + ए = ऐ होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "समानाक्षर स्वर किसे कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जो केवल व्यञ्जन के बाद आते हैं"
+        },
+        {
+          "key": "B",
+          "text": "वर्णमाला के आरंभ में आने वाले सामान्य स्वर"
+        },
+        {
+          "key": "C",
+          "text": "जो दो स्वरों की सन्धि से बनते हैं"
+        },
+        {
+          "key": "D",
+          "text": "जो नाक से बोले जाते हैं"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अ, आ, इ, ई, उ, ऊ, ऋ, ॠ, ऌ समानाक्षर स्वर हैं। इनमें ह्रस्व और दीर्घ दोनों रूप होते हैं। ऌ का दीर्घ नहीं होता।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'क-वर्ग' के पाँच वर्ण कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "च, छ, ज, झ, ञ"
+        },
+        {
+          "key": "B",
+          "text": "ट, ठ, ड, ढ, ण"
+        },
+        {
+          "key": "C",
+          "text": "क, ख, ग, घ, ङ"
+        },
+        {
+          "key": "D",
+          "text": "प, फ, ब, भ, म"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "स्पर्श व्यञ्जन पाँच वर्गों में बँटे हैं। क-वर्ग में क, ख, ग, घ, ङ आते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'त-वर्ग' का अंतिम (पाँचवाँ) वर्ण कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "म"
+        },
+        {
+          "key": "B",
+          "text": "ण"
+        },
+        {
+          "key": "C",
+          "text": "ञ"
+        },
+        {
+          "key": "D",
+          "text": "न"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "त-वर्ग: त, थ, द, ध, न। ण ट-वर्ग का, ञ च-वर्ग का और म प-वर्ग का अंतिम वर्ण है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "अन्तःस्थ वर्ण कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "य, र, ल, व"
+        },
+        {
+          "key": "B",
+          "text": "अं, अः"
+        },
+        {
+          "key": "C",
+          "text": "श, ष, स, ह"
+        },
+        {
+          "key": "D",
+          "text": "क, ख, ग, घ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अन्तःस्थ वर्ण य, र, ल, व हैं। ये स्वर-वर्णों के स्थान पर आते हैं, इसलिए इन्हें अर्ध-स्वर भी कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "ऊष्म वर्णों (श, ष, स, ह) के उच्चारण के समय मुख से क्या निकलता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शीतल जल की बूँदें"
+        },
+        {
+          "key": "B",
+          "text": "कोई वायु नहीं निकलती"
+        },
+        {
+          "key": "C",
+          "text": "नाक से निकली ध्वनि"
+        },
+        {
+          "key": "D",
+          "text": "उष्ण (गरम) वायु"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'ऊष्मा' का अर्थ गरमी है। इन वर्णों के उच्चारण में मुख से गरम हवा निकलती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "अयोगवाह वर्ण कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अन्तःस्थ और ऊष्म वर्ण"
+        },
+        {
+          "key": "B",
+          "text": "ह्रस्व और दीर्घ स्वर"
+        },
+        {
+          "key": "C",
+          "text": "स्पर्श और संयुक्त वर्ण"
+        },
+        {
+          "key": "D",
+          "text": "अनुस्वार (अं) और विसर्ग (अः)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अं में अ के साथ बिंदु (अनुस्वार) और अः में अ के साथ दो बिंदु (विसर्ग) हैं। इनके उच्चारण में अ पहले आता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "सन्धि के उदाहरण",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'सु + आगतम्' मिलकर क्या बनता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सागतम्"
+        },
+        {
+          "key": "B",
+          "text": "स्वागतम्"
+        },
+        {
+          "key": "C",
+          "text": "सुवागतम्"
+        },
+        {
+          "key": "D",
+          "text": "सुआगतम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सु का 'उ' जब अन्तःस्थ 'व्' में बदल जाता है, तो व् + आ = वा बन जाता है। इसलिए सु + आगतम् = स्वागतम्।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: स्वरों का उच्चारण स्वतंत्र रूप से होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'स्वराणाम् उच्चारणं स्वतन्त्ररूपेण भवति' — स्वरों को बोलने के लिए किसी और वर्ण की सहायता नहीं चाहिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'ऌ' स्वर के ह्रस्व और दीर्घ दोनों रूप होते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ की टिप्पणी के अनुसार 'ऌ' वर्ण के दीर्घ रूप नहीं होते।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: सन्ध्यक्षर स्वरों के ह्रस्व रूप नहीं होते।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ए, ऐ, ओ, औ केवल दीर्घ होते हैं। पाठ में लिखा है 'सन्ध्यक्षराणां ह्रस्वाः न सन्ति'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "व्यञ्जन",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: व्यञ्जन बिना स्वर की सहायता के भी पूरे बोले जा सकते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "व्यञ्जनों के उच्चारण में किसी स्वर की सहायता ज़रूरी होती है। इसलिए वर्णमाला में उनके साथ 'अ' जोड़ा जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

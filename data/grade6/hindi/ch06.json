@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 6,
+    "chapter_title": "मेरी माँ",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch06-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'मेरी माँ' पाठ किसकी आत्मकथा का अंश है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रामप्रसाद 'बिस्मिल' की"
+        },
+        {
+          "key": "B",
+          "text": "चंद्रशेखर आज़ाद की"
+        },
+        {
+          "key": "C",
+          "text": "महात्मा गांधी की"
+        },
+        {
+          "key": "D",
+          "text": "भगत सिंह की"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "यह अंश रामप्रसाद 'बिस्मिल' की आत्मकथा से लिया गया है। वे भारत के स्वतंत्रता सेनानी थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "बिस्मिल की आत्मकथा का क्या नाम है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "निज जीवन की एक छटा"
+        },
+        {
+          "key": "B",
+          "text": "सत्य के प्रयोग"
+        },
+        {
+          "key": "C",
+          "text": "मेरी जीवन-कथा"
+        },
+        {
+          "key": "D",
+          "text": "क्रांति के पथ पर"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जेल में चोरी-छिपे लिखी गई यह आत्मकथा साथियों ने प्रकाशित करवाई, इसका नाम 'निज जीवन की एक छटा' रखा गया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "बिस्मिल ने अपनी आत्मकथा कहाँ लिखी थी?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जेल में, अंग्रेज़ों से छिपकर"
+        },
+        {
+          "key": "B",
+          "text": "शाहजहाँपुर के अपने घर में"
+        },
+        {
+          "key": "C",
+          "text": "लखनऊ कांग्रेस में"
+        },
+        {
+          "key": "D",
+          "text": "आर्यसमाज के भवन में"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जेल में रहते हुए उन्होंने चोरी-छिपे आत्मकथा लिखी और अंग्रेज़ों से बचाकर बाहर भिजवाई।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "भगत सिंह के अनुसार बिस्मिल किसी और देश या समय में पैदा होते तो क्या बनते?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बड़े शायर"
+        },
+        {
+          "key": "B",
+          "text": "वकील"
+        },
+        {
+          "key": "C",
+          "text": "प्रधानमंत्री"
+        },
+        {
+          "key": "D",
+          "text": "सेनाध्यक्ष"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पाठ की भूमिका में भगत सिंह का कथन है कि बिस्मिल योग्य थे और किसी और देश या समय में होते तो सेनाध्यक्ष बनते।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "बिस्मिल को लखनऊ कांग्रेस जाने के लिए खर्च किसने दिया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दादीजी ने"
+        },
+        {
+          "key": "B",
+          "text": "माताजी ने"
+        },
+        {
+          "key": "C",
+          "text": "गुरुदेव सोमदेव जी ने"
+        },
+        {
+          "key": "D",
+          "text": "पिताजी ने"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दादीजी और पिताजी विरोध करते थे, किंतु माताजी ने खर्च दे दिया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "बिस्मिल की माताजी विवाह कर शाहजहाँपुर कितने वर्ष की उम्र में आई थीं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ग्यारह वर्ष"
+        },
+        {
+          "key": "B",
+          "text": "सात वर्ष"
+        },
+        {
+          "key": "C",
+          "text": "सोलह वर्ष"
+        },
+        {
+          "key": "D",
+          "text": "अठारह वर्ष"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में लिखा है कि वे ग्यारह वर्ष की उम्र में विवाह कर शाहजहाँपुर आईं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "माँ ने पढ़ना-लिखना कैसे सीखा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "घर का काम निपटाकर सखियों से अक्षर सीखे, फिर पुस्तकें पढ़ीं"
+        },
+        {
+          "key": "B",
+          "text": "पिताजी से रोज़ शाम को ट्यूशन पढ़कर"
+        },
+        {
+          "key": "C",
+          "text": "पाठशाला में दाखिला लेकर नियमित कक्षाओं में"
+        },
+        {
+          "key": "D",
+          "text": "आर्यसमाज के विद्यालय में जाकर पढ़ाई करके"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "वे घर के काम के बाद बचे समय में पढ़ती थीं। मुहल्ले की शिक्षित सखियों से अक्षर-बोध सीखकर वे देवनागरी की पुस्तकें पढ़ने लगीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ का संदेश",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "माँ ने बिस्मिल को सबसे बड़ा आदेश क्या दिया था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हमेशा अंग्रेज़ों से लड़ते रहना और पीछे न हटना"
+        },
+        {
+          "key": "B",
+          "text": "किसी की प्राणहानि न करना, शत्रु को भी प्राणदंड न देना"
+        },
+        {
+          "key": "C",
+          "text": "पिताजी की हर बात को बिना सोचे मानना"
+        },
+        {
+          "key": "D",
+          "text": "वकील बनकर खूब धन कमाना और नाम पाना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "माताजी कहती थीं कि अपने शत्रु को भी कभी प्राणदंड न देना। बिस्मिल को इस आदेश के कारण एक-दो बार अपनी प्रतिज्ञा भंग करनी पड़ी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ का संदेश",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "बिस्मिल ने पिताजी के वकालतनामे पर हस्ताक्षर करने से मना क्यों कर दिया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उन्हें उस समय लिखना-पढ़ना नहीं आता था"
+        },
+        {
+          "key": "B",
+          "text": "वे अपने पिताजी से बहुत नाराज़ हो गए थे"
+        },
+        {
+          "key": "C",
+          "text": "उन्हें वकील साहब बिल्कुल पसंद नहीं थे"
+        },
+        {
+          "key": "D",
+          "text": "उन्हें लगा कि यह धर्म-विरुद्ध और झूठ का साथ देना होगा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "वे जीवन में हमेशा सत्य का आचरण करते थे। वकील के समझाने पर भी उन्होंने ऐसा पाप करना स्वीकार नहीं किया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ का संदेश",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंत में बिस्मिल अपनी माँ से कौन-सा वर माँगते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "माँ उनके साथ जेल में रहें"
+        },
+        {
+          "key": "B",
+          "text": "उनकी आत्मकथा छप जाए"
+        },
+        {
+          "key": "C",
+          "text": "उन्हें फाँसी से बचा लिया जाए"
+        },
+        {
+          "key": "D",
+          "text": "अंतिम समय भी उनका हृदय विचलित न हो"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "वे चाहते हैं कि अंतिम समय में भी उनका हृदय विचलित न हो और वे माँ के चरणों में प्रणाम करके परमात्मा का स्मरण करते हुए शरीर त्यागें।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'जन्मदात्री' शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उपदेश देने वाली"
+        },
+        {
+          "key": "B",
+          "text": "भोजन देने वाली"
+        },
+        {
+          "key": "C",
+          "text": "शिक्षा देने वाली"
+        },
+        {
+          "key": "D",
+          "text": "जन्म देने वाली (माँ)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जन्म देने वाली को जन्मदात्री कहते हैं। इस पाठ में बिस्मिल ने अपनी माँ के लिए यह शब्द लिखा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'उऋण होना' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऋण को बिलकुल भूल जाना"
+        },
+        {
+          "key": "B",
+          "text": "ऋण को और अधिक बढ़ाते जाना"
+        },
+        {
+          "key": "C",
+          "text": "ऋण लेकर नया काम शुरू करना"
+        },
+        {
+          "key": "D",
+          "text": "ऋण (एहसान) से मुक्त होना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'उऋण' का अर्थ है कर्ज़ या एहसान उतार देना। बिस्मिल कहते हैं कि अनेक जन्मों में भी वे माँ के ऋण से मुक्त नहीं हो सकते।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "लेखक परिचय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: बिस्मिल को अंग्रेज़ों ने जेल भेजा और फाँसी की सज़ा दी।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "भूमिका के अनुसार अंग्रेज़ों ने उन्हें जेल भेज दिया और फाँसी की सज़ा दे दी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: माताजी का मत था कि शिक्षा पूरी होने के बाद ही विवाह करना उचित है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "दादीजी और पिताजी विवाह के लिए अनुरोध करते थे, पर माताजी कहती थीं कि शिक्षा पूरी कर लेने के बाद ही विवाह करना ठीक होगा।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ का संदेश",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: माताजी के अनुसार शत्रु को प्राणदंड देना उचित है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "माताजी का आदेश था कि अपने शत्रु को भी कभी प्राणदंड न दिया जाए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "लेखक परिचय",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: बिस्मिल की आत्मकथा से अंग्रेज़ों के होश उड़ गए, और उनकी मृत्यु के बाद भी यह लोगों को प्रेरित करती है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "आत्मकथा ने लोगों में अंग्रेज़ों के विरुद्ध क्रोध बढ़ाया और आज भी लोगों को प्रेरित करती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

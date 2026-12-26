@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 23,
+    "chapter_title": "लिङ्गम् और वचनम्",
+    "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch23-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "लिङ्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'बालकः' किस लिङ्ग का शब्द है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उभयलिङ्ग"
+        },
+        {
+          "key": "B",
+          "text": "नपुंसकलिङ्ग"
+        },
+        {
+          "key": "C",
+          "text": "पुल्लिङ्ग"
+        },
+        {
+          "key": "D",
+          "text": "स्त्रीलिङ्ग"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "बालक (लड़का) पुल्लिङ्ग है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch23-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "लिङ्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'लता' किस लिङ्ग का शब्द है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नपुंसकलिङ्ग"
+        },
+        {
+          "key": "B",
+          "text": "स्त्रीलिङ्ग"
+        },
+        {
+          "key": "C",
+          "text": "पुल्लिङ्ग"
+        },
+        {
+          "key": "D",
+          "text": "उभयलिङ्ग"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "लता (बेल) स्त्रीलिङ्ग है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch23-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "लिङ्ग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'फलम्' किस लिङ्ग का शब्द है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "स्त्रीलिङ्ग"
+        },
+        {
+          "key": "B",
+          "text": "पुल्लिङ्ग"
+        },
+        {
+          "key": "C",
+          "text": "उभयलिङ्ग"
+        },
+        {
+          "key": "D",
+          "text": "नपुंसकलिङ्ग"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "फलम् (फल) नपुंसकलिङ्ग है। संस्कृत में तीन लिङ्ग होते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch23-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृत में कितने वचन होते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तीन (एकवचन, द्विवचन, बहुवचन)"
+        },
+        {
+          "key": "B",
+          "text": "चार"
+        },
+        {
+          "key": "C",
+          "text": "पाँच"
+        },
+        {
+          "key": "D",
+          "text": "दो"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "हिंदी में दो वचन होते हैं, पर संस्कृत में द्विवचन भी है, इसलिए तीन वचन होते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch23-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "द्विवचन का प्रयोग कब होता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जब बहुत सों की बात हो"
+        },
+        {
+          "key": "B",
+          "text": "कभी नहीं"
+        },
+        {
+          "key": "C",
+          "text": "जब दो वस्तुओं या व्यक्तियों की बात हो"
+        },
+        {
+          "key": "D",
+          "text": "जब एक की बात हो"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "एक के लिए एकवचन, दो के लिए द्विवचन और दो से अधिक के लिए बहुवचन आता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch23-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'बालकौ' किस वचन का शब्द है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कोई नहीं"
+        },
+        {
+          "key": "B",
+          "text": "एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "द्विवचन"
+        },
+        {
+          "key": "D",
+          "text": "बहुवचन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "बालकौ यानी दो बालक, यह द्विवचन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch23-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "लिङ्ग",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'लता' पुल्लिङ्ग शब्द है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'लता' स्त्रीलिङ्ग शब्द है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch23-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "लिङ्ग",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: संस्कृत में तीन लिङ्ग होते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पुल्लिङ्ग, स्त्रीलिङ्ग और नपुंसकलिङ्ग।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

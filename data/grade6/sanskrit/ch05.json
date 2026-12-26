@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 5,
+    "chapter_title": "सङ्ख्यागणना ननु सरला",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch05-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सप्त' किस संख्या को कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "7"
+        },
+        {
+          "key": "B",
+          "text": "5"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सप्त का अर्थ सात है। पाठ में सप्त वासराः (सात दिन) और सप्त स्वराः (सात सुर) आए हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'अष्ट' किस संख्या को कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "9"
+        },
+        {
+          "key": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'अष्ट दिग्गजा धरन्ति धरणीम्' में अष्ट का अर्थ आठ है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'नव ग्रहाः' में 'नव' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "यहाँ 'नव' का अर्थ नौ है। नौ ग्रह आकाश में निरंतर घूमते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'दश' किस संख्या को कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "9"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'पूर्वाद्या दश दिशः प्रसिद्धाः' में दश का अर्थ दस है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्याएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पञ्च' किस संख्या को कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "7"
+        },
+        {
+          "key": "B",
+          "text": "5"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'पञ्चाङ्गुलयः' का अर्थ है पाँच उँगलियाँ। हथेली में पाँच उँगलियाँ होती हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "पाठ की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'चतुर्मुखोऽयं जगतः स्रष्टा' में किसे 'चतुर्मुख' कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शिवजी को"
+        },
+        {
+          "key": "B",
+          "text": "सूर्य को"
+        },
+        {
+          "key": "C",
+          "text": "ब्रह्माजी को"
+        },
+        {
+          "key": "D",
+          "text": "कार्तिकेय को"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "चार मुख वाले ब्रह्माजी जगत की सृष्टि करने वाले हैं, इसलिए उन्हें चतुर्मुख और स्रष्टा कहा गया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "पाठ की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'त्रिनयन' (तीन नेत्रों वाले) किसके लिए आया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ब्रह्माजी के लिए"
+        },
+        {
+          "key": "B",
+          "text": "शिवजी के लिए"
+        },
+        {
+          "key": "C",
+          "text": "सूर्य के लिए"
+        },
+        {
+          "key": "D",
+          "text": "कार्तिकेय के लिए"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'लोकशङ्करस्त्रिनयनमूर्तिः' में तीन नेत्रों वाले शिवजी को प्रणाम किया गया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "पाठ की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'षण्मुख' (छह मुख वाले) और 'सुरसेनानीः' किसके नाम हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "इन्द्र के"
+        },
+        {
+          "key": "B",
+          "text": "गणेश जी के"
+        },
+        {
+          "key": "C",
+          "text": "कार्तिकेय के"
+        },
+        {
+          "key": "D",
+          "text": "विष्णु जी के"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पाठ के शब्दार्थ में बताया है कि सुरसेनानी का अर्थ देवताओं के सेनापति कार्तिकेय है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "पाठ की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सप्त वासराः सप्ताहे' में 'वासराः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वर्ष"
+        },
+        {
+          "key": "B",
+          "text": "दिन"
+        },
+        {
+          "key": "C",
+          "text": "रातें"
+        },
+        {
+          "key": "D",
+          "text": "महीने"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सप्ताह में सात वासर (दिन) होते हैं। 'सप्ताहे' का अर्थ है 'सप्ताह में'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "दिशाएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "दस दिशाओं में ऊपर और नीचे की दिशाओं के नाम क्या हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उत्तरा और दक्षिणा"
+        },
+        {
+          "key": "B",
+          "text": "ऊर्ध्वम् और अधः"
+        },
+        {
+          "key": "C",
+          "text": "ईशान और वायव्य"
+        },
+        {
+          "key": "D",
+          "text": "पूर्वा और पश्चिमा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "चार मुख्य दिशाएँ, चार कोण की दिशाएँ तथा ऊर्ध्वम् (ऊपर) और अधः (नीचे) मिलकर दस दिशाएँ हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "पाठ की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सङ्ख्यागणना ननु सरला' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "संख्याएँ केवल गीत में होती हैं"
+        },
+        {
+          "key": "B",
+          "text": "संख्याओं की गिनती बहुत कठिन है"
+        },
+        {
+          "key": "C",
+          "text": "संख्या गिनना कभी ज़रूरी नहीं है"
+        },
+        {
+          "key": "D",
+          "text": "संख्याओं की गिनती निश्चय ही आसान है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'ननु' का अर्थ 'निश्चय ही' है और 'सरला' का अर्थ आसान। यह पूरे पाठ का मुख्य विचार है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "पाठ की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'अष्ट दिग्गजा धरन्ति धरणीम्' पंक्ति का भाव क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आठ बड़े वृक्ष पृथ्वी की छाया बन जाते हैं"
+        },
+        {
+          "key": "B",
+          "text": "आठ नदियाँ पृथ्वी को चारों ओर से घेरे रहती हैं"
+        },
+        {
+          "key": "C",
+          "text": "आठ पहाड़ पृथ्वी को अपने सिर पर धारण करते हैं"
+        },
+        {
+          "key": "D",
+          "text": "आठ दिग्गज (दिशाओं के हाथी) पृथ्वी को धारण करते हैं"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "यह पुरानी मान्यता है कि आठ दिशाओं में आठ दिग्गज पृथ्वी को धारण करते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्याएँ",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'द्वे नयने' का अर्थ 'दो आँखें' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "द्वे का अर्थ दो और नयने का अर्थ आँखें है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्याएँ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'सप्त स्वराः' का अर्थ आठ सुर होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सप्त का अर्थ सात है। संगीत में सात सुर माने गए हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "दिशाएँ",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: पाठ के अनुसार दिशाएँ कुल दस हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'पूर्वाद्या दश दिशः प्रसिद्धाः' कहकर पाठ में दस दिशाएँ गिनाई गई हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "पाठ की पंक्तियाँ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: पाठ के अनुसार सूर्य और चन्द्रमा दो-दो हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'एकः सूर्यः चन्द्रोऽप्येकः' कहा गया है, यानी सूर्य भी एक और चन्द्रमा भी एक।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

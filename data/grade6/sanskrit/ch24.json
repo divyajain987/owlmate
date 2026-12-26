@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 24,
+    "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+    "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch24-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "प्रश्नवाचक शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'कः' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्या"
+        },
+        {
+          "key": "B",
+          "text": "कौन (पुरुष)"
+        },
+        {
+          "key": "C",
+          "text": "कहाँ"
+        },
+        {
+          "key": "D",
+          "text": "कब"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'कः बालकः?' यानी कौन-सा बालक? 'कः' पुल्लिङ्ग में 'कौन' के लिए आता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch24-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "प्रश्नवाचक शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'किम्' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कहाँ"
+        },
+        {
+          "key": "B",
+          "text": "कौन"
+        },
+        {
+          "key": "C",
+          "text": "कब"
+        },
+        {
+          "key": "D",
+          "text": "क्या"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'किम् पठसि?' यानी क्या पढ़ते हो?",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch24-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "प्रश्नवाचक शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'कुत्र' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्यों"
+        },
+        {
+          "key": "B",
+          "text": "कैसे"
+        },
+        {
+          "key": "C",
+          "text": "कब"
+        },
+        {
+          "key": "D",
+          "text": "कहाँ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'त्वं कुत्र गच्छसि?' यानी तुम कहाँ जाते हो?",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch24-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "प्रश्नवाचक शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'कदा' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्यों"
+        },
+        {
+          "key": "B",
+          "text": "कैसे"
+        },
+        {
+          "key": "C",
+          "text": "कब"
+        },
+        {
+          "key": "D",
+          "text": "कहाँ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'सः कदा आगच्छति?' यानी वह कब आता है?",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch24-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'च' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नहीं"
+        },
+        {
+          "key": "B",
+          "text": "भी"
+        },
+        {
+          "key": "C",
+          "text": "या"
+        },
+        {
+          "key": "D",
+          "text": "और"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'रामः लक्ष्मणः च' यानी राम और लक्ष्मण।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch24-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'न' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "और"
+        },
+        {
+          "key": "B",
+          "text": "नहीं"
+        },
+        {
+          "key": "C",
+          "text": "भी"
+        },
+        {
+          "key": "D",
+          "text": "यहाँ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'अहं न गच्छामि' यानी मैं नहीं जाता।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch24-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'अपि' का अर्थ 'भी' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'अपि' का अर्थ भी है। अव्यय शब्दों का रूप कभी नहीं बदलता।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch24-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "प्रश्नवाचक शब्द",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'कथम्' का अर्थ 'कहाँ' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'कथम्' का अर्थ 'कैसे' है। 'कहाँ' के लिए 'कुत्र' आता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

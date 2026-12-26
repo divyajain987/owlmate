@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 2,
+    "chapter_title": "Lines and Angles",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch02-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "An angle that measures exactly 90° is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "straight angle"
+        },
+        {
+          "key": "B",
+          "text": "right angle"
+        },
+        {
+          "key": "C",
+          "text": "obtuse angle"
+        },
+        {
+          "key": "D",
+          "text": "acute angle"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A right angle is exactly 90°, like the corner of a book.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch02-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is an acute angle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "180°"
+        },
+        {
+          "key": "B",
+          "text": "90°"
+        },
+        {
+          "key": "C",
+          "text": "120°"
+        },
+        {
+          "key": "D",
+          "text": "35°"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "An acute angle is smaller than 90°.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch02-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "An angle of 120° is called an ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "acute angle"
+        },
+        {
+          "key": "B",
+          "text": "obtuse angle"
+        },
+        {
+          "key": "C",
+          "text": "reflex angle"
+        },
+        {
+          "key": "D",
+          "text": "right angle"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "An obtuse angle is more than 90° but less than 180°.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch02-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A straight angle measures ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "90°"
+        },
+        {
+          "key": "B",
+          "text": "180°"
+        },
+        {
+          "key": "C",
+          "text": "270°"
+        },
+        {
+          "key": "D",
+          "text": "360°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A straight angle makes a straight line, which is 180°.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch02-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Lines and rays",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these starts at one point and goes on forever in one direction?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a point"
+        },
+        {
+          "key": "B",
+          "text": "a line"
+        },
+        {
+          "key": "C",
+          "text": "a ray"
+        },
+        {
+          "key": "D",
+          "text": "a line segment"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A ray has one end point and goes on without end. A line segment has two end points, and a line goes on both ways.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch02-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles around us",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "At 6 o'clock, the hour hand and minute hand of a clock make an angle of ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "180°"
+        },
+        {
+          "key": "B",
+          "text": "120°"
+        },
+        {
+          "key": "C",
+          "text": "90°"
+        },
+        {
+          "key": "D",
+          "text": "60°"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "At 6 o'clock the hands point in opposite directions, making a straight line: 180°.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch02-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Lines and rays",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A line segment has two end points.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A line segment is a part of a line with a fixed start and a fixed end.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch02-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Parallel and intersecting lines",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Two lines that never meet, however far they are extended, are called intersecting lines.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lines that never meet are called parallel lines. Intersecting lines cross each other.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

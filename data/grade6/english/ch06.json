@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 6,
+    "chapter_title": "Grammar: Sentences and Punctuation",
+    "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch06-mcq-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 6,
+      "chapter_title": "Grammar: Sentences and Punctuation",
+      "sub_topic": "Punctuation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which punctuation mark is used at the end of a question?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a question mark"
+        },
+        {
+          "key": "B",
+          "text": "a comma"
+        },
+        {
+          "key": "C",
+          "text": "an exclamation mark"
+        },
+        {
+          "key": "D",
+          "text": "a full stop"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A question ends with a question mark (?).",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch06-mcq-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 6,
+      "chapter_title": "Grammar: Sentences and Punctuation",
+      "sub_topic": "Kinds of sentences",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'Close the door.' is a ... sentence.",
+      "options": [
+        {
+          "key": "A",
+          "text": "statement"
+        },
+        {
+          "key": "B",
+          "text": "question"
+        },
+        {
+          "key": "C",
+          "text": "command"
+        },
+        {
+          "key": "D",
+          "text": "exclamatory"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A command (imperative) sentence tells someone to do something.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch06-mcq-003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 6,
+      "chapter_title": "Grammar: Sentences and Punctuation",
+      "sub_topic": "Kinds of sentences",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'What a beautiful painting!' is an ... sentence.",
+      "options": [
+        {
+          "key": "A",
+          "text": "command"
+        },
+        {
+          "key": "B",
+          "text": "statement"
+        },
+        {
+          "key": "C",
+          "text": "exclamatory"
+        },
+        {
+          "key": "D",
+          "text": "question"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "An exclamatory sentence shows strong feeling and ends with an exclamation mark.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch06-mcq-004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 6,
+      "chapter_title": "Grammar: Sentences and Punctuation",
+      "sub_topic": "Capital letters",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A sentence always begins with ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a full stop"
+        },
+        {
+          "key": "B",
+          "text": "a capital letter"
+        },
+        {
+          "key": "C",
+          "text": "a comma"
+        },
+        {
+          "key": "D",
+          "text": "a small letter"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Capital letters also start the names of people and places.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch06-mcq-005",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 6,
+      "chapter_title": "Grammar: Sentences and Punctuation",
+      "sub_topic": "Punctuation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which sentence is punctuated correctly?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Where are you going,"
+        },
+        {
+          "key": "B",
+          "text": "Where are you going?"
+        },
+        {
+          "key": "C",
+          "text": "Where are you going."
+        },
+        {
+          "key": "D",
+          "text": "where are you going?"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It starts with a capital letter and, being a question, ends with a question mark.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch06-mcq-006",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 6,
+      "chapter_title": "Grammar: Sentences and Punctuation",
+      "sub_topic": "Commas",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A comma is used to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "show strong feeling"
+        },
+        {
+          "key": "B",
+          "text": "end a sentence"
+        },
+        {
+          "key": "C",
+          "text": "show a question"
+        },
+        {
+          "key": "D",
+          "text": "separate items in a list"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "For example: 'I bought apples, bananas, grapes and mangoes.'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch06-tf-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 6,
+      "chapter_title": "Grammar: Sentences and Punctuation",
+      "sub_topic": "Kinds of sentences",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A sentence that gives information is called a statement.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'The Sun is a star' is a statement.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch06-tf-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 6,
+      "chapter_title": "Grammar: Sentences and Punctuation",
+      "sub_topic": "Punctuation",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: An apostrophe is used to end a sentence.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A full stop, question mark or exclamation mark ends a sentence. An apostrophe shows possession (Riya's book) or a missing letter (don't).",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

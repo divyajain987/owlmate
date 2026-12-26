@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 3,
+    "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch03-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "लिंग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'बालकः' शब्द किस लिंग का है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुंलिंग"
+        },
+        {
+          "key": "B",
+          "text": "तीनों लिंगों का"
+        },
+        {
+          "key": "C",
+          "text": "नपुंसकलिंग"
+        },
+        {
+          "key": "D",
+          "text": "स्त्रीलिंग"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बालकः, वृक्षः और गजः पुंलिंग के शब्द हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "लिंग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "इनमें से नपुंसकलिंग का शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पत्रम्"
+        },
+        {
+          "key": "B",
+          "text": "गजः"
+        },
+        {
+          "key": "C",
+          "text": "बालकः"
+        },
+        {
+          "key": "D",
+          "text": "बालिका"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पत्रम्, चक्रम् और पुस्तकम् नपुंसकलिंग शब्द हैं। इनके रूप 'म्' पर समाप्त होते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'वृक्षाः' शब्द किस वचन में है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वचन नहीं है"
+        },
+        {
+          "key": "B",
+          "text": "बहुवचन"
+        },
+        {
+          "key": "C",
+          "text": "एकवचन"
+        },
+        {
+          "key": "D",
+          "text": "द्विवचन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बहुत से पेड़ों के लिए 'वृक्षाः' आता है। एक के लिए वृक्षः और दो के लिए वृक्षौ।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'बालिका' शब्द का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालिकौ"
+        },
+        {
+          "key": "B",
+          "text": "बालिकानि"
+        },
+        {
+          "key": "C",
+          "text": "बालिकाः"
+        },
+        {
+          "key": "D",
+          "text": "बालिके"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "बालिका (एकवचन), बालिके (द्विवचन), बालिकाः (बहुवचन)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पुस्तकम्' का बहुवचन रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुस्तके"
+        },
+        {
+          "key": "B",
+          "text": "पुस्तकाः"
+        },
+        {
+          "key": "C",
+          "text": "पुस्तकौ"
+        },
+        {
+          "key": "D",
+          "text": "पुस्तकानि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "नपुंसकलिंग में पुस्तकम् (एक), पुस्तके (दो), पुस्तकानि (बहुत)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'चक्रम्' का द्विवचन रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चक्रे"
+        },
+        {
+          "key": "B",
+          "text": "चक्रौ"
+        },
+        {
+          "key": "C",
+          "text": "चक्राणि"
+        },
+        {
+          "key": "D",
+          "text": "चक्राः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "चक्रम् एकवचन है, चक्रे द्विवचन है और चक्राणि बहुवचन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'गजौ' का एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गजा"
+        },
+        {
+          "key": "B",
+          "text": "गजम्"
+        },
+        {
+          "key": "C",
+          "text": "गजः"
+        },
+        {
+          "key": "D",
+          "text": "गजाः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "गजः (एक हाथी), गजौ (दो हाथी), गजाः (बहुत हाथी)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "क्रियापद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पठति' का बहुवचन रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पठतः"
+        },
+        {
+          "key": "B",
+          "text": "पठामि"
+        },
+        {
+          "key": "C",
+          "text": "पठन्ति"
+        },
+        {
+          "key": "D",
+          "text": "पठथ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पठति (एक पढ़ता है), पठतः (दो पढ़ते हैं), पठन्ति (बहुत पढ़ते हैं)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "क्रियापद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पिबतः' किस वचन का क्रियापद है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "इनमें से कोई नहीं"
+        },
+        {
+          "key": "B",
+          "text": "द्विवचन"
+        },
+        {
+          "key": "C",
+          "text": "बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "एकवचन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दो लोगों के पानी पीने के लिए 'पिबतः' आता है। पिबति एकवचन और पिबन्ति बहुवचन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सा शिक्षिका' में 'सा' का बहुवचन रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ताः"
+        },
+        {
+          "key": "B",
+          "text": "तानि"
+        },
+        {
+          "key": "C",
+          "text": "तौ"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "स्त्रीलिंग में सा (एक), ते (दो), ताः (बहुत)। जैसे ताः शिक्षिकाः।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'एषः बालकः' में 'एषः' के स्थान पर नपुंसकलिंग का कौन-सा रूप आता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एतत्"
+        },
+        {
+          "key": "B",
+          "text": "एताः"
+        },
+        {
+          "key": "C",
+          "text": "एषा"
+        },
+        {
+          "key": "D",
+          "text": "एते"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पुंलिंग में एषः, स्त्रीलिंग में एषा और नपुंसकलिंग में एतत् आता है, जैसे एतत् फलम्।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'तानि फलानि' का एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ते फले"
+        },
+        {
+          "key": "B",
+          "text": "तत् फलम्"
+        },
+        {
+          "key": "C",
+          "text": "तौ फलौ"
+        },
+        {
+          "key": "D",
+          "text": "ताः फलाः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "फलम् नपुंसकलिंग है। तत् फलम् (एक), ते फले (दो), तानि फलानि (बहुत)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "वचन",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'अजे' शब्द द्विवचन में है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अजा (एक बकरी), अजे (दो बकरियाँ), अजाः (बहुत बकरियाँ)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "क्रियापद",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'खादन्ति' एकवचन का क्रियापद है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'खादन्ति' बहुवचन है। एकवचन 'खादति' और द्विवचन 'खादतः' है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "वचन",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'बालकौ' शब्द से दो बालकों का बोध होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बालकौ द्विवचन है, यानी दो बालक।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch03-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 3,
+      "chapter_title": "एषः कः? एषा का? एतत् किम्?",
+      "sub_topic": "वचन",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'पत्राणि' शब्द एकवचन है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'पत्राणि' बहुवचन है। एकवचन 'पत्रम्' और द्विवचन 'पत्रे' है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

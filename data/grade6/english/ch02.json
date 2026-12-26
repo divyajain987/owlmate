@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 2,
+    "chapter_title": "Grammar: Pronouns",
+    "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch02-mcq-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Personal pronouns",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Fill in the blank: 'Riya is a doctor. ___ helps sick people.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "She"
+        },
+        {
+          "key": "B",
+          "text": "They"
+        },
+        {
+          "key": "C",
+          "text": "It"
+        },
+        {
+          "key": "D",
+          "text": "He"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'She' replaces 'Riya' so we do not repeat the name.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch02-mcq-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Possessive pronouns",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In 'The book is mine', the word 'mine' shows ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "ownership"
+        },
+        {
+          "key": "B",
+          "text": "place"
+        },
+        {
+          "key": "C",
+          "text": "an action"
+        },
+        {
+          "key": "D",
+          "text": "time"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Possessive pronouns, such as mine, yours, his, hers and ours, show who owns something.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch02-mcq-003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Personal pronouns",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Fill in the blank: 'Rahul and I are friends. ___ play together.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "We"
+        },
+        {
+          "key": "B",
+          "text": "They"
+        },
+        {
+          "key": "C",
+          "text": "He"
+        },
+        {
+          "key": "D",
+          "text": "You"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Rahul and I together make 'we'.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch02-mcq-004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Object pronouns",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Fill in the blank: 'Please give the pen to ___.' (a girl)",
+      "options": [
+        {
+          "key": "A",
+          "text": "her"
+        },
+        {
+          "key": "B",
+          "text": "she"
+        },
+        {
+          "key": "C",
+          "text": "they"
+        },
+        {
+          "key": "D",
+          "text": "hers"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "After 'to' we use the object form: me, you, him, her, us, them.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch02-mcq-005",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Reflexive pronouns",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a reflexive pronoun?",
+      "options": [
+        {
+          "key": "A",
+          "text": "mine"
+        },
+        {
+          "key": "B",
+          "text": "my"
+        },
+        {
+          "key": "C",
+          "text": "me"
+        },
+        {
+          "key": "D",
+          "text": "myself"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Reflexive pronouns end in -self or -selves, as in 'I hurt myself'.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch02-mcq-006",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Demonstrative pronouns",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In 'These are mine', the word 'These' is a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "personal pronoun"
+        },
+        {
+          "key": "B",
+          "text": "demonstrative pronoun"
+        },
+        {
+          "key": "C",
+          "text": "relative pronoun"
+        },
+        {
+          "key": "D",
+          "text": "reflexive pronoun"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Demonstrative pronouns (this, that, these, those) point to things.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch02-tf-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Pronouns",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A pronoun is used in place of a noun.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Pronouns such as he, she, it and they help us avoid repeating nouns.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch02-tf-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Pronouns",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: 'They' can only be used for one boy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'They' is a plural pronoun, used for more than one person, animal or thing.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

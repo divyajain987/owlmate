@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 10,
+    "chapter_title": "The Other Side of Zero",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch10-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a negative integer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "−5"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Negative integers are less than zero and are written with a minus sign.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch10-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Comparing integers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the smallest of −2, 0, 3 and −7?",
+      "options": [
+        {
+          "key": "A",
+          "text": "−7"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "−2"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "On the number line, the number furthest to the left is the smallest, and that is −7.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch10-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is 5 + (−3)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "−8"
+        },
+        {
+          "key": "D",
+          "text": "−2"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Start at 5 on the number line and move 3 steps left. You land on 2.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch10-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is (−4) + (−2)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "−6"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "−2"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Start at −4 and move 2 more steps to the left: −6.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch10-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Opposites",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The number that is the same distance from zero as 9, but on the other side, is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "−9"
+        },
+        {
+          "key": "B",
+          "text": "0"
+        },
+        {
+          "key": "C",
+          "text": "9"
+        },
+        {
+          "key": "D",
+          "text": "1/9"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "9 and −9 are opposites. They are equally far from zero.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch10-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "The temperature is −3°C in the morning and then rises by 5°C. What is the temperature now?",
+      "options": [
+        {
+          "key": "A",
+          "text": "−2°C"
+        },
+        {
+          "key": "B",
+          "text": "−8°C"
+        },
+        {
+          "key": "C",
+          "text": "8°C"
+        },
+        {
+          "key": "D",
+          "text": "2°C"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "−3 + 5 = 2, so it is 2°C.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch10-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Zero is neither positive nor negative.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Positive numbers are greater than zero and negative numbers are less than zero. Zero is neither.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch10-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Number line",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: On the number line, the numbers to the left of zero are positive.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Numbers to the left of zero are negative. Positive numbers are to the right.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

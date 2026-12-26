@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 5,
+    "chapter_title": "Grammar: Adverbs and Prepositions",
+    "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch05-mcq-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 5,
+      "chapter_title": "Grammar: Adverbs and Prepositions",
+      "sub_topic": "Adverbs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "In 'She sings sweetly', which word is the adverb?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She"
+        },
+        {
+          "key": "B",
+          "text": "sings"
+        },
+        {
+          "key": "C",
+          "text": "None of these"
+        },
+        {
+          "key": "D",
+          "text": "sweetly"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "An adverb tells more about a verb. 'Sweetly' tells how she sings.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch05-mcq-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 5,
+      "chapter_title": "Grammar: Adverbs and Prepositions",
+      "sub_topic": "Prepositions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which word is a preposition in 'The cat is sitting under the table'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "sitting"
+        },
+        {
+          "key": "B",
+          "text": "table"
+        },
+        {
+          "key": "C",
+          "text": "cat"
+        },
+        {
+          "key": "D",
+          "text": "under"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A preposition shows where something is in relation to something else.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch05-mcq-003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 5,
+      "chapter_title": "Grammar: Adverbs and Prepositions",
+      "sub_topic": "Adverbs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which word is the adverb in 'The train arrived early'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "train"
+        },
+        {
+          "key": "B",
+          "text": "The"
+        },
+        {
+          "key": "C",
+          "text": "early"
+        },
+        {
+          "key": "D",
+          "text": "arrived"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'Early' tells when the train arrived.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch05-mcq-004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 5,
+      "chapter_title": "Grammar: Adverbs and Prepositions",
+      "sub_topic": "Prepositions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Choose the correct word: 'I was born ___ 2014.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "at"
+        },
+        {
+          "key": "B",
+          "text": "in"
+        },
+        {
+          "key": "C",
+          "text": "by"
+        },
+        {
+          "key": "D",
+          "text": "on"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "We use 'in' with years and months, and 'on' with days and dates.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch05-mcq-005",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 5,
+      "chapter_title": "Grammar: Adverbs and Prepositions",
+      "sub_topic": "Prepositions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Choose the correct word: 'The meeting is ___ Monday.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "in"
+        },
+        {
+          "key": "B",
+          "text": "by"
+        },
+        {
+          "key": "C",
+          "text": "at"
+        },
+        {
+          "key": "D",
+          "text": "on"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "We use 'on' with days of the week.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch05-mcq-006",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 5,
+      "chapter_title": "Grammar: Adverbs and Prepositions",
+      "sub_topic": "Adverbs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "An adverb can describe ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "only a pronoun"
+        },
+        {
+          "key": "B",
+          "text": "a verb, an adjective or another adverb"
+        },
+        {
+          "key": "C",
+          "text": "only a noun"
+        },
+        {
+          "key": "D",
+          "text": "only a preposition"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "For example: 'runs fast' (verb), 'very tall' (adjective), 'quite slowly' (adverb).",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch05-tf-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 5,
+      "chapter_title": "Grammar: Adverbs and Prepositions",
+      "sub_topic": "Prepositions",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A preposition shows how a noun or pronoun is related to another word in the sentence.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "In, on, under, between and behind are all prepositions.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch05-tf-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 5,
+      "chapter_title": "Grammar: Adverbs and Prepositions",
+      "sub_topic": "Adverbs",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: 'Quickly' is an adjective.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Quickly' is an adverb, because it tells how something is done.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

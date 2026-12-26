@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 10,
+    "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch10-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सरोवरः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तालाब"
+        },
+        {
+          "key": "B",
+          "text": "नदी"
+        },
+        {
+          "key": "C",
+          "text": "वन"
+        },
+        {
+          "key": "D",
+          "text": "पर्वत"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शब्दार्थ-सारणी में सरोवर का अर्थ जलाशय यानी तालाब दिया गया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'गजः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खरगोश"
+        },
+        {
+          "key": "B",
+          "text": "हाथी"
+        },
+        {
+          "key": "C",
+          "text": "घोड़ा"
+        },
+        {
+          "key": "D",
+          "text": "शेर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'गजयूथम्' का अर्थ है हाथियों का झुंड। गज हाथी का दूसरा नाम है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'शशकः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खरगोश"
+        },
+        {
+          "key": "B",
+          "text": "बिल्ली"
+        },
+        {
+          "key": "C",
+          "text": "हिरन"
+        },
+        {
+          "key": "D",
+          "text": "बंदर"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शशक यानी खरगोश। पाठ में खरगोश तालाब के किनारे बिलों में रहते थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'शशाङ्कः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूर्य"
+        },
+        {
+          "key": "B",
+          "text": "तारा"
+        },
+        {
+          "key": "C",
+          "text": "बादल"
+        },
+        {
+          "key": "D",
+          "text": "चन्द्रमा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'शश' (खरगोश) का चिह्न जिसमें हो, वह शशाङ्क यानी चन्द्रमा। पाठ में इसका अर्थ चन्द्रः दिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "खरगोश हाथियों से क्यों परेशान थे?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हाथी खरगोशों को पकड़कर दूर ले जाते थे"
+        },
+        {
+          "key": "B",
+          "text": "हाथी सरोवर का पानी गंदा करके चले जाते थे"
+        },
+        {
+          "key": "C",
+          "text": "हाथियों के चलने से उनके बिल टूटते और खरगोश घायल होकर मर जाते थे"
+        },
+        {
+          "key": "D",
+          "text": "हाथी खरगोशों का सारा भोजन खा जाते थे"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पाठ में लिखा है कि हाथियों के चलने से बिलों में रहने वाले बहुत खरगोश घायल हो जाते थे और कुछ मर भी जाते थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "खरगोशों की सभा के अंत में शशकराज ने क्या कहा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हम हाथियों से युद्ध करेंगे"
+        },
+        {
+          "key": "B",
+          "text": "मैं उपाय सोचता हूँ, अब सब अपने घर चलो"
+        },
+        {
+          "key": "C",
+          "text": "हम सब मिलकर तालाब सुखा दें"
+        },
+        {
+          "key": "D",
+          "text": "हम सब जंगल छोड़ दें"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शशकराज बोला 'अहमेव उपायं चिन्तयामि। अधुना वयं सर्वे स्वगृहं गच्छामः।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "शशकराज ने गजराज से क्या कहा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "यह सरोवर तुम्हारा है, तुम यहाँ आराम से रहो"
+        },
+        {
+          "key": "B",
+          "text": "हम तुम्हारे साथ ही इस वन में रहना चाहते हैं"
+        },
+        {
+          "key": "C",
+          "text": "आज रात चन्द्रमा सरोवर में नहीं आएगा"
+        },
+        {
+          "key": "D",
+          "text": "यह सरोवर चन्द्रमा का निवास-स्थान है और हम चन्द्रमा की प्रजा हैं"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उसने कहा कि यह सरोवर चन्द्रमा का स्थान है और खरगोश उसकी प्रजा हैं, इसीलिए शशाङ्क नाम प्रसिद्ध है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सरोवर के जल में गजराज को क्या दिखाई दिया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खरगोशों का राजा"
+        },
+        {
+          "key": "B",
+          "text": "चन्द्रमा का प्रतिबिंब"
+        },
+        {
+          "key": "C",
+          "text": "सूर्य की किरणें"
+        },
+        {
+          "key": "D",
+          "text": "एक बड़ी मछली"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "गजराज ने जल में चन्द्रमा का प्रतिबिम्ब देखा। 'प्रतिबिम्बम्' का अर्थ परछाईं या अक्स है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "चन्द्रमा का प्रतिबिंब देखकर गजराज ने क्या किया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सरोवर का सारा पानी पीकर सुखा दिया"
+        },
+        {
+          "key": "B",
+          "text": "डर के मारे सभी खरगोशों को पकड़ लिया"
+        },
+        {
+          "key": "C",
+          "text": "वहीं रुककर चन्द्रमा से युद्ध करने लगा"
+        },
+        {
+          "key": "D",
+          "text": "डरकर चन्द्रमा को नमस्कार किया और झुंड के साथ दूसरी जगह चला गया"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "गजराज चकित और भयभीत हुआ। वह चन्द्रमा को नमन करके अपने गजयूथ के साथ कहीं और चला गया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "पाठ का संदेश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'बुद्धिः सर्वार्थसाधिका' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शरीर का बल सबसे बड़ा बल माना जाता है"
+        },
+        {
+          "key": "B",
+          "text": "धन से सभी प्रकार के काम पूरे हो जाते हैं"
+        },
+        {
+          "key": "C",
+          "text": "भाग्य से बिना परिश्रम सब कुछ मिल जाता है"
+        },
+        {
+          "key": "D",
+          "text": "बुद्धि सभी कार्यों को सिद्ध करने वाली है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कथा सिखाती है कि शरीर के बल से अधिक बुद्धि का बल महत्त्वपूर्ण है। छोटे खरगोश ने बुद्धि से बड़े हाथी को हरा दिया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "धातु",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'पठति' क्रियापद का मूल धातु कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाठ्"
+        },
+        {
+          "key": "B",
+          "text": "पठि"
+        },
+        {
+          "key": "C",
+          "text": "पठन्"
+        },
+        {
+          "key": "D",
+          "text": "पठ्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अवधेयांश में लिखा है: 'पठति इति क्रियापदस्य मूलं पठ् इति धातुः अस्ति।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "धातु",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'निवसन्ति' क्रियापद किन भागों से बना है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नी + वश्"
+        },
+        {
+          "key": "B",
+          "text": "न + वस्"
+        },
+        {
+          "key": "C",
+          "text": "नि + वश्"
+        },
+        {
+          "key": "D",
+          "text": "नि + वस्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अवधेयांश में दिया है: निवसन्ति = नि + वस्। इसका अर्थ है 'रहते हैं'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'भीताः' शब्द का अर्थ डरे हुए है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शब्द-सारणी में भीताः का अर्थ भययुक्ताः (डरे हुए) दिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'चिन्तामग्नः' का अर्थ 'बहुत प्रसन्न' होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'चिन्तामग्नः' का अर्थ चिन्ता में डूबा हुआ यानी चिंतित है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "कथा",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: कथा के अंत में गजराज बार-बार उस सरोवर के पास आने लगा।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ के अनुसार गजयूथ फिर कभी उस सरोवर के पास नहीं आया और खरगोश सुख से रहने लगे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch10-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 10,
+      "chapter_title": "बुद्धिः सर्वार्थसाधिका",
+      "sub_topic": "पाठ का संदेश",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: इस कथा में शरीर के बल से बुद्धि के बल को अधिक महत्त्वपूर्ण बताया गया है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ की भूमिका में यही कहा है: 'शरीरबलात् बुद्धिबलस्य महत्त्वं कथम् अधिकम्'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

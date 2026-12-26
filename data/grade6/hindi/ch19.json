@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 19,
+    "chapter_title": "शब्द-भंडार: विलोम शब्द",
+    "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch19-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'दिन' का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शाम"
+        },
+        {
+          "key": "B",
+          "text": "दोपहर"
+        },
+        {
+          "key": "C",
+          "text": "रात"
+        },
+        {
+          "key": "D",
+          "text": "सवेरा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जिन शब्दों के अर्थ एक-दूसरे के उलट हों, वे विलोम शब्द हैं। दिन का उलटा रात है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सच' का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साँच"
+        },
+        {
+          "key": "B",
+          "text": "झूठ"
+        },
+        {
+          "key": "C",
+          "text": "सही"
+        },
+        {
+          "key": "D",
+          "text": "सत्य"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'सत्य', 'साँच' और 'सही' तो सच के ही समान अर्थ वाले शब्द हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'गरम' का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ठंडा"
+        },
+        {
+          "key": "B",
+          "text": "उष्ण"
+        },
+        {
+          "key": "C",
+          "text": "धूप"
+        },
+        {
+          "key": "D",
+          "text": "तप्त"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'उष्ण' और 'तप्त' का अर्थ गरम ही होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'अमीर' का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "राजा"
+        },
+        {
+          "key": "B",
+          "text": "दौलतमंद"
+        },
+        {
+          "key": "C",
+          "text": "धनी"
+        },
+        {
+          "key": "D",
+          "text": "गरीब"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'धनी' और 'दौलतमंद' भी अमीर के समान अर्थ वाले हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'आना' का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गाना"
+        },
+        {
+          "key": "B",
+          "text": "जाना"
+        },
+        {
+          "key": "C",
+          "text": "खाना"
+        },
+        {
+          "key": "D",
+          "text": "लाना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "आना और जाना उलटे अर्थ वाली क्रियाएँ हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सुख' का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आनंद"
+        },
+        {
+          "key": "B",
+          "text": "हर्ष"
+        },
+        {
+          "key": "C",
+          "text": "दुख"
+        },
+        {
+          "key": "D",
+          "text": "खुशी"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "सुख का उलटा दुख है। आनंद, खुशी और हर्ष समान अर्थ वाले शब्द हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch19-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'ऊपर' का विलोम शब्द 'नीचे' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ऊपर और नीचे उलटे अर्थ वाले शब्द हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch19-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'सुबह' का विलोम शब्द 'सवेरा' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'सुबह' और 'सवेरा' समान अर्थ वाले हैं। 'सुबह' का विलोम 'शाम' है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

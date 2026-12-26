@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 10,
+    "chapter_title": "Living Creatures: Exploring their Characteristics",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch10-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Characteristics of living things",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these do all living things do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fly"
+        },
+        {
+          "key": "B",
+          "text": "walk"
+        },
+        {
+          "key": "C",
+          "text": "make sounds"
+        },
+        {
+          "key": "D",
+          "text": "reproduce (make more of their own kind)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Living things grow, need food, respond to their surroundings, reproduce and eventually die.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Green plants make their own food using sunlight, water and ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hydrogen"
+        },
+        {
+          "key": "B",
+          "text": "nitrogen"
+        },
+        {
+          "key": "C",
+          "text": "oxygen"
+        },
+        {
+          "key": "D",
+          "text": "carbon dioxide"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Plants take in carbon dioxide from the air through their leaves.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The process by which green plants make their food is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "germination"
+        },
+        {
+          "key": "B",
+          "text": "photosynthesis"
+        },
+        {
+          "key": "C",
+          "text": "digestion"
+        },
+        {
+          "key": "D",
+          "text": "respiration"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Photo means light, so photosynthesis is making food using light.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Response to stimuli",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The leaves of a touch-me-not plant fold when touched. This shows that plants ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "make their own food"
+        },
+        {
+          "key": "B",
+          "text": "respond to their surroundings"
+        },
+        {
+          "key": "C",
+          "text": "reproduce by seeds"
+        },
+        {
+          "key": "D",
+          "text": "grow roots"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Living things respond to changes around them, which are called stimuli.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Adaptation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A cactus has thick stems that store water and spines instead of leaves. This is an ... to life in the desert.",
+      "options": [
+        {
+          "key": "A",
+          "text": "migration"
+        },
+        {
+          "key": "B",
+          "text": "germination"
+        },
+        {
+          "key": "C",
+          "text": "excretion"
+        },
+        {
+          "key": "D",
+          "text": "adaptation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Features that help a living thing survive in its habitat are adaptations.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Living and non-living",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is NOT a living thing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a pebble"
+        },
+        {
+          "key": "B",
+          "text": "a mushroom"
+        },
+        {
+          "key": "C",
+          "text": "an earthworm"
+        },
+        {
+          "key": "D",
+          "text": "a fern"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A pebble does not eat, grow, breathe or reproduce.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Seeds",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Seeds need water, air and a suitable temperature to germinate.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A seed begins to grow into a plant only when these conditions are right.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Food",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Only animals need food.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "All living things need food. Plants make their own, and animals get theirs by eating.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

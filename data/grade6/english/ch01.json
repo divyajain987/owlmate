@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 1,
+    "chapter_title": "Grammar: Nouns",
+    "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch01-mcq-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Proper nouns",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these words is a proper noun?",
+      "options": [
+        {
+          "key": "A",
+          "text": "mountain"
+        },
+        {
+          "key": "B",
+          "text": "city"
+        },
+        {
+          "key": "C",
+          "text": "river"
+        },
+        {
+          "key": "D",
+          "text": "Delhi"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A proper noun is the special name of a particular person, place or thing, and it starts with a capital letter.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch01-mcq-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Collective nouns",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A group of sheep is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pack"
+        },
+        {
+          "key": "B",
+          "text": "swarm"
+        },
+        {
+          "key": "C",
+          "text": "herd"
+        },
+        {
+          "key": "D",
+          "text": "flock"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A flock of sheep, a herd of cattle, a pack of wolves and a swarm of bees.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch01-mcq-003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Abstract nouns",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is an abstract noun?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mumbai"
+        },
+        {
+          "key": "B",
+          "text": "table"
+        },
+        {
+          "key": "C",
+          "text": "teacher"
+        },
+        {
+          "key": "D",
+          "text": "kindness"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "An abstract noun names a feeling or quality that you cannot touch, like kindness, honesty or joy.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch01-mcq-004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Collective nouns",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In 'The team won the match', which word is the collective noun?",
+      "options": [
+        {
+          "key": "A",
+          "text": "team"
+        },
+        {
+          "key": "B",
+          "text": "won"
+        },
+        {
+          "key": "C",
+          "text": "match"
+        },
+        {
+          "key": "D",
+          "text": "the"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'Team' names a group of people.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch01-mcq-005",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Plurals",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the plural of 'child'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "childes"
+        },
+        {
+          "key": "B",
+          "text": "children"
+        },
+        {
+          "key": "C",
+          "text": "childrens"
+        },
+        {
+          "key": "D",
+          "text": "childs"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Child' has an irregular plural.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch01-mcq-006",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Plurals",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the plural of 'mouse'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "mices"
+        },
+        {
+          "key": "B",
+          "text": "mice"
+        },
+        {
+          "key": "C",
+          "text": "mousees"
+        },
+        {
+          "key": "D",
+          "text": "mouses"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Mouse' has an irregular plural, like 'tooth' and 'teeth'.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch01-tf-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Nouns",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A noun is a naming word.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Nouns name people, places, animals, things and ideas.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch01-tf-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Abstract nouns",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: 'Happiness' is a common noun that names something you can touch.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Happiness' is a feeling, so it is an abstract noun.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 2,
+    "chapter_title": "Diversity in the Living World",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch02-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Types of plants",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Plants with soft, green and thin stems, such as mint and coriander, are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "herbs"
+        },
+        {
+          "key": "B",
+          "text": "shrubs"
+        },
+        {
+          "key": "C",
+          "text": "trees"
+        },
+        {
+          "key": "D",
+          "text": "creepers"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Herbs are small plants with soft green stems.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Types of plants",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A plant with a thick, hard trunk and branches high above the ground is a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "creeper"
+        },
+        {
+          "key": "B",
+          "text": "shrub"
+        },
+        {
+          "key": "C",
+          "text": "tree"
+        },
+        {
+          "key": "D",
+          "text": "herb"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Trees are tall plants with a thick, woody trunk.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Animals that eat only plants are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "carnivores"
+        },
+        {
+          "key": "B",
+          "text": "omnivores"
+        },
+        {
+          "key": "C",
+          "text": "decomposers"
+        },
+        {
+          "key": "D",
+          "text": "herbivores"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Cows, goats and deer are herbivores. Carnivores eat other animals, and omnivores eat both.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Fish breathe in water mainly through their ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "gills"
+        },
+        {
+          "key": "B",
+          "text": "feathers"
+        },
+        {
+          "key": "C",
+          "text": "lungs"
+        },
+        {
+          "key": "D",
+          "text": "nostrils"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Gills take the oxygen dissolved in water.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A camel's long eyelashes, thick eyelids and broad feet help it to live in the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "desert"
+        },
+        {
+          "key": "B",
+          "text": "mountains"
+        },
+        {
+          "key": "C",
+          "text": "polar regions"
+        },
+        {
+          "key": "D",
+          "text": "ocean"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Long eyelashes keep out sand, and broad feet stop the camel sinking into it.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animal groups",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Animals that give birth to young ones and feed them milk are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "amphibians"
+        },
+        {
+          "key": "B",
+          "text": "mammals"
+        },
+        {
+          "key": "C",
+          "text": "birds"
+        },
+        {
+          "key": "D",
+          "text": "reptiles"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cows, dogs, whales and humans are all mammals.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch02-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biodiversity",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Biodiversity means the variety of living things in an area.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A forest with many kinds of plants, insects, birds and animals has high biodiversity.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch02-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitats",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: All animals live only on land.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Some animals live on land, some in water, some in both, and some can fly.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

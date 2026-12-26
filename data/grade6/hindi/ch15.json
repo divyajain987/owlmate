@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 15,
+    "chapter_title": "व्याकरण: सर्वनाम",
+    "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch15-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संज्ञा के स्थान पर प्रयोग होने वाले शब्द को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सर्वनाम"
+        },
+        {
+          "key": "B",
+          "text": "अव्यय"
+        },
+        {
+          "key": "C",
+          "text": "विशेषण"
+        },
+        {
+          "key": "D",
+          "text": "क्रिया"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'मोहन स्कूल गया। वह पढ़ता है।' यहाँ 'वह' मोहन की जगह आया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch15-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से सर्वनाम कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दौड़ना"
+        },
+        {
+          "key": "B",
+          "text": "किताब"
+        },
+        {
+          "key": "C",
+          "text": "सुंदर"
+        },
+        {
+          "key": "D",
+          "text": "वह"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'वह' किसी संज्ञा के स्थान पर आता है। 'सुंदर' विशेषण, 'किताब' संज्ञा और 'दौड़ना' क्रिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch15-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "पुरुष",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'मैं' किस पुरुष का सर्वनाम है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उत्तम पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "मध्यम पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "अन्य पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "निश्चयवाचक"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बोलने वाले के लिए प्रयुक्त सर्वनाम (मैं, हम) उत्तम पुरुष कहलाते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch15-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "पुरुष",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'तुम' किस पुरुष का सर्वनाम है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मध्यम पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "उत्तम पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "प्रश्नवाचक"
+        },
+        {
+          "key": "D",
+          "text": "अन्य पुरुष"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सुनने वाले के लिए प्रयुक्त सर्वनाम (तुम, आप) मध्यम पुरुष कहलाते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch15-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'कौन' किस प्रकार का सर्वनाम है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "निजवाचक सर्वनाम"
+        },
+        {
+          "key": "B",
+          "text": "संबंधवाचक सर्वनाम"
+        },
+        {
+          "key": "C",
+          "text": "निश्चयवाचक सर्वनाम"
+        },
+        {
+          "key": "D",
+          "text": "प्रश्नवाचक सर्वनाम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जो सर्वनाम प्रश्न पूछने के लिए आता है, वह प्रश्नवाचक है: कौन, क्या, कब।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch15-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'वह खुद गया' वाक्य में 'खुद' किस प्रकार का सर्वनाम है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रश्नवाचक सर्वनाम"
+        },
+        {
+          "key": "B",
+          "text": "निजवाचक सर्वनाम"
+        },
+        {
+          "key": "C",
+          "text": "अनिश्चयवाचक सर्वनाम"
+        },
+        {
+          "key": "D",
+          "text": "संबंधवाचक सर्वनाम"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'आप', 'खुद', 'स्वयं' जैसे शब्द कर्ता पर ज़ोर देते हैं, इसलिए निजवाचक सर्वनाम हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch15-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'हम' बहुवचन का सर्वनाम है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'हम' एक से अधिक लोगों (मैं और दूसरे) के लिए आता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch15-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम के भेद",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'कोई' निश्चयवाचक सर्वनाम है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'कोई' किसी अनिश्चित व्यक्ति के लिए आता है, इसलिए यह अनिश्चयवाचक सर्वनाम है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

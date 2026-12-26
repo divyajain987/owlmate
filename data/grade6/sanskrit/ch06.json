@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 6,
+    "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch06-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "क्रिया",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'उत्तिष्ठामि' का हिंदी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मैं उठता हूँ"
+        },
+        {
+          "key": "B",
+          "text": "मैं खाता हूँ"
+        },
+        {
+          "key": "C",
+          "text": "मैं पढ़ता हूँ"
+        },
+        {
+          "key": "D",
+          "text": "मैं जाता हूँ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'अहं प्रातः उत्तिष्ठामि' का अर्थ है 'मैं सुबह उठता हूँ'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "क्रिया",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'करोमि' का हिंदी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मैं बोलता हूँ"
+        },
+        {
+          "key": "B",
+          "text": "मैं करता हूँ"
+        },
+        {
+          "key": "C",
+          "text": "मैं लिखता हूँ"
+        },
+        {
+          "key": "D",
+          "text": "मैं देखता हूँ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'करोमि' क्रिया का अर्थ है 'करता हूँ', जैसे 'स्नानं करोमि' (मैं स्नान करता हूँ)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पञ्चवादने' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सात बजे"
+        },
+        {
+          "key": "B",
+          "text": "पाँच बजे"
+        },
+        {
+          "key": "C",
+          "text": "छह बजे"
+        },
+        {
+          "key": "D",
+          "text": "आठ बजे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'वादनम्' का अर्थ बजे है। पञ्चवादने यानी 5 बजे (५:००)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'षड्वादने' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाँच बजे"
+        },
+        {
+          "key": "B",
+          "text": "छह बजे"
+        },
+        {
+          "key": "C",
+          "text": "सात बजे"
+        },
+        {
+          "key": "D",
+          "text": "नौ बजे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'षट्' का अर्थ छह है। षड्वादने यानी 6 बजे (६:००)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सपाद-पञ्चवादने' का समय क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाँच बजे (५:००)"
+        },
+        {
+          "key": "B",
+          "text": "सवा पाँच (५:१५)"
+        },
+        {
+          "key": "C",
+          "text": "साढ़े पाँच (५:३०)"
+        },
+        {
+          "key": "D",
+          "text": "पौने छह (५:४५)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'सपाद' का अर्थ है सवा (एक चौथाई जोड़कर)। इसलिए सपाद-पञ्चवादने = सवा पाँच बजे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सार्ध-षड्वादने' का समय क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साढ़े छह (६:३०)"
+        },
+        {
+          "key": "B",
+          "text": "छह बजे (६:००)"
+        },
+        {
+          "key": "C",
+          "text": "पौने सात (६:४५)"
+        },
+        {
+          "key": "D",
+          "text": "सवा छह (६:१५)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'सार्ध' का अर्थ है आधा जोड़कर, यानी साढ़े। इसलिए सार्ध-षड्वादने = साढ़े छह।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पादोन-सप्तवादने' का समय क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साढ़े सात (७:३०)"
+        },
+        {
+          "key": "B",
+          "text": "सवा सात (७:१५)"
+        },
+        {
+          "key": "C",
+          "text": "पौने सात (६:४५)"
+        },
+        {
+          "key": "D",
+          "text": "सात बजे (७:००)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'पादोन' का अर्थ है चौथाई कम, यानी पौने। इसलिए पादोन-सप्तवादने = पौने सात बजे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'अहं अष्टवादने विद्यालयं गच्छामि' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मैं आठ बजे विद्यालय जाता हूँ"
+        },
+        {
+          "key": "B",
+          "text": "मैं आठ बजे घर आता हूँ"
+        },
+        {
+          "key": "C",
+          "text": "मैं सात बजे विद्यालय जाता हूँ"
+        },
+        {
+          "key": "D",
+          "text": "मैं आठ बजे सोता हूँ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'अष्टवादने' = 8 बजे। 'विद्यालयं गच्छामि' = विद्यालय जाता हूँ।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "दिनचर्या",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'उषःपानम्' में क्या पिया जाता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हल्का गुनगुना जल"
+        },
+        {
+          "key": "B",
+          "text": "ताज़ा फलों का रस जो बहुत मीठा हो"
+        },
+        {
+          "key": "C",
+          "text": "गरम चाय जिसमें अदरक पड़ा हो"
+        },
+        {
+          "key": "D",
+          "text": "ठंडा मीठा दूध जिसमें शहद मिला हो"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में लिखा है 'उषःपानं करोमि, कवोष्णं जलं पिबामि'। कवोष्ण का अर्थ हल्का गरम है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'चत्वारि' किस संख्या को कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "नपुंसकलिंग में १ एकम्, २ द्वे, ३ त्रीणि और ४ चत्वारि कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'द्वादश' किस संख्या को कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10"
+        },
+        {
+          "key": "B",
+          "text": "12"
+        },
+        {
+          "key": "C",
+          "text": "11"
+        },
+        {
+          "key": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दश (10), एकादश (11), द्वादश (12)। घड़ी में बारह तक की संख्याएँ दी गई हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "दिनचर्या",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "पाठ के अनुसार सार्ध-सप्तवादने (७:३०) वक्ता क्या करता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नहाकर माता-पिता के चरण छूता है"
+        },
+        {
+          "key": "B",
+          "text": "सूर्य-नमस्कार और योगासन करता है"
+        },
+        {
+          "key": "C",
+          "text": "विद्यालय के लिए घर से निकल पड़ता है"
+        },
+        {
+          "key": "D",
+          "text": "प्रातराश (नाश्ता) करता है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "७:३० बजे का काम है प्रातराश, यानी सुबह का नाश्ता। उसके बाद ८ बजे वह विद्यालय जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "दिनचर्या",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: पाठ में बच्चा उठकर सबसे पहले भूमि को वन्दन करता है और माता-पिता को नमन करता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'प्रथमं भूमेः वन्दनं करोमि, मातापितरौ च नमामि' — पाठ की यही पंक्ति है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "समय",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'सपाद' का अर्थ साढ़े होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'सपाद' का अर्थ सवा है और 'सार्ध' का अर्थ साढ़े।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "समय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'षड्वादने' का अर्थ छह बजे होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "षट् (छह) + वादने (बजे) = षड्वादने।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch06-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 6,
+      "chapter_title": "अहं प्रातः उत्तिष्ठामि",
+      "sub_topic": "दिनचर्या",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: पाठ का बच्चा सुबह नौ बजे उठता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "वह प्रतिदिन सुबह पाँच बजे (पञ्चवादने) उठता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

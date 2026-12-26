@@ -1,0 +1,281 @@
+# OwlMate: plan and progress
+
+The single plan for OwlMate: what it is, the rules every phase follows, the six phases, and the
+status of every feature. It merges the original architecture blueprint (six phases, cloud-first)
+with the local-first decision made since. **Last updated: 2026-12-25.**
+
+OwlMate is CBSE Grade 6 exam practice for one student at home, designed to grow to other grades,
+subjects and families.
+
+## Decision: local-first for now
+
+Everything runs on one Mac:
+
+- **One Python process** (FastAPI + Uvicorn) serves the pages and the API.
+- **SQLite** keeps students, attempts and answers in one file.
+- **The question bank is JSON** in [`data/`](../../data), checked against
+  [`data/schemas/question.schema.json`](../../data/schemas/question.schema.json).
+- **No cloud and no network** are needed to practise. **Parents** register with their own email
+  (confirmed by a 6-digit code sent through a mailbox the parent configures) and add their
+  **children**, who log in with a username and password the parent creates, so a child needs no
+  email. Parent and child sessions are separate: a child can't open the parent area. That separates
+  family members on a shared Mac; it is not real security.
+
+The app lives in [`desktop/`](../../desktop). See its README to run it.
+
+**Parked, not deleted:** the cloud design (Supabase sign-in, Vercel, Railway, and the AWS deploys in
+[`deploy/`](../../deploy) and [`docs/deploy-*.md`](..)), kept in separate service repos (web,
+gateway, data, ai, db, qbank). The same JSON question bank feeds both, so moving to the cloud later
+is a deploy decision, not a rewrite.
+
+## Principles
+
+1. **Deterministic grading before AI.** If an answer can be checked against a key (MCQ, true/false,
+   later fill-in-the-blank and match), the code checks it. AI only grades what can't be checked
+   this way (short, long and source-based answers). The app must stay fully useful without any
+   LLM access.
+2. **Every AI result must be measurable.** No AI grader ships until it is scored against a golden
+   set in [`desktop/evals/golden/`](../../desktop/evals/golden): its marks compared with a
+   teacher's marks, with the agreement recorded. A prompt or model change that lowers agreement
+   doesn't ship.
+3. **The question bank is the source of truth.** Questions are plain JSON files, reviewed by a
+   person, in git. The app never edits them. Feedback raises a flag; a human decides.
+4. **The student's data stays on the Mac** and is easy to back up (one file).
+
+## How to read the status
+
+**Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
+
+**Where:**
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 338 automated tests.
+- **Cloud** is the separate service repos. They were built earlier and have not been run end to end
+  against real AWS. Their status comes from the routes and tables that exist in code, not from a
+  fresh test.
+
+| Phase | Weeks | Goal | Progress |
+|---|---|---|---|
+| [1](#phase-1-foundation-question-bank-and-mcq-practice) | 1–3 | Question bank and MCQ practice | ✅ on the Mac; one chapter of content |
+| [2](#phase-2-more-content-progress-dashboard-and-paper-generator) | 4–6 | More content, progress dashboard, paper generator, parent view | 🟡 progress page only |
+| [3](#phase-3-ai-layer) | 7–10 | AI grading, weakness diagnosis, study plan, textbook RAG | 🟡 cloud service exists, unmeasured |
+| [4](#phase-4-multimodal-ingest-and-growing-question-bank) | 11–14 | Upload and OCR ingest, AI question generation, admin review | ⬜ |
+| [5](#phase-5-feedback-loop) | 15–18 | Feedback loop and self-improving question bank | ⬜ |
+| [6](#phase-6-multi-grade-open-source-schools) | Month 5+ | More grades, open source, schools, payments | ⬜ |
+| [Extras](#extras) | | "Maa" oral-exam bot, handwritten answer-sheet marking | ⬜ |
+
+## Your requests, in the order made
+
+The running list of what the app owner has asked for, with where each stands. Every new request goes
+here first. **Built** means it works and has automated tests; where it has screens, it has also been
+tried in a browser.
+
+| # | Request | Status | Notes |
+|---|---|---|---|
+| 1 | Parents register with email confirmation, log in and out | ✅ | Real Gmail delivery confirmed |
+| 2 | Several children per parent; parent and child views kept apart; a parent and child may share an email | ✅ | Children log in with a username, not an email |
+| 3 | Remove a child; change a parent's email | ✅ | |
+| 4 | An owner (super admin) login for review, uploads of books, papers and links, and backups | ✅ | Created only at the terminal |
+| 5 | "Mark all as reviewed" | ✅ | Bulk approvals stay flagged as not read |
+| 6 | The whole interface rebuilt in Next.js and Tailwind | ✅ | Clean and neutral, with charts and "Soon" screens |
+| 7 | A question bank of tens of thousands of questions, easy, medium and hard, for every topic of every subject | 🟡 | See [the question bank](#the-question-bank-request) below |
+| 8 | Practice: choose a subject, then topics | ✅ | Subject cards, then topics |
+| 9 | Practice: select several topics (not several subjects) | ✅ | Tick one or more topics from the subject |
+| 10 | Practice: paste or upload a list of topics for a test | ✅ | Paste or upload a .txt list; matched to topics without AI; you confirm or untick. PDFs and photos ⬜ |
+| 11 | Practice: difficulty Easy, Medium, Hard or Any (default); "Any" shows questions in random order | ✅ | Any is the default and shows a random order; Easy, Medium and Hard show the chosen level in book order |
+| 12 | Practice: choose how many questions in a round | ✅ | 5, 10, 20, 30, 50 or All; a random sample when there are more |
+| 13 | Emoji marks on each question: important, revisit, favourite, don't know, out of syllabus, incorrect | ✅ | Six emoji buttons on every question while practising and in the results review; a parent sees them read only |
+| 14 | "Incorrect" opens a box for detailed feedback | ✅ | Opens a box; the report goes to the owner. Short reports are refused and a student can send at most three per question |
+| 15 | The owner reads and decides on reports | ✅ | Owner's **Student reports** page: tabs To look at, Accepted, Rejected, Earlier. Superseded by requests 35 to 38 |
+| 16 | Progress page by subject and overall | ✅ | Overall plus one tab per subject, with the charts and tables for that subject. The parent's view has the same tabs |
+| 17 | Topic mastery by subject and overall | ✅ | Subject tab: every topic's colour. Overall tab: per subject, how many topics are strong or need practice |
+| 18 | A parent uploads an academic calendar per child (exam dates, holidays) | ✅ | Upload as CSV (a spreadsheet saved as CSV, or pasted), with a preview that names each bad row; day/month/year dates. A PDF or photo of a calendar ⬜ (needs OCR) |
+| 19 | An editable calendar view to build a whole academic year | ✅ | Month calendar with a date picker; click a day to add, edit or delete. Lives in **Study plan** for parents. Exams name the chapters they cover |
+| 20 | Parents can enter holidays | ✅ | Holidays and other dates, for one child or every child |
+| 21 | Students can view the calendar | ✅ | Read only, in the student's **Study plan** page |
+| 22 | Reminders to parent and child before an exam, and when the student hasn't prepared or practised enough | 🟡 | Email ✅: 7, 3, 1 days and the day before, plus "needs practice" messages (rules in the README). WhatsApp via Twilio is written and tested with a stand-in but **not tried on a real account**. The child gets in-app reminders only: children have no email or phone |
+| 23 | The same alerts shown inside the app when a parent or child logs in | ✅ | A bell beside the person's name on every page, with a count of waiting reminders. The list opens by itself once after logging in. A parent can snooze or turn off an exam's reminders from it |
+| 24 | From the email or WhatsApp message: snooze, or turn off, until the event has passed | 🟡 | Works: snooze 1, 3 or 7 days or turn off, from the email, the WhatsApp message or the app. The link only opens from a phone if the phone can reach this Mac (README, Reminders). Reminders go out only while the app is running |
+| 25 | A rewards system for students | ⬜ | Needs a design conversation first |
+| 26 | Upload a syllabus with each exam, so reminders say what is practised, what is left and what went badly | ✅ | Paste text or upload a text file or a text PDF; chapters are matched without AI and the parent confirms; lines that match nothing are shown. Reminders and a "How prepared are they?" view (parent) and "How ready am I?" (student) list each chapter as not started, needs work (under 60% right), still to finish, or done. A photo or scanned syllabus ⬜ (needs OCR) |
+| 27 | Content Library: use the computer's camera to take pictures, as well as uploading files | ✅ | A "Use the camera" button on every upload form (owner and parent), taking one picture per page; several pictures become the pages of one paper. Tried in a browser with a stand-in camera (this computer's real camera was not tried). Where a browser can't open the camera, the phone's or computer's own camera app is used instead. Pictures are stored as "needs OCR" until request 31 |
+| 28 | Owner picks the grade and subject for what is uploaded | ✅ | Grade and subject pickers on every upload; a parent must choose both |
+| 29 | A specific way to upload previous-year papers and worksheets | ✅ | "Previous-year or question paper" and "Worksheet" uploads take the year, exam name, school, total marks and whether answers are included. Several files or pictures are kept together as pages |
+| 30 | A parent can ask to add to the Content Library; the owner decides who may | ✅ | A parent asks on their **Content library** page (they can add papers, worksheets, PDF books and notes); the owner approves, declines, or stops access on **Library access** |
+| 31 | Read the papers: extract the questions, judge their difficulty, learn how they are worded and marked | 🟡 | Built, **not yet run on a real paper**: Claude reads a PDF, picture or text file (pages are looked at, so scans, tables and Hindi/Sanskrit fonts work without separate OCR), and records every question with its type, options, answer, marks, difficulty and why, thinking level and chapter, plus how the paper is set out and marked. Needs your Claude API key. `eval-extract` measures it against papers you mark by hand: ⬜ until you mark a few |
+| 32 | Put the extracted questions into the question bank by difficulty | ✅ | They wait on the **Knowledge base** page (owner area). The owner fixes any wrong field, then approves or rejects each one (or approves all that are ready); an approved question goes into the bank in its chapter, at its difficulty, and can be taken back out. They are kept outside git, in `desktop/var/knowledge` |
+| 33 | Later: make more questions and sample papers in the same style and marking | ⬜ | Depends on 31 and 32 |
+| 34 | Ask the parent for consent before the feature works: their data may be used to improve the question bank and the app's learning. Save the answer, so the owner can decide who has access | ✅ | The parent must tick two boxes (they may share the papers; OwlMate may use them to improve the question bank and its learning). The app saves the answer, the date, the version and the exact wording, plus a history of every step, so the owner can see it later. Nothing can be shared until the parent agrees and the owner approves. A parent can withdraw at any time; if the wording changes, they are asked again |
+| 35 | When a child marks a question incorrect or out of syllabus, it goes to the owner with all the details: grade, school, board, subject, the question's level, the topics and difficulty the child had chosen, any exam syllabus, and the child's words | ✅ | Saved as a snapshot at that moment. If the child marked it from the results page, the same details are included |
+| 36 | The owner accepts or rejects the feedback, and the question bank learns from it | ✅ | Accept: the question leaves practice for everyone until the owner corrects it (editing its text puts it back) or puts it back by hand; the same kind of report from other students on that question is closed with it. Reject: nothing changes. Every decision is kept with its reason. Learning is limited to this for now: accepted reports are not yet used to write new questions (needs part 2 of request 31) |
+| 37 | The owner is notified when this happens, in the app and by email | ✅ | A bell beside the owner's name, and an email with the same details (at most 5 an hour; the rest wait and are counted in the next email). Needs email set up |
+| 38 | The student is notified in the app: that the report was sent, and what the owner decided | ✅ | In the bell beside their name, with the owner's note |
+| 39 | When adding to the Content Library, allow several files at a time, and a zip file | ✅ | Choose as many files as you like: each is added as its own item (tick "pages of one paper" to keep them together). A zip is opened safely: every PDF, picture or text file in it becomes its own item, and anything left out (wrong type, password-protected, already added, over the size limit) is listed with the reason. Up to 200 files per zip. Same for the owner and for approved parents |
+| 40 | For each uploaded content, a button "Add to knowledge base" that starts the flow | ✅ | On every item of the owner's Content library (not links). It asks for the grade and subject if missing, an optional page range for a PDF, and a tick to confirm the pages are sent to Anthropic's Claude; then shows progress, how many questions were found, and the tokens used. Pictures of one paper taken in parts are read together. A parent's file can only be sent if that parent agreed to AI reading in the current wording (the consent now has a third box, so parents are asked again) |
+
+### The question bank request
+
+| Piece | Status | Notes |
+|---|---|---|
+| Grade 6 books received (Maths, Science, Social Science, English, Hindi, Sanskrit) | ✅ | Kept outside git; Maths, Science, Social Science and English extract cleanly |
+| Hindi and Sanskrit text from the books | ✅ | The extracted text is garbled (old font encoding), so the pages were turned into pictures and read one by one |
+| Skill map: skills, difficulty guide, common wrong ideas, target counts | 🟡 | **Maths done: 69 skills, 3,035 target questions**, checked by the app. Other five subjects ⬜ |
+| Questions tagged to skills and wrong options tagged with the mistake behind them | 🟡 | Format and checks built and tested; no question uses them yet |
+| Maths questions made by program (answers right by construction) | ⬜ | |
+| Questions written from book text for the other subjects | ⬜ | Needs a Claude API key you enter yourself |
+| Automatic checks (duplicates, independent solver, reading level) | ⬜ | |
+| Sampled owner review with an error-rate bar | ⬜ | Replaces approving in bulk |
+| English, Hindi and Sanskrit questions re-done from the real lessons | 🟡 | Hindi (13 lessons of *Malhar*) and Sanskrit (16 lessons of *Deepakam*) are done, about 16 questions each. English ⬜: its 64 drafted questions are still grammar topics. All new questions await the owner's review |
+| Richer answer logging (time taken, hints, option chosen) | ⬜ | Needed to tune difficulty from real answers |
+
+## Phase 1: Foundation (question bank and MCQ practice)
+
+A parent registers and confirms their email, adds children, and each child logs in and practises a
+chapter's MCQ and true/false questions with instant feedback, sees results, retries wrong answers,
+and sees their progress. The parent sees each child's progress. The owner makes backups with one click.
+
+**Done when:** it runs on the Mac and a parent can register, confirm their email and add a child; the
+child can log in, finish a chapter round, see results, retry wrong answers, and see the round on
+the progress page; and the parent can see it too. *Met, with one chapter of content.*
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| Repo structure | ✅ | Both | Split into 6 service repos plus this one, instead of one monorepo |
+| Question schema and validator | ✅ | Both | `python -m owlmate_local check` validates every file and the answer keys |
+| Question bank in JSON | 🟡 | Local | Social Science Ch 8 is hand-written (13 questions); 472 more were drafted by AI and approved in bulk on the owner's Mac, **not yet checked against the books** |
+| Parent registration | ✅ | Local | First and last name, email, password |
+| Email confirmation | ✅ | Local | 6-digit code, 15 minutes, 5 tries; confirmed on real Gmail |
+| Parent login, log out, forgot password | ✅ | Local | Email and password; lockout after 5 wrong tries. Google login ⬜ |
+| Several children per parent | ✅ | Local | Each child: name, school, board, grade, optional section and date of birth |
+| Child login (no email needed) | ✅ | Local | Username and password set by the parent; parent can reset them |
+| Parent area walled off from children | ✅ | Local | Separate session types; child sessions get "403" on every parent page; parent locks after 20 idle minutes |
+| Remove a child | ✅ | Local | Needs the parent's password and the child's name; backup first |
+| Change parent email | ✅ | Local | Code to the new address; old address notified; other devices logged out. Deleting a whole parent account ⬜ |
+| Supabase auth | 🟡 | Cloud | Gateway verifies Supabase tokens; no live project confirmed |
+| Pick chapter, take MCQ quiz, see score | ✅ | Local | MCQ and true/false, instant feedback and explanation, results screen, Retry wrong |
+| Next.js + Tailwind screens for the local app | ✅ | Local | Built to static files and served by the Python app (still one process); student, parent and login screens, with "Soon" placeholders for unbuilt features |
+| Same, as a Next.js app (cloud) | 🟡 | Cloud | `/practice` page exists, ran locally earlier |
+| Attempt logging | ✅ | Local | SQLite, per student |
+| Attempt logging in the cloud DB | 🟡 | Cloud | `POST /attempts` and an attempts table exist |
+| Backup and restore | ✅ | Local | One SQLite file; the app owner makes and downloads backups (they hold every family's accounts) |
+| Deploy to Vercel and Railway | ⏸ | Cloud | Replaced by AWS scripts (written, never run on real AWS). Parked for local-first |
+
+## Phase 2: More content, progress dashboard and paper generator
+
+- Add chapters as JSON for Social Science, Science, Maths and English
+  (`data/grade6/<subject>/chNN.json`), and **Sanskrit** papers (`subject: "sanskrit"`, Devanagari
+  text in `stem` and `options`).
+- Add the deterministic question types `fill_blank` (normalised text match) and `match`.
+- Per-topic mastery scores, a chapter chart, a paper generator that matches the school's format,
+  and a parent view of a child's progress.
+
+**Done when:** each new chapter file passes `check` and appears in the app with no code change; a
+paper can be generated for chosen chapters and downloaded.
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), approved in bulk and live. Hindi and Sanskrit have since been redone from the books' lessons (947 questions in 89 chapters in all, all awaiting review); English still doesn't follow the book. See `data/grade6/DRAFTS.md` |
+| Sanskrit papers | 🟡 | Local | The 16 lessons of the book are drafted as questions (chapters 1 to 16), and the earlier eight basics chapters moved to 17 to 24. Real school papers ⬜ |
+| `fill_blank` and `match` question types | ⬜ | Local | Deterministic grading, no AI |
+| Mastery scores | 🟡 | Local | "Mastered" = latest answer was right. Not yet a 0–100% score per sub-topic |
+| Mastery scores in the cloud DB | 🟡 | Cloud | `mastery_scores` table and a `/mastery` route exist |
+| Weak-topic list | ✅ | Local | Sub-topics under 60% |
+| Charts: score by chapter, score over time, topic mastery heat map, 4-week activity | ✅ | Local | Student and parent views, from the data already stored |
+| Paper generator (Word/PDF) | ⬜ | | The paper-builder code isn't ported. A "Soon" screen for parents exists |
+| Parent account linking and view | ✅ | Local | Parent adds several children and sees each one's progress, rounds and weak topics (read only). Notifications and a parent dashboard with charts ⬜ |
+
+## Phase 3: AI layer
+
+- Grade `short`, `long` and `source_based` answers against each question's `marking_rubric`, with
+  partial marks and a reason per rubric point.
+- **Claude API first**; **Ollama optional** for offline use, behind the same grader interface.
+- Before shipping, build golden sets in `desktop/evals/golden/`: real answers (names removed) with a
+  teacher's marks per rubric point. An eval script reports agreement for each grader and prompt
+  version.
+- The student sees AI marks as "suggested"; a parent can override them.
+- Then: weakness diagnosis with reading suggestions, a study plan from an exam date, and textbook
+  retrieval (NCERT chunks plus embeddings).
+
+**Done when:** the grader meets the agreement bar set on the golden set, and that number is recorded.
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| Evaluation and generation service | 🟡 | Cloud | `/v1/evaluate` and `/v1/generate` exist. Never measured against golden sets |
+| Written-answer practice with AI grading | ⬜ | Local | 6 written questions are loaded and counted, not offered. A "Soon" screen exists |
+| Golden sets (teacher-marked answers) | ⬜ | Local | Only the planned format is written down (`desktop/evals/golden/README.md`) |
+| Eval script and agreement bar | ⬜ | Local | |
+| Weakness diagnosis: rule part | ✅ | Local | |
+| Weakness diagnosis: AI explanation and reading suggestions | ⬜ | | |
+| NCERT scraper | ⬜ | | |
+| Textbook chunking and embeddings | ⬜ | | |
+| Study plan generator | 🟡 | | The **academic calendar** half of Study plan is built (requests 18–24). The AI day-by-day plan ⬜; the cloud table exists, no code |
+
+## Phase 4: Multimodal ingest and growing question bank
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| PDF upload | ✅ | Local | In the owner's content library; text is extracted from digital PDFs |
+| Camera capture and OCR for scanned pages and photos | ⬜ | | Scanned files are stored and marked "needs OCR" |
+| QR scan | ⬜ | | |
+| Topic weightage settings | ⬜ | | |
+| AI question generation | 🟡 | Cloud | `/v1/generate` and an admin route exist; no quality filter |
+| Owner review of drafted questions | ✅ | Local | The app owner approves or rejects each question, a whole chapter, or everything at once ("mark all as reviewed"); bulk approvals are flagged as not read and can be re-read later. An approval is tied to the exact question text. Parents can't see or approve drafts. No in-app editing yet |
+| App owner (admin) role | ✅ | Local | Separate login, created only at the terminal (`create-admin`); locks after 20 idle minutes; refused by every parent and child page, and the other way round |
+| Content library | ✅ | Local | The owner uploads books, question papers, worksheets and notes (PDF, PNG, JPG or text, up to 60 MB, type checked from the file itself) and saves links. Kept on this computer, not in git. PDF text is extracted. Turning sources into questions ⬜ |
+| Question states (pending, reviewed, live, featured, under review, retired) | 🟡 | Local | `pending_review` then approved or rejected is built; featured, under review and retired are not |
+
+AI-written questions never reach students until a person approves them.
+
+## Phase 5: Feedback loop
+
+| Feature | Status | Where |
+|---|---|---|
+| "Unclear / wrong answer / helpful" buttons | 🟡 | Marks and "incorrect" reports work and reach the owner (requests 13–15); "helpful" and automatic quality scoring ⬜ |
+| Parent override of AI marks | ⬜ | |
+| Nightly question quality scoring and quarantine | ⬜ | |
+| Prompt versioning | ⬜ | |
+| Weekly prompt review report | ⬜ | |
+| Offline MCQ cache | ⬜ | |
+
+## Phase 6: Multi-grade, open source, schools
+
+| Feature | Status | Where | Notes |
+|---|---|---|---|
+| More grades | 🟡 | Local | Groundwork done: each student sees only their grade. No Grade 7 content |
+| Open-source basics | 🟡 | Repo | MIT licence, CC BY-SA data licence and CONTRIBUTING exist |
+| Notifications | 🟡 | Local | Exam reminders by email and in the app work; WhatsApp is written but untried; no other kinds yet |
+| School admin and class analytics | ⬜ | | |
+| Payments | ⬜ | | |
+
+## Extras
+
+| Feature | Status | Notes |
+|---|---|---|
+| "Maa is testing me" oral bot | ⬜ | Cloud has a `bot_sessions` table only. A "Soon" screen ("Ask Maa") exists |
+| Handwritten answer-sheet marking | ⬜ | Cloud has the tables only. A "Soon" screen for parents exists |
+
+## Built beyond the original blueprint
+
+| Feature | Status |
+|---|---|
+| Backup and restore of progress | ✅ |
+| Safe database upgrades, with an automatic backup first | ✅ |
+| Skill map for Maths, and the checks that tie questions to it | ✅ |
+| Topic-list matching (no AI) | ✅ |
+| Academic calendar, exam reminders and alerts (inside Study plan) | ✅ |
+| Exam syllabus with a chapter-by-chapter preparation view | ✅ |
+| Parents adding to the content library: consent, owner approval, camera and paper uploads | ✅ |
+| Practice over several topics with difficulty, count and random order | ✅ |
+| Emoji marks and mistake reports, with the owner's reports page | ✅ |
+| Progress and mastery by subject | ✅ |
+| AWS deploy and teardown scripts, with skills | 🟡 (never run on real AWS) |
+
+## Open points
+
+- **Biggest Phase 1 gap:** only one chapter of content exists. More chapters, including Sanskrit,
+  would make the biggest practical difference.
+- **Next up:** rewards (25), then the question bank (7). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
+- **Content found wrong while testing:** a drafted Maths question uses "HCF" (highest common factor), which the Grade 6 book never uses; it says "common factors". Questions drafted from memory need checking against the books, and the new student reports are the way for you and Aarav to catch more.
+- **Reminders were built with defaults you can change:** email first (WhatsApp built, off until set up),
+  reminders only while the app runs, and snooze links that use `OWLMATE_PUBLIC_URL` (this Mac only, unless
+  you set it up for your Wi-Fi). Say if you want a different choice.
+- **Rewards** need a design first: what earns them (days practised, answers, improvement), what they
+  are (badges, points, streaks, a parent-set treat), and how to avoid rewarding quick guessing.

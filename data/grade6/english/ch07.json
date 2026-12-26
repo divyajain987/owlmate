@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 7,
+    "chapter_title": "Vocabulary: Synonyms and Antonyms",
+    "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch07-mcq-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which word means the same as 'big'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "large"
+        },
+        {
+          "key": "B",
+          "text": "thin"
+        },
+        {
+          "key": "C",
+          "text": "tiny"
+        },
+        {
+          "key": "D",
+          "text": "short"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'Big' and 'large' are synonyms.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch07-mcq-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Antonyms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which word is the opposite of 'hot'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "boiling"
+        },
+        {
+          "key": "B",
+          "text": "sunny"
+        },
+        {
+          "key": "C",
+          "text": "cold"
+        },
+        {
+          "key": "D",
+          "text": "warm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'Hot' and 'cold' are antonyms.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch07-mcq-003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Antonyms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which word is the opposite of 'brave'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "bold"
+        },
+        {
+          "key": "B",
+          "text": "strong"
+        },
+        {
+          "key": "C",
+          "text": "fearless"
+        },
+        {
+          "key": "D",
+          "text": "cowardly"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A cowardly person is afraid to face danger.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch07-mcq-004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which word means the same as 'happy'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "tired"
+        },
+        {
+          "key": "B",
+          "text": "sad"
+        },
+        {
+          "key": "C",
+          "text": "angry"
+        },
+        {
+          "key": "D",
+          "text": "glad"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'Happy' and 'glad' are synonyms.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch07-mcq-005",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Antonyms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which word is the opposite of 'ancient'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "modern"
+        },
+        {
+          "key": "B",
+          "text": "historic"
+        },
+        {
+          "key": "C",
+          "text": "aged"
+        },
+        {
+          "key": "D",
+          "text": "old"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'Ancient' means very old, and 'modern' means of the present time.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch07-mcq-006",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which word means the same as 'begin'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "finish"
+        },
+        {
+          "key": "B",
+          "text": "stop"
+        },
+        {
+          "key": "C",
+          "text": "start"
+        },
+        {
+          "key": "D",
+          "text": "end"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'Begin' and 'start' are synonyms.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch07-tf-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: 'Quick' and 'fast' are synonyms.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Both mean moving or happening at high speed.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch07-tf-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Antonyms",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: 'Up' and 'down' are synonyms.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "They are antonyms, because they have opposite meanings.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

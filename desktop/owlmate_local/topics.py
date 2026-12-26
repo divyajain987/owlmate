@@ -1,0 +1,170 @@
+"""Find which chapters a pasted topic list is about, without AI.
+
+A student pastes or uploads the topics for a test ("Fractions, symmetry, chapter 7 to 9, prime
+numbers"). Each part of the list is compared with the chapter titles and sub-topic names of one
+subject by the words they share. Anything unsure is shown back to the student, never guessed:
+a part that fits several chapters equally is listed as "ambiguous" and a part that fits nothing is
+listed as "not found", and the student picks. Nothing here changes any data.
+"""
+
+from __future__ import annotations
+
+import re
+from typing import Any
+
+MAX_TEXT_CHARS = 20_000
+MAX_SEGMENTS = 200
+AMBIGUOUS_ABOVE = 3  # a part that fits more chapters than this is too general to choose for them
+
+# Words that say nothing about the topic.
+_STOP = frozenset(
+    """a an the of and or in on at to for with from by is are was were be as it its this that these those
+    chapter chapters ch lesson lessons unit units topic topics test exam exams paper syllabus portion
+    cover covers covering include includes including all some also etc about into your my our""".split()
+)
+_WORD = re.compile(r"[^\W_]+", re.UNICODE)
+_NUMBERING = re.compile(r"^\s*(?:[-*•·>]+|\(?\d{1,2}[.)]|\(?[a-z][.)])\s+", re.IGNORECASE)
+_CHAPTER_REF = re.compile(
+    r"\b(?:chapters?|ch|lessons?|units?)\.?\s*((?:\d{1,2}(?:\s*(?:,|&|and|-|–|—|to|through)\s*)?)+)", re.IGNORECASE
+)
+
+
+def stem(word: str) -> str:
+    """Strip the commonest English endings so 'fractions' and 'fraction' compare equal."""
+    if not word.isascii() or len(word) <= 3:
+        return word
+    for end, repl in (("ies", "y"), ("ing", ""), ("es", ""), ("ed", ""), ("s", "")):
+        if word.endswith(end) and len(word) - len(end) + len(repl) >= 3:
+            word = word[: len(word) - len(end)] + repl
+            break
+    return word
+
+
+def terms(text: str) -> frozenset[str]:
+    out = set()
+    for w in _WORD.findall(text.lower()):
+        if w in _STOP or w.isdigit():
+            continue
+        out.add(stem(w))
+    return frozenset(out)
+
+
+def chapter_numbers(text: str) -> set[int]:
+    """Chapter numbers named outright: "chapter 7", "ch 3-5", "lessons 1, 2 and 4"."""
+    found: set[int] = set()
+    for m in _CHAPTER_REF.finditer(text):
+        for n in re.finditer(r"(\d{1,2})(?:\s*(?:-|–|—|to|through)\s*(\d{1,2}))?", m.group(1)):
+            first = int(n.group(1))
+            last = int(n.group(2)) if n.group(2) else None
+            if last is not None and 0 < last - first < 30:
+                found.update(range(first, last + 1))
+            else:
+                found.add(first)
+                if last is not None:
+                    found.add(last)
+    return found
+
+
+def segments(text: str) -> list[str]:
+    parts = re.split(r"[\n\r;,|•·]+|\s+[-–—]\s+", text)
+    out = []
+    for p in parts:
+        p = _NUMBERING.sub("", p).strip(" \t.:-–—")
+        if len(p) >= 2:
+            out.append(p)
+    return out[:MAX_SEGMENTS]
+
+
+def _score(seg: frozenset[str], chapter_terms: frozenset[str], sub_topics: list[frozenset[str]]) -> tuple[float, str]:
+    """How well one part of the list names a chapter, and which of its words it matched."""
+    best, why = 0.0, ""
+    if chapter_terms:
+        shared = seg & chapter_terms
+        if shared:
+            s = len(shared) / len(chapter_terms)
+            if len(shared) == len(seg):
+                s = max(s, 0.6)  # the whole part sits inside the title: "magnets" for "Exploring Magnets"
+            else:
+                s *= min(1.0, 1.5 * len(shared) / len(seg))  # a part mostly about other things counts less
+            if s >= 0.5 and s > best:
+                best, why = s, "chapter title"
+    for sub in sub_topics:
+        shared = seg & sub
+        if not shared or not sub:
+            continue
+        s = len(shared) / len(sub)
+        # a part naming only a small piece of a long sub-topic is not enough; a part that is much
+        # longer than the sub-topic is probably about something else too
+        if len(shared) >= 2 or len(sub) == 1:
+            s = s * min(1.0, 1.5 * len(shared) / len(seg))
+            if s > best:
+                best, why = s, "sub-topic"
+    return best, why
+
+
+def match_topics(text: str, chapters: list[dict[str, Any]]) -> dict[str, Any]:
+    """`chapters` are one subject's chapters: {key, chapter_no, title, sub_topics: [str]}."""
+    text = text[:MAX_TEXT_CHARS]
+    info = [
+        {**c, "t": terms(c["title"]), "subs": [terms(s) for s in c["sub_topics"]]}
+        for c in chapters
+    ]
+    matched: dict[str, dict[str, Any]] = {}
+    ambiguous: list[dict[str, Any]] = []
+    not_found: list[str] = []
+
+    def add(c: dict[str, Any], because: str) -> None:
+        entry = matched.setdefault(c["key"], {"key": c["key"], "chapter_no": c["chapter_no"], "title": c["title"], "because": []})
+        if because not in entry["because"]:
+            entry["because"].append(because)
+
+    for n in sorted(chapter_numbers(text)):
+        hit = [c for c in info if c["chapter_no"] == n]
+        if hit:
+            add(hit[0], f"chapter {n}")
+
+    def rank(g: frozenset[str]) -> list[tuple[float, str, dict[str, Any]]]:
+        scored = ((s, why, c) for c in info for s, why in [_score(g, c["t"], c["subs"])])
+        return sorted((x for x in scored if x[0] >= 0.5), key=lambda x: (-x[0], x[2]["chapter_no"]))
+
+    def take(label: str, scored: list[tuple[float, str, dict[str, Any]]]) -> None:
+        top = scored[0][0]
+        close = [x for x in scored if x[0] >= top - 0.15]
+        if len(close) > AMBIGUOUS_ABOVE:
+            ambiguous.append({"text": label, "candidates": [
+                {"key": c["key"], "chapter_no": c["chapter_no"], "title": c["title"]} for _, _, c in close]})
+            return
+        for _, why, c in close:
+            add(c, f"“{label}” ({why})")
+
+    for seg in segments(text):
+        g = terms(seg)
+        if not g:
+            # "Chapter 7" or "2 and 4" (left over from "chapters 1, 2 and 4") were handled above
+            if not chapter_numbers(seg) and not re.fullmatch(r"[\d\s,&to–—-]*(?:and[\d\s,&to–—-]*)*", seg.lower()):
+                not_found.append(seg)
+            continue
+        whole = rank(g)
+        if whole and whole[0][0] >= 0.9:  # the whole part names a chapter or sub-topic outright
+            take(seg, whole)
+            continue
+        # "Magnets and measurement of length" may be two topics: look at each side of an "and" too
+        pieces = [p.strip() for p in re.split(r"\s+(?:and|&)\s+", seg, flags=re.IGNORECASE) if p.strip()]
+        found_any = False
+        if len(pieces) > 1:
+            for piece in pieces:
+                pg = terms(piece)
+                part = rank(pg) if pg else []
+                if part:
+                    take(piece, part)
+                    found_any = True
+        if whole and not found_any:
+            take(seg, whole)
+        elif not whole and not found_any:
+            not_found.append(seg)
+
+    return {
+        "matched": sorted(matched.values(), key=lambda m: m["chapter_no"]),
+        "ambiguous": ambiguous,
+        "not_found": not_found[:30],
+    }

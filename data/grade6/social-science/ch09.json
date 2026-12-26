@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 9,
+    "chapter_title": "Family and Community",
+    "textbook": "Exploring Society: India and Beyond (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch09-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Families",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A family made up of parents and their children is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "village family"
+        },
+        {
+          "key": "B",
+          "text": "school family"
+        },
+        {
+          "key": "C",
+          "text": "joint family"
+        },
+        {
+          "key": "D",
+          "text": "nuclear family"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "In a nuclear family, only the parents and children live together.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Families",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A family in which parents, children, grandparents and other relatives live together is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "nuclear family"
+        },
+        {
+          "key": "B",
+          "text": "tiny family"
+        },
+        {
+          "key": "C",
+          "text": "community"
+        },
+        {
+          "key": "D",
+          "text": "joint family"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A joint family has several generations under one roof.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Community",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A group of people who live in the same area and share things in common is a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "crowd"
+        },
+        {
+          "key": "B",
+          "text": "queue"
+        },
+        {
+          "key": "C",
+          "text": "community"
+        },
+        {
+          "key": "D",
+          "text": "market"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A community shares a place and often also customs, festivals and concerns.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Cooperation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these shows cooperation in a community?",
+      "options": [
+        {
+          "key": "A",
+          "text": "neighbours cleaning a shared park together"
+        },
+        {
+          "key": "B",
+          "text": "neighbours refusing to help each other"
+        },
+        {
+          "key": "C",
+          "text": "everyone arguing about small things"
+        },
+        {
+          "key": "D",
+          "text": "people ignoring the rules of the colony"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cooperation means working together for something that helps everyone.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Festivals",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do families and communities celebrate festivals together?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because they have to spend money"
+        },
+        {
+          "key": "B",
+          "text": "To share joy and strengthen bonds"
+        },
+        {
+          "key": "C",
+          "text": "To avoid work"
+        },
+        {
+          "key": "D",
+          "text": "To compete with one another"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Festivals bring people together and pass traditions on to the next generation.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Migration",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "When people move from one place to another to live or work, it is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "conservation"
+        },
+        {
+          "key": "B",
+          "text": "adaptation"
+        },
+        {
+          "key": "C",
+          "text": "cooperation"
+        },
+        {
+          "key": "D",
+          "text": "migration"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "People migrate for work, study, safety or other reasons.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch09-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Families",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Every family has the same number of members.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Families come in many sizes and kinds.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch09-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Values",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Respect and care for each other are important values in a family.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Caring and respectful families help every member feel safe and happy.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

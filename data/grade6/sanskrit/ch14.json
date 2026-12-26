@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 14,
+    "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch14-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "श्लोक के अनुसार मनुष्य के शरीर में रहने वाला सबसे बड़ा शत्रु कौन है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लोभ"
+        },
+        {
+          "key": "B",
+          "text": "क्रोध"
+        },
+        {
+          "key": "C",
+          "text": "भय"
+        },
+        {
+          "key": "D",
+          "text": "आलस्य"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "श्लोक है 'आलस्यं हि मनुष्याणां शरीरस्थो महान् रिपुः'। आलस्य के कारण कार्य सिद्ध नहीं होते।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्लोक के अनुसार मनुष्य का सबसे बड़ा बंधु (मित्र) कौन है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आराम"
+        },
+        {
+          "key": "B",
+          "text": "विद्या"
+        },
+        {
+          "key": "C",
+          "text": "धन"
+        },
+        {
+          "key": "D",
+          "text": "उद्यम (परिश्रम)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'नास्त्युद्यमसमो बन्धुः कृत्वा यं नावसीदति' — परिश्रम के समान कोई बंधु नहीं, जिसे करके कोई दुःखी नहीं होता।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'रिपुः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मित्र"
+        },
+        {
+          "key": "B",
+          "text": "शत्रु"
+        },
+        {
+          "key": "C",
+          "text": "बंधु"
+        },
+        {
+          "key": "D",
+          "text": "गुरु"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "रिपु शत्रु का पर्यायवाची शब्द है। भावार्थ में इसी के लिए 'शत्रुः' शब्द आया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'दृढकायः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "छोटे कद का"
+        },
+        {
+          "key": "B",
+          "text": "बहुत धनवान"
+        },
+        {
+          "key": "C",
+          "text": "मज़बूत शरीर वाला"
+        },
+        {
+          "key": "D",
+          "text": "दुर्बल शरीर वाला"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "शब्दार्थ में दृढकायः का अर्थ दृढशरीरः यानी दृढ़ शरीर वाला दिया है। कहानी का भिक्षुक भी दृढकाय युवक था।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'भिक्षाटनम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खेत में काम करना"
+        },
+        {
+          "key": "B",
+          "text": "भीख माँगने के लिए घूमना"
+        },
+        {
+          "key": "C",
+          "text": "यात्रा पर जाना"
+        },
+        {
+          "key": "D",
+          "text": "भोजन बनाना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शब्दार्थ के अनुसार भिक्षाटनम् का अर्थ भिक्षार्थं भ्रमणम् यानी भिक्षा के लिए घूमना है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'निराकृतवान्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अस्वीकार किया"
+        },
+        {
+          "key": "B",
+          "text": "स्वीकार किया"
+        },
+        {
+          "key": "C",
+          "text": "प्रणाम किया"
+        },
+        {
+          "key": "D",
+          "text": "प्रश्न किया"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'निराकृतवान्' का अर्थ 'न स्वीकृतवान्' यानी अस्वीकार किया है। भिक्षुक ने धनिक का प्रस्ताव अस्वीकार किया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'दुर्बलम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कमज़ोर"
+        },
+        {
+          "key": "B",
+          "text": "बहुत धनी"
+        },
+        {
+          "key": "C",
+          "text": "बहुत बलवान"
+        },
+        {
+          "key": "D",
+          "text": "बहुत सुन्दर"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "दुर्बलम् का अर्थ बलहीनम् यानी निर्बल है। धनिक ने भिक्षुक से पूछा कि तुम अपने को दुर्बल क्यों मानते हो।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कथा में धनिक ने भिक्षुक से पहले क्या माँगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उसके दोनों हाथ, पाँच हज़ार रूपये के बदले"
+        },
+        {
+          "key": "B",
+          "text": "उसके दोनों पैर, एक हज़ार रूपये के बदले"
+        },
+        {
+          "key": "C",
+          "text": "उसका घर, दस हज़ार रूपये के बदले"
+        },
+        {
+          "key": "D",
+          "text": "उसकी कमाई का हिस्सा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "धनिक ने पहले कहा 'तुभ्यं सहस्रं रूप्यकाणि यच्छामि। त्वं मह्यं तव पादौ यच्छ।' यानी एक हज़ार रूपये दूँगा, तुम अपने पैर दे दो।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "धनिक ने भिक्षुक के हाथों के बदले कितने रूपये देने को कहा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दो हज़ार रूपये"
+        },
+        {
+          "key": "B",
+          "text": "पाँच सौ रूपये"
+        },
+        {
+          "key": "C",
+          "text": "एक हज़ार रूपये"
+        },
+        {
+          "key": "D",
+          "text": "पाँच हज़ार रूपये"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "भिक्षुक के पैर न देने पर धनिक ने कहा 'पञ्चसहस्रं रूप्यकाणि स्वीकुरु। मह्यं तव हस्तौ यच्छ।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "भिक्षुक ने धनिक का प्रस्ताव स्वीकार क्यों नहीं किया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वह अपने हाथ-पैर के बिना जी नहीं सकता था"
+        },
+        {
+          "key": "B",
+          "text": "उसे धनिक पर विश्वास नहीं था"
+        },
+        {
+          "key": "C",
+          "text": "वह धनिक से डरता था"
+        },
+        {
+          "key": "D",
+          "text": "उसे धन नहीं चाहिए था"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "भिक्षुक ने कहा 'विना पादौ कथं वा चलामि?' और 'हस्ताभ्यां विना अहं कथं भिक्षां स्वीकरोमि?' यानी बिना हाथ-पैर के वह चल या ले नहीं सकता था।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "कथा का संदेश",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंत में भिक्षुक ने क्या किया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भीख छोड़कर परिश्रम से धन कमाकर सम्मान से जीने लगा"
+        },
+        {
+          "key": "B",
+          "text": "वह गाँव छोड़कर दूर किसी नगर में चला गया"
+        },
+        {
+          "key": "C",
+          "text": "वह धनिक का नौकर बनकर उसके घर रहने लगा"
+        },
+        {
+          "key": "D",
+          "text": "वह फिर भी उसी गाँव में भीख माँगता रहा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ के अनुसार 'भिक्षाटनं त्यक्त्वा परिश्रमेण धनार्जनं कृत्वा सगौरवं जीवनयापनम् आरब्धवान्'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "कथा",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: कथा का भिक्षुक युवक और दृढ़ शरीर वाला था।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में लिखा है कि वह उन्नत और दृढकाय युवक था, फिर भी भिक्षाटन करता था।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "कथा",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: धनिक ने भिक्षुक को बताया कि उसके पास हज़ार रूपये से अधिक मूल्य की वस्तुएँ (अंग) पहले से हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "धनिक ने कहा 'तव समीपे एव सहस्राधिकमूल्यानि वस्तूनि सन्ति'। यानी तुम्हारे अपने अंग बहुत मूल्यवान हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "पाठ का संदेश",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: श्लोक का भाव यह है कि परिश्रम से बड़ा कोई मित्र नहीं है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'नास्त्युद्यमसमो बन्धुः' यानी उद्यम के समान कोई बंधु नहीं है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch14-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 14,
+      "chapter_title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+      "sub_topic": "कथा",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: कथा में बच्चे की माँ ने उसे छुट्टी के दिन भी आराम करने को कहा।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "माँ ने कहा कि छुट्टी विद्यालय की है, स्वाध्याय की नहीं, और बच्चे से उठकर परिश्रम करने को कहा।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

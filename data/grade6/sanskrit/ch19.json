@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 19,
+    "chapter_title": "सर्वनामशब्दाः",
+    "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch19-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'अहम्' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हम"
+        },
+        {
+          "key": "B",
+          "text": "वह"
+        },
+        {
+          "key": "C",
+          "text": "तुम"
+        },
+        {
+          "key": "D",
+          "text": "मैं"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अहम् का अर्थ 'मैं' है। यह उत्तम पुरुष एकवचन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch19-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'त्वम्' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वह"
+        },
+        {
+          "key": "B",
+          "text": "हम"
+        },
+        {
+          "key": "C",
+          "text": "मैं"
+        },
+        {
+          "key": "D",
+          "text": "तुम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "त्वम् का अर्थ 'तुम' है। यह मध्यम पुरुष एकवचन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch19-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सः' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मैं"
+        },
+        {
+          "key": "B",
+          "text": "वह (स्त्री)"
+        },
+        {
+          "key": "C",
+          "text": "तुम"
+        },
+        {
+          "key": "D",
+          "text": "वह (पुरुष)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'सः' पुल्लिंग में 'वह' के लिए आता है, जैसे 'सः बालकः' यानी वह बालक।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch19-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सा' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वह (स्त्री)"
+        },
+        {
+          "key": "B",
+          "text": "वह (पुरुष)"
+        },
+        {
+          "key": "C",
+          "text": "तुम"
+        },
+        {
+          "key": "D",
+          "text": "मैं"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'सा' स्त्रीलिंग में 'वह' के लिए आता है, जैसे 'सा बालिका' यानी वह बालिका।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch19-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'वयम्' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुम"
+        },
+        {
+          "key": "B",
+          "text": "हम (बहुत लोग)"
+        },
+        {
+          "key": "C",
+          "text": "मैं"
+        },
+        {
+          "key": "D",
+          "text": "वे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "वयम् उत्तम पुरुष बहुवचन है, यानी 'हम सब'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch19-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'यूयम्' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हम सब"
+        },
+        {
+          "key": "B",
+          "text": "तुम सब"
+        },
+        {
+          "key": "C",
+          "text": "मैं"
+        },
+        {
+          "key": "D",
+          "text": "वे सब"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "यूयम् मध्यम पुरुष बहुवचन है, यानी 'तुम सब'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch19-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'अहम्' उत्तम पुरुष का एकवचन सर्वनाम है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बोलने वाला अपने लिए 'अहम्' (मैं) कहता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch19-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'वयम्' का अर्थ 'मैं' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'वयम्' का अर्थ 'हम' है। 'मैं' के लिए 'अहम्' आता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 3,
+    "chapter_title": "पहली बूँद",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch03-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कवि परिचय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पहली बूँद' कविता के कवि कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सोहनलाल द्विवेदी"
+        },
+        {
+          "key": "B",
+          "text": "सुमित्रानंदन पंत"
+        },
+        {
+          "key": "C",
+          "text": "गोपालकृष्ण कौल"
+        },
+        {
+          "key": "D",
+          "text": "हरिवंशराय बच्चन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "यह कविता बाल साहित्यकार गोपालकृष्ण कौल ने लिखी है। उन्होंने बच्चों के लिए प्रकृति और देश-प्रेम पर बहुत कविताएँ लिखीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पावस' शब्द का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सर्दी का मौसम"
+        },
+        {
+          "key": "B",
+          "text": "वर्षा ऋतु"
+        },
+        {
+          "key": "C",
+          "text": "बसंत ऋतु"
+        },
+        {
+          "key": "D",
+          "text": "गर्मी का मौसम"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'वह पावस का प्रथम दिवस' का अर्थ है वर्षा ऋतु का पहला दिन।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'वसुंधरा' शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धरती"
+        },
+        {
+          "key": "B",
+          "text": "समुद्र"
+        },
+        {
+          "key": "C",
+          "text": "बादल"
+        },
+        {
+          "key": "D",
+          "text": "आकाश"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "वसुंधरा, धरती और पृथ्वी एक ही अर्थ वाले शब्द हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'नीले नयनों-सा यह अंबर' में 'अंबर' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धरती"
+        },
+        {
+          "key": "B",
+          "text": "पर्वत"
+        },
+        {
+          "key": "C",
+          "text": "आकाश"
+        },
+        {
+          "key": "D",
+          "text": "नदी"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अंबर आकाश का दूसरा नाम है। कवि ने उसे नीली आँखों जैसा बताया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'जलधर' का शाब्दिक अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जल को सोख लेने वाला"
+        },
+        {
+          "key": "B",
+          "text": "जल को धारण करने वाला"
+        },
+        {
+          "key": "C",
+          "text": "जल में रहने वाला"
+        },
+        {
+          "key": "D",
+          "text": "जल से बनने वाला"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'जलधर' जल और धर से बना है, यानी जल को धारण करने वाला। बादल और समुद्र दोनों जलधर कहलाते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्द एक अर्थ अनेक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'अंकुर फूट पड़ा' में 'फूटना' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बीज से नन्हे पौधे का निकलना"
+        },
+        {
+          "key": "B",
+          "text": "पटाखे का चलना"
+        },
+        {
+          "key": "C",
+          "text": "किसी चीज़ का टूट जाना"
+        },
+        {
+          "key": "D",
+          "text": "आपस में झगड़ा होना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "यहाँ 'फूटना' का अर्थ है बीज में से अंकुर का बाहर निकल आना।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्द एक अर्थ अनेक",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'अंग्रेज़ों की नीति थी, फूट डालो और राज करो' में 'फूट' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पौधे का अंकुर"
+        },
+        {
+          "key": "B",
+          "text": "आपस में मतभेद या दरार"
+        },
+        {
+          "key": "C",
+          "text": "खिलने वाला फूल"
+        },
+        {
+          "key": "D",
+          "text": "पैर की लंबाई की इकाई"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "इस वाक्य में 'फूट' का मतलब लोगों के बीच दरार या झगड़ा पैदा करना है। 'फूट' शब्द अलग वाक्य में अलग अर्थ देता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कविता की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'बजा नगाड़े जगा रहे हैं, बादल धरती की तरुणाई' में 'नगाड़े' बजने का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पक्षियों का गाना"
+        },
+        {
+          "key": "B",
+          "text": "बादलों का गरजना"
+        },
+        {
+          "key": "C",
+          "text": "त्योहार की तैयारी"
+        },
+        {
+          "key": "D",
+          "text": "बच्चों का शोर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बादलों की गर्जना को कवि ने नगाड़ों की आवाज़ जैसा बताया है, जो धरती की तरुणाई को जगा रही है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कविता की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'गिरी बूँद अमृत-सी आकर' पंक्ति में किसकी तुलना अमृत से की गई है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वर्षा की पहली बूँद की"
+        },
+        {
+          "key": "B",
+          "text": "धरती की"
+        },
+        {
+          "key": "C",
+          "text": "हरी दूब की"
+        },
+        {
+          "key": "D",
+          "text": "बिजली की"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सूखी धरती के लिए पहली बूँद अमृत के समान जीवन देने वाली है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कविता की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'वसुंधरा की रोमावली-सी, हरी दूब पुलकी-मुसकाई' में 'रोमावली' किसे कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिजली को"
+        },
+        {
+          "key": "B",
+          "text": "सागर की लहरों को"
+        },
+        {
+          "key": "C",
+          "text": "हरी दूब को"
+        },
+        {
+          "key": "D",
+          "text": "बादलों को"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कवि ने धरती पर उगी हरी दूब को धरती की रोमावली (रोमों की पंक्ति) जैसा बताया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कविता का भावार्थ",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'आसमान में उड़ता सागर, लगा बिजलियों के स्वर्णिम पर' का सही भावार्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "समुद्र का जल बादल बनकर आकाश में छाया है"
+        },
+        {
+          "key": "B",
+          "text": "समुद्र में उड़ने वाले पक्षी सुनहरे हैं"
+        },
+        {
+          "key": "C",
+          "text": "आकाश में समुद्री जहाज़ उड़ रहा है"
+        },
+        {
+          "key": "D",
+          "text": "बिजली से समुद्र का पानी सूख गया है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कविता में बादलों को उड़ते हुए सागर जैसा बताया गया है। इससे कविता सुंदर और आनंददायक बनती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कविता का भावार्थ",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'करुणा-विगलित अश्रु बहाकर, धरती की चिर-प्यास बुझाई' में 'अश्रु' से कवि का क्या आशय है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नदियों की धारा"
+        },
+        {
+          "key": "B",
+          "text": "वर्षा की बूँदें"
+        },
+        {
+          "key": "C",
+          "text": "ओस की बूँदें"
+        },
+        {
+          "key": "D",
+          "text": "बच्चों के आँसू"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बादल मानो करुणा से भरकर आँसू बहाते हैं और धरती की पुरानी प्यास बुझाते हैं। ये आँसू वर्षा की बूँदें हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कवि परिचय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: गोपालकृष्ण कौल ने बच्चों के लिए प्रकृति और देश-प्रेम की कविताएँ लिखी हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कवि-परिचय में लिखा है कि उन्होंने बच्चों के लिए देश-प्रेम, प्रकृति और जीव-जंतुओं से जुड़ी बहुत-सी कविताएँ लिखीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कविता का भाव",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'पहली बूँद' कविता वर्षा ऋतु के आगमन पर लिखी गई है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कविता 'वह पावस का प्रथम दिवस' से शुरू होती है, यानी वर्षा ऋतु के पहले दिन से।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'जलधर' शब्द केवल समुद्र के लिए प्रयोग होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जलधर का अर्थ जल धारण करने वाला है। बादल और समुद्र दोनों के लिए इसका प्रयोग होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "कविता का भाव",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: कविता में पहली बूँद को सूखी धरती के लिए जीवन देने वाली बताया गया है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पहली बूँद के गिरते ही अंकुर फूटा और हरी दूब मुस्कुराई, यानी धरती में नया जीवन आ गया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

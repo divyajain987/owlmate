@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 4,
+    "chapter_title": "Exploring Magnets",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch04-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is attracted by a magnet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a wooden ruler"
+        },
+        {
+          "key": "B",
+          "text": "a plastic comb"
+        },
+        {
+          "key": "C",
+          "text": "an iron nail"
+        },
+        {
+          "key": "D",
+          "text": "a glass marble"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Iron, nickel and cobalt are attracted by magnets. Plastic, wood and glass are not.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Poles",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A magnet is strongest at its ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "middle"
+        },
+        {
+          "key": "B",
+          "text": "all places equally"
+        },
+        {
+          "key": "C",
+          "text": "centre"
+        },
+        {
+          "key": "D",
+          "text": "poles"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Most iron filings stick near the two ends of a bar magnet, which are called its poles.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Poles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When the north pole of one magnet is brought near the north pole of another magnet, they ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "attract each other"
+        },
+        {
+          "key": "B",
+          "text": "do nothing"
+        },
+        {
+          "key": "C",
+          "text": "repel each other"
+        },
+        {
+          "key": "D",
+          "text": "stick together"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Like poles repel and unlike poles attract.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Direction",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A bar magnet hanging freely from a thread comes to rest pointing in the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "up–down direction"
+        },
+        {
+          "key": "B",
+          "text": "east–west direction"
+        },
+        {
+          "key": "C",
+          "text": "north–south direction"
+        },
+        {
+          "key": "D",
+          "text": "any direction"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Earth behaves like a giant magnet, and a freely hanging magnet lines up with it.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which instrument uses a magnet to show directions?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a thermometer"
+        },
+        {
+          "key": "B",
+          "text": "a ruler"
+        },
+        {
+          "key": "C",
+          "text": "a stopwatch"
+        },
+        {
+          "key": "D",
+          "text": "a compass"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The needle of a compass is a small magnet that points north–south.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Looking after magnets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these can make a magnet lose its strength?",
+      "options": [
+        {
+          "key": "A",
+          "text": "storing it with a piece of iron across its poles"
+        },
+        {
+          "key": "B",
+          "text": "keeping it away from iron"
+        },
+        {
+          "key": "C",
+          "text": "keeping it in a dry place"
+        },
+        {
+          "key": "D",
+          "text": "heating it strongly or dropping it again and again"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Heat, hammering and dropping weaken a magnet. A keeper (an iron piece across the poles) helps to protect it.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch04-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Poles",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Like poles of two magnets attract each other.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Like poles repel. It is unlike poles (north and south) that attract.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch04-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Iron, nickel and cobalt are magnetic materials.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Magnets attract these three metals. Most other materials are non-magnetic.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

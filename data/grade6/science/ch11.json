@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 11,
+    "chapter_title": "Nature's Treasures",
+    "textbook": "Curiosity, Grade 6 (NCERT)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch11-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Renewable resources",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a renewable resource?",
+      "options": [
+        {
+          "key": "A",
+          "text": "petroleum"
+        },
+        {
+          "key": "B",
+          "text": "coal"
+        },
+        {
+          "key": "C",
+          "text": "natural gas"
+        },
+        {
+          "key": "D",
+          "text": "sunlight"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sunlight will not run out. Coal, petroleum and natural gas take millions of years to form.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Coal and petroleum are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "fossil fuels"
+        },
+        {
+          "key": "B",
+          "text": "renewable fuels"
+        },
+        {
+          "key": "C",
+          "text": "biogas"
+        },
+        {
+          "key": "D",
+          "text": "metals"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "They formed from the remains of plants and animals buried for millions of years.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which gas makes up the largest part (about 78%) of the air?",
+      "options": [
+        {
+          "key": "A",
+          "text": "hydrogen"
+        },
+        {
+          "key": "B",
+          "text": "oxygen"
+        },
+        {
+          "key": "C",
+          "text": "carbon dioxide"
+        },
+        {
+          "key": "D",
+          "text": "nitrogen"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Air is about 78% nitrogen and 21% oxygen.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Soil",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The top layer of soil, rich in humus, is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "subsoil"
+        },
+        {
+          "key": "B",
+          "text": "topsoil"
+        },
+        {
+          "key": "C",
+          "text": "sand"
+        },
+        {
+          "key": "D",
+          "text": "bedrock"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Topsoil has decayed plants and animals (humus) and is where most plants grow.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Saving water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these helps to save water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "rainwater harvesting"
+        },
+        {
+          "key": "B",
+          "text": "washing a car daily with a hose"
+        },
+        {
+          "key": "C",
+          "text": "watering plants at noon"
+        },
+        {
+          "key": "D",
+          "text": "leaving the tap running"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Collecting rainwater stores it for later use and reduces the use of other water.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Conservation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The three Rs for protecting resources are Reduce, Reuse and ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rebuild"
+        },
+        {
+          "key": "B",
+          "text": "Rename"
+        },
+        {
+          "key": "C",
+          "text": "Remove"
+        },
+        {
+          "key": "D",
+          "text": "Recycle"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Recycling turns used things into new ones, which saves natural resources.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural resources",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Forests are natural resources.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Forests give us wood, food, medicines and clean air.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Petroleum can be made again in a few years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Petroleum takes millions of years to form, so it is non-renewable and must be used carefully.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

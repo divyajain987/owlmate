@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 12,
+    "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch12-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'हिंद महासागर में छोटा-सा हिंदुस्तान' पाठ के लेखक कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुदर्शन"
+        },
+        {
+          "key": "B",
+          "text": "रामधारी सिंह 'दिनकर'"
+        },
+        {
+          "key": "C",
+          "text": "श्यामनारायण पाण्डेय"
+        },
+        {
+          "key": "D",
+          "text": "प्रेमचंद"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "यह यात्रा-वृत्तांत रामधारी सिंह 'दिनकर' ने लिखा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "लेखक की यात्रा का अंतिम पड़ाव कौन-सा देश था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़िजी"
+        },
+        {
+          "key": "B",
+          "text": "श्रीलंका"
+        },
+        {
+          "key": "C",
+          "text": "मॉरिशस"
+        },
+        {
+          "key": "D",
+          "text": "केन्या"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "लेखक दिल्ली और मुंबई होते हुए नैरोबी पहुँचे और फिर मॉरिशस गए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "मॉरिशस किस महासागर में स्थित एक द्वीप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हिंद महासागर"
+        },
+        {
+          "key": "B",
+          "text": "आर्कटिक महासागर"
+        },
+        {
+          "key": "C",
+          "text": "अटलांटिक महासागर"
+        },
+        {
+          "key": "D",
+          "text": "प्रशांत महासागर"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में मॉरिशस को हिंद महासागर का मोती और भारत-समुद्र का सबसे खूबसूरत सितारा कहा गया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "नैरोबी में लेखक सबसे पहले कहाँ घूमने गए?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मॉरिशस के बाज़ार में"
+        },
+        {
+          "key": "B",
+          "text": "परी-तालाब पर"
+        },
+        {
+          "key": "C",
+          "text": "चिड़ियाघर में"
+        },
+        {
+          "key": "D",
+          "text": "नैरोबी के नेशनल पार्क में"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "नैरोबी पहुँचने के उसी दिन वे नेशनल पार्क में सिंह देखने गए। वह चिड़ियाघर नहीं, शहर के बाहर का बड़ा जंगल है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "पाठ की घटना",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "नैरोबी के नेशनल पार्क में हिरनों का झुंड भागने की बजाय ठिठककर क्यों खड़ा रह गया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्योंकि हिरन सिंह से बिल्कुल डरते नहीं थे"
+        },
+        {
+          "key": "B",
+          "text": "क्योंकि वे लंबी दौड़ से बहुत थके हुए थे"
+        },
+        {
+          "key": "C",
+          "text": "क्योंकि जिराफ़ ने उन्हें आगे जाने से रोक दिया था"
+        },
+        {
+          "key": "D",
+          "text": "क्योंकि सिंह भागकर पिछड़ जाने वाले जानवर का शिकार करते हैं"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "लेखक ने समझा कि सिंह झुंड से पिछड़ जाने वाले जानवर को पकड़ते हैं। इसलिए हिरन गोल बनाकर खड़े रहे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "मॉरिशस की राजधानी कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कलकत्ता"
+        },
+        {
+          "key": "B",
+          "text": "पोर्टलुई"
+        },
+        {
+          "key": "C",
+          "text": "नैरोबी"
+        },
+        {
+          "key": "D",
+          "text": "काशी"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ में बताया गया है कि पोर्टलुई की गलियों के नाम कलकत्ता, मद्रास, हैदराबाद और बम्बई जैसे हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "मॉरिशस की जनसंख्या के लगभग कितने प्रतिशत लोग भारतीय खानदान के हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "99 प्रतिशत"
+        },
+        {
+          "key": "B",
+          "text": "67 प्रतिशत"
+        },
+        {
+          "key": "C",
+          "text": "25 प्रतिशत"
+        },
+        {
+          "key": "D",
+          "text": "10 प्रतिशत"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ के अनुसार वहाँ की जनसंख्या के 67 प्रतिशत लोग भारतीय खानदान के हैं और 53 प्रतिशत लोग हिंदू हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ के अनुसार मॉरिशस की जनता आपस में कौन-सी भाषा बोलती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तमिल"
+        },
+        {
+          "key": "B",
+          "text": "क्रेयोल"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "D",
+          "text": "जर्मन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "राजभाषा अंग्रेज़ी है और संस्कृति की भाषा फ्रेंच, पर जनता क्रेयोल बोलती है। भोजपुरी भी बहुत बोली जाती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "मॉरिशस में ऊख (गन्ने) की खेती और चीनी का व्यवसाय किनके कारण सफल हुआ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ्रांसीसियों के कारण"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ों के कारण"
+        },
+        {
+          "key": "C",
+          "text": "अफ़्रीकियों के कारण"
+        },
+        {
+          "key": "D",
+          "text": "भारतीय लोगों के कारण"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "लेखक कहते हैं कि भारतीय वंश के लोग यदि इस टापू में न गए होते, तो ऊख की खेती असंभव हो जाती।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "मॉरिशस के हिंदुओं का सबसे बड़ा धार्मिक पर्व कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "होली"
+        },
+        {
+          "key": "B",
+          "text": "दीपावली"
+        },
+        {
+          "key": "C",
+          "text": "रामनवमी"
+        },
+        {
+          "key": "D",
+          "text": "शिवरात्रि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पाठ के अनुसार वर्ष का सर्वश्रेष्ठ धार्मिक पर्व शिवरात्रि है, जिसमें सब श्वेत वस्त्र पहनकर परी-तालाब से जल लाते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "परी-तालाब क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मॉरिशस के बीच की झील, जहाँ शिवरात्रि पर बड़ा मेला लगता है"
+        },
+        {
+          "key": "B",
+          "text": "मॉरिशस के एक पुराने मंदिर का नाम"
+        },
+        {
+          "key": "C",
+          "text": "मॉरिशस के सबसे बड़े शहर का नाम"
+        },
+        {
+          "key": "D",
+          "text": "नैरोबी के नेशनल पार्क का एक बड़ा तालाब"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "वह झील है जिसे हिंदुओं ने परियों से जोड़ दिया है। शिवरात्रि पर लोग वहाँ से जल भरकर अपने शिवालयों में ले जाते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "पाठ का संदेश",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "लेखक ने मॉरिशस को 'छोटा-सा हिंदुस्तान' क्यों कहा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्योंकि वहाँ कोई भी त्योहार नहीं मनाया जाता है"
+        },
+        {
+          "key": "B",
+          "text": "क्योंकि मॉरिशस आज भी भारत का ही एक राज्य है"
+        },
+        {
+          "key": "C",
+          "text": "क्योंकि भारतीयों ने वहाँ अपना धर्म और संस्कृति बचाए रखी"
+        },
+        {
+          "key": "D",
+          "text": "क्योंकि वहाँ के सब लोग भारत से ही आकर बसे हैं"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "लेखक के अनुसार भारतीय अत्याचार सहकर भी अपने धर्म पर डटे रहे और उन्होंने द्वीप को छोटा-सा हिंदुस्तान बना डाला।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: मॉरिशस में बसे अधिकतर भारतीय बिहार और उत्तर प्रदेश के लोग हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "इसी कारण वहाँ हिंदी और भोजपुरी का बहुत प्रचार है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "पाठ की घटना",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: नैरोबी के नेशनल पार्क में लेखक को एक भी सिंह नहीं दिखा।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "लेखक ने वहाँ सात-आठ सिंह आराम करते देखे, जिन्हें दस-बारह मोटरें घेरकर खड़ी थीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: मॉरिशस के हर प्रमुख गाँव में एक शिवालय है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में लिखा है कि मॉरिशस के प्रत्येक प्रमुख ग्राम में शिवालय होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: मॉरिशस में माध्यमिक स्कूलों को 'कॉलेज' कहने का रिवाज़ है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ के अनुसार मॉरिशस में माध्यमिक स्कूलों को कॉलेज कहा जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

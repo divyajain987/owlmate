@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 5,
+    "chapter_title": "रहीम के दोहे",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch05-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "कवि परिचय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'रहीम के दोहे' किस काल के कवि की रचना हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वैदिक काल"
+        },
+        {
+          "key": "B",
+          "text": "आधुनिक काल"
+        },
+        {
+          "key": "C",
+          "text": "भक्तिकाल"
+        },
+        {
+          "key": "D",
+          "text": "रीतिकाल"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कवि-परिचय के अनुसार रहीम भक्तिकाल के प्रसिद्ध कवि थे और 16वीं शताब्दी में जन्मे थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "कवि परिचय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "रहीम ने किन भाषाओं में कविताएँ लिखीं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बंगला और मराठी"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ी और उर्दू"
+        },
+        {
+          "key": "C",
+          "text": "संस्कृत और तमिल"
+        },
+        {
+          "key": "D",
+          "text": "अवधी और ब्रजभाषा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "रहीम ने अवधी और ब्रजभाषा दोनों में नीति और प्रेम संबंधी रचनाएँ कीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'तरुवर' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रस्सी"
+        },
+        {
+          "key": "B",
+          "text": "वृक्ष"
+        },
+        {
+          "key": "C",
+          "text": "तलवार"
+        },
+        {
+          "key": "D",
+          "text": "तालाब"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'तरुवर फल नहिं खात हैं' में 'तरुवर' का अर्थ पेड़ है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सरवर' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तारा"
+        },
+        {
+          "key": "B",
+          "text": "तालाब"
+        },
+        {
+          "key": "C",
+          "text": "पर्वत"
+        },
+        {
+          "key": "D",
+          "text": "पेड़"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सरवर यानी सरोवर या तालाब। दोहे में कहा गया है कि तालाब अपना जल स्वयं नहीं पीता।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'बिपति' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मुसीबत"
+        },
+        {
+          "key": "B",
+          "text": "सहायता"
+        },
+        {
+          "key": "C",
+          "text": "संपत्ति"
+        },
+        {
+          "key": "D",
+          "text": "मित्रता"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बिपति या विपत्ति का अर्थ संकट या मुसीबत है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सुजान' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जान-पहचान वाला"
+        },
+        {
+          "key": "B",
+          "text": "बहुत बलवान व्यक्ति"
+        },
+        {
+          "key": "C",
+          "text": "बहुत धनी व्यक्ति"
+        },
+        {
+          "key": "D",
+          "text": "समझदार और सज्जन व्यक्ति"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'कहि रहीम पर काज हित संपति सँचहि सुजान' में सुजान का अर्थ सज्जन व्यक्ति है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"रहिमन देखि बड़ेन को, लघु न दीजिये डारि। जहाँ काम आवे सुई, कहा करे तलवारि॥\" इस दोहे का भाव क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हर छोटी-बड़ी चीज़ का अपना महत्त्व होता है"
+        },
+        {
+          "key": "B",
+          "text": "बड़ी चीज़ ही सबसे अच्छी है"
+        },
+        {
+          "key": "C",
+          "text": "सुई और तलवार एक जैसी हैं"
+        },
+        {
+          "key": "D",
+          "text": "तलवार सुई से ज़्यादा काम की है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जहाँ सुई की ज़रूरत होती है, वहाँ तलवार काम नहीं आती। इसलिए किसी को छोटा समझकर छोड़ नहीं देना चाहिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"रहिमन धागा प्रेम का, मत तोड़ो छिटकाय\" में 'प्रेम' की तुलना किससे की गई है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तालाब से"
+        },
+        {
+          "key": "B",
+          "text": "धागे से"
+        },
+        {
+          "key": "C",
+          "text": "मोती से"
+        },
+        {
+          "key": "D",
+          "text": "तलवार से"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कवि कहते हैं कि प्रेम का धागा झटके से मत तोड़ो, टूटकर जुड़ता है तो उसमें गाँठ पड़ जाती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"तरुवर फल नहिं खात हैं, सरवर पियहिं न पान\" से हमें क्या सीख मिलती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पेड़ों को फल नहीं खाना चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "अपना सुख सबसे पहले देखना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "सज्जन दूसरों की भलाई के लिए जीते हैं"
+        },
+        {
+          "key": "D",
+          "text": "तालाब का पानी नहीं पीना चाहिए"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पेड़ अपने फल खुद नहीं खाते और तालाब अपना पानी स्वयं नहीं पीता। इसी तरह सज्जन धन दूसरों के हित के लिए जोड़ते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"रहिमन जिह्वा बावरी, कहि गइ सरग पताल। आपु तो कहि भीतर रही, जूती खात कपाल॥\" दोहे का भाव है—",
+      "options": [
+        {
+          "key": "A",
+          "text": "कभी बोलना ही नहीं चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "कम खाना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "हमेशा ज़ोर से बोलना चाहिए"
+        },
+        {
+          "key": "D",
+          "text": "सोच-समझकर बोलना चाहिए"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जीभ बिना सोचे कुछ भी कह देती है और सज़ा सिर को भुगतनी पड़ती है। इसलिए बोलने से पहले सोचना चाहिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"कहि रहीम संपति सगे, बनत बहुत बहु रीत। बिपति कसौटी जे कसे, ते ही साँचे मीत॥\" के अनुसार सच्चे मित्र की पहचान कब होती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मुसीबत के समय"
+        },
+        {
+          "key": "B",
+          "text": "यात्रा के समय"
+        },
+        {
+          "key": "C",
+          "text": "संपत्ति मिलने पर"
+        },
+        {
+          "key": "D",
+          "text": "त्योहार के समय"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "विपत्ति कसौटी की तरह है। जो मित्र संकट में साथ दे, वही सच्चा मित्र होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"रहिमन पानी राखिये, बिनु पानी सब सून\" में 'पानी' शब्द का क्या महत्त्व बताया गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पानी केवल पीने और नहाने के काम आता है"
+        },
+        {
+          "key": "B",
+          "text": "पानी (चमक, सम्मान, जल) के बिना मोती, मनुष्य, चूना बेकार हैं"
+        },
+        {
+          "key": "C",
+          "text": "सब लोग पानी बचाएँ और अपने खेत सींचें"
+        },
+        {
+          "key": "D",
+          "text": "मोती पानी में उगते हैं, इसलिए पानी बचाएँ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दोहे में 'पानी' के तीन अर्थ हैं: मोती की चमक, मनुष्य का आत्म-सम्मान और चूने का पानी। पानी जाने पर सब व्यर्थ हो जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "कवि परिचय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: रहीम का पूरा नाम अब्दुर्रहीम खानखाना था।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में दोहों के नीचे कवि का नाम 'अब्दुर्रहीम खानखाना' दिया गया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: कवि के अनुसार प्रेम का धागा एक बार टूटने पर फिर जुड़ता है तो उसमें गाँठ पड़ जाती है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "प्रेम को झटके से तोड़ने पर वह पहले जैसा नहीं रहता, गाँठ पड़ जाती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'रहिमन जिह्वा बावरी' दोहे में कवि कहते हैं कि सोचे बिना बोलने से बचना चाहिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बिना सोचे बोला गया शब्द कभी बहुत नुकसान करा सकता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'साँचे' का अर्थ झूठे होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'साँचे' का अर्थ सच्चे है। 'साँचे मीत' का अर्थ है सच्चे मित्र।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

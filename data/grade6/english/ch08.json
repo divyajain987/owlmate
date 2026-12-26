@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 8,
+    "chapter_title": "Vocabulary: Homophones",
+    "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch08-mcq-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 8,
+      "chapter_title": "Vocabulary: Homophones",
+      "sub_topic": "Homophones",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which pair of words are homophones?",
+      "options": [
+        {
+          "key": "A",
+          "text": "hot – cold"
+        },
+        {
+          "key": "B",
+          "text": "run – ran"
+        },
+        {
+          "key": "C",
+          "text": "big – large"
+        },
+        {
+          "key": "D",
+          "text": "see – sea"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Homophones sound the same but have different meanings and spellings.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch08-mcq-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 8,
+      "chapter_title": "Vocabulary: Homophones",
+      "sub_topic": "Homophones",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Choose the correct word: 'I can ___ the stars tonight.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "sees"
+        },
+        {
+          "key": "B",
+          "text": "sew"
+        },
+        {
+          "key": "C",
+          "text": "sea"
+        },
+        {
+          "key": "D",
+          "text": "see"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'See' is to look with your eyes. 'Sea' is a large body of salt water.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch08-mcq-003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 8,
+      "chapter_title": "Vocabulary: Homophones",
+      "sub_topic": "Homophones",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Choose the correct word: 'The ___ shines brightly.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "son"
+        },
+        {
+          "key": "B",
+          "text": "sin"
+        },
+        {
+          "key": "C",
+          "text": "sun"
+        },
+        {
+          "key": "D",
+          "text": "sum"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'Sun' is the star we see in the day. A 'son' is a boy child.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch08-mcq-004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 8,
+      "chapter_title": "Vocabulary: Homophones",
+      "sub_topic": "Homophones",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Choose the correct word: 'I have ___ brothers.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "tow"
+        },
+        {
+          "key": "B",
+          "text": "two"
+        },
+        {
+          "key": "C",
+          "text": "too"
+        },
+        {
+          "key": "D",
+          "text": "to"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Two' is the number 2. 'To' and 'too' are different words with the same sound.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch08-mcq-005",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 8,
+      "chapter_title": "Vocabulary: Homophones",
+      "sub_topic": "Homophones",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Choose the correct word: 'Bread is made from ___.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "flower"
+        },
+        {
+          "key": "B",
+          "text": "flour"
+        },
+        {
+          "key": "C",
+          "text": "floor"
+        },
+        {
+          "key": "D",
+          "text": "flow"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Flour is the powder from wheat. A flower grows on a plant.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch08-mcq-006",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 8,
+      "chapter_title": "Vocabulary: Homophones",
+      "sub_topic": "Homophones",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Choose the correct word: 'We went ___ the park.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "too"
+        },
+        {
+          "key": "B",
+          "text": "to"
+        },
+        {
+          "key": "C",
+          "text": "tow"
+        },
+        {
+          "key": "D",
+          "text": "two"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'To' shows direction. 'Too' means also or very, and 'two' is a number.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch08-tf-001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 8,
+      "chapter_title": "Vocabulary: Homophones",
+      "sub_topic": "Homophones",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Homophones sound the same but have different meanings.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "For example, 'night' and 'knight' sound the same but mean different things.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch08-tf-002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 8,
+      "chapter_title": "Vocabulary: Homophones",
+      "sub_topic": "Homophones",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: 'Their' and 'there' have the same meaning.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Their' shows that something belongs to them, and 'there' is a place. They only sound the same.",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

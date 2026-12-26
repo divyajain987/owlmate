@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 13,
+    "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch13-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "सुभाषित",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सुभाषित का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुन्दर वचन"
+        },
+        {
+          "key": "B",
+          "text": "लंबी कथा"
+        },
+        {
+          "key": "C",
+          "text": "पुराना गीत"
+        },
+        {
+          "key": "D",
+          "text": "कठिन प्रश्न"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में कहा है 'सुन्दरवचनानि एव सुभाषितानि भवन्ति'। ये हमें उत्तम कार्य की प्रेरणा देते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "पहला श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पृथिव्यां त्रीणि रत्नानि' श्लोक के अनुसार पृथ्वी के तीन रत्न कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूर्य, चन्द्र और तारे"
+        },
+        {
+          "key": "B",
+          "text": "सोना, चाँदी और हीरा"
+        },
+        {
+          "key": "C",
+          "text": "जल, अन्न और सुभाषित"
+        },
+        {
+          "key": "D",
+          "text": "विद्या, धन और बल"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "श्लोक में कहा है 'जलम् अन्नं सुभाषितम्'। मूर्ख लोग पत्थर के टुकड़ों को रत्न कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "पहला श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्लोक के अनुसार रत्न की संज्ञा पत्थर के टुकड़ों को कौन देते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मूर्ख लोग"
+        },
+        {
+          "key": "B",
+          "text": "व्यापारी लोग"
+        },
+        {
+          "key": "C",
+          "text": "विद्वान लोग"
+        },
+        {
+          "key": "D",
+          "text": "बच्चे"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'मूढैः पाषाणखण्डेषु रत्नसंज्ञा विधीयते' का अर्थ है कि मूर्ख लोग पत्थर के टुकड़ों को रत्न कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "दूसरा श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'वसुधैव कुटुम्बकम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पृथ्वी बहुत बड़ी है"
+        },
+        {
+          "key": "B",
+          "text": "परिवार सबसे अच्छा है"
+        },
+        {
+          "key": "C",
+          "text": "सारी पृथ्वी एक परिवार है"
+        },
+        {
+          "key": "D",
+          "text": "पृथ्वी पर कई देश हैं"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "उदार स्वभाव वाले लोगों के लिए सम्पूर्ण पृथ्वी एक परिवार के समान है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "दूसरा श्लोक",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'अयं निजः परो वेति गणना लघुचेतसाम्' के अनुसार ऐसा सोचने वाले कैसे लोग हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत विद्वान"
+        },
+        {
+          "key": "B",
+          "text": "छोटे मन वाले (संकुचित सोच वाले)"
+        },
+        {
+          "key": "C",
+          "text": "बहुत वीर"
+        },
+        {
+          "key": "D",
+          "text": "बहुत धनी"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'यह मेरा है, यह पराया है' ऐसा विचार लघुचेतस (संकीर्ण मन वाले) लोगों का होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "तीसरा श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'उद्यमेन हि सिद्ध्यन्ति कार्याणि' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "परिश्रम से ही कार्य सिद्ध होते हैं"
+        },
+        {
+          "key": "B",
+          "text": "दूसरों के कहने से कार्य होते हैं"
+        },
+        {
+          "key": "C",
+          "text": "भाग्य से ही कार्य होते हैं"
+        },
+        {
+          "key": "D",
+          "text": "बातें करने से कार्य होते हैं"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "आगे श्लोक कहता है कि कार्य केवल मनोरथों (इच्छाओं) से नहीं, उद्यम (परिश्रम) से सिद्ध होते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "तीसरा श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "इस श्लोक में परिश्रम का महत्त्व बताने के लिए किसका उदाहरण दिया गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहती हुई नदी का"
+        },
+        {
+          "key": "B",
+          "text": "सोते हुए सिंह का"
+        },
+        {
+          "key": "C",
+          "text": "उड़ते हुए पक्षी का"
+        },
+        {
+          "key": "D",
+          "text": "खिले हुए फूल का"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः' — सोते हुए सिंह के मुख में हिरन अपने आप नहीं आते।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "चौथा श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "जो व्यक्ति नित्य अभिवादन करता है और वृद्धों की सेवा करता है, उसके कौन-से चार गुण बढ़ते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साहस, धैर्य, शक्ति और धन"
+        },
+        {
+          "key": "B",
+          "text": "धन, धान्य, भवन और वाहन"
+        },
+        {
+          "key": "C",
+          "text": "बुद्धि, रूप, रंग और स्वर"
+        },
+        {
+          "key": "D",
+          "text": "आयु, विद्या, यश और बल"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "श्लोक में कहा है 'चत्वारि तस्य वर्धन्ते आयुर्विद्या यशो बलम्'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "पाँचवाँ श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "जहाँ उद्यम, साहस, धैर्य, बुद्धि, शक्ति और पराक्रम होते हैं, वहाँ क्या होता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सब कुछ नष्ट हो जाता है"
+        },
+        {
+          "key": "B",
+          "text": "देवता सहायता करते हैं"
+        },
+        {
+          "key": "C",
+          "text": "सदा युद्ध होता है"
+        },
+        {
+          "key": "D",
+          "text": "किसी की सहायता नहीं होती"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "श्लोक के अनुसार 'षडेते यत्र वर्तन्ते तत्र देवः सहायकृत्' — ये छह गुण जहाँ हों, वहाँ ईश्वर सहायक होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "पाँचवाँ श्लोक",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "इस श्लोक में कुल कितने गुण गिनाए गए हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "छह"
+        },
+        {
+          "key": "B",
+          "text": "सात"
+        },
+        {
+          "key": "C",
+          "text": "चार"
+        },
+        {
+          "key": "D",
+          "text": "पाँच"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "उद्यम, साहस, धैर्य, बुद्धि, शक्ति और पराक्रम — ये छह (षट्) गुण हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "छठा श्लोक",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'विद्या ददाति विनयं' श्लोक के अनुसार विद्या से विनय के बाद क्रम से क्या मिलता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पात्रता, यश, बल और धन"
+        },
+        {
+          "key": "B",
+          "text": "धन, बल, यश और सुख"
+        },
+        {
+          "key": "C",
+          "text": "धर्म, धन, पात्रता और विद्या"
+        },
+        {
+          "key": "D",
+          "text": "पात्रता, धन, धर्म और फिर सुख"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "विद्या से विनय, विनय से पात्रता, पात्रता से धन, धन से धर्म और धर्म से सुख मिलता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "पहला श्लोक",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: श्लोक के अनुसार पृथ्वी के तीन रत्न सोना, चाँदी और हीरा हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "तीन रत्न जल, अन्न और सुभाषित हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "तीसरा श्लोक",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: श्लोक के अनुसार केवल इच्छा करने से कार्य सिद्ध हो जाते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कार्य उद्यम (परिश्रम) से सिद्ध होते हैं, केवल मनोरथों से नहीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "चौथा श्लोक",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: बड़ों का अभिवादन करने वाले की आयु, विद्या, यश और बल बढ़ते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "श्लोक का भावार्थ यही है कि जो वृद्धों की सेवा और सम्मान करता है, उसके ये चार गुण बढ़ते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch13-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 13,
+      "chapter_title": "पृथिव्यां त्रीणि रत्नानि",
+      "sub_topic": "छठा श्लोक",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: श्लोक के अनुसार धर्म से धन मिलता है और धन से सुख।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "श्लोक का क्रम है: पात्रता से धन, धन से धर्म और धर्म से सुख।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}
