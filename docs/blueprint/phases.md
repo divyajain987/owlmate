@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 277 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 291 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -108,6 +108,7 @@ tried in a browser.
 | 36 | The owner accepts or rejects the feedback, and the question bank learns from it | ✅ | Accept: the question leaves practice for everyone until the owner corrects it (editing its text puts it back) or puts it back by hand; the same kind of report from other students on that question is closed with it. Reject: nothing changes. Every decision is kept with its reason. Learning is limited to this for now: accepted reports are not yet used to write new questions (needs part 2 of request 31) |
 | 37 | The owner is notified when this happens, in the app and by email | ✅ | A bell beside the owner's name, and an email with the same details (at most 5 an hour; the rest wait and are counted in the next email). Needs email set up |
 | 38 | The student is notified in the app: that the report was sent, and what the owner decided | ✅ | In the bell beside their name, with the owner's note |
+| 39 | When adding to the Content Library, allow several files at a time, and a zip file | ✅ | Choose as many files as you like: each is added as its own item (tick "pages of one paper" to keep them together). A zip is opened safely: every PDF, picture or text file in it becomes its own item, and anything left out (wrong type, password-protected, already added, over the size limit) is listed with the reason. Up to 200 files per zip. Same for the owner and for approved parents |
 
 ### The question bank request
 

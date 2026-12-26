@@ -2379,12 +2379,12 @@ def create_app(
         return vals, errors
 
     def save_upload(
-        request: Request, file: UploadFile, *, limit: int, kind: str, vals: dict[str, Any], paper: dict[str, Any],
+        request: Request | None, file: Any, *, limit: int, kind: str, vals: dict[str, Any], paper: dict[str, Any],
         admin_id: int | None = None, parent_id: int | None = None, consent_version: str | None = None,
         reveal_duplicate: bool = True,
     ) -> sqlite3.Row:
         """Check an uploaded file by its own bytes, keep it in the library folder and record it."""
-        declared = request.headers.get("content-length")
+        declared = request.headers.get("content-length") if request is not None else None
         if declared and declared.isdigit() and int(declared) > limit + 1_000_000:
             raise HTTPException(413, f"That file is too big (the limit is {limit // (1024 * 1024)} MB).")
         original = clean_filename(file.filename)
@@ -2474,6 +2474,117 @@ def create_app(
             raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
         row = save_upload(request, file, limit=settings.max_upload_bytes, kind=kind, vals=vals, paper=paper, admin_id=admin["id"])
         return source_view(row)
+
+    ZIP_MAX_MEMBERS = 200
+    ZIP_MAX_UNPACKED = 500 * 1024 * 1024  # everything inside, added up
+
+    class ZipMember:
+        """A file inside a zip, shaped like an upload so save_upload can treat it the same way."""
+
+        def __init__(self, name: str, stream: Any) -> None:
+            self.filename, self.file = name, stream
+
+    def import_zip(
+        request: Request, archive: UploadFile, *, zip_limit: int, member_limit: int, room: int | None, kind: str,
+        vals: dict[str, Any], title: str, paper: dict[str, Any], **who: Any,
+    ) -> dict[str, Any]:
+        """Add every usable file in a zip, one by one. Nothing is unpacked to disk by name: each file's
+        bytes are streamed through the same checks as a normal upload, so folder tricks do nothing.
+        Returns what was added and what was left out, with the reason."""
+        import zipfile
+
+        declared = request.headers.get("content-length")
+        if declared and declared.isdigit() and int(declared) > zip_limit + 1_000_000:
+            raise HTTPException(413, f"That zip is too big (the limit is {zip_limit // (1024 * 1024)} MB).")
+        settings.library_dir.mkdir(parents=True, exist_ok=True)
+        holder = settings.library_dir / f".incoming-{secrets.token_hex(8)}.zip"
+        added: list[sqlite3.Row] = []
+        skipped: list[dict[str, str]] = []
+        try:
+            size = 0
+            with holder.open("wb") as out:
+                while chunk := archive.file.read(1024 * 1024):
+                    size += len(chunk)
+                    if size > zip_limit:
+                        raise HTTPException(413, f"That zip is too big (the limit is {zip_limit // (1024 * 1024)} MB).")
+                    out.write(chunk)
+            with holder.open("rb") as f:
+                if f.read(4) not in (b"PK\x03\x04", b"PK\x05\x06"):  # a zip with files, or an empty one
+                    raise HTTPException(422, {"message": "That isn't a zip file.", "fields": {"file": "That isn't a zip file."}})
+            try:
+                zf = zipfile.ZipFile(holder)
+            except zipfile.BadZipFile:
+                raise HTTPException(422, {"message": "That zip file is damaged and can't be opened.", "fields": {"file": "That zip is damaged."}}) from None
+            with zf:
+                infos = [i for i in zf.infolist() if not i.is_dir()]
+                if len(infos) > ZIP_MAX_MEMBERS:
+                    raise HTTPException(422, {"message": f"That zip holds {len(infos)} files; the most allowed is {ZIP_MAX_MEMBERS}. Split it into smaller zips.",
+                                              "fields": {"file": f"More than {ZIP_MAX_MEMBERS} files."}})
+                if sum(i.file_size for i in infos) > ZIP_MAX_UNPACKED:
+                    raise HTTPException(422, {"message": "Everything in that zip adds up to too much once unpacked.", "fields": {"file": "Too big once unpacked."}})
+                for info in infos:
+                    shown = clean_filename(info.filename.replace("\\", "/"))
+                    parts = [p for p in info.filename.replace("\\", "/").split("/") if p]
+                    if not parts or parts[0] == "__MACOSX" or any(p.startswith(".") and p != ".." for p in parts):
+                        continue  # Mac and editor leftovers, not real files
+                    if ".." in parts:
+                        skipped.append({"name": shown, "reason": "Its path leads outside the zip, so it was not opened."})
+                    elif info.flag_bits & 0x1:
+                        skipped.append({"name": shown, "reason": "It is password-protected."})
+                    elif (info.external_attr >> 28) == 0xA:
+                        skipped.append({"name": shown, "reason": "It is a shortcut, not a real file."})
+                    elif room is not None and len(added) >= room:
+                        skipped.append({"name": shown, "reason": "The limit on added files was reached."})
+                    elif info.file_size > member_limit:
+                        skipped.append({"name": shown, "reason": f"It is over {member_limit // (1024 * 1024)} MB."})
+                    else:
+                        member_vals = dict(vals)
+                        member_vals["title"] = f"{title}: {Path(shown).stem}" if title else Path(shown).stem
+                        try:
+                            with zf.open(info) as stream:
+                                added.append(save_upload(
+                                    None, ZipMember(parts[-1], stream), limit=member_limit, kind=kind,
+                                    vals=member_vals, paper=paper, **who))
+                        except HTTPException as exc:
+                            detail = exc.detail
+                            reason = detail.get("message") if isinstance(detail, dict) else str(detail)
+                            skipped.append({"name": shown, "reason": reason or "It couldn't be added."})
+                        except (zipfile.BadZipFile, RuntimeError, NotImplementedError, EOFError):
+                            skipped.append({"name": shown, "reason": "It is damaged or uses a zip feature the app can't read."})
+        finally:
+            holder.unlink(missing_ok=True)
+        if not added and not skipped:
+            raise HTTPException(422, {"message": "That zip has no files in it.", "fields": {"file": "Nothing inside."}})
+        return {"added": [source_view(r) for r in added], "skipped": skipped}
+
+    @app.post("/api/admin/library/zip", status_code=201)
+    def library_upload_zip(
+        request: Request,
+        file: UploadFile = File(...),
+        kind: str = Form(...),
+        title: str = Form(""),
+        grade: str = Form(""),
+        subject: str = Form(""),
+        chapter_no: str = Form(""),
+        notes: str = Form(""),
+        exam_year: str = Form(""),
+        exam_name: str = Form(""),
+        school: str = Form(""),
+        total_marks: str = Form(""),
+        has_answer_key: str = Form(""),
+        admin: sqlite3.Row = Depends(current_admin),
+    ) -> dict[str, Any]:
+        """A zip of books, papers or notes: every file in it is added as its own item."""
+        vals, errors = library_form_errors(kind, "x", grade, subject, chapter_no, notes)
+        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, "upload", "", "")
+        errors.update(paper_errors)
+        if kind not in LIBRARY_KINDS or kind == "link":
+            errors["kind"] = "Choose what kind of material this is."
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        limit = settings.max_upload_bytes
+        return import_zip(request, file, zip_limit=limit * 4, member_limit=limit, room=None, kind=kind, vals=vals,
+                          title=st.clean(title), paper=paper, admin_id=admin["id"])
 
     @app.post("/api/admin/library/links", status_code=201)
     def library_add_link(body: LinkIn, admin: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
@@ -2662,6 +2773,45 @@ def create_app(
             parent_id=parent["id"], consent_version=access["agreed_version"], reveal_duplicate=False,
         )
         return source_view(row)
+
+    @app.post("/api/parent/library/zip", status_code=201)
+    def library_parent_zip(
+        request: Request,
+        file: UploadFile = File(...),
+        kind: str = Form(...),
+        title: str = Form(""),
+        grade: str = Form(""),
+        subject: str = Form(""),
+        notes: str = Form(""),
+        exam_year: str = Form(""),
+        exam_name: str = Form(""),
+        school: str = Form(""),
+        total_marks: str = Form(""),
+        has_answer_key: str = Form(""),
+        parent: sqlite3.Row = Depends(current_parent),
+    ) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            access = access_view(conn, parent)
+            mine = conn.execute("SELECT COUNT(*) FROM content_sources WHERE parent_id = ?", (parent["id"],)).fetchone()[0]
+        if not access["can_upload"]:
+            raise HTTPException(403, "Adding to the content library needs your agreement and the app owner's approval first.")
+        if mine >= PARENT_UPLOAD_COUNT:
+            raise HTTPException(409, f"That is the most that can be added ({PARENT_UPLOAD_COUNT} files).")
+        vals, errors = library_form_errors(kind, "x", grade, subject, "", notes)
+        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, "upload", "", "")
+        errors.update(paper_errors)
+        if kind not in PARENT_KINDS:
+            errors["kind"] = "Choose what kind of material this is."
+        if vals["grade"] is None:
+            errors.setdefault("grade", "Choose the grade this is for.")
+        if vals["subject"] is None:
+            errors.setdefault("subject", "Choose the subject.")
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        member_limit = min(PARENT_UPLOAD_LIMIT, settings.max_upload_bytes)
+        return import_zip(request, file, zip_limit=member_limit * 4, member_limit=member_limit, room=PARENT_UPLOAD_COUNT - mine,
+                          kind=kind, vals=vals, title=st.clean(title), paper=paper, parent_id=parent["id"],
+                          consent_version=access["agreed_version"], reveal_duplicate=False)
 
     @app.delete("/api/parent/library/uploads/{source_id}", status_code=204)
     def library_parent_remove(source_id: int, parent: sqlite3.Row = Depends(current_parent)) -> None:

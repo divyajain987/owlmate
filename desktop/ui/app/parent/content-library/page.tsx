@@ -60,9 +60,10 @@ export default function SharePapersPage() {
               <span className="text-xs text-slate-500">You agreed on {dayLabel((access.consented_at ?? "").slice(0, 10))}</span>
             </div>
             <h2 className="mb-1 font-semibold text-slate-900">Add to the library</h2>
-            <p className="mb-4 text-xs text-slate-500">Upload files (a PDF book, a worksheet, a paper) or take pictures of each page. Only the app owner can see them.</p>
+            <p className="mb-4 text-xs text-slate-500">Upload files (a PDF book, a worksheet, a paper), several at once or as a zip, or take pictures of each page. Only the app owner can see them.</p>
             <PaperUploadForm
               endpoint="/parent/library/uploads"
+              zipEndpoint="/parent/library/zip"
               kinds={access.kinds.map((k) => [k.value, k.label])}
               defaultKind="question_paper"
               grades={grades.length ? grades.map((g) => [String(g), `Grade ${g}`]) : undefined}

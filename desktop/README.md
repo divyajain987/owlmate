@@ -145,6 +145,11 @@ and notes, as files or as pictures taken with the camera. It is switched off for
 If the wording changes (`owlmate_local/consent.py`, the `VERSION` line), parents who agreed to the old
 wording are asked again before they can share more.
 
+Several files can be chosen at once (each becomes its own item, or tick "pages of one paper" to keep them
+together), and a **zip** of files can be uploaded: every PDF, PNG, JPG or text file inside is added on its own,
+up to 200 files. Nothing in a zip is unpacked by its own path, so folder tricks do nothing, and files that
+can't be added (other types, password-protected, duplicates, too big) are listed with the reason.
+
 Uploads (parents' and the owner's) take the grade and subject, and for a paper or worksheet its year, exam,
 school, total marks and whether answers are included. A parent's files are visible only to the owner and
 are kept in `desktop/var/library`, which is never uploaded to GitHub. Photos need OCR before they can be

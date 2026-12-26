@@ -76,14 +76,15 @@ export default function LibraryPage() {
       <div className="grid gap-4 lg:grid-cols-2">
         <Card>
           <h2 className="mb-1 font-semibold text-slate-900">Upload files or take pictures</h2>
-          <p className="mb-4 text-xs text-slate-500">PDF, PNG, JPG or plain text, up to 60 MB each. The file's real type is checked, not just its name. Choose the grade and subject so it can be found later.</p>
+          <p className="mb-4 text-xs text-slate-500">PDF, PNG, JPG or plain text, up to 60 MB each, or a zip of them (up to 200 files). You can choose several files at once. The file's real type is checked, not just its name. Choose the grade and subject so it can be found later.</p>
           <PaperUploadForm
             endpoint="/admin/library/files"
+            zipEndpoint="/admin/library/zip"
             kinds={KINDS}
             defaultKind="textbook"
             requireClass={false}
             onUploaded={async (items) => {
-              setNotice(items.length === 1 ? `“${items[0].title}” added. ${STATUS[items[0].status].label}.` : `${items.length} files added as the pages of one paper.`);
+              setNotice(items.length === 1 ? `“${items[0].title}” added. ${STATUS[items[0].status].label}.` : `${items.length} files added.`);
               await reload();
             }}
           />
