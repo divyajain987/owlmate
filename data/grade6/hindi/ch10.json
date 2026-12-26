@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 10,
+    "chapter_title": "परीक्षा",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch10-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'परीक्षा' कहानी के लेखक कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुदर्शन"
+        },
+        {
+          "key": "B",
+          "text": "ध्यानचंद"
+        },
+        {
+          "key": "C",
+          "text": "प्रेमचंद"
+        },
+        {
+          "key": "D",
+          "text": "रामप्रसाद 'बिस्मिल'"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "यह कहानी प्रेमचंद ने लिखी है, जिन्हें कथा-सम्राट कहा जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "प्रेमचंद का वास्तविक नाम क्या था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रामप्रसाद"
+        },
+        {
+          "key": "B",
+          "text": "बदरीनाथ भट्ट"
+        },
+        {
+          "key": "C",
+          "text": "सुजानसिंह"
+        },
+        {
+          "key": "D",
+          "text": "धनपतराय"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "लेखक-परिचय के अनुसार प्रेमचंद का वास्तविक नाम धनपतराय था।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "लेखक परिचय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "इनमें से कौन-सी कहानी प्रेमचंद की लिखी नहीं है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ईदगाह"
+        },
+        {
+          "key": "B",
+          "text": "हार की जीत"
+        },
+        {
+          "key": "C",
+          "text": "बड़े भाईसाहब"
+        },
+        {
+          "key": "D",
+          "text": "दो बैलों की कथा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'हार की जीत' सुदर्शन की कहानी है। बाकी तीनों कहानियाँ प्रेमचंद ने लिखी हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "रियासत देवगढ़ के दीवान का नाम क्या था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पंडित जानकीनाथ"
+        },
+        {
+          "key": "B",
+          "text": "सरदार सुजानसिंह"
+        },
+        {
+          "key": "C",
+          "text": "ठाकुर रणधीर"
+        },
+        {
+          "key": "D",
+          "text": "खड्गसिंह"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "देवगढ़ के दीवान सरदार सुजानसिंह चालीस साल की सेवा के बाद बूढ़े हो गए थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सुजानसिंह ने महाराज से क्या प्रार्थना की?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कि अब उन्हें दीवान के पद से मुक्त किया जाए"
+        },
+        {
+          "key": "B",
+          "text": "कि उन्हें और धन दिया जाए"
+        },
+        {
+          "key": "C",
+          "text": "कि उनके बेटे को दीवान बनाया जाए"
+        },
+        {
+          "key": "D",
+          "text": "कि रियासत छोड़ने दी जाए"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "वे बूढ़े हो गए थे और डरते थे कि कहीं भूल-चूक से उनकी चालीस साल की नेकनामी मिट्टी में न मिल जाए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "महाराज ने सुजानसिंह की प्रार्थना किस शर्त पर स्वीकार की?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कि वे अपना धन रियासत को दें"
+        },
+        {
+          "key": "B",
+          "text": "कि नया दीवान राजा चुनेंगे"
+        },
+        {
+          "key": "C",
+          "text": "कि वे दो साल और काम करें"
+        },
+        {
+          "key": "D",
+          "text": "कि नया दीवान सुजानसिंह स्वयं खोजें"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "राजा ने हारकर प्रार्थना स्वीकार कर ली, पर शर्त रखी कि नया दीवान सुजानसिंह को ही खोजना पड़ेगा।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "विज्ञापन में दीवान के उम्मीदवारों के लिए क्या शर्त थी?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ग्रेजुएट होना ज़रूरी नहीं, पर हृष्ट-पुष्ट होना आवश्यक था"
+        },
+        {
+          "key": "B",
+          "text": "ग्रेजुएट होना सभी उम्मीदवारों के लिए अनिवार्य था"
+        },
+        {
+          "key": "C",
+          "text": "केवल रियासत के धनी लोग ही आवेदन कर सकते थे"
+        },
+        {
+          "key": "D",
+          "text": "विदेश से पढ़कर आना सबसे ज़रूरी शर्त थी"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "विज्ञापन में लिखा था कि ग्रेजुएट होना ज़रूरी नहीं, पर हृष्ट-पुष्ट होना आवश्यक है। विद्या से अधिक कर्तव्य का विचार किया जाएगा।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "उम्मीदवारों की परीक्षा किस प्रकार ली जाने वाली थी?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक महीने तक रहन-सहन और आचार-विचार की देखभाल की जाएगी"
+        },
+        {
+          "key": "B",
+          "text": "सबसे पहले धन जमा करवाकर और जुर्माना लेकर"
+        },
+        {
+          "key": "C",
+          "text": "कठिन प्रश्नों वाली लंबी लिखित परीक्षा से"
+        },
+        {
+          "key": "D",
+          "text": "एक दिन की दौड़ और कुश्ती की प्रतियोगिता से"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "एक महीने तक उम्मीदवारों के रहन-सहन और आचार-विचार को देखा गया, ताकि उनके सच्चे गुण पता चलें।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उम्मीदवारों ने आपस में कौन-सा खेल खेला?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कबड्डी"
+        },
+        {
+          "key": "B",
+          "text": "हॉकी"
+        },
+        {
+          "key": "C",
+          "text": "क्रिकेट"
+        },
+        {
+          "key": "D",
+          "text": "शतरंज"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कुछ फ़ैशनवालों ने हॉकी का खेल रखा। रियासत देवगढ़ में यह खेल बिल्कुल निराली बात थी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "नाले में फँसे किसान की सहायता किसने की?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सब खिलाड़ियों ने मिलकर उसकी गाड़ी निकाली"
+        },
+        {
+          "key": "B",
+          "text": "राजा के सैनिकों ने आकर उसकी मदद की"
+        },
+        {
+          "key": "C",
+          "text": "पैर में चोट खाए एक युवक ने, जो हॉकी खेल चुका था"
+        },
+        {
+          "key": "D",
+          "text": "सरदार सुजानसिंह के नौकरों ने आकर सहायता की"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जो खिलाड़ी लँगड़ाता हुआ आया था, उसी ने कोट उतारकर, कीचड़ में उतरकर गाड़ी निकलवाई।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी का संदेश",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंत में कौन दीवान चुना गया और क्यों?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सबसे पढ़ा-लिखा उम्मीदवार"
+        },
+        {
+          "key": "B",
+          "text": "सबसे अच्छा हॉकी खिलाड़ी, क्योंकि वह जीता था"
+        },
+        {
+          "key": "C",
+          "text": "सबसे धनी उम्मीदवार, क्योंकि वह दानी था"
+        },
+        {
+          "key": "D",
+          "text": "पंडित जानकीनाथ, क्योंकि उनमें दया, साहस और उदारता थी"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सुजानसिंह ने कहा कि जो घायल होकर भी एक गरीब किसान की मदद के लिए आगे आया, उसके हृदय में साहस, आत्मबल और उदारता है। वही दीवान होने योग्य है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी का संदेश",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'गहरे पानी में पैठने से ही मोती मिलता है' कथन का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मोती केवल बड़ी नदियों में ही मिलते हैं"
+        },
+        {
+          "key": "B",
+          "text": "पानी में कभी भी पैर नहीं रखना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "मोती बाज़ार में बहुत सस्ते मिल जाते हैं"
+        },
+        {
+          "key": "D",
+          "text": "परिश्रम और गहराई में उतरने से ही अच्छी चीज़ मिलती है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "यहाँ सुजानसिंह ने सच्चे गुणों वाले व्यक्ति की खोज के लिए की गई परीक्षा की ओर इशारा किया। कठिन परिश्रम और खोज से ही अच्छा परिणाम मिलता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी का संदेश",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: सरदार सुजानसिंह ने उम्मीदवारों की परीक्षा किसान का रूप धारण करके ली।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "वे भेष बदलकर किसान बने और गाड़ी नाले में फँसाकर देखा कि कौन सहायता करता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी का संदेश",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: कहानी के अनुसार दीवान बनने के लिए केवल विद्या का होना सबसे ज़रूरी था।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "विज्ञापन में ही कहा गया था कि विद्या कम, पर कर्तव्य का अधिक विचार किया जाएगा।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "लेखक परिचय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: प्रेमचंद को 'कथा-सम्राट' के नाम से जाना जाता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "लेखक-परिचय में लिखा है कि प्रेमचंद हिंदी के महान लेखक और कथा-सम्राट के नाम से प्रसिद्ध हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: हॉकी का खेल शाम तक चला और उसमें जीत-हार का निर्णय हो गया।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ में लिखा है कि संध्या तक खेल जारी रहा, लोग पसीने से तर हो गए, पर हार-जीत का निर्णय न हो सका।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

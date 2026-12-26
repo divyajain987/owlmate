@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 9,
+    "chapter_title": "अतिथिदेवो भव",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch09-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'अतिथिदेवो भव' वाक्य किस ग्रंथ का वचन है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रामायण का"
+        },
+        {
+          "key": "B",
+          "text": "पंचतंत्र का"
+        },
+        {
+          "key": "C",
+          "text": "महाभारत का"
+        },
+        {
+          "key": "D",
+          "text": "उपनिषद् का"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पाठ के आरंभ में लिखा है: ''अतिथिदेवो भव' इति उपनिषद्-वचनम् अस्ति।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'अतिथिदेवो भव' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अतिथि को देवता के समान मानो"
+        },
+        {
+          "key": "B",
+          "text": "देवता को अतिथि बनाओ"
+        },
+        {
+          "key": "C",
+          "text": "अतिथि से दूर रहो"
+        },
+        {
+          "key": "D",
+          "text": "अतिथि को घर में मत आने दो"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "दादी कहती हैं: अतिथि हमारे लिए देवता हैं, इसलिए आदर से उनकी सेवा करनी चाहिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "राधिका के घर आए नए अतिथि कौन थे?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक कुत्ता और उसके तीन प्यारे पिल्ले"
+        },
+        {
+          "key": "B",
+          "text": "एक बिल्ली और उसके चार बच्चे"
+        },
+        {
+          "key": "C",
+          "text": "उसकी चार सहेलियाँ और दो पड़ोसी बच्चे"
+        },
+        {
+          "key": "D",
+          "text": "उसके मामा, मामी और दो छोटे भाई-बहन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ में एक मार्जारी (बिल्ली) और उसके चार शावक (बच्चे) राधिका के नए अतिथि हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "मार्जारी के कितने शावक (बच्चे) थे?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाँच"
+        },
+        {
+          "key": "B",
+          "text": "दो"
+        },
+        {
+          "key": "C",
+          "text": "तीन"
+        },
+        {
+          "key": "D",
+          "text": "चार"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "वाक्य है 'काचित् मार्जारी तस्याः चत्वारः शावकाः च'। चत्वारः का अर्थ चार है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'मार्जारी' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तोता"
+        },
+        {
+          "key": "B",
+          "text": "गाय"
+        },
+        {
+          "key": "C",
+          "text": "कुत्ता"
+        },
+        {
+          "key": "D",
+          "text": "बिल्ली"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "शब्द-सूची में 'शावकाः' का अर्थ मार्जारस्य शिशवः यानी बिल्ली के बच्चे दिया है। मार्जारी बिल्ली है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'शावकाः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिल्ली के पैर"
+        },
+        {
+          "key": "B",
+          "text": "बिल्ली का दूध"
+        },
+        {
+          "key": "C",
+          "text": "कौए के बच्चे"
+        },
+        {
+          "key": "D",
+          "text": "बिल्ली के बच्चे"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "शावक जानवर के बच्चे को कहते हैं। पाठ में यह बिल्ली के बच्चों के लिए आया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ में 'शबलः' की क्या विशेषता बताई गई है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वह सुंदर और दुबला है"
+        },
+        {
+          "key": "B",
+          "text": "वह बहुत कोमल है"
+        },
+        {
+          "key": "C",
+          "text": "वह थोड़ा मोटा है"
+        },
+        {
+          "key": "D",
+          "text": "वह चित्रवर्ण (रंग-बिरंगा) है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "शावकों का परिचय है: तन्वी सुन्दरी, मृद्वी कोमल, शबलः चित्रवर्णः और भीमः थोड़ा स्थूल।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'अहोरात्रम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुबह-शाम"
+        },
+        {
+          "key": "B",
+          "text": "केवल दिन"
+        },
+        {
+          "key": "C",
+          "text": "केवल रात"
+        },
+        {
+          "key": "D",
+          "text": "दिन-रात"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "शब्दार्थ-सारणी में अहोरात्रम् का अर्थ अहर्निशम् यानी दिन-रात दिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पृष्ठतः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऊपर से"
+        },
+        {
+          "key": "B",
+          "text": "नीचे से"
+        },
+        {
+          "key": "C",
+          "text": "पीछे से, पीछे-पीछे"
+        },
+        {
+          "key": "D",
+          "text": "आगे-आगे"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पृष्ठ का अर्थ पीठ है। पृष्ठतः यानी पीछे की ओर से।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'मन्दं मन्दम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बार-बार"
+        },
+        {
+          "key": "B",
+          "text": "जल्दी-जल्दी"
+        },
+        {
+          "key": "C",
+          "text": "धीरे-धीरे"
+        },
+        {
+          "key": "D",
+          "text": "ऊपर-ऊपर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पाठ में शावक मन्दं मन्दं (धीरे-धीरे) राधिका के पीछे आते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'वारं वारम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बार-बार"
+        },
+        {
+          "key": "B",
+          "text": "धीरे-धीरे"
+        },
+        {
+          "key": "C",
+          "text": "सदा के लिए"
+        },
+        {
+          "key": "D",
+          "text": "कभी-कभी"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'वारं वारम्' का अर्थ पुनः पुनः यानी बार-बार है। राधिका 'अतिथिदेवो भव' बार-बार दोहराती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "राधिका ने मार्जारी को क्या दिया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रोटी"
+        },
+        {
+          "key": "B",
+          "text": "दूध"
+        },
+        {
+          "key": "C",
+          "text": "मिठाई"
+        },
+        {
+          "key": "D",
+          "text": "फल"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पाठ में लिखा है 'सा मार्जार्यै क्षीरं ददाति' यानी वह बिल्ली को दूध देती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: पाठ के अनुसार भारतीय संस्कृति में अतिथि का बहुत महत्त्व है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ का आरंभ है 'भारतीयसंस्कृतौ अतिथीनां नितरां महत्त्वम् अस्ति।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: अतिथि-सेवा पाँच महायज्ञों में सम्मिलित मानी गई है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में कहा गया है कि अतिथि-सेवा पञ्चमहायज्ञों में अन्तर्भूत है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "पाठ की कथा",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: राधिका और बिल्ली के बच्चे घर की छत के ऊपर हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'गृहस्य छद्याः उपरि' का अर्थ है घर की छत के ऊपर। वहीं बिल्ली और उसके बच्चे राधिका के साथ हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch09-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 9,
+      "chapter_title": "अतिथिदेवो भव",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'दृष्ट्वा' शब्द का अर्थ 'सुनकर' होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'दृष्ट्वा' का अर्थ 'देखकर' है। जैसे 'कार्यकलापान् दृष्ट्वा' यानी गतिविधियों को देखकर।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

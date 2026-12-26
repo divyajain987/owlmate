@@ -3,9 +3,9 @@
     "grade": 6,
     "subject": "hindi",
     "chapter_no": 2,
-    "chapter_title": "व्याकरण: सर्वनाम",
-    "textbook": "Grade 6 Hindi grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
+    "chapter_title": "गोल",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
     "last_updated": "2026-12-24",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
@@ -16,32 +16,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 2,
-      "chapter_title": "व्याकरण: सर्वनाम",
-      "sub_topic": "सर्वनाम",
+      "chapter_title": "गोल",
+      "sub_topic": "लेखक परिचय",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "संज्ञा के स्थान पर प्रयोग होने वाले शब्द को क्या कहते हैं?",
+      "stem": "'गोल' पाठ के लेखक कौन हैं?",
       "options": [
         {
           "key": "A",
-          "text": "अव्यय"
+          "text": "सचिन तेंदुलकर"
         },
         {
           "key": "B",
-          "text": "सर्वनाम"
+          "text": "मेजर ध्यानचंद"
         },
         {
           "key": "C",
-          "text": "क्रिया"
+          "text": "कपिल देव"
         },
         {
           "key": "D",
-          "text": "विशेषण"
+          "text": "मिल्खा सिंह"
         }
       ],
       "correct_answer": "B",
-      "explanation": "'मोहन स्कूल गया। वह पढ़ता है।' यहाँ 'वह' मोहन की जगह आया है।",
+      "explanation": "यह पाठ मेजर ध्यानचंद की आत्मकथा का अंश है। वे हॉकी के बहुत बड़े खिलाड़ी थे।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -51,32 +51,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 2,
-      "chapter_title": "व्याकरण: सर्वनाम",
-      "sub_topic": "सर्वनाम",
+      "chapter_title": "गोल",
+      "sub_topic": "लेखक परिचय",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "इनमें से सर्वनाम कौन-सा है?",
+      "stem": "मेजर ध्यानचंद को किस नाम से जाना जाता है?",
       "options": [
         {
           "key": "A",
-          "text": "किताब"
+          "text": "दौड़ का शेर"
         },
         {
           "key": "B",
-          "text": "दौड़ना"
+          "text": "फुटबॉल का सम्राट"
         },
         {
           "key": "C",
-          "text": "वह"
+          "text": "हॉकी का जादूगर"
         },
         {
           "key": "D",
-          "text": "सुंदर"
+          "text": "क्रिकेट का राजा"
         }
       ],
       "correct_answer": "C",
-      "explanation": "'वह' किसी संज्ञा के स्थान पर आता है। 'सुंदर' विशेषण, 'किताब' संज्ञा और 'दौड़ना' क्रिया है।",
+      "explanation": "बर्लिन ओलंपिक में उनके खेलने के ढंग से प्रभावित होकर लोग उन्हें 'हॉकी का जादूगर' कहने लगे।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -86,32 +86,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 2,
-      "chapter_title": "व्याकरण: सर्वनाम",
-      "sub_topic": "पुरुष",
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की जानकारी",
       "type": "mcq",
-      "difficulty": "medium",
-      "bloom_level": "understand",
-      "stem": "'मैं' किस पुरुष का सर्वनाम है?",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सन् 1936 का ओलंपिक खेल कहाँ हुआ था, जिसमें मेजर ध्यानचंद कप्तान थे?",
       "options": [
         {
           "key": "A",
-          "text": "अन्य पुरुष"
+          "text": "टोक्यो में"
         },
         {
           "key": "B",
-          "text": "मध्यम पुरुष"
+          "text": "लंदन में"
         },
         {
           "key": "C",
-          "text": "निश्चयवाचक"
+          "text": "पेरिस में"
         },
         {
           "key": "D",
-          "text": "उत्तम पुरुष"
+          "text": "बर्लिन में"
         }
       ],
       "correct_answer": "D",
-      "explanation": "बोलने वाले के लिए प्रयुक्त सर्वनाम (मैं, हम) उत्तम पुरुष कहलाते हैं।",
+      "explanation": "सन् 1936 में जर्मनी के बर्लिन शहर में ओलंपिक हुआ। भारत ने उसमें स्वर्ण पदक जीता।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -121,32 +121,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 2,
-      "chapter_title": "व्याकरण: सर्वनाम",
-      "sub_topic": "पुरुष",
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की जानकारी",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'तुम' किस पुरुष का सर्वनाम है?",
+      "stem": "बर्लिन ओलंपिक के समय मेजर ध्यानचंद सेना में किस पद पर थे?",
       "options": [
         {
           "key": "A",
-          "text": "अन्य पुरुष"
+          "text": "सिपाही"
         },
         {
           "key": "B",
-          "text": "मध्यम पुरुष"
+          "text": "लांस नायक"
         },
         {
           "key": "C",
-          "text": "उत्तम पुरुष"
+          "text": "सूबेदार"
         },
         {
           "key": "D",
-          "text": "प्रश्नवाचक"
+          "text": "मेजर"
         }
       ],
       "correct_answer": "B",
-      "explanation": "सुनने वाले के लिए प्रयुक्त सर्वनाम (तुम, आप) मध्यम पुरुष कहलाते हैं।",
+      "explanation": "लेखक ने बताया है कि उस समय वे सेना में लांस नायक थे। 'मेजर' का पद उन्हें बाद में मिला।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -156,32 +156,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 2,
-      "chapter_title": "व्याकरण: सर्वनाम",
-      "sub_topic": "सर्वनाम के भेद",
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की जानकारी",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'कौन' किस प्रकार का सर्वनाम है?",
+      "stem": "ध्यानचंद सेना में कितने वर्ष की उम्र में भर्ती हुए?",
       "options": [
         {
           "key": "A",
-          "text": "निश्चयवाचक सर्वनाम"
+          "text": "18 वर्ष"
         },
         {
           "key": "B",
-          "text": "प्रश्नवाचक सर्वनाम"
+          "text": "16 वर्ष"
         },
         {
           "key": "C",
-          "text": "संबंधवाचक सर्वनाम"
+          "text": "25 वर्ष"
         },
         {
           "key": "D",
-          "text": "निजवाचक सर्वनाम"
+          "text": "12 वर्ष"
         }
       ],
       "correct_answer": "B",
-      "explanation": "जो सर्वनाम प्रश्न पूछने के लिए आता है, वह प्रश्नवाचक है: कौन, क्या, कब।",
+      "explanation": "पाठ में लिखा है कि 16 साल की उम्र में वे 'फर्स्ट ब्राह्मण रेजिमेंट' में साधारण सिपाही के रूप में भर्ती हुए।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -191,32 +191,242 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 2,
-      "chapter_title": "व्याकरण: सर्वनाम",
-      "sub_topic": "सर्वनाम के भेद",
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की जानकारी",
       "type": "mcq",
-      "difficulty": "hard",
-      "bloom_level": "apply",
-      "stem": "'वह खुद गया' वाक्य में 'खुद' किस प्रकार का सर्वनाम है?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "ध्यानचंद को हॉकी खेलने के लिए बार-बार कौन कहते थे?",
       "options": [
         {
           "key": "A",
-          "text": "निजवाचक सर्वनाम"
+          "text": "सूबेदार मेजर तिवारी"
         },
         {
           "key": "B",
-          "text": "प्रश्नवाचक सर्वनाम"
+          "text": "उनके पिता"
         },
         {
           "key": "C",
-          "text": "संबंधवाचक सर्वनाम"
+          "text": "ओलंपिक के अधिकारी"
         },
         {
           "key": "D",
-          "text": "अनिश्चयवाचक सर्वनाम"
+          "text": "पंजाब रेजिमेंट के कप्तान"
         }
       ],
       "correct_answer": "A",
-      "explanation": "'आप', 'खुद', 'स्वयं' जैसे शब्द कर्ता पर ज़ोर देते हैं, इसलिए निजवाचक सर्वनाम हैं।",
+      "explanation": "रेजिमेंट के सूबेदार मेजर तिवारी हॉकी के प्रेमी थे और उन्होंने ही उन्हें खेलने के लिए प्रेरित किया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की घटना",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सन् 1933 के मैच में चोट लगने के बाद ध्यानचंद ने उस खिलाड़ी से बदला कैसे लिया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उससे बात करना बंद करके"
+        },
+        {
+          "key": "B",
+          "text": "उसे मैदान से बाहर भिजवाकर"
+        },
+        {
+          "key": "C",
+          "text": "उसके सिर पर हॉकी स्टिक मारकर"
+        },
+        {
+          "key": "D",
+          "text": "एक के बाद एक छह गोल करके"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उन्होंने गुस्से में मारपीट नहीं की। उन्होंने खेल से ही जवाब दिया और झटपट छह गोल कर दिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ का संदेश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "ध्यानचंद के अनुसार सफलता के सबसे बड़े मंत्र कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भाग्य और सिफ़ारिश"
+        },
+        {
+          "key": "B",
+          "text": "आराम और मनोरंजन"
+        },
+        {
+          "key": "C",
+          "text": "धन, ताकत और प्रसिद्धि"
+        },
+        {
+          "key": "D",
+          "text": "लगन, साधना और खेल भावना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पाठ में वे कहते हैं कि उनके पास कोई खास गुरु-मंत्र नहीं है। लगन, साधना और खेल भावना ही सबसे बड़े मंत्र हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'छावनी' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खेल का मैदान"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ों का महल"
+        },
+        {
+          "key": "C",
+          "text": "ओलंपिक का स्टेडियम"
+        },
+        {
+          "key": "D",
+          "text": "सैनिकों के रहने का क्षेत्र"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "छावनी वह स्थान है जहाँ सैनिक रहते हैं और अभ्यास करते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "मेजर ध्यानचंद के जन्मदिन को भारत में किस रूप में मनाया जाता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाल दिवस"
+        },
+        {
+          "key": "B",
+          "text": "शिक्षक दिवस"
+        },
+        {
+          "key": "C",
+          "text": "गणतंत्र दिवस"
+        },
+        {
+          "key": "D",
+          "text": "राष्ट्रीय खेल दिवस"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "भारत उनके जन्मदिन को 'राष्ट्रीय खेल दिवस' के रूप में मनाता है, ताकि लोग उनके जीवन से प्रेरणा लें।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पंक्तियों का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"बुरा काम करने वाला आदमी हर समय इस बात से डरता रहता है कि उसके साथ भी बुराई की जाएगी।\" इस पंक्ति से क्या सीख मिलती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बुराई का जवाब हमेशा बुराई से देना चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "डरने वाले लोग ही अच्छे खिलाड़ी बनते हैं"
+        },
+        {
+          "key": "C",
+          "text": "बुराई करने वाले को मन में हमेशा डर बना रहता है"
+        },
+        {
+          "key": "D",
+          "text": "खेल में गुस्सा करना ज़रूरी है"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जिस खिलाड़ी ने ध्यानचंद को चोट पहुँचाई थी, वह उनके बदले के डर से घबराता रहा। बुरा करने वाले के मन में डर बना रहता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पंक्तियों का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "ध्यानचंद गेंद को गोल के पास ले जाकर किसी साथी को क्यों दे देते थे?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्योंकि कप्तान ने ऐसा कहा था"
+        },
+        {
+          "key": "B",
+          "text": "ताकि साथी को गोल करने का श्रेय मिल सके"
+        },
+        {
+          "key": "C",
+          "text": "क्योंकि वे गोल करना नहीं जानते थे"
+        },
+        {
+          "key": "D",
+          "text": "क्योंकि वे थक जाते थे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "यह उनकी खेल भावना थी। वे चाहते थे कि दूसरे खिलाड़ियों को भी गोल करने की खुशी और श्रेय मिले।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -226,39 +436,12 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 2,
-      "chapter_title": "व्याकरण: सर्वनाम",
-      "sub_topic": "सर्वनाम",
-      "type": "true_false",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "सही या गलत: 'हम' बहुवचन का सर्वनाम है।",
-      "options": [
-        {
-          "key": "A",
-          "text": "True"
-        },
-        {
-          "key": "B",
-          "text": "False"
-        }
-      ],
-      "correct_answer": "A",
-      "explanation": "'हम' एक से अधिक लोगों (मैं और दूसरे) के लिए आता है।",
-      "marks": 1,
-      "source": "pending_review",
-      "created_at": "2026-12-24"
-    },
-    {
-      "id": "g6-hin-ch02-tf-002",
-      "grade": 6,
-      "subject": "hindi",
-      "chapter_no": 2,
-      "chapter_title": "व्याकरण: सर्वनाम",
-      "sub_topic": "सर्वनाम के भेद",
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की घटना",
       "type": "true_false",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "सही या गलत: 'कोई' निश्चयवाचक सर्वनाम है।",
+      "stem": "सही या गलत: सन् 1933 के मैच में गुस्से में आकर ध्यानचंद ने ही दूसरे खिलाड़ी के सिर पर हॉकी स्टिक मारी थी।",
       "options": [
         {
           "key": "A",
@@ -270,7 +453,88 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "'कोई' किसी अनिश्चित व्यक्ति के लिए आता है, इसलिए यह अनिश्चयवाचक सर्वनाम है।",
+      "explanation": "उस मैच में दूसरी टीम के खिलाड़ी ने गुस्से में ध्यानचंद के सिर पर स्टिक मारी थी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: बर्लिन ओलंपिक में भारत को स्वर्ण पदक मिला।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में ध्यानचंद लिखते हैं कि बर्लिन ओलंपिक में हमें स्वर्ण पदक मिला।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ का संदेश",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: ध्यानचंद खेलते समय यह मानते थे कि हार या जीत केवल उनकी अपनी होती है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "वे हमेशा याद रखते थे कि हार या जीत उनकी नहीं, बल्कि पूरे देश की है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "लेखक परिचय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: भारत का सर्वोच्च खेल पुरस्कार 'खेल रत्न' मेजर ध्यानचंद के नाम पर दिया जाता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "लेखक-परिचय में बताया गया है कि यह पुरस्कार उनके नाम पर दिया जाता है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"

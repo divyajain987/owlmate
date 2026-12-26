@@ -44,6 +44,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const role = me?.role ?? null;
       if (role === "parent") setFlash("For safety, the parent area locks after 20 minutes without use. Please log in again.");
       if (role === "admin") setFlash("For safety, the owner area locks after 20 minutes without use. Please log in again.");
+      sessionStorage.removeItem("owlmate:alerts-opened");
       setMe(null);
       router.replace(loginFor(role));
     };
@@ -53,6 +54,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const logout = useCallback(async () => {
     await api.delete("/session").catch(() => undefined);
+    sessionStorage.removeItem("owlmate:alerts-opened"); // the next person to log in gets their reminders opened
     setMe(null);
     router.replace("/login/");
   }, [router]);

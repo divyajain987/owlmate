@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 203 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 277 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -84,7 +84,7 @@ tried in a browser.
 | 12 | Practice: choose how many questions in a round | ✅ | 5, 10, 20, 30, 50 or All; a random sample when there are more |
 | 13 | Emoji marks on each question: important, revisit, favourite, don't know, out of syllabus, incorrect | ✅ | Six emoji buttons on every question while practising and in the results review; a parent sees them read only |
 | 14 | "Incorrect" opens a box for detailed feedback | ✅ | Opens a box; the report goes to the owner. Short reports are refused and a student can send at most three per question |
-| 15 | The owner reads and resolves reports | ✅ | Owner's "Student reports" page: read, see the question and its answer, add a note, mark as dealt with |
+| 15 | The owner reads and decides on reports | ✅ | Owner's **Student reports** page: tabs To look at, Accepted, Rejected, Earlier. Superseded by requests 35 to 38 |
 | 16 | Progress page by subject and overall | ✅ | Overall plus one tab per subject, with the charts and tables for that subject. The parent's view has the same tabs |
 | 17 | Topic mastery by subject and overall | ✅ | Subject tab: every topic's colour. Overall tab: per subject, how many topics are strong or need practice |
 | 18 | A parent uploads an academic calendar per child (exam dates, holidays) | ✅ | Upload as CSV (a spreadsheet saved as CSV, or pasted), with a preview that names each bad row; day/month/year dates. A PDF or photo of a calendar ⬜ (needs OCR) |
@@ -92,23 +92,36 @@ tried in a browser.
 | 20 | Parents can enter holidays | ✅ | Holidays and other dates, for one child or every child |
 | 21 | Students can view the calendar | ✅ | Read only, in the student's **Study plan** page |
 | 22 | Reminders to parent and child before an exam, and when the student hasn't prepared or practised enough | 🟡 | Email ✅: 7, 3, 1 days and the day before, plus "needs practice" messages (rules in the README). WhatsApp via Twilio is written and tested with a stand-in but **not tried on a real account**. The child gets in-app reminders only: children have no email or phone |
-| 23 | The same alerts shown inside the app when a parent or child logs in | ✅ | A reminders box at the top of every page after login, for parent and child |
+| 23 | The same alerts shown inside the app when a parent or child logs in | ✅ | A bell beside the person's name on every page, with a count of waiting reminders. The list opens by itself once after logging in. A parent can snooze or turn off an exam's reminders from it |
 | 24 | From the email or WhatsApp message: snooze, or turn off, until the event has passed | 🟡 | Works: snooze 1, 3 or 7 days or turn off, from the email, the WhatsApp message or the app. The link only opens from a phone if the phone can reach this Mac (README, Reminders). Reminders go out only while the app is running |
 | 25 | A rewards system for students | ⬜ | Needs a design conversation first |
+| 26 | Upload a syllabus with each exam, so reminders say what is practised, what is left and what went badly | ✅ | Paste text or upload a text file or a text PDF; chapters are matched without AI and the parent confirms; lines that match nothing are shown. Reminders and a "How prepared are they?" view (parent) and "How ready am I?" (student) list each chapter as not started, needs work (under 60% right), still to finish, or done. A photo or scanned syllabus ⬜ (needs OCR) |
+| 27 | Content Library: use the computer's camera to take pictures, as well as uploading files | ✅ | A "Use the camera" button on every upload form (owner and parent), taking one picture per page; several pictures become the pages of one paper. Tried in a browser with a stand-in camera (this computer's real camera was not tried). Where a browser can't open the camera, the phone's or computer's own camera app is used instead. Pictures are stored as "needs OCR" until request 31 |
+| 28 | Owner picks the grade and subject for what is uploaded | ✅ | Grade and subject pickers on every upload; a parent must choose both |
+| 29 | A specific way to upload previous-year papers and worksheets | ✅ | "Previous-year or question paper" and "Worksheet" uploads take the year, exam name, school, total marks and whether answers are included. Several files or pictures are kept together as pages |
+| 30 | A parent can ask to add to the Content Library; the owner decides who may | ✅ | A parent asks on their **Content library** page (they can add papers, worksheets, PDF books and notes); the owner approves, declines, or stops access on **Library access** |
+| 31 | Read the papers: extract the questions, judge their difficulty, learn how they are worded and marked | ⬜ | Needs OCR for scans and photos, and AI (a Claude API key you enter yourself), measured against papers you mark by hand first |
+| 32 | Put the extracted questions into the question bank by difficulty | ⬜ | They would enter as drafts, and only go live when the owner approves them |
+| 33 | Later: make more questions and sample papers in the same style and marking | ⬜ | Depends on 31 and 32 |
+| 34 | Ask the parent for consent before the feature works: their data may be used to improve the question bank and the app's learning. Save the answer, so the owner can decide who has access | ✅ | The parent must tick two boxes (they may share the papers; OwlMate may use them to improve the question bank and its learning). The app saves the answer, the date, the version and the exact wording, plus a history of every step, so the owner can see it later. Nothing can be shared until the parent agrees and the owner approves. A parent can withdraw at any time; if the wording changes, they are asked again |
+| 35 | When a child marks a question incorrect or out of syllabus, it goes to the owner with all the details: grade, school, board, subject, the question's level, the topics and difficulty the child had chosen, any exam syllabus, and the child's words | ✅ | Saved as a snapshot at that moment. If the child marked it from the results page, the same details are included |
+| 36 | The owner accepts or rejects the feedback, and the question bank learns from it | ✅ | Accept: the question leaves practice for everyone until the owner corrects it (editing its text puts it back) or puts it back by hand; the same kind of report from other students on that question is closed with it. Reject: nothing changes. Every decision is kept with its reason. Learning is limited to this for now: accepted reports are not yet used to write new questions (needs part 2 of request 31) |
+| 37 | The owner is notified when this happens, in the app and by email | ✅ | A bell beside the owner's name, and an email with the same details (at most 5 an hour; the rest wait and are counted in the next email). Needs email set up |
+| 38 | The student is notified in the app: that the report was sent, and what the owner decided | ✅ | In the bell beside their name, with the owner's note |
 
 ### The question bank request
 
 | Piece | Status | Notes |
 |---|---|---|
 | Grade 6 books received (Maths, Science, Social Science, English, Hindi, Sanskrit) | ✅ | Kept outside git; Maths, Science, Social Science and English extract cleanly |
-| Hindi and Sanskrit text from the books | ⬜ | The extracted text is garbled (old font encoding); needs reading the pages as images |
+| Hindi and Sanskrit text from the books | ✅ | The extracted text is garbled (old font encoding), so the pages were turned into pictures and read one by one |
 | Skill map: skills, difficulty guide, common wrong ideas, target counts | 🟡 | **Maths done: 69 skills, 3,035 target questions**, checked by the app. Other five subjects ⬜ |
 | Questions tagged to skills and wrong options tagged with the mistake behind them | 🟡 | Format and checks built and tested; no question uses them yet |
 | Maths questions made by program (answers right by construction) | ⬜ | |
 | Questions written from book text for the other subjects | ⬜ | Needs a Claude API key you enter yourself |
 | Automatic checks (duplicates, independent solver, reading level) | ⬜ | |
 | Sampled owner review with an error-rate bar | ⬜ | Replaces approving in bulk |
-| English, Hindi and Sanskrit questions re-done from the real lessons | ⬜ | The 192 drafted so far are grammar topics, not the books' lessons |
+| English, Hindi and Sanskrit questions re-done from the real lessons | 🟡 | Hindi (13 lessons of *Malhar*) and Sanskrit (16 lessons of *Deepakam*) are done, about 16 questions each. English ⬜: its 64 drafted questions are still grammar topics. All new questions await the owner's review |
 | Richer answer logging (time taken, hints, option chosen) | ⬜ | Needed to tune difficulty from real answers |
 
 ## Phase 1: Foundation (question bank and MCQ practice)
@@ -157,8 +170,8 @@ paper can be generated for chosen chapters and downloaded.
 
 | Feature | Status | Where | Notes |
 |---|---|---|---|
-| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), approved in bulk and live. English, Hindi and Sanskrit don't follow the books' lessons. See `data/grade6/DRAFTS.md` |
-| Sanskrit papers | 🟡 | Local | Eight basics chapters drafted (alphabet, numbers, pronouns, verbs, cases, vocabulary, gender and number, question words). Real school papers ⬜ |
+| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), approved in bulk and live. Hindi and Sanskrit have since been redone from the books' lessons (947 questions in 89 chapters in all, all awaiting review); English still doesn't follow the book. See `data/grade6/DRAFTS.md` |
+| Sanskrit papers | 🟡 | Local | The 16 lessons of the book are drafted as questions (chapters 1 to 16), and the earlier eight basics chapters moved to 17 to 24. Real school papers ⬜ |
 | `fill_blank` and `match` question types | ⬜ | Local | Deterministic grading, no AI |
 | Mastery scores | 🟡 | Local | "Mastered" = latest answer was right. Not yet a 0–100% score per sub-topic |
 | Mastery scores in the cloud DB | 🟡 | Cloud | `mastery_scores` table and a `/mastery` route exist |
@@ -246,6 +259,8 @@ AI-written questions never reach students until a person approves them.
 | Skill map for Maths, and the checks that tie questions to it | ✅ |
 | Topic-list matching (no AI) | ✅ |
 | Academic calendar, exam reminders and alerts (inside Study plan) | ✅ |
+| Exam syllabus with a chapter-by-chapter preparation view | ✅ |
+| Parents adding to the content library: consent, owner approval, camera and paper uploads | ✅ |
 | Practice over several topics with difficulty, count and random order | ✅ |
 | Emoji marks and mistake reports, with the owner's reports page | ✅ |
 | Progress and mastery by subject | ✅ |

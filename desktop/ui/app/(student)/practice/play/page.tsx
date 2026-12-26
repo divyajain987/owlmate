@@ -164,6 +164,7 @@ export default function PlayPage() {
         <QuestionMarks
           key={q.id}
           questionId={q.id}
+          roundId={roundId}
           marks={marks[q.id] ?? []}
           onChange={(m) => setMarks((all) => ({ ...all, [q.id]: m }))}
         />

@@ -3,9 +3,9 @@
     "grade": 6,
     "subject": "hindi",
     "chapter_no": 1,
-    "chapter_title": "व्याकरण: संज्ञा",
-    "textbook": "Grade 6 Hindi grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
+    "chapter_title": "मातृभूमि",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 17,
     "last_updated": "2026-12-24",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
@@ -16,32 +16,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 1,
-      "chapter_title": "व्याकरण: संज्ञा",
-      "sub_topic": "संज्ञा के भेद",
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "कवि परिचय",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'राम' किस प्रकार की संज्ञा है?",
+      "stem": "'मातृभूमि' कविता के कवि कौन हैं?",
       "options": [
         {
           "key": "A",
-          "text": "जातिवाचक संज्ञा"
+          "text": "महादेवी वर्मा"
         },
         {
           "key": "B",
-          "text": "भाववाचक संज्ञा"
+          "text": "मैथिलीशरण गुप्त"
         },
         {
           "key": "C",
-          "text": "समूहवाचक संज्ञा"
+          "text": "रामधारी सिंह दिनकर"
         },
         {
           "key": "D",
-          "text": "व्यक्तिवाचक संज्ञा"
+          "text": "सोहनलाल द्विवेदी"
         }
       ],
       "correct_answer": "D",
-      "explanation": "किसी विशेष व्यक्ति, स्थान या वस्तु के नाम को व्यक्तिवाचक संज्ञा कहते हैं।",
+      "explanation": "यह कविता सोहनलाल द्विवेदी ने लिखी है। उनकी लेखनी का सबसे प्रिय विषय 'देशभक्ति' था।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -51,32 +51,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 1,
-      "chapter_title": "व्याकरण: संज्ञा",
-      "sub_topic": "संज्ञा के भेद",
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "कविता का भाव",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'बचपन' शब्द में कौन-सी संज्ञा है?",
+      "stem": "'मातृभूमि' कविता में मुख्य रूप से किसके प्रति प्रेम प्रकट किया गया है?",
       "options": [
         {
           "key": "A",
-          "text": "व्यक्तिवाचक संज्ञा"
+          "text": "अपने गाँव के प्रति"
         },
         {
           "key": "B",
-          "text": "द्रव्यवाचक संज्ञा"
+          "text": "किसी एक नदी के प्रति"
         },
         {
           "key": "C",
-          "text": "जातिवाचक संज्ञा"
+          "text": "अपने विद्यालय के प्रति"
         },
         {
           "key": "D",
-          "text": "भाववाचक संज्ञा"
+          "text": "अपने देश भारत के प्रति"
         }
       ],
       "correct_answer": "D",
-      "explanation": "जिस शब्द से किसी भाव, गुण या अवस्था का बोध हो, उसे भाववाचक संज्ञा कहते हैं।",
+      "explanation": "कविता में हिमालय, नदियों, झरनों और महापुरुषों का वर्णन करके भारत के प्रति प्रेम और गर्व दिखाया गया है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -86,32 +86,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 1,
-      "chapter_title": "व्याकरण: संज्ञा",
-      "sub_topic": "संज्ञा के भेद",
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'सेना' किस प्रकार की संज्ञा है?",
+      "stem": "'त्रिवेणी' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "द्रव्यवाचक संज्ञा"
+          "text": "तीन गाँवों का समूह"
         },
         {
           "key": "B",
-          "text": "व्यक्तिवाचक संज्ञा"
+          "text": "तीन पर्वतों की चोटी"
         },
         {
           "key": "C",
-          "text": "समूहवाचक संज्ञा"
+          "text": "तीन नदियों की मिली हुई धारा"
         },
         {
           "key": "D",
-          "text": "भाववाचक संज्ञा"
+          "text": "तीन रंगों का झंडा"
         }
       ],
       "correct_answer": "C",
-      "explanation": "जिससे एक ही प्रकार के लोगों या वस्तुओं के समूह का बोध हो, वह समूहवाचक संज्ञा है।",
+      "explanation": "त्रिवेणी का अर्थ है तीन नदियों का संगम, जैसे गंगा, यमुना और सरस्वती का मिलन।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -121,32 +121,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 1,
-      "chapter_title": "व्याकरण: संज्ञा",
-      "sub_topic": "संज्ञा के भेद",
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "इनमें से जातिवाचक संज्ञा कौन-सी है?",
+      "stem": "'नित सिंधु झूमता है' में 'सिंधु' का अर्थ क्या है?",
       "options": [
         {
           "key": "A",
-          "text": "दिल्ली"
+          "text": "आकाश"
         },
         {
           "key": "B",
-          "text": "गंगा"
+          "text": "पर्वत"
         },
         {
           "key": "C",
-          "text": "मोहन"
+          "text": "बादल"
         },
         {
           "key": "D",
-          "text": "लड़का"
+          "text": "समुद्र"
         }
       ],
       "correct_answer": "D",
-      "explanation": "जिससे पूरी जाति का बोध हो, वह जातिवाचक संज्ञा है। गंगा, दिल्ली और मोहन विशेष नाम हैं।",
+      "explanation": "यहाँ 'सिंधु' का अर्थ समुद्र है। यह एक नदी का नाम भी है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -156,32 +156,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 1,
-      "chapter_title": "व्याकरण: संज्ञा",
-      "sub_topic": "संज्ञा के भेद",
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'सोना' (धातु) किस प्रकार की संज्ञा है?",
+      "stem": "'मलय पवन' किसे कहते हैं?",
       "options": [
         {
           "key": "A",
-          "text": "व्यक्तिवाचक संज्ञा"
+          "text": "हिमालय से आने वाली बर्फ़ीली ठंडी हवा"
         },
         {
           "key": "B",
-          "text": "समूहवाचक संज्ञा"
+          "text": "समुद्र से उठने वाला भयंकर तूफ़ान"
         },
         {
           "key": "C",
-          "text": "द्रव्यवाचक संज्ञा"
+          "text": "दक्षिण भारत के मलय पर्वत से आने वाली सुगंधित हवा"
         },
         {
           "key": "D",
-          "text": "भाववाचक संज्ञा"
+          "text": "राजस्थान के रेगिस्तान से आने वाली गर्म लू"
         }
       ],
       "correct_answer": "C",
-      "explanation": "जिससे किसी पदार्थ या द्रव्य का बोध हो, वह द्रव्यवाचक संज्ञा है, जैसे सोना, चाँदी, दूध।",
+      "explanation": "मलय पर्वत से चलने वाली सुगंधित और ठंडी वायु को 'मलय पवन' कहते हैं। कविता में वह तन-मन सँवारती है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -191,32 +191,277 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 1,
-      "chapter_title": "व्याकरण: संज्ञा",
-      "sub_topic": "संज्ञा के भेद",
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "कविता की पंक्तियाँ",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "इनमें से व्यक्तिवाचक संज्ञा कौन-सी है?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता के अनुसार 'वंशी पुनीत गीता' किसने सुनाई?",
       "options": [
         {
           "key": "A",
-          "text": "शहर"
+          "text": "सीता ने"
         },
         {
           "key": "B",
-          "text": "हिमालय"
+          "text": "श्रीकृष्ण ने"
         },
         {
           "key": "C",
-          "text": "पर्वत"
+          "text": "श्रीराम ने"
         },
         {
           "key": "D",
-          "text": "नदी"
+          "text": "गौतम बुद्ध ने"
         }
       ],
       "correct_answer": "B",
-      "explanation": "हिमालय एक विशेष पर्वत का नाम है। पर्वत, नदी और शहर सामान्य नाम हैं।",
+      "explanation": "'श्रीकृष्ण ने सुनाई, वंशी पुनीत गीता' पंक्ति में बताया गया है कि गीता श्रीकृष्ण ने सुनाई।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता में 'रघुपति' किसे कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्रीकृष्ण को"
+        },
+        {
+          "key": "B",
+          "text": "श्रीरामचंद्र को"
+        },
+        {
+          "key": "C",
+          "text": "गौतम बुद्ध को"
+        },
+        {
+          "key": "D",
+          "text": "राजा जनक को"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "रघुपति श्रीरामचंद्र का एक नाम है। वे राजा दशरथ के पुत्र थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "कविता की पंक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'जग को दया सिखाई, जग को दिया दिखाया' पंक्ति में किसकी बात की गई है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रघुपति की"
+        },
+        {
+          "key": "B",
+          "text": "कवि की स्वयं की"
+        },
+        {
+          "key": "C",
+          "text": "श्रीकृष्ण की"
+        },
+        {
+          "key": "D",
+          "text": "गौतम बुद्ध की"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'गौतम ने जन्म लेकर जिसका सुयश बढ़ाया' के बाद ये पंक्तियाँ गौतम बुद्ध के बारे में हैं, जिन्होंने दया का रास्ता दिखाया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्द-रचना",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पग पग' शब्द-युग्म का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हर कदम पर"
+        },
+        {
+          "key": "B",
+          "text": "बहुत दूर"
+        },
+        {
+          "key": "C",
+          "text": "एक ही कदम पर"
+        },
+        {
+          "key": "D",
+          "text": "धीरे-धीरे"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'पग' का अर्थ कदम है। दो बार आने पर 'पग पग' का अर्थ 'हर कदम पर' होता है, जैसे घर-घर, देश-देश।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्द-रचना",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'घर-घर' शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत बड़ा घर"
+        },
+        {
+          "key": "B",
+          "text": "हर घर में"
+        },
+        {
+          "key": "C",
+          "text": "एक ही घर में"
+        },
+        {
+          "key": "D",
+          "text": "किसी का घर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "एक ही शब्द के दो बार आने से 'हर' का भाव आता है: घर-घर यानी हर घर में।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्द-रचना",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "इनमें से कौन-सा शब्द 'भूमि' से नहीं बना है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "युद्धभूमि"
+        },
+        {
+          "key": "B",
+          "text": "जन्मदिन"
+        },
+        {
+          "key": "C",
+          "text": "कर्मभूमि"
+        },
+        {
+          "key": "D",
+          "text": "जन्मभूमि"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जन्मभूमि, कर्मभूमि और युद्धभूमि में 'भूमि' जुड़ा है। 'जन्मदिन' में 'दिन' जुड़ा है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्द-रचना",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'मातृभूमि' शब्द में 'मातृ' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मित्र"
+        },
+        {
+          "key": "B",
+          "text": "पिता"
+        },
+        {
+          "key": "C",
+          "text": "देश"
+        },
+        {
+          "key": "D",
+          "text": "माता"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "मातृभूमि का अर्थ है माता के समान भूमि। 'मातृ' का अर्थ माता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "मात्रा का महत्त्व",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'दया' और 'दिया' शब्दों से हमें क्या पता चलता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मात्राओं से अर्थ पर कोई असर नहीं पड़ता"
+        },
+        {
+          "key": "B",
+          "text": "दोनों शब्द केवल कविता में आते हैं"
+        },
+        {
+          "key": "C",
+          "text": "एक मात्रा बदलने से शब्द का अर्थ पूरी तरह बदल जाता है"
+        },
+        {
+          "key": "D",
+          "text": "दोनों शब्दों का अर्थ एक ही है"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'दया' का अर्थ करुणा है और 'दिया' का अर्थ दिया हुआ। केवल एक मात्रा के अंतर से अर्थ बदल गया।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -226,12 +471,12 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 1,
-      "chapter_title": "व्याकरण: संज्ञा",
-      "sub_topic": "संज्ञा",
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "कवि परिचय",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: किसी व्यक्ति, वस्तु या स्थान के नाम को संज्ञा कहते हैं।",
+      "stem": "सही या गलत: सोहनलाल द्विवेदी की लेखनी का सबसे प्रिय विषय 'देशभक्ति' था।",
       "options": [
         {
           "key": "A",
@@ -243,7 +488,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "संज्ञा नाम बताने वाला शब्द है, जैसे मीरा, किताब, जयपुर।",
+      "explanation": "कवि-परिचय के अनुसार उन्हें भारत के गौरव का गान करना बहुत प्रिय था।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -253,12 +498,39 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 1,
-      "chapter_title": "व्याकरण: संज्ञा",
-      "sub_topic": "संज्ञा के भेद",
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: हिमालय भारत की उत्तरी सीमा पर फैली पर्वत-माला है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "हिमालय भारत की उत्तरी सीमा पर फैला पर्वतों का सिलसिला है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्दार्थ",
       "type": "true_false",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "सही या गलत: 'मिठास' जातिवाचक संज्ञा है।",
+      "stem": "सही या गलत: कविता में 'सीता' को राजा दशरथ की पुत्री बताया गया है।",
       "options": [
         {
           "key": "A",
@@ -270,7 +542,34 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "'मिठास' एक गुण का नाम है, इसलिए यह भाववाचक संज्ञा है।",
+      "explanation": "सीता राजा जनक की पुत्री थीं, इसीलिए उन्हें जानकी भी कहते हैं। दशरथ श्रीराम के पिता थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "कविता की रचना",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: कविता में 'यमुन' शब्द लय और सुंदरता बढ़ाने के लिए 'यमुना' को थोड़ा बदलकर लिखा गया है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कवि कभी-कभी कविता की लय बढ़ाने के लिए शब्दों को थोड़ा बदल देते हैं।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"

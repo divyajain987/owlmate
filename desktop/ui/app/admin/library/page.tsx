@@ -4,13 +4,14 @@ import { useEffect, useRef, useState } from "react";
 import { Download, ExternalLink, Trash2 } from "lucide-react";
 import { api } from "@/lib/api";
 import { formValues, useSubmit } from "@/lib/forms";
+import { PaperUploadForm } from "@/components/paper-upload";
 import type { Source, SourceStatus } from "@/lib/types";
 import {
   Alert, Badge, Button, Card, EmptyState, FormError, Loading, PageHeader, SectionTitle, SelectField, TextField,
 } from "@/components/ui";
 
 const KINDS: [string, string][] = [
-  ["textbook", "Textbook"], ["question_paper", "Question paper"], ["worksheet", "Worksheet"], ["notes", "Notes"],
+  ["textbook", "Textbook"], ["question_paper", "Previous-year or question paper"], ["worksheet", "Worksheet"], ["notes", "Notes"],
 ];
 const SUBJECTS: [string, string][] = [
   ["social-science", "Social Science"], ["science", "Science"], ["maths", "Maths"],
@@ -42,9 +43,7 @@ export default function LibraryPage() {
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [confirming, setConfirming] = useState<number | null>(null);
-  const fileForm = useSubmit();
   const linkForm = useSubmit();
-  const fileRef = useRef<HTMLFormElement>(null);
   const linkRef = useRef<HTMLFormElement>(null);
 
   const reload = () => api.get<Source[]>("/admin/library").then(setItems).catch((e) => setError(e.message));
@@ -76,33 +75,18 @@ export default function LibraryPage() {
 
       <div className="grid gap-4 lg:grid-cols-2">
         <Card>
-          <h2 className="mb-1 font-semibold text-slate-900">Upload a file</h2>
-          <p className="mb-4 text-xs text-slate-500">PDF, PNG, JPG or plain text, up to 60 MB. The file's real type is checked, not just its name.</p>
-          <form ref={fileRef} noValidate onSubmit={(ev) => {
-            ev.preventDefault();
-            const data = new FormData(ev.currentTarget);
-            setNotice("");
-            fileForm.submit(async () => {
-              const item = await api.upload<Source>("/admin/library/files", data);
-              fileRef.current?.reset();
-              setNotice(`“${item.title}” added. ${STATUS[item.status].label}.`);
+          <h2 className="mb-1 font-semibold text-slate-900">Upload files or take pictures</h2>
+          <p className="mb-4 text-xs text-slate-500">PDF, PNG, JPG or plain text, up to 60 MB each. The file's real type is checked, not just its name. Choose the grade and subject so it can be found later.</p>
+          <PaperUploadForm
+            endpoint="/admin/library/files"
+            kinds={KINDS}
+            defaultKind="textbook"
+            requireClass={false}
+            onUploaded={async (items) => {
+              setNotice(items.length === 1 ? `“${items[0].title}” added. ${STATUS[items[0].status].label}.` : `${items.length} files added as the pages of one paper.`);
               await reload();
-            });
-          }}>
-            <div className="mb-4">
-              <label htmlFor="file" className="mb-1 block text-sm font-medium text-slate-800">File</label>
-              <input id="file" name="file" type="file" required accept=".pdf,.png,.jpg,.jpeg,.txt,application/pdf,image/png,image/jpeg,text/plain"
-                     aria-invalid={fileForm.fields.file ? true : undefined}
-                     className="block w-full text-sm text-slate-700 file:mr-3 file:rounded-lg file:border-0 file:bg-slate-100 file:px-3 file:py-2 file:text-sm file:font-semibold hover:file:bg-slate-200" />
-              {fileForm.fields.file && <p role="alert" className="mt-1 text-xs font-medium text-rose-600">{fileForm.fields.file}</p>}
-            </div>
-            <SelectField name="kind" label="What is it?" options={KINDS} defaultValue="textbook" required error={fileForm.fields.kind} />
-            <TextField name="title" label="Title" optional error={fileForm.fields.title} hint="Leave blank to use the file name." />
-            <ClassFields fields={fileForm.fields} />
-            <TextField name="notes" label="Notes" optional error={fileForm.fields.notes} />
-            <FormError message={fileForm.message} fields={fileForm.fields} />
-            <Button type="submit" loading={fileForm.busy}>Upload</Button>
-          </form>
+            }}
+          />
         </Card>
 
         <Card>
@@ -149,7 +133,16 @@ export default function LibraryPage() {
                     {it.chapter_no && <span>Chapter {it.chapter_no}</span>}
                     {it.pages ? <span>{it.pages} page{it.pages === 1 ? "" : "s"}</span> : null}
                     {it.bytes ? <span>{size(it.bytes)}</span> : null}
+                    {it.via === "camera" && <Badge>Camera{it.page_no ? `, page ${it.page_no}` : ""}</Badge>}
+                    {it.from_parent && <Badge tone="amber">Shared by {it.from_parent}</Badge>}
                   </p>
+                  {(it.exam_year || it.exam_name || it.school || it.total_marks || it.has_answer_key !== null) && (
+                    <p className="mt-1 text-xs text-slate-600">
+                      {[it.exam_name, it.exam_year, it.school, it.total_marks ? `${it.total_marks} marks` : null,
+                        it.has_answer_key === null ? null : it.has_answer_key ? "answers included" : "no answers"]
+                        .filter(Boolean).join(" · ")}
+                    </p>
+                  )}
                   {it.file_name && <p className="mt-1 truncate text-xs text-slate-500">{it.file_name}</p>}
                   {it.url && <p className="mt-1 break-all text-xs text-slate-500">{it.url}</p>}
                   {it.notes && <p className="mt-1 text-sm text-slate-600">{it.notes}</p>}

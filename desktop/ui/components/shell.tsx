@@ -9,7 +9,7 @@ import { useAuth, useRequireRole } from "@/lib/auth";
 import { takeFlash } from "@/lib/flash";
 import { gradeLabel } from "@/lib/format";
 import { Alert, Loading } from "./ui";
-import { AlertsBanner } from "./alerts";
+import { AlertsBell } from "./alerts";
 
 interface NavItem { href: string; label: string; soon?: boolean }
 
@@ -26,12 +26,14 @@ const ADMIN_NAV: NavItem[] = [
   { href: "/admin/review/", label: "Review questions" },
   { href: "/admin/reports/", label: "Student reports" },
   { href: "/admin/library/", label: "Content library" },
+  { href: "/admin/sharing/", label: "Library access" },
 ];
 
 const PARENT_NAV: NavItem[] = [
   { href: "/parent/", label: "My family" },
   { href: "/parent/papers/", label: "Papers", soon: true },
   { href: "/parent/study-plans/", label: "Study plan" },
+  { href: "/parent/content-library/", label: "Content library" },
   { href: "/parent/answer-sheets/", label: "Answer sheets", soon: true },
   { href: "/parent/account/", label: "Account" },
 ];
@@ -83,6 +85,7 @@ export function AppShell({ role, children }: { role: "parent" | "child" | "admin
               <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-700">{who.badge}</span>
               <span className="font-medium text-slate-800">{who.name}</span>
             </span>
+            <AlertsBell role={role} />
             <button
               onClick={logout}
               className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 font-medium text-slate-700 hover:bg-slate-100"
@@ -116,7 +119,6 @@ export function AppShell({ role, children }: { role: "parent" | "child" | "admin
       <main className="mx-auto max-w-5xl px-4 py-8">
         <Suspense fallback={<Loading />}>
           <FlashBanner />
-          {role !== "admin" && <AlertsBanner role={role} />}
           {children}
         </Suspense>
       </main>

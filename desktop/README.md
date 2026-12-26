@@ -88,6 +88,12 @@ Exams in the Study plan calendar trigger reminders, for the parent and the child
 - **Where:** inside the app when a parent or child logs in (always); by email to the parent (on by
   default); by WhatsApp to the parent (off until set up). A child has no email or phone of their own, so
   their reminders are in the app only.
+- **The syllabus:** when adding an exam, a parent can paste or upload its syllabus (a text file, or a PDF
+  that has real text; photos and scans can't be read yet). The chapters it names are matched without AI
+  and the parent confirms them. Reminders then list each chapter as *not started*, *needs work* (under
+  60% right after at least 3 tried), *still to finish* or *done and going well*, and a weak or untouched
+  chapter close to the exam is enough to send a "needs more practice" reminder. The same breakdown is on
+  the exam's "How prepared are they?" button (parents) and "How ready am I?" (students).
 - **Snooze or turn off:** every email and WhatsApp message has a link, and the same choice is in the app.
   Snoozing (1 day, 3 days, a week) or turning off covers the app, email and WhatsApp for that exam, for
   parent and child, until the exam is over.
@@ -108,6 +114,45 @@ turn off one exam's reminders; they can't log anyone in. A tunnel or the cloud v
 sends its join phrase from their phone. A real sender needs a WhatsApp Business setup and approved message
 templates, and costs money per message. This is written and tested with a stand-in, **not tried against a
 real Twilio account**. A parent's phone number is sent to Twilio only if WhatsApp is on and configured.
+
+## When a student reports a question
+
+A student can mark a question as **incorrect** (with words) or **not in the syllabus**. The report goes to
+the owner with what they need to judge it: the student's grade, section, school and board, the question's
+subject, chapter, topic and level, what the student had chosen to practise (topics, difficulty, how many),
+their answer, any upcoming exam syllabus that covers the chapter, and what they wrote.
+
+- **The owner is told** by the bell beside their name and by email (at most 5 emails an hour; reports that
+  wait are counted in the next one). A student gets "Your report was sent" in their own bell.
+- **The owner decides** on **Student reports**. *Accept* takes the question out of practice for everyone,
+  until its text is edited (it comes back by itself) or the owner clicks "Put the question back in
+  practice". Other students' open reports of the same kind on that question are closed with it. *Reject*
+  keeps the question. Either way the student is told, with the owner's note.
+- A parent never sees these reports; they are between the student and the owner.
+
+## Parents adding to the content library
+
+A parent can add learning material to the content library: previous-year papers, worksheets, books as PDFs
+and notes, as files or as pictures taken with the camera. It is switched off for a parent until two things happen:
+
+1. **The parent agrees.** On **Content library** (the parent's menu) they read what OwlMate may do with what they share (add new
+   questions to the question bank, and learn how questions are worded, how hard they are and how they are
+   marked, so it can make more questions and sample papers) and tick two boxes. The app saves their answer,
+   the date, the version and the exact wording, and every later step (approved, withdrawn, agreed again).
+2. **The owner approves.** On **Library access** the owner sees each request with the saved wording and
+   approves it, declines it, or stops sharing later. A parent can withdraw their consent at any time.
+
+If the wording changes (`owlmate_local/consent.py`, the `VERSION` line), parents who agreed to the old
+wording are asked again before they can share more.
+
+Uploads (parents' and the owner's) take the grade and subject, and for a paper or worksheet its year, exam,
+school, total marks and whether answers are included. A parent's files are visible only to the owner and
+are kept in `desktop/var/library`, which is never uploaded to GitHub. Photos need OCR before they can be
+read, which isn't built yet; so far the app stores them and marks them "needs OCR". **Reading papers,
+finding their questions and difficulty, and making new questions from them is not built yet.**
+
+The camera needs a secure page: `http://127.0.0.1` and `localhost` count, a plain `http://192.168...`
+address does not. In that case the buttons use the phone's or computer's own camera app instead.
 
 ## Accounts: the owner, parents and children
 

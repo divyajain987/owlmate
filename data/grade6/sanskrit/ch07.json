@@ -3,9 +3,9 @@
     "grade": 6,
     "subject": "sanskrit",
     "chapter_no": 7,
-    "chapter_title": "लिङ्गम् और वचनम्",
-    "textbook": "Grade 6 Sanskrit basics (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
+    "chapter_title": "शूराः वयं धीराः वयम्",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
     "last_updated": "2026-12-24",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
@@ -16,32 +16,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 7,
-      "chapter_title": "लिङ्गम् और वचनम्",
-      "sub_topic": "लिङ्ग",
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "गीत की जानकारी",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'बालकः' किस लिङ्ग का शब्द है?",
+      "stem": "'शूरा वयं धीरा वयम्' गीत में 'वयम्' किनके लिए प्रयुक्त है?",
       "options": [
         {
           "key": "A",
-          "text": "उभयलिङ्ग"
+          "text": "विदेशी यात्रियों के लिए"
         },
         {
           "key": "B",
-          "text": "पुल्लिङ्ग"
+          "text": "भारतीयों के लिए"
         },
         {
           "key": "C",
-          "text": "स्त्रीलिङ्ग"
+          "text": "केवल शिक्षक के लिए"
         },
         {
           "key": "D",
-          "text": "नपुंसकलिङ्ग"
+          "text": "केवल एक बालक के लिए"
         }
       ],
       "correct_answer": "B",
-      "explanation": "बालक (लड़का) पुल्लिङ्ग है।",
+      "explanation": "पाठ के संवाद में उत्तर दिया गया है: 'वयं भारतीयाः शूराः वीराः च स्मः।' यानी 'हम भारतीय शूर और वीर हैं।'",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -51,32 +51,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 7,
-      "chapter_title": "लिङ्गम् और वचनम्",
-      "sub_topic": "लिङ्ग",
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'लता' किस लिङ्ग का शब्द है?",
+      "stem": "'शूराः' शब्द का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "नपुंसकलिङ्ग"
+          "text": "सुंदर, आकर्षक"
         },
         {
           "key": "B",
-          "text": "पुल्लिङ्ग"
+          "text": "धनी, समृद्ध"
         },
         {
           "key": "C",
-          "text": "उभयलिङ्ग"
+          "text": "चतुर, चालाक"
         },
         {
           "key": "D",
-          "text": "स्त्रीलिङ्ग"
+          "text": "वीर, पराक्रमी"
         }
       ],
       "correct_answer": "D",
-      "explanation": "लता (बेल) स्त्रीलिङ्ग है।",
+      "explanation": "शब्दार्थ-सारणी में 'शूराः' का अर्थ 'वीराः' (पराक्रमी) दिया गया है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -86,32 +86,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 7,
-      "chapter_title": "लिङ्गम् और वचनम्",
-      "sub_topic": "लिङ्ग",
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'फलम्' किस लिङ्ग का शब्द है?",
+      "stem": "'दृढमानसाः' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "पुल्लिङ्ग"
+          "text": "कोमल मन वाले"
         },
         {
           "key": "B",
-          "text": "नपुंसकलिङ्ग"
+          "text": "दृढ़ मन वाले"
         },
         {
           "key": "C",
-          "text": "स्त्रीलिङ्ग"
+          "text": "चंचल मन वाले"
         },
         {
           "key": "D",
-          "text": "उभयलिङ्ग"
+          "text": "उदास मन वाले"
         }
       ],
       "correct_answer": "B",
-      "explanation": "फलम् (फल) नपुंसकलिङ्ग है। संस्कृत में तीन लिङ्ग होते हैं।",
+      "explanation": "दृढ का अर्थ पक्का है और मानस का अर्थ मन, इसलिए दृढमानसाः का अर्थ है पक्के इरादे वाले।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -121,32 +121,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 7,
-      "chapter_title": "लिङ्गम् और वचनम्",
-      "sub_topic": "वचन",
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "संस्कृत में कितने वचन होते हैं?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'गतलालसाः' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "दो"
+          "text": "लालच से भरे हुए"
         },
         {
           "key": "B",
-          "text": "पाँच"
+          "text": "बहुत गरीब"
         },
         {
           "key": "C",
-          "text": "तीन (एकवचन, द्विवचन, बहुवचन)"
+          "text": "लालच से रहित"
         },
         {
           "key": "D",
-          "text": "चार"
+          "text": "बहुत थके हुए"
         }
       ],
       "correct_answer": "C",
-      "explanation": "हिंदी में दो वचन होते हैं, पर संस्कृत में द्विवचन भी है, इसलिए तीन वचन होते हैं।",
+      "explanation": "'गत' का अर्थ चला गया और 'लालसा' का अर्थ लालच। गतलालसाः यानी जिनका लालच चला गया हो।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -156,32 +156,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 7,
-      "chapter_title": "लिङ्गम् और वचनम्",
-      "sub_topic": "वचन",
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "द्विवचन का प्रयोग कब होता है?",
+      "stem": "'प्रियसाहसाः' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "जब दो वस्तुओं या व्यक्तियों की बात हो"
+          "text": "साहस से प्रेम करने वाले, साहसी"
         },
         {
           "key": "B",
-          "text": "कभी नहीं"
+          "text": "धीरे चलने वाले"
         },
         {
           "key": "C",
-          "text": "जब एक की बात हो"
+          "text": "साहस से डरने वाले"
         },
         {
           "key": "D",
-          "text": "जब बहुत सों की बात हो"
+          "text": "प्रिय मित्र बनने वाले"
         }
       ],
       "correct_answer": "A",
-      "explanation": "एक के लिए एकवचन, दो के लिए द्विवचन और दो से अधिक के लिए बहुवचन आता है।",
+      "explanation": "शब्दार्थ में 'प्रियसाहसाः' का अर्थ साहसयुक्ताः यानी साहसी लिखा गया है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -191,32 +191,242 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 7,
-      "chapter_title": "लिङ्गम् और वचनम्",
-      "sub_topic": "वचन",
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'बालकौ' किस वचन का शब्द है?",
+      "stem": "'नियतम्' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "बहुवचन"
+          "text": "बिल्कुल नहीं"
         },
         {
           "key": "B",
-          "text": "द्विवचन"
+          "text": "निश्चित रूप से"
         },
         {
           "key": "C",
-          "text": "कोई नहीं"
+          "text": "बहुत धीरे से"
         },
         {
           "key": "D",
-          "text": "एकवचन"
+          "text": "कभी-कभी"
         }
       ],
       "correct_answer": "B",
-      "explanation": "बालकौ यानी दो बालक, यह द्विवचन है।",
+      "explanation": "'नियतम्' का अर्थ निश्चितम् (निश्चित, निश्चय से) है, जैसे 'शुभचिन्तकाः नियतम्'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'ऊर्जस्वलाः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "डरे हुए और घबराए रहने वाले"
+        },
+        {
+          "key": "B",
+          "text": "बहुत शांत और चुपचाप रहने वाले"
+        },
+        {
+          "key": "C",
+          "text": "ऊर्जा से भरे, फुर्तीले"
+        },
+        {
+          "key": "D",
+          "text": "आलसी, सुस्त और सोने वाले"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "ऊर्जा का अर्थ शक्ति है। ऊर्जस्वलाः का अर्थ है स्फूर्ति से भरे हुए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'वर्चस्वलाः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कमज़ोर"
+        },
+        {
+          "key": "B",
+          "text": "तेजस्वी"
+        },
+        {
+          "key": "C",
+          "text": "क्रोधी"
+        },
+        {
+          "key": "D",
+          "text": "छोटे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'वर्चस्' का अर्थ तेज है। वर्चस्वलाः यानी तेज से युक्त।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'अतिनिश्चलाः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत डरे हुए"
+        },
+        {
+          "key": "B",
+          "text": "दृढ़ निर्णय वाले"
+        },
+        {
+          "key": "C",
+          "text": "हमेशा चलते रहने वाले"
+        },
+        {
+          "key": "D",
+          "text": "बहुत अधिक बोलने वाले"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शब्दार्थ-सारणी में अतिनिश्चलाः का अर्थ अविचलिताः (जो विचलित न हों) और हिंदी में दृढ़ निर्णय वाले दिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'नितराम्' (या 'सुतराम्') का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "केवल एक बार"
+        },
+        {
+          "key": "B",
+          "text": "कभी नहीं"
+        },
+        {
+          "key": "C",
+          "text": "अत्यधिक रूप से"
+        },
+        {
+          "key": "D",
+          "text": "बहुत कम"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'नितराम्' का अर्थ 'सुतराम्' अर्थात अत्यधिक रूप से है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "गीत का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"जनसेवकाः अतिभावुकाः शुभचिन्तकाः नियतम्\" पंक्ति में हमारे बारे में क्या कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हम केवल अपने ही लाभ की चिंता करते हैं"
+        },
+        {
+          "key": "B",
+          "text": "हम हर समय केवल चिंता में डूबे रहते हैं"
+        },
+        {
+          "key": "C",
+          "text": "हम जनसेवक हैं, बहुत भावुक हैं और सबका भला चाहने वाले हैं"
+        },
+        {
+          "key": "D",
+          "text": "हम सबसे दूर रहकर अकेले रहना चाहते हैं"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जनसेवक का अर्थ लोगों की सेवा करने वाला, अतिभावुक का अर्थ बहुत संवेदनशील और शुभचिन्तक का अर्थ भला चाहने वाला है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "गीत का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "पाँचवें श्लोक में परमात्मा से क्या माँगा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपार धन और सुख"
+        },
+        {
+          "key": "B",
+          "text": "पढ़ने के लिए पुस्तकें"
+        },
+        {
+          "key": "C",
+          "text": "लंबी यात्रा के साधन"
+        },
+        {
+          "key": "D",
+          "text": "उज्ज्वल जय और मंगल"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'जयमङ्गलं परमोज्ज्वलं नो देहि परमात्मन्' का अर्थ है: हे परमात्मा! हमें अत्यंत उज्ज्वल विजय और मंगल दीजिए।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -226,12 +436,12 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 7,
-      "chapter_title": "लिङ्गम् और वचनम्",
-      "sub_topic": "लिङ्ग",
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "गीत की जानकारी",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: 'लता' पुल्लिङ्ग शब्द है।",
+      "stem": "सही या गलत: 'वयम्' का प्रयोग केवल एक व्यक्ति के लिए होता है।",
       "options": [
         {
           "key": "A",
@@ -243,7 +453,7 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "'लता' स्त्रीलिङ्ग शब्द है।",
+      "explanation": "'वयम्' बहुवचन का शब्द है, जिसका अर्थ है 'हम सब'।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -253,12 +463,39 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 7,
-      "chapter_title": "लिङ्गम् और वचनम्",
-      "sub_topic": "लिङ्ग",
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'गतलालसाः' का अर्थ 'लालच से भरे हुए' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'गतलालसाः' का अर्थ लालच से रहित है। गत का अर्थ चला गया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "गीत की जानकारी",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: संस्कृत में तीन लिङ्ग होते हैं।",
+      "stem": "सही या गलत: गीत में भारतीयों को शूर और वीर कहा गया है।",
       "options": [
         {
           "key": "A",
@@ -270,7 +507,34 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "पुल्लिङ्ग, स्त्रीलिङ्ग और नपुंसकलिङ्ग।",
+      "explanation": "'वयं भारतीयाः शूराः वीराः च स्मः' पंक्ति से यह बात स्पष्ट है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "गीत की जानकारी",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: कक्षा के संवाद में शिक्षक ने विद्यार्थियों से पूछा कि गीत में 'वयम्' शब्द किनके लिए प्रयुक्त है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शिक्षक ने पूछा था 'वयम् इति शब्दः केषां कृते प्रयुक्तः?' और विद्यार्थियों ने भारतीयों का नाम लिया।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"

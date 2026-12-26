@@ -355,6 +355,87 @@ MIGRATIONS = [
         PRIMARY KEY (alert_id, channel)
     );
     """,
+    # v11: an exam's syllabus. The text a parent pasted or uploaded is kept as written; the chapters it
+    # matched are the event's chapter_keys, and the lines that matched nothing are kept to show the parent.
+    """
+    ALTER TABLE calendar_events ADD COLUMN syllabus_text TEXT;
+    ALTER TABLE calendar_events ADD COLUMN syllabus_unmatched TEXT;  -- JSON list of lines
+    """,
+    # v12: parents adding to the content library (papers, worksheets, books).
+    # library_access: a parent's consent (the exact wording they saw, and which version) and the app owner's
+    #   decision. One row per parent. library_access_log keeps every step, so nothing is lost when a row changes.
+    # content_sources gets who shared it, and the details of a past paper or worksheet.
+    """
+    CREATE TABLE library_access (
+        parent_id       INTEGER PRIMARY KEY REFERENCES parents(id) ON DELETE CASCADE,
+        status          TEXT NOT NULL CHECK (status IN ('requested', 'approved', 'denied', 'revoked', 'withdrawn')),
+        consent_version TEXT NOT NULL,
+        consent_text    TEXT NOT NULL,
+        consented_at    TEXT NOT NULL,
+        requested_at    TEXT NOT NULL,
+        decided_at      TEXT,
+        decided_by      INTEGER REFERENCES admins(id) ON DELETE SET NULL,
+        owner_note      TEXT,
+        updated_at      TEXT NOT NULL
+    );
+    CREATE TABLE library_access_log (
+        id              INTEGER PRIMARY KEY,
+        parent_id       INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        event           TEXT NOT NULL CHECK (event IN
+                            ('consented', 'reconsented', 'approved', 'denied', 'revoked', 'withdrawn')),
+        consent_version TEXT,
+        by_admin        INTEGER REFERENCES admins(id) ON DELETE SET NULL,
+        note            TEXT,
+        at              TEXT NOT NULL
+    );
+    CREATE INDEX library_access_log_parent ON library_access_log(parent_id, id);
+
+    ALTER TABLE content_sources ADD COLUMN parent_id INTEGER REFERENCES parents(id) ON DELETE SET NULL;
+    ALTER TABLE content_sources ADD COLUMN consent_version TEXT;
+    ALTER TABLE content_sources ADD COLUMN exam_year INTEGER;
+    ALTER TABLE content_sources ADD COLUMN exam_name TEXT;
+    ALTER TABLE content_sources ADD COLUMN school TEXT;
+    ALTER TABLE content_sources ADD COLUMN total_marks INTEGER;
+    ALTER TABLE content_sources ADD COLUMN has_answer_key INTEGER CHECK (has_answer_key IN (0, 1));
+    ALTER TABLE content_sources ADD COLUMN via TEXT NOT NULL DEFAULT 'upload' CHECK (via IN ('upload', 'camera'));
+    ALTER TABLE content_sources ADD COLUMN capture_batch TEXT;
+    ALTER TABLE content_sources ADD COLUMN page_no INTEGER;
+    CREATE INDEX content_sources_parent ON content_sources(parent_id);
+    """,
+    # v13: what happens to a student's report about a question.
+    # question_feedback.context: a snapshot (JSON) of who reported, which question, what practice they had chosen
+    #   and any exam syllabus it falls in, taken when they reported. decision/action: the owner's answer.
+    # question_withheld: a question taken out of practice because the owner accepted a report. It is tied to the
+    #   question's exact text (content_hash), so editing the question puts it back.
+    # notices: messages for the owner (a new report) and for a student (their report was sent, or decided).
+    """
+    ALTER TABLE question_feedback ADD COLUMN context TEXT;
+    ALTER TABLE question_feedback ADD COLUMN decision TEXT CHECK (decision IN ('accepted', 'rejected'));
+    ALTER TABLE question_feedback ADD COLUMN action TEXT;
+
+    CREATE TABLE question_withheld (
+        question_id  TEXT PRIMARY KEY,
+        content_hash TEXT NOT NULL,
+        reason       TEXT NOT NULL CHECK (reason IN ('incorrect', 'out_of_syllabus')),
+        report_id    INTEGER REFERENCES question_feedback(id) ON DELETE SET NULL,
+        admin_id     INTEGER REFERENCES admins(id) ON DELETE SET NULL,
+        created_at   TEXT NOT NULL
+    );
+
+    CREATE TABLE notices (
+        id         INTEGER PRIMARY KEY,
+        recipient  TEXT NOT NULL CHECK (recipient IN ('admin', 'child')),
+        student_id INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        kind       TEXT NOT NULL CHECK (kind IN ('report_received', 'report_sent', 'report_decided')),
+        report_id  INTEGER REFERENCES question_feedback(id) ON DELETE CASCADE,
+        title      TEXT NOT NULL,
+        body       TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        read_at    TEXT,
+        emailed_at TEXT
+    );
+    CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
+    """,
 ]
 
 

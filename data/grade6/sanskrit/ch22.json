@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 22,
+    "chapter_title": "शब्दसंग्रहः",
+    "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch22-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 22,
+      "chapter_title": "शब्दसंग्रहः",
+      "sub_topic": "शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'जलम्' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पानी"
+        },
+        {
+          "key": "B",
+          "text": "हवा"
+        },
+        {
+          "key": "C",
+          "text": "आग"
+        },
+        {
+          "key": "D",
+          "text": "फल"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जलम् का अर्थ पानी है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch22-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 22,
+      "chapter_title": "शब्दसंग्रहः",
+      "sub_topic": "शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'वृक्षः' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "घर"
+        },
+        {
+          "key": "B",
+          "text": "फूल"
+        },
+        {
+          "key": "C",
+          "text": "पुस्तक"
+        },
+        {
+          "key": "D",
+          "text": "पेड़"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "वृक्षः का अर्थ पेड़ है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch22-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 22,
+      "chapter_title": "शब्दसंग्रहः",
+      "sub_topic": "शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पुस्तकम्' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कलम"
+        },
+        {
+          "key": "B",
+          "text": "घर"
+        },
+        {
+          "key": "C",
+          "text": "किताब"
+        },
+        {
+          "key": "D",
+          "text": "फल"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पुस्तकम् का अर्थ किताब है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch22-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 22,
+      "chapter_title": "शब्दसंग्रहः",
+      "sub_topic": "शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'गृहम्' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पेड़"
+        },
+        {
+          "key": "B",
+          "text": "घर"
+        },
+        {
+          "key": "C",
+          "text": "स्कूल"
+        },
+        {
+          "key": "D",
+          "text": "नदी"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "गृहम् का अर्थ घर है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch22-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 22,
+      "chapter_title": "शब्दसंग्रहः",
+      "sub_topic": "शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'सूर्यः' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूरज"
+        },
+        {
+          "key": "B",
+          "text": "बादल"
+        },
+        {
+          "key": "C",
+          "text": "चाँद"
+        },
+        {
+          "key": "D",
+          "text": "तारा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सूर्यः का अर्थ सूरज है। चाँद के लिए 'चन्द्रः' शब्द है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch22-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 22,
+      "chapter_title": "शब्दसंग्रहः",
+      "sub_topic": "शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'विद्यालयः' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अस्पताल"
+        },
+        {
+          "key": "B",
+          "text": "मन्दिर"
+        },
+        {
+          "key": "C",
+          "text": "स्कूल"
+        },
+        {
+          "key": "D",
+          "text": "बाज़ार"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "विद्यालयः का अर्थ स्कूल है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch22-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 22,
+      "chapter_title": "शब्दसंग्रहः",
+      "sub_topic": "शब्द",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'फलम्' का अर्थ 'फल' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "फलम् का अर्थ फल है, जैसे आम या केला।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch22-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 22,
+      "chapter_title": "शब्दसंग्रहः",
+      "sub_topic": "शब्द",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'नदी' का अर्थ 'पर्वत' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'नदी' का अर्थ नदी ही है। पर्वत के लिए 'पर्वतः' शब्द है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

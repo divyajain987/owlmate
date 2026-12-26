@@ -3,9 +3,9 @@
     "grade": 6,
     "subject": "sanskrit",
     "chapter_no": 4,
-    "chapter_title": "धातुरूपाणि (लट्लकारः)",
-    "textbook": "Grade 6 Sanskrit basics (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
+    "chapter_title": "अहं च त्वं च",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
     "last_updated": "2026-12-24",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
@@ -16,32 +16,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 4,
-      "chapter_title": "धातुरूपाणि (लट्लकारः)",
-      "sub_topic": "लट्लकार",
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "परिचय",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'पठति' का अर्थ क्या है?",
+      "stem": "'मम नाम भरतः' का हिंदी अर्थ क्या है?",
       "options": [
         {
           "key": "A",
-          "text": "लिखता है"
+          "text": "हमारा नाम भरत है"
         },
         {
           "key": "B",
-          "text": "खाता है"
+          "text": "तुम्हारा नाम भरत है"
         },
         {
           "key": "C",
-          "text": "पढ़ता है"
+          "text": "मेरा नाम भरत है"
         },
         {
           "key": "D",
-          "text": "जाता है"
+          "text": "उसका नाम भरत है"
         }
       ],
       "correct_answer": "C",
-      "explanation": "पठ् धातु का अर्थ पढ़ना है। 'बालकः पठति' यानी बालक पढ़ता है।",
+      "explanation": "'मम' का अर्थ मेरा और 'नाम' का अर्थ नाम है। इसलिए वाक्य का अर्थ है 'मेरा नाम भरत है'।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -51,32 +51,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 4,
-      "chapter_title": "धातुरूपाणि (लट्लकारः)",
-      "sub_topic": "लट्लकार",
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "सर्वनाम",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'गच्छति' का अर्थ क्या है?",
+      "stem": "'अहम्' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "पढ़ता है"
+          "text": "तुम"
         },
         {
           "key": "B",
-          "text": "देखता है"
+          "text": "वह"
         },
         {
           "key": "C",
-          "text": "जाता है"
+          "text": "मैं"
         },
         {
           "key": "D",
-          "text": "खाता है"
+          "text": "हम"
         }
       ],
       "correct_answer": "C",
-      "explanation": "गम् धातु का रूप 'गच्छति' है, जिसका अर्थ जाता है।",
+      "explanation": "'अहम्' उत्तम पुरुष एकवचन का सर्वनाम है, जैसे 'अहं छात्रः' (मैं विद्यार्थी हूँ)।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -86,32 +86,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 4,
-      "chapter_title": "धातुरूपाणि (लट्लकारः)",
-      "sub_topic": "लट्लकार",
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "सर्वनाम",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'खादति' का अर्थ क्या है?",
+      "stem": "'त्वम्' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "पीता है"
+          "text": "मैं"
         },
         {
           "key": "B",
-          "text": "लिखता है"
+          "text": "तुम सब"
         },
         {
           "key": "C",
-          "text": "जाता है"
+          "text": "हम दोनों"
         },
         {
           "key": "D",
-          "text": "खाता है"
+          "text": "तुम (एक व्यक्ति)"
         }
       ],
       "correct_answer": "D",
-      "explanation": "खाद् धातु का अर्थ खाना है।",
+      "explanation": "'त्वम्' एक व्यक्ति से बात करते समय आता है, जैसे 'त्वं कः?' (तुम कौन हो?)।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -121,32 +121,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 4,
-      "chapter_title": "धातुरूपाणि (लट्लकारः)",
-      "sub_topic": "लट्लकार",
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "सर्वनाम",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "'पश्यति' का अर्थ क्या है?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'युवाम्' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "पढ़ता है"
+          "text": "तुम सब"
         },
         {
           "key": "B",
-          "text": "बोलता है"
+          "text": "वे दोनों"
         },
         {
           "key": "C",
-          "text": "सुनता है"
+          "text": "हम दोनों"
         },
         {
           "key": "D",
-          "text": "देखता है"
+          "text": "तुम दोनों"
         }
       ],
       "correct_answer": "D",
-      "explanation": "दृश् धातु का रूप 'पश्यति' है, जिसका अर्थ देखता है।",
+      "explanation": "द्विवचन में 'युवाम्' का अर्थ तुम दोनों है, जैसे 'युवां कौ?' (तुम दोनों कौन हो?)।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -156,32 +156,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 4,
-      "chapter_title": "धातुरूपाणि (लट्लकारः)",
-      "sub_topic": "पुरुष",
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "सर्वनाम",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'पठामि' का कर्ता (करने वाला) कौन है?",
+      "stem": "'आवाम्' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "त्वम् (तुम)"
+          "text": "तुम दोनों"
         },
         {
           "key": "B",
-          "text": "सः (वह)"
+          "text": "हम सब"
         },
         {
           "key": "C",
-          "text": "वयम् (हम)"
+          "text": "मैं और तुम सब"
         },
         {
           "key": "D",
-          "text": "अहम् (मैं)"
+          "text": "हम दोनों"
         }
       ],
       "correct_answer": "D",
-      "explanation": "'-आमि' अन्त वाला रूप 'अहम्' के साथ आता है। 'पठामि' यानी मैं पढ़ता हूँ।",
+      "explanation": "'आवाम्' द्विवचन का सर्वनाम है। जैसे 'आवां सैनिकौ' यानी हम दोनों सैनिक हैं।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -191,32 +191,242 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 4,
-      "chapter_title": "धातुरूपाणि (लट्लकारः)",
-      "sub_topic": "पुरुष",
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "सर्वनाम",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'पठसि' का कर्ता (करने वाला) कौन है?",
+      "stem": "'यूयम्' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "अहम् (मैं)"
+          "text": "हम सब"
         },
         {
           "key": "B",
-          "text": "वयम् (हम)"
+          "text": "वे सब"
         },
         {
           "key": "C",
-          "text": "त्वम् (तुम)"
+          "text": "तुम सब"
         },
         {
           "key": "D",
-          "text": "सः (वह)"
+          "text": "तुम दोनों"
         }
       ],
       "correct_answer": "C",
-      "explanation": "'-असि' अन्त वाला रूप 'त्वम्' के साथ आता है। 'पठसि' यानी तुम पढ़ते हो।",
+      "explanation": "बहुवचन में 'यूयम्' का अर्थ तुम सब है, जैसे 'यूयं के?' (तुम सब कौन हो?)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch04-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 4,
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'वयम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हम दोनों"
+        },
+        {
+          "key": "B",
+          "text": "तुम सब"
+        },
+        {
+          "key": "C",
+          "text": "मैं"
+        },
+        {
+          "key": "D",
+          "text": "हम सब"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'वयम्' बहुवचन का सर्वनाम है, जैसे 'वयं सैनिकाः' (हम सब सैनिक हैं)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch04-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 4,
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "वाक्य",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'आवां सैनिकौ' वाक्य का हिंदी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मैं सैनिक हूँ"
+        },
+        {
+          "key": "B",
+          "text": "हम सब सैनिक हैं"
+        },
+        {
+          "key": "C",
+          "text": "तुम दोनों सैनिक हो"
+        },
+        {
+          "key": "D",
+          "text": "हम दोनों सैनिक हैं"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'आवाम्' = हम दोनों और 'सैनिकौ' = दो सैनिक। इसलिए अर्थ है 'हम दोनों सैनिक हैं'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch04-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 4,
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "वाक्य",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'वयं पाचकाः' का हिंदी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हम दोनों रसोइये हैं"
+        },
+        {
+          "key": "B",
+          "text": "तुम सब रसोइये हो"
+        },
+        {
+          "key": "C",
+          "text": "हम सब रसोइये हैं"
+        },
+        {
+          "key": "D",
+          "text": "मैं रसोइया हूँ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'पाचकः' का अर्थ रसोइया है। 'वयं पाचकाः' बहुवचन का वाक्य है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch04-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 4,
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "प्रश्नोत्तर",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'त्वं का?' के उत्तर में कौन-सा वाक्य उचित है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहं गायकः"
+        },
+        {
+          "key": "B",
+          "text": "वयं गायकाः"
+        },
+        {
+          "key": "C",
+          "text": "अहं गायिका"
+        },
+        {
+          "key": "D",
+          "text": "आवां गायकौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'का' स्त्रीलिंग का प्रश्न है, इसलिए उत्तर में स्त्रीलिंग का शब्द 'गायिका' आता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch04-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 4,
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "लिंग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'चिकित्सकः' का स्त्रीलिंग रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चिकित्सिका"
+        },
+        {
+          "key": "B",
+          "text": "चिकित्सकाः"
+        },
+        {
+          "key": "C",
+          "text": "चिकित्सकौ"
+        },
+        {
+          "key": "D",
+          "text": "चिकित्सके"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में पुरुष के लिए चिकित्सकः और स्त्री के लिए चिकित्सिका आया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch04-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 4,
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "वचन",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'नर्तकी' (नाचने वाली स्त्री) का बहुवचन रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नर्तक्यौ"
+        },
+        {
+          "key": "B",
+          "text": "नर्तकीः"
+        },
+        {
+          "key": "C",
+          "text": "नर्तक्याः"
+        },
+        {
+          "key": "D",
+          "text": "नर्तक्यः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पाठ में अहं नर्तकी, आवां नर्तक्यौ और वयं नर्तक्यः दिए गए हैं। तीन या अधिक के लिए 'नर्तक्यः' आता है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -226,12 +436,12 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 4,
-      "chapter_title": "धातुरूपाणि (लट्लकारः)",
-      "sub_topic": "लट्लकार",
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "शब्द-ज्ञान",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: 'लिखति' का अर्थ 'लिखता है' है।",
+      "stem": "सही या गलत: 'छात्रा' शब्द स्त्रीलिंग का है।",
       "options": [
         {
           "key": "A",
@@ -243,7 +453,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "लिख् धातु का अर्थ लिखना है।",
+      "explanation": "'छात्रः' पुंलिंग (विद्यार्थी) है और 'छात्रा' स्त्रीलिंग (छात्रा)।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -253,12 +463,66 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 4,
-      "chapter_title": "धातुरूपाणि (लट्लकारः)",
-      "sub_topic": "लट्लकार",
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "शब्द-ज्ञान",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: 'पिबति' का अर्थ 'खाता है' है।",
+      "stem": "सही या गलत: 'अहं कृषकः' का अर्थ 'मैं किसान हूँ' होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'कृषकः' का अर्थ किसान है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch04-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 4,
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "वाक्य",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'आवां गायिके' स्त्रीलिंग का वाक्य है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'गायिके' द्विवचन में स्त्रीलिंग का रूप है, जिसका अर्थ है 'दो गायिकाएँ'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch04-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 4,
+      "chapter_title": "अहं च त्वं च",
+      "sub_topic": "प्रश्नोत्तर",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'त्वं कः?' प्रश्न स्त्री से पूछा जाता है।",
       "options": [
         {
           "key": "A",
@@ -270,7 +534,7 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "'पिबति' का अर्थ 'पीता है' है।",
+      "explanation": "'कः' पुंलिंग का प्रश्न है। स्त्री से पूछते समय 'त्वं का?' कहा जाता है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"

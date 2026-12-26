@@ -3,9 +3,9 @@
     "grade": 6,
     "subject": "hindi",
     "chapter_no": 5,
-    "chapter_title": "व्याकरण: वचन और लिंग",
-    "textbook": "Grade 6 Hindi grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
+    "chapter_title": "रहीम के दोहे",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
     "last_updated": "2026-12-24",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
@@ -16,32 +16,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 5,
-      "chapter_title": "व्याकरण: वचन और लिंग",
-      "sub_topic": "वचन",
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "कवि परिचय",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "इनमें से बहुवचन शब्द कौन-सा है?",
+      "stem": "'रहीम के दोहे' किस काल के कवि की रचना हैं?",
       "options": [
         {
           "key": "A",
-          "text": "बचपन"
+          "text": "वैदिक काल"
         },
         {
           "key": "B",
-          "text": "बच्चा"
+          "text": "आधुनिक काल"
         },
         {
           "key": "C",
-          "text": "बच्चे"
+          "text": "भक्तिकाल"
         },
         {
           "key": "D",
-          "text": "बच्ची"
+          "text": "रीतिकाल"
         }
       ],
       "correct_answer": "C",
-      "explanation": "'बच्चा' एक के लिए है और 'बच्चे' एक से अधिक के लिए है।",
+      "explanation": "कवि-परिचय के अनुसार रहीम भक्तिकाल के प्रसिद्ध कवि थे और 16वीं शताब्दी में जन्मे थे।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -51,32 +51,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 5,
-      "chapter_title": "व्याकरण: वचन और लिंग",
-      "sub_topic": "लिंग",
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "कवि परिचय",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "'पुस्तक' शब्द का लिंग क्या है?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "रहीम ने किन भाषाओं में कविताएँ लिखीं?",
       "options": [
         {
           "key": "A",
-          "text": "उभयलिंग"
+          "text": "बंगला और मराठी"
         },
         {
           "key": "B",
-          "text": "पुल्लिंग"
+          "text": "अंग्रेज़ी और उर्दू"
         },
         {
           "key": "C",
-          "text": "नपुंसकलिंग"
+          "text": "संस्कृत और तमिल"
         },
         {
           "key": "D",
-          "text": "स्त्रीलिंग"
+          "text": "अवधी और ब्रजभाषा"
         }
       ],
       "correct_answer": "D",
-      "explanation": "'यह पुस्तक अच्छी है' कहा जाता है, इसलिए 'पुस्तक' स्त्रीलिंग है। हिंदी में दो ही लिंग होते हैं।",
+      "explanation": "रहीम ने अवधी और ब्रजभाषा दोनों में नीति और प्रेम संबंधी रचनाएँ कीं।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -86,32 +86,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 5,
-      "chapter_title": "व्याकरण: वचन और लिंग",
-      "sub_topic": "लिंग",
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'सूरज' शब्द का लिंग क्या है?",
+      "stem": "'तरुवर' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "उभयलिंग"
+          "text": "रस्सी"
         },
         {
           "key": "B",
-          "text": "पुल्लिंग"
+          "text": "वृक्ष"
         },
         {
           "key": "C",
-          "text": "नपुंसकलिंग"
+          "text": "तलवार"
         },
         {
           "key": "D",
-          "text": "स्त्रीलिंग"
+          "text": "तालाब"
         }
       ],
       "correct_answer": "B",
-      "explanation": "'सूरज निकला' कहा जाता है, इसलिए यह पुल्लिंग है।",
+      "explanation": "'तरुवर फल नहिं खात हैं' में 'तरुवर' का अर्थ पेड़ है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -121,32 +121,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 5,
-      "chapter_title": "व्याकरण: वचन और लिंग",
-      "sub_topic": "लिंग",
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'नदी' शब्द का लिंग क्या है?",
+      "stem": "'सरवर' का अर्थ क्या है?",
       "options": [
         {
           "key": "A",
-          "text": "उभयलिंग"
+          "text": "तारा"
         },
         {
           "key": "B",
-          "text": "स्त्रीलिंग"
+          "text": "तालाब"
         },
         {
           "key": "C",
-          "text": "नपुंसकलिंग"
+          "text": "पर्वत"
         },
         {
           "key": "D",
-          "text": "पुल्लिंग"
+          "text": "पेड़"
         }
       ],
       "correct_answer": "B",
-      "explanation": "'नदी बह रही है' कहा जाता है, इसलिए यह स्त्रीलिंग है।",
+      "explanation": "सरवर यानी सरोवर या तालाब। दोहे में कहा गया है कि तालाब अपना जल स्वयं नहीं पीता।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -156,32 +156,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 5,
-      "chapter_title": "व्याकरण: वचन और लिंग",
-      "sub_topic": "लिंग बदलना",
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'घोड़ा' का स्त्रीलिंग रूप क्या है?",
+      "stem": "'बिपति' का क्या अर्थ है?",
       "options": [
         {
           "key": "A",
-          "text": "घोड़ी"
+          "text": "मुसीबत"
         },
         {
           "key": "B",
-          "text": "घोड़न"
+          "text": "सहायता"
         },
         {
           "key": "C",
-          "text": "घोड़ीन"
+          "text": "संपत्ति"
         },
         {
           "key": "D",
-          "text": "घोड़ाइन"
+          "text": "मित्रता"
         }
       ],
       "correct_answer": "A",
-      "explanation": "घोड़ा का स्त्रीलिंग घोड़ी है।",
+      "explanation": "बिपति या विपत्ति का अर्थ संकट या मुसीबत है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -191,32 +191,242 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 5,
-      "chapter_title": "व्याकरण: वचन और लिंग",
-      "sub_topic": "लिंग बदलना",
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'लड़की' का पुल्लिंग रूप क्या है?",
+      "stem": "'सुजान' का अर्थ क्या है?",
       "options": [
         {
           "key": "A",
-          "text": "बालिका"
+          "text": "जान-पहचान वाला"
         },
         {
           "key": "B",
-          "text": "माता"
+          "text": "बहुत बलवान व्यक्ति"
         },
         {
           "key": "C",
-          "text": "लड़कियाँ"
+          "text": "बहुत धनी व्यक्ति"
         },
         {
           "key": "D",
-          "text": "लड़का"
+          "text": "समझदार और सज्जन व्यक्ति"
         }
       ],
       "correct_answer": "D",
-      "explanation": "लड़का (पुल्लिंग) और लड़की (स्त्रीलिंग) एक जोड़ी हैं।",
+      "explanation": "'कहि रहीम पर काज हित संपति सँचहि सुजान' में सुजान का अर्थ सज्जन व्यक्ति है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"रहिमन देखि बड़ेन को, लघु न दीजिये डारि। जहाँ काम आवे सुई, कहा करे तलवारि॥\" इस दोहे का भाव क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हर छोटी-बड़ी चीज़ का अपना महत्त्व होता है"
+        },
+        {
+          "key": "B",
+          "text": "बड़ी चीज़ ही सबसे अच्छी है"
+        },
+        {
+          "key": "C",
+          "text": "सुई और तलवार एक जैसी हैं"
+        },
+        {
+          "key": "D",
+          "text": "तलवार सुई से ज़्यादा काम की है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जहाँ सुई की ज़रूरत होती है, वहाँ तलवार काम नहीं आती। इसलिए किसी को छोटा समझकर छोड़ नहीं देना चाहिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"रहिमन धागा प्रेम का, मत तोड़ो छिटकाय\" में 'प्रेम' की तुलना किससे की गई है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तालाब से"
+        },
+        {
+          "key": "B",
+          "text": "धागे से"
+        },
+        {
+          "key": "C",
+          "text": "मोती से"
+        },
+        {
+          "key": "D",
+          "text": "तलवार से"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कवि कहते हैं कि प्रेम का धागा झटके से मत तोड़ो, टूटकर जुड़ता है तो उसमें गाँठ पड़ जाती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"तरुवर फल नहिं खात हैं, सरवर पियहिं न पान\" से हमें क्या सीख मिलती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पेड़ों को फल नहीं खाना चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "अपना सुख सबसे पहले देखना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "सज्जन दूसरों की भलाई के लिए जीते हैं"
+        },
+        {
+          "key": "D",
+          "text": "तालाब का पानी नहीं पीना चाहिए"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पेड़ अपने फल खुद नहीं खाते और तालाब अपना पानी स्वयं नहीं पीता। इसी तरह सज्जन धन दूसरों के हित के लिए जोड़ते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"रहिमन जिह्वा बावरी, कहि गइ सरग पताल। आपु तो कहि भीतर रही, जूती खात कपाल॥\" दोहे का भाव है—",
+      "options": [
+        {
+          "key": "A",
+          "text": "कभी बोलना ही नहीं चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "कम खाना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "हमेशा ज़ोर से बोलना चाहिए"
+        },
+        {
+          "key": "D",
+          "text": "सोच-समझकर बोलना चाहिए"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जीभ बिना सोचे कुछ भी कह देती है और सज़ा सिर को भुगतनी पड़ती है। इसलिए बोलने से पहले सोचना चाहिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"कहि रहीम संपति सगे, बनत बहुत बहु रीत। बिपति कसौटी जे कसे, ते ही साँचे मीत॥\" के अनुसार सच्चे मित्र की पहचान कब होती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मुसीबत के समय"
+        },
+        {
+          "key": "B",
+          "text": "यात्रा के समय"
+        },
+        {
+          "key": "C",
+          "text": "संपत्ति मिलने पर"
+        },
+        {
+          "key": "D",
+          "text": "त्योहार के समय"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "विपत्ति कसौटी की तरह है। जो मित्र संकट में साथ दे, वही सच्चा मित्र होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"रहिमन पानी राखिये, बिनु पानी सब सून\" में 'पानी' शब्द का क्या महत्त्व बताया गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पानी केवल पीने और नहाने के काम आता है"
+        },
+        {
+          "key": "B",
+          "text": "पानी (चमक, सम्मान, जल) के बिना मोती, मनुष्य, चूना बेकार हैं"
+        },
+        {
+          "key": "C",
+          "text": "सब लोग पानी बचाएँ और अपने खेत सींचें"
+        },
+        {
+          "key": "D",
+          "text": "मोती पानी में उगते हैं, इसलिए पानी बचाएँ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दोहे में 'पानी' के तीन अर्थ हैं: मोती की चमक, मनुष्य का आत्म-सम्मान और चूने का पानी। पानी जाने पर सब व्यर्थ हो जाता है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -226,12 +436,12 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 5,
-      "chapter_title": "व्याकरण: वचन और लिंग",
-      "sub_topic": "लिंग बदलना",
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "कवि परिचय",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: 'शेर' का स्त्रीलिंग रूप 'शेरनी' है।",
+      "stem": "सही या गलत: रहीम का पूरा नाम अब्दुर्रहीम खानखाना था।",
       "options": [
         {
           "key": "A",
@@ -243,7 +453,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "शेर (पुल्लिंग) और शेरनी (स्त्रीलिंग)।",
+      "explanation": "पाठ में दोहों के नीचे कवि का नाम 'अब्दुर्रहीम खानखाना' दिया गया है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -253,12 +463,66 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 5,
-      "chapter_title": "व्याकरण: वचन और लिंग",
-      "sub_topic": "लिंग",
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: कवि के अनुसार प्रेम का धागा एक बार टूटने पर फिर जुड़ता है तो उसमें गाँठ पड़ जाती है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "प्रेम को झटके से तोड़ने पर वह पहले जैसा नहीं रहता, गाँठ पड़ जाती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
       "type": "true_false",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "सही या गलत: 'किताब' पुल्लिंग शब्द है।",
+      "stem": "सही या गलत: 'रहिमन जिह्वा बावरी' दोहे में कवि कहते हैं कि सोचे बिना बोलने से बचना चाहिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बिना सोचे बोला गया शब्द कभी बहुत नुकसान करा सकता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'साँचे' का अर्थ झूठे होता है।",
       "options": [
         {
           "key": "A",
@@ -270,7 +534,7 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "'किताब' स्त्रीलिंग है, क्योंकि हम 'मेरी किताब' कहते हैं।",
+      "explanation": "'साँचे' का अर्थ सच्चे है। 'साँचे मीत' का अर्थ है सच्चे मित्र।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"

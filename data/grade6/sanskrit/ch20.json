@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 20,
+    "chapter_title": "धातुरूपाणि (लट्लकारः)",
+    "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
+    "total_questions": 8,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch20-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 20,
+      "chapter_title": "धातुरूपाणि (लट्लकारः)",
+      "sub_topic": "लट्लकार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पठति' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पढ़ता है"
+        },
+        {
+          "key": "B",
+          "text": "खाता है"
+        },
+        {
+          "key": "C",
+          "text": "लिखता है"
+        },
+        {
+          "key": "D",
+          "text": "जाता है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पठ् धातु का अर्थ पढ़ना है। 'बालकः पठति' यानी बालक पढ़ता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch20-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 20,
+      "chapter_title": "धातुरूपाणि (लट्लकारः)",
+      "sub_topic": "लट्लकार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'गच्छति' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पढ़ता है"
+        },
+        {
+          "key": "B",
+          "text": "जाता है"
+        },
+        {
+          "key": "C",
+          "text": "देखता है"
+        },
+        {
+          "key": "D",
+          "text": "खाता है"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "गम् धातु का रूप 'गच्छति' है, जिसका अर्थ जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch20-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 20,
+      "chapter_title": "धातुरूपाणि (लट्लकारः)",
+      "sub_topic": "लट्लकार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'खादति' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खाता है"
+        },
+        {
+          "key": "B",
+          "text": "पीता है"
+        },
+        {
+          "key": "C",
+          "text": "लिखता है"
+        },
+        {
+          "key": "D",
+          "text": "जाता है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "खाद् धातु का अर्थ खाना है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch20-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 20,
+      "chapter_title": "धातुरूपाणि (लट्लकारः)",
+      "sub_topic": "लट्लकार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'पश्यति' का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पढ़ता है"
+        },
+        {
+          "key": "B",
+          "text": "बोलता है"
+        },
+        {
+          "key": "C",
+          "text": "सुनता है"
+        },
+        {
+          "key": "D",
+          "text": "देखता है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "दृश् धातु का रूप 'पश्यति' है, जिसका अर्थ देखता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch20-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 20,
+      "chapter_title": "धातुरूपाणि (लट्लकारः)",
+      "sub_topic": "पुरुष",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पठामि' का कर्ता (करने वाला) कौन है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहम् (मैं)"
+        },
+        {
+          "key": "B",
+          "text": "वयम् (हम)"
+        },
+        {
+          "key": "C",
+          "text": "त्वम् (तुम)"
+        },
+        {
+          "key": "D",
+          "text": "सः (वह)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'-आमि' अन्त वाला रूप 'अहम्' के साथ आता है। 'पठामि' यानी मैं पढ़ता हूँ।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch20-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 20,
+      "chapter_title": "धातुरूपाणि (लट्लकारः)",
+      "sub_topic": "पुरुष",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पठसि' का कर्ता (करने वाला) कौन है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः (वह)"
+        },
+        {
+          "key": "B",
+          "text": "वयम् (हम)"
+        },
+        {
+          "key": "C",
+          "text": "त्वम् (तुम)"
+        },
+        {
+          "key": "D",
+          "text": "अहम् (मैं)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'-असि' अन्त वाला रूप 'त्वम्' के साथ आता है। 'पठसि' यानी तुम पढ़ते हो।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch20-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 20,
+      "chapter_title": "धातुरूपाणि (लट्लकारः)",
+      "sub_topic": "लट्लकार",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'लिखति' का अर्थ 'लिखता है' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "लिख् धातु का अर्थ लिखना है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch20-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 20,
+      "chapter_title": "धातुरूपाणि (लट्लकारः)",
+      "sub_topic": "लट्लकार",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'पिबति' का अर्थ 'खाता है' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'पिबति' का अर्थ 'पीता है' है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

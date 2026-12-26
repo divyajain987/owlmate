@@ -85,8 +85,12 @@ export default function AdminHome() {
           <p className="flex flex-wrap gap-2">
             <Badge>{s.library.total} item{s.library.total === 1 ? "" : "s"}</Badge>
             {s.library.needs_ocr > 0 && <Badge tone="amber">{s.library.needs_ocr} scanned (need OCR)</Badge>}
+            {s.library.access_requests > 0 && <Badge tone="amber">{s.library.access_requests} parent{s.library.access_requests === 1 ? "" : "s"} asking for access</Badge>}
           </p>
-          <div className="mt-auto"><LinkButton href="/admin/library/">Open the library</LinkButton></div>
+          <div className="mt-auto flex flex-wrap gap-2">
+            <LinkButton href="/admin/library/">Open the library</LinkButton>
+            <LinkButton href="/admin/sharing/" variant="secondary">Library access</LinkButton>
+          </div>
         </Card>
       </div>
       <SectionTitle>Backups</SectionTitle>

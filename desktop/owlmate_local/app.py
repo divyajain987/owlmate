@@ -20,13 +20,14 @@ from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import academic, db, reminders
+from . import academic, consent, db, reminders
 from . import students as st
 from .config import Settings
 from .grading import NotGradable, grade
 from .mailer import MailError, Mailer, SmtpMailer
 from .qbank import (
-    PENDING_REVIEW, PRACTICE_TYPES, SUBJECT_NAMES, QuestionBank, chapter_key, is_draft, load_bank, public_question,
+    PENDING_REVIEW, PRACTICE_TYPES, SUBJECT_NAMES, Approved, QuestionBank, chapter_key, is_draft, load_bank,
+    public_question,
 )
 from .topics import MAX_TEXT_CHARS, match_topics
 from .whatsapp import TwilioWhatsApp, WhatsApp
@@ -53,6 +54,12 @@ class TopicsMatchIn(BaseModel):
 
 class ReportIn(BaseModel):
     text: str = Field(max_length=2000)
+    round_id: int | None = None  # the practice round the student was in, so the owner sees what they had chosen
+
+
+class DecideReportIn(BaseModel):
+    decision: Literal["accepted", "rejected"]
+    note: str = Field(default="", max_length=1000)
 
 
 class EventIn(BaseModel):
@@ -64,6 +71,23 @@ class EventIn(BaseModel):
     subject: str | None = Field(default=None, max_length=40)
     chapter_keys: list[str] | None = Field(default=None, max_length=60)
     notes: str | None = Field(default=None, max_length=2000)
+    syllabus_text: str | None = Field(default=None, max_length=MAX_TEXT_CHARS)
+    syllabus_unmatched: list[str] | None = Field(default=None, max_length=30)
+
+
+class AccessIn(BaseModel):
+    agreed: list[str] = Field(max_length=10)  # ids of the consent boxes the parent ticked
+
+
+class AccessDecisionIn(BaseModel):
+    action: Literal["approve", "deny", "revoke"]
+    note: str = Field(default="", max_length=500)
+
+
+class SyllabusMatchIn(BaseModel):
+    text: str = Field(max_length=MAX_TEXT_CHARS)
+    subject: str | None = Field(default=None, max_length=40)
+    student_id: int | None = None
 
 
 class ImportIn(BaseModel):
@@ -80,10 +104,6 @@ class NotifyPrefsIn(BaseModel):
     phone: str | None = Field(default=None, max_length=30)
     notify_email: bool = True
     notify_whatsapp: bool = False
-
-
-class ResolveReportIn(BaseModel):
-    note: str = Field(default="", max_length=1000)
 
 
 class AnswerIn(BaseModel):
@@ -229,8 +249,15 @@ def create_app(
                 out.add(r["question_id"])
         return out
 
-    def approved_ids(conn: sqlite3.Connection) -> set[str]:
-        return {qid for qid, status in review_state(conn)[0].items() if status == "approved"}
+    def approved_ids(conn: sqlite3.Connection) -> Approved:
+        """Approved drafts, carrying `withheld`: questions the owner took out of practice after accepting a
+        student's report. A withheld question comes back by itself if its text is edited."""
+        ids = Approved(qid for qid, status in review_state(conn)[0].items() if status == "approved")
+        ids.withheld = frozenset(
+            r["question_id"] for r in conn.execute("SELECT question_id, content_hash FROM question_withheld")
+            if bank().hashes.get(r["question_id"]) == r["content_hash"]
+        )
+        return ids
 
     # ---- who is logged in --------------------------------------------------------------------
     # Two kinds of session: "parent" and "child". Every page asks for the kind it is for, so a
@@ -964,31 +991,151 @@ def create_app(
             raise HTTPException(404, "No such mark")
         return mark
 
+    # -- a report about a question: what the owner is told, and what the student is told --
+
+    KIND_WORDS = {"incorrect": "looks incorrect", "out_of_syllabus": "is out of the syllabus"}
+
+    def report_context(
+        conn: sqlite3.Connection, student: sqlite3.Row, q: dict[str, Any], round_id: int | None
+    ) -> dict[str, Any]:
+        """Everything the owner needs to judge a report, written down when it was made."""
+        who = st.public_child(student)
+        ch = bank().chapter(chapter_key(q["grade"], q["subject"], q["chapter_no"]))
+        ctx: dict[str, Any] = {
+            "student": {k: who[k] for k in ("first_name", "last_name", "grade", "section", "school", "board", "board_name")},
+            "question": {
+                "id": q["id"], "subject": q["subject"], "subject_name": SUBJECT_NAMES.get(q["subject"], q["subject"]),
+                "chapter_no": q["chapter_no"], "chapter_title": ch.title if ch else q.get("chapter_title"),
+                "sub_topic": q["sub_topic"], "difficulty": q["difficulty"], "type": q["type"],
+            },
+            "practice": None,
+            "exams": [],
+        }
+        row = None
+        if round_id is not None:
+            row = conn.execute("SELECT * FROM rounds WHERE id = ? AND student_id = ?", (round_id, student["id"])).fetchone()
+            if row is not None and q["id"] not in json.loads(row["question_ids"]):
+                row = None
+        if row is not None:
+            scope = json.loads(row["scope"]) if row["scope"] else None
+            home = bank().chapter(row["chapter_key"])
+            topics = [c.title for k in (scope["chapters"] if scope else [row["chapter_key"]]) if (c := bank().chapter(k))]
+            ans = conn.execute("SELECT chosen, is_correct FROM answers WHERE round_id = ? AND question_id = ?", (round_id, q["id"])).fetchone()
+            ctx["practice"] = {
+                "round_id": round_id,
+                "kind": {"chapter": "A whole chapter", "custom": "Chosen topics", "retry_wrong": "Retry of wrong answers"}[row["kind"]],
+                "difficulty_selected": scope["difficulty"] if scope else "any",
+                "count_selected": scope.get("count") if scope else None,
+                "topics_selected": topics or ([home.title] if home else []),
+                "answer_given": ans["chosen"] if ans else None,
+                "answer_was_right": bool(ans["is_correct"]) if ans else None,
+            }
+        key = chapter_key(q["grade"], q["subject"], q["chapter_no"])
+        for ev in reminders.events_for_student(conn, student):
+            if ev["kind"] != "exam" or ev["end_date"] < today().isoformat():
+                continue
+            keys = json.loads(ev["chapter_keys"]) if ev["chapter_keys"] else []
+            if (key in keys) or (not keys and ev["subject"] == q["subject"]):
+                ctx["exams"].append({
+                    "title": ev["title"], "start_date": ev["start_date"],
+                    "syllabus": (ev["syllabus_text"] or "")[:600] or None,
+                })
+        return ctx
+
+    def make_notice(
+        conn: sqlite3.Connection, recipient: str, kind: str, report_id: int, title: str, body: str,
+        student_id: int | None = None,
+    ) -> int:
+        cur = conn.execute(
+            "INSERT INTO notices (recipient, student_id, kind, report_id, title, body, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
+            (recipient, student_id, kind, report_id, title, body, db.now()))
+        return int(cur.lastrowid)
+
+    def context_lines(ctx: dict[str, Any], text: str) -> list[str]:
+        s, q, p = ctx["student"], ctx["question"], ctx["practice"]
+        lines = [
+            f"Student: {s['first_name']} {s['last_name']}, Grade {s['grade']}{('-' + s['section']) if s['section'] else ''}, "
+            f"{s['school']}, {s['board_name']}",
+            f"Question: {q['subject_name']}, chapter {q['chapter_no']} ({q['chapter_title']}), {q['sub_topic']}, {q['difficulty']}",
+        ]
+        if p:
+            lines.append(f"Practice they chose: {p['kind']}; topics: {', '.join(p['topics_selected'])}; difficulty: {p['difficulty_selected']}"
+                         + (f"; their answer: {p['answer_given']}" if p["answer_given"] else ""))
+        for e in ctx["exams"]:
+            lines.append(f"Exam syllabus: {e['title']} on {e['start_date']}" + (f" ({e['syllabus']})" if e["syllabus"] else ""))
+        lines.append(f"What they said: {text}" if text else "They added no words.")
+        return lines
+
+    def email_owner_about_reports() -> None:
+        """Email the owner about new reports. At most 5 emails an hour: the rest wait and are counted in the next one."""
+        try:
+            with db.session(settings.db_path) as conn:
+                hour_ago = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat(timespec="seconds")
+                if conn.execute("SELECT COUNT(DISTINCT emailed_at) FROM notices WHERE recipient = 'admin' AND emailed_at >= ?", (hour_ago,)).fetchone()[0] >= 5:
+                    return
+                waiting = conn.execute(
+                    "SELECT n.*, f.text, f.kind AS fkind, f.context FROM notices n JOIN question_feedback f ON f.id = n.report_id"
+                    " WHERE n.recipient = 'admin' AND n.kind = 'report_received' AND n.emailed_at IS NULL ORDER BY n.id").fetchall()
+                admins = [r["email"] for r in conn.execute("SELECT email FROM admins")]
+                if not waiting or not admins or not mail.configured:
+                    return
+                latest = waiting[-1]
+                body = "\n".join(context_lines(json.loads(latest["context"]), latest["text"]))
+                if len(waiting) > 1:
+                    body += f"\n\n{len(waiting) - 1} earlier report(s) are waiting too."
+                body += f"\n\nLook at it and accept or reject it: {settings.public_url}/admin/reports/\n\n— OwlMate"
+                for to in admins:
+                    mail.send(to, latest["title"], body)
+                stamp = datetime.now(timezone.utc).isoformat(timespec="microseconds")  # one per email, so they can be counted
+                conn.execute(f"UPDATE notices SET emailed_at = ? WHERE id IN ({','.join('?' * len(waiting))})", [stamp, *[w['id'] for w in waiting]])
+        except Exception:  # noqa: BLE001  (a mail problem must never get in the way of a student's report)
+            pass
+
+    def file_report(
+        conn: sqlite3.Connection, student: sqlite3.Row, q: dict[str, Any], kind: str, text: str, round_id: int | None
+    ) -> int:
+        """Record a report with its context, and tell the owner and the student."""
+        ctx = report_context(conn, student, q, round_id)
+        cur = conn.execute(
+            "INSERT INTO question_feedback (student_id, question_id, content_hash, kind, text, created_at, context)"
+            " VALUES (?, ?, ?, ?, ?, ?, ?)",
+            (student["id"], q["id"], bank().hashes[q["id"]], kind, text, db.now(), json.dumps(ctx)))
+        rid = int(cur.lastrowid)
+        who = f"{student['first_name']} (Grade {student['grade']}, {student['school']})"
+        make_notice(conn, "admin", "report_received", rid,
+                    f"{who} says a {ctx['question']['subject_name']} question {KIND_WORDS[kind]}",
+                    "\n".join(context_lines(ctx, text)))
+        make_notice(conn, "child", "report_sent", rid, "Your report was sent",
+                    f"Thank you. The app owner will look at your report about “{q['stem'][:80]}” and tell you what they decide.",
+                    student_id=student["id"])
+        return rid
+
     @app.put("/api/questions/{question_id}/marks/{mark}")
     def set_mark(
-        question_id: str, mark: str, student: sqlite3.Row = Depends(current_child)
+        question_id: str, mark: str, round_id: int | None = None, student: sqlite3.Row = Depends(current_child)
     ) -> dict[str, Any]:
         known_mark(mark)
         if mark == "incorrect":
             raise HTTPException(422, "To say a question is wrong, send a report that says what is wrong")
         with db.session(settings.db_path) as conn:
-            markable_question(conn, student, question_id)
+            q = markable_question(conn, student, question_id)
             conn.execute(
                 "INSERT OR IGNORE INTO question_marks (student_id, question_id, mark, created_at)"
                 " VALUES (?, ?, ?, ?)",
                 (student["id"], question_id, mark, db.now()),
             )
+            filed = False
             if mark == "out_of_syllabus" and conn.execute(
                 "SELECT 1 FROM question_feedback WHERE student_id = ? AND question_id = ?"
                 " AND kind = 'out_of_syllabus' AND status = 'open'",
                 (student["id"], question_id),
             ).fetchone() is None:
-                conn.execute(
-                    "INSERT INTO question_feedback (student_id, question_id, content_hash, kind, text, created_at)"
-                    " VALUES (?, ?, ?, 'out_of_syllabus', '', ?)",
-                    (student["id"], question_id, bank().hashes[question_id], db.now()),
-                )
-            return {"marks": marks_of(conn, student["id"], question_id)}
+                file_report(conn, student, q, "out_of_syllabus", "", round_id)
+                filed = True
+            marks = marks_of(conn, student["id"], question_id)
+        if filed:
+            email_owner_about_reports()
+        return {"marks": marks}
 
     @app.delete("/api/questions/{question_id}/marks/{mark}")
     def clear_mark(
@@ -1018,7 +1165,7 @@ def create_app(
         if len(text) < 5:
             raise HTTPException(422, "Please say what is wrong, in a few words at least.")
         with db.session(settings.db_path) as conn:
-            markable_question(conn, student, question_id)
+            q = markable_question(conn, student, question_id)
             open_reports = conn.execute(
                 "SELECT COUNT(*) FROM question_feedback WHERE student_id = ? AND question_id = ?"
                 " AND kind = 'incorrect' AND status = 'open'",
@@ -1031,12 +1178,10 @@ def create_app(
                 " VALUES (?, ?, 'incorrect', ?)",
                 (student["id"], question_id, db.now()),
             )
-            conn.execute(
-                "INSERT INTO question_feedback (student_id, question_id, content_hash, kind, text, created_at)"
-                " VALUES (?, ?, ?, 'incorrect', ?, ?)",
-                (student["id"], question_id, bank().hashes[question_id], text, db.now()),
-            )
-            return {"marks": marks_of(conn, student["id"], question_id)}
+            file_report(conn, student, q, "incorrect", text, body.round_id)
+            marks = marks_of(conn, student["id"], question_id)
+        email_owner_about_reports()
+        return {"marks": marks}
 
     # ---- API: a pasted list of topics ----------------------------------------------------------
 
@@ -1352,6 +1497,8 @@ def create_app(
             "child_name": who, "subject": e["subject"],
             "subject_name": SUBJECT_NAMES.get(e["subject"]) if e["subject"] else None,
             "chapters": chapters, "notes": e["notes"],
+            "syllabus_text": e["syllabus_text"],
+            "syllabus_unmatched": json.loads(e["syllabus_unmatched"]) if e["syllabus_unmatched"] else [],
         }
         if reminders_too and e["kind"] == "exam":
             out["reminders"] = reminders.mute_state(conn, e["id"], today())
@@ -1368,14 +1515,18 @@ def create_app(
         values["student_id"] = body.student_id
         chapter_keys = None
         if values["kind"] == "exam" and body.chapter_keys:
-            if values["subject"] is None:
-                raise field_error("subject", "Choose the subject before choosing its chapters.")
             for key in body.chapter_keys:
                 ch = bank().chapter(key)
-                if ch is None or ch.subject != values["subject"]:
+                if ch is None:
+                    raise field_error("chapter_keys", "One of those chapters doesn't exist.")
+                if values["subject"] is not None and ch.subject != values["subject"]:
                     raise field_error("chapter_keys", "Those chapters aren't all in the chosen subject.")
             chapter_keys = json.dumps(list(dict.fromkeys(body.chapter_keys)))
         values["chapter_keys"] = chapter_keys
+        syllabus = (body.syllabus_text or "").strip() if values["kind"] == "exam" else ""
+        values["syllabus_text"] = syllabus or None
+        unmatched = [" ".join(x.split())[:200] for x in (body.syllabus_unmatched or []) if x.strip()] if syllabus else []
+        values["syllabus_unmatched"] = json.dumps(unmatched) if unmatched else None
         return values
 
     def own_event(conn: sqlite3.Connection, parent: sqlite3.Row, event_id: int) -> sqlite3.Row:
@@ -1393,9 +1544,11 @@ def create_app(
         stamp = db.now()
         cur = conn.execute(
             "INSERT INTO calendar_events (parent_id, student_id, kind, title, start_date, end_date, subject,"
-            " chapter_keys, notes, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            " chapter_keys, notes, syllabus_text, syllabus_unmatched, created_at, updated_at)"
+            " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             (parent["id"], values["student_id"], values["kind"], values["title"], values["start_date"],
-             values["end_date"], values["subject"], values["chapter_keys"], values["notes"], stamp, stamp),
+             values["end_date"], values["subject"], values["chapter_keys"], values["notes"],
+             values.get("syllabus_text"), values.get("syllabus_unmatched"), stamp, stamp),
         )
         return int(cur.lastrowid)
 
@@ -1439,9 +1592,10 @@ def create_app(
             v = checked_event(conn, parent, body)
             conn.execute(
                 "UPDATE calendar_events SET student_id = ?, kind = ?, title = ?, start_date = ?, end_date = ?,"
-                " subject = ?, chapter_keys = ?, notes = ?, updated_at = ? WHERE id = ?",
+                " subject = ?, chapter_keys = ?, notes = ?, syllabus_text = ?, syllabus_unmatched = ?,"
+                " updated_at = ? WHERE id = ?",
                 (v["student_id"], v["kind"], v["title"], v["start_date"], v["end_date"], v["subject"],
-                 v["chapter_keys"], v["notes"], db.now(), event_id),
+                 v["chapter_keys"], v["notes"], v["syllabus_text"], v["syllabus_unmatched"], db.now(), event_id),
             )
             return event_view(conn, own_event(conn, parent, event_id), reminders_too=True)
 
@@ -1485,6 +1639,128 @@ def create_app(
             if ev["kind"] != "exam":
                 raise HTTPException(422, "Only exams have reminders")
             return reminders.set_mute(conn, event_id, body.action, today())
+
+    # -- an exam's syllabus: read a file, match it to chapters, and show how prepared each child is --
+
+    MAX_SYLLABUS_FILE = 5 * 1024 * 1024
+
+    @app.post("/api/parent/calendar/syllabus/read")
+    async def read_syllabus_file(file: UploadFile = File(...), parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        """Turn an uploaded syllabus (a text file or a PDF with real text) into text to look over. Nothing is
+        saved. Photos and scanned pages need OCR, which isn't built yet."""
+        data = await file.read(MAX_SYLLABUS_FILE + 1)
+        if len(data) > MAX_SYLLABUS_FILE:
+            raise HTTPException(413, "That file is too big for a syllabus (the limit is 5 MB).")
+        if data.startswith(b"%PDF-"):
+            from io import BytesIO
+
+            from pypdf import PdfReader
+            from pypdf.errors import PyPdfError
+
+            try:
+                reader = PdfReader(BytesIO(data))
+                if reader.is_encrypted and not reader.decrypt(""):
+                    raise HTTPException(422, "That PDF is locked, so it can't be read.")
+                pages = len(reader.pages)
+                text = "\n".join((p.extract_text() or "") for p in reader.pages[:60]).strip()
+            except HTTPException:
+                raise
+            except (PyPdfError, ValueError, OSError, KeyError, RecursionError):
+                raise HTTPException(422, "That PDF couldn't be read.") from None
+            if len(text) < 20:
+                raise HTTPException(422, "That PDF is a scan or a photo with no text in it. Scanned pages can't be read yet, so type or paste the syllabus instead.")
+            return {"kind": "pdf", "pages": pages, "text": text[:MAX_TEXT_CHARS], "cut": len(text) > MAX_TEXT_CHARS}
+        if data[:8] == b"\x89PNG\r\n\x1a\n" or data[:3] == b"\xff\xd8\xff":
+            raise HTTPException(422, "Photos can't be read yet (that needs OCR). Type or paste the syllabus instead.")
+        if b"\x00" in data[:8192]:
+            raise HTTPException(422, "That doesn't look like a text file or a PDF.")
+        try:
+            text = data.decode("utf-8-sig").strip()
+        except UnicodeDecodeError:
+            raise HTTPException(422, "That doesn't look like a plain text file or a PDF.") from None
+        if not text:
+            raise HTTPException(422, "That file is empty.")
+        return {"kind": "text", "pages": None, "text": text[:MAX_TEXT_CHARS], "cut": len(text) > MAX_TEXT_CHARS}
+
+    @app.post("/api/parent/calendar/syllabus/match")
+    def match_syllabus(body: SyllabusMatchIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        """Which chapters a syllabus names. Only suggests (no AI, nothing saved): the parent confirms."""
+        if not body.text.strip():
+            raise HTTPException(422, "Paste or upload the syllabus first")
+        if body.subject is not None and body.subject not in SUBJECT_NAMES:
+            raise HTTPException(422, "No such subject")
+        with db.session(settings.db_path) as conn:
+            if body.student_id is not None:
+                child_of(conn, parent, body.student_id)
+                grades = {r["grade"] for r in conn.execute("SELECT grade FROM students WHERE id = ?", (body.student_id,))}
+            else:
+                grades = {r["grade"] for r in conn.execute("SELECT grade FROM students WHERE parent_id = ?", (parent["id"],))}
+            approved = approved_ids(conn)
+        subjects = [body.subject] if body.subject else list(SUBJECT_NAMES)
+        matched: list[dict[str, Any]] = []
+        ambiguous: list[dict[str, Any]] = []
+        not_found: list[set[str]] = []
+        order: list[str] = []
+        for subj in subjects:
+            chapters = [
+                {"key": c.key, "chapter_no": c.chapter_no, "title": c.title,
+                 "sub_topics": sorted({q["sub_topic"] for q in c.live_questions(approved)})}
+                for c in bank().chapters.values()
+                if c.subject == subj and c.grade in grades and c.live_questions(approved)
+            ]
+            if not chapters:
+                continue
+            r = match_topics(body.text, chapters)
+            matched += [{**m, "subject": subj, "subject_name": SUBJECT_NAMES[subj]} for m in r["matched"]]
+            ambiguous += [a for a in r["ambiguous"] if a["text"] not in {x["text"] for x in ambiguous}]
+            not_found.append(set(r["not_found"]))
+            order += [x for x in r["not_found"] if x not in order]
+        missing = [x for x in order if all(x in nf for nf in not_found)] if not_found else []
+        return {"matched": matched, "ambiguous": ambiguous, "not_found": missing[:30]}
+
+    def preparation_view(
+        conn: sqlite3.Connection, kid: sqlite3.Row, ev: sqlite3.Row, approved: set[str]
+    ) -> dict[str, Any]:
+        days_left = (date.fromisoformat(ev["start_date"]) - today()).days
+        prep = reminders.prepare(conn, bank(), approved, kid, ev, today())
+        out: dict[str, Any] = {
+            "student_id": kid["id"], "first_name": kid["first_name"], "days_left": days_left, "measured": prep is not None,
+        }
+        if prep is None:
+            return out
+        out.update({
+            "total": prep.total, "seen": prep.seen, "right": prep.right,
+            "coverage": round(prep.coverage, 3), "accuracy": round(prep.accuracy, 3), "ready": prep.ready,
+            "wanted_coverage": round(reminders.required_coverage(max(days_left, 0)), 3),
+            "chapters": [
+                {"key": c.key, "chapter_no": c.chapter_no, "title": c.title, "subject_name": c.subject_name,
+                 "total": c.total, "seen": c.seen, "right": c.right, "status": c.status}
+                for c in prep.chapters
+            ],
+        })
+        return out
+
+    @app.get("/api/parent/calendar/events/{event_id}/preparation")
+    def event_preparation(event_id: int, parent: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
+        """For each child the exam applies to: what is practised, what is left and what went badly."""
+        with db.session(settings.db_path) as conn:
+            ev = own_event(conn, parent, event_id)
+            if ev["kind"] != "exam":
+                raise HTTPException(422, "Only exams have a preparation view")
+            kids = conn.execute(
+                "SELECT * FROM students WHERE parent_id = ? AND (id = ? OR ? IS NULL) ORDER BY id",
+                (parent["id"], ev["student_id"], ev["student_id"])).fetchall()
+            approved = approved_ids(conn)
+            return [preparation_view(conn, k, ev, approved) for k in kids]
+
+    @app.get("/api/calendar/events/{event_id}/preparation")
+    def my_preparation(event_id: int, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
+        """The student's own view of the same thing."""
+        with db.session(settings.db_path) as conn:
+            ev = next((e for e in reminders.events_for_student(conn, student) if e["id"] == event_id and e["kind"] == "exam"), None)
+            if ev is None:
+                raise HTTPException(404, "No such exam")
+            return preparation_view(conn, student, ev, approved_ids(conn))
 
     @app.get("/api/calendar")
     def student_calendar(student: sqlite3.Row = Depends(current_child)) -> list[dict[str, Any]]:
@@ -1881,6 +2157,14 @@ def create_app(
             "chapter_no": r["chapter_no"], "file_name": r["file_name"], "bytes": r["bytes"],
             "url": r["url"], "pages": r["pages"], "text_chars": r["text_chars"], "status": r["status"],
             "notes": r["notes"], "created_at": r["created_at"],
+            "exam_year": r["exam_year"], "exam_name": r["exam_name"], "school": r["school"],
+            "total_marks": r["total_marks"],
+            "has_answer_key": None if r["has_answer_key"] is None else bool(r["has_answer_key"]),
+            "via": r["via"], "capture_batch": r["capture_batch"], "page_no": r["page_no"],
+            "parent_id": r["parent_id"],
+            "from_parent": (
+                f"{r['parent_first']} {r['parent_last']}".strip() if "parent_first" in r.keys() and r["parent_first"] else None
+            ),
         }
 
     @app.get("/api/admin/summary")
@@ -1896,6 +2180,7 @@ def create_app(
             in_bulk = len({q["id"] for q in drafts} & bulk_ids(conn))
         with db.session(settings.db_path) as conn:
             open_reports = conn.execute("SELECT COUNT(*) FROM question_feedback WHERE status = 'open'").fetchone()[0]
+            access_requests = conn.execute("SELECT COUNT(*) FROM library_access WHERE status = 'requested'").fetchone()[0]
         return {
             "reports": {"open": open_reports},
             "review": {"drafts": len(drafts), **counts, "approved_in_bulk": in_bulk},
@@ -1903,6 +2188,7 @@ def create_app(
                 "total": sum(r["n"] for r in sources),
                 "needs_ocr": sum(r["n"] for r in sources if r["status"] == "needs_ocr"),
                 "by_kind": {k: sum(r["n"] for r in sources if r["kind"] == k) for k in LIBRARY_KINDS},
+                "access_requests": access_requests,
             },
         }
 
@@ -1914,11 +2200,16 @@ def create_app(
             "SELECT COUNT(*) FROM question_feedback WHERE question_id = ? AND kind = ? AND status = 'open'",
             (row["question_id"], row["kind"]),
         ).fetchone()[0]
+        held = conn.execute("SELECT * FROM question_withheld WHERE question_id = ?", (row["question_id"],)).fetchone()
+        withheld = held is not None and bank().hashes.get(row["question_id"]) == held["content_hash"]
         return {
             "id": row["id"], "kind": row["kind"], "text": row["text"], "status": row["status"],
+            "decision": row["decision"], "action": row["action"],
             "created_at": row["created_at"], "resolved_at": row["resolved_at"], "owner_note": row["owner_note"],
             "reporter": {"first_name": who["first_name"], "grade": who["grade"]} if who else None,
+            "context": json.loads(row["context"]) if row["context"] else None,
             "open_for_question": same,
+            "withheld": withheld,
             "changed_since": q is not None and bank().hashes.get(row["question_id"]) != row["content_hash"],
             "question": None if q is None else {
                 "id": q["id"], "stem": q["stem"], "options": q.get("options", []),
@@ -1932,61 +2223,171 @@ def create_app(
 
     @app.get("/api/admin/reports")
     def reports_list(
-        status: Literal["open", "resolved", "all"] = "open", _: sqlite3.Row = Depends(current_admin)
+        status: Literal["open", "accepted", "rejected", "earlier", "resolved", "all"] = "open",
+        _: sqlite3.Row = Depends(current_admin),
     ) -> list[dict[str, Any]]:
-        where = "" if status == "all" else "WHERE status = ?"
+        where = {
+            "open": "WHERE status = 'open'", "accepted": "WHERE decision = 'accepted'", "rejected": "WHERE decision = 'rejected'",
+            "earlier": "WHERE status = 'resolved' AND decision IS NULL",  # dealt with before accept/reject existed
+            "resolved": "WHERE status = 'resolved'", "all": "",
+        }[status]
         with db.session(settings.db_path) as conn:
             rows = conn.execute(
-                f"SELECT * FROM question_feedback {where} ORDER BY (kind = 'incorrect') DESC, id DESC LIMIT 500",
-                () if status == "all" else (status,),
-            ).fetchall()
+                f"SELECT * FROM question_feedback {where} ORDER BY (kind = 'incorrect') DESC, id DESC LIMIT 500").fetchall()
             return [report_view(conn, r) for r in rows]
 
-    @app.post("/api/admin/reports/{report_id}/resolve")
-    def report_resolve(
-        report_id: int, body: ResolveReportIn, admin: sqlite3.Row = Depends(current_admin)
+    @app.post("/api/admin/reports/{report_id}/decide")
+    def report_decide(
+        report_id: int, body: DecideReportIn, admin: sqlite3.Row = Depends(current_admin)
     ) -> dict[str, Any]:
+        """Accept or reject a student's report. Accepting takes the question out of practice (until it is edited
+        or released) and closes the same kind of report from other students; the students are told either way."""
+        note = body.note.strip() or None
         with db.session(settings.db_path) as conn:
             row = conn.execute("SELECT * FROM question_feedback WHERE id = ?", (report_id,)).fetchone()
             if row is None:
                 raise HTTPException(404, "No such report")
-            if row["status"] == "open":
+            if row["status"] != "open":
+                raise HTTPException(409, "That report has already been dealt with.")
+            qid = row["question_id"]
+            if body.decision == "accepted":
+                if qid in bank().questions:
+                    conn.execute(
+                        "INSERT INTO question_withheld (question_id, content_hash, reason, report_id, admin_id, created_at)"
+                        " VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(question_id) DO UPDATE SET content_hash = excluded.content_hash,"
+                        " reason = excluded.reason, report_id = excluded.report_id, admin_id = excluded.admin_id,"
+                        " created_at = excluded.created_at",
+                        (qid, bank().hashes[qid], row["kind"], report_id, admin["id"], db.now()))
+                action = ("Taken out of practice until the question is corrected."
+                          if row["kind"] == "incorrect" else "Taken out of practice because it is outside the syllabus.")
+                targets = [r for r in conn.execute(
+                    "SELECT * FROM question_feedback WHERE question_id = ? AND kind = ? AND status = 'open' ORDER BY id",
+                    (qid, row["kind"]))]
+            else:
+                action = "The question was kept as it is."
+                targets = [row]
+            for t in targets:
                 conn.execute(
-                    "UPDATE question_feedback SET status = 'resolved', resolved_at = ?, resolved_by = ?,"
-                    " owner_note = ? WHERE id = ?",
-                    (db.now(), admin["id"], body.note.strip() or None, report_id),
-                )
+                    "UPDATE question_feedback SET status = 'resolved', decision = ?, action = ?, resolved_at = ?,"
+                    " resolved_by = ?, owner_note = ? WHERE id = ?",
+                    (body.decision, action if t["id"] == report_id else f"Same as report {report_id}: {action}",
+                     db.now(), admin["id"], note, t["id"]))
+                stem = bank().questions[qid]["stem"][:80] if qid in bank().questions else qid
+                said = ("The app owner accepted your report" if body.decision == "accepted" else "The app owner looked at your report")
+                detail = ("They agreed, and " + action[0].lower() + action[1:] if body.decision == "accepted"
+                          else "They decided the question is fine as it is.")
+                make_notice(conn, "child", "report_decided", t["id"], said,
+                            f"About “{stem}”: {detail}" + (f" Their note: {note}" if note else "") + " Thank you for helping.",
+                            student_id=t["student_id"])
             return report_view(conn, conn.execute("SELECT * FROM question_feedback WHERE id = ?", (report_id,)).fetchone())
+
+    @app.post("/api/admin/withheld/{question_id}/release")
+    def withheld_release(question_id: str, _: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
+        """Put a question taken out of practice back in, without editing it."""
+        with db.session(settings.db_path) as conn:
+            cur = conn.execute("DELETE FROM question_withheld WHERE question_id = ?", (question_id,))
+            if cur.rowcount == 0:
+                raise HTTPException(404, "That question isn't taken out of practice.")
+        return {"ok": True}
+
+    # -- notices: the owner's "a student sent a report" and a student's "your report was decided" --
+
+    def notice_view(r: sqlite3.Row) -> dict[str, Any]:
+        return {"id": r["id"], "kind": r["kind"], "title": r["title"], "body": r["body"], "report_id": r["report_id"],
+                "created_at": r["created_at"], "read": r["read_at"] is not None}
+
+    def notice_scope(request: Request) -> tuple[str, int | None]:
+        role, row = current_principal(request)
+        if role == "admin":
+            return "recipient = 'admin'", None
+        if role == "child":
+            return "recipient = 'child' AND student_id = ?", row["id"]
+        raise HTTPException(403, "Notices are for students and the app owner.")
+
+    @app.get("/api/notices")
+    def list_notices(request: Request) -> list[dict[str, Any]]:
+        clause, arg = notice_scope(request)
+        with db.session(settings.db_path) as conn:
+            rows = conn.execute(
+                f"SELECT * FROM notices WHERE {clause} AND read_at IS NULL ORDER BY id DESC LIMIT 50",
+                () if arg is None else (arg,)).fetchall()
+        return [notice_view(r) for r in rows]
+
+    @app.post("/api/notices/{notice_id}/read")
+    def read_notice(notice_id: int, request: Request) -> dict[str, Any]:
+        clause, arg = notice_scope(request)
+        with db.session(settings.db_path) as conn:
+            cur = conn.execute(
+                f"UPDATE notices SET read_at = COALESCE(read_at, ?) WHERE id = ? AND {clause}",
+                [db.now(), notice_id, *([] if arg is None else [arg])])
+            if cur.rowcount == 0:
+                raise HTTPException(404, "No such notice")
+        return {"ok": True}
+
+    @app.post("/api/notices/read-all")
+    def read_all_notices(request: Request) -> dict[str, Any]:
+        clause, arg = notice_scope(request)
+        with db.session(settings.db_path) as conn:
+            conn.execute(f"UPDATE notices SET read_at = ? WHERE read_at IS NULL AND {clause}", [db.now(), *([] if arg is None else [arg])])
+        return {"ok": True}
 
     @app.get("/api/admin/library")
     def library_list(_: sqlite3.Row = Depends(current_admin)) -> list[dict[str, Any]]:
         with db.session(settings.db_path) as conn:
-            rows = conn.execute("SELECT * FROM content_sources ORDER BY id DESC").fetchall()
+            rows = conn.execute(
+                "SELECT cs.*, p.first_name AS parent_first, p.last_name AS parent_last FROM content_sources cs"
+                " LEFT JOIN parents p ON p.id = cs.parent_id ORDER BY cs.id DESC").fetchall()
         return [source_view(r) for r in rows]
 
-    @app.post("/api/admin/library/files", status_code=201)
-    def library_upload(
-        request: Request,
-        file: UploadFile = File(...),
-        kind: str = Form(...),
-        title: str = Form(""),
-        grade: str = Form(""),
-        subject: str = Form(""),
-        chapter_no: str = Form(""),
-        notes: str = Form(""),
-        admin: sqlite3.Row = Depends(current_admin),
-    ) -> dict[str, Any]:
-        limit = settings.max_upload_bytes
+    def paper_details(
+        exam_year: str, exam_name: str, school: str, total_marks: str, has_answer_key: str, via: str,
+        capture_batch: str, page_no: str,
+    ) -> tuple[dict[str, Any], dict[str, str]]:
+        """The extra details of a past paper or worksheet. All optional, but checked if given."""
+        errors: dict[str, str] = {}
+        vals: dict[str, Any] = {}
+
+        def whole(name: str, raw: str, low: int, high: int, message: str) -> None:
+            vals[name] = None
+            if st.clean(raw):
+                try:
+                    n = int(str(raw).strip())
+                    if not low <= n <= high:
+                        raise ValueError
+                    vals[name] = n
+                except ValueError:
+                    errors[name] = message
+
+        whole("exam_year", exam_year, 1990, date.today().year + 1, "Write the year of the exam, like 2025.")
+        whole("total_marks", total_marks, 1, 1000, "Total marks is a whole number from 1 to 1000.")
+        whole("page_no", page_no, 1, 500, "Page number is a whole number.")
+        name, sch = st.clean(exam_name), st.clean(school)
+        if len(name) > 100:
+            errors["exam_name"] = "Keep the exam name under 100 characters."
+        if len(sch) > 120:
+            errors["school"] = "Keep the school name under 120 characters."
+        vals["exam_name"], vals["school"] = name or None, sch or None
+        key = st.clean(has_answer_key).lower()
+        vals["has_answer_key"] = {"yes": 1, "true": 1, "1": 1, "no": 0, "false": 0, "0": 0}.get(key) if key else None
+        if key and vals["has_answer_key"] is None:
+            errors["has_answer_key"] = "Say yes or no."
+        vals["via"] = "camera" if st.clean(via).lower() == "camera" else "upload"
+        batch = st.clean(capture_batch)
+        if batch and not re.fullmatch(r"[0-9a-f]{8,32}", batch):
+            errors["capture_batch"] = "That group id isn't valid."
+        vals["capture_batch"] = batch or None
+        return vals, errors
+
+    def save_upload(
+        request: Request, file: UploadFile, *, limit: int, kind: str, vals: dict[str, Any], paper: dict[str, Any],
+        admin_id: int | None = None, parent_id: int | None = None, consent_version: str | None = None,
+        reveal_duplicate: bool = True,
+    ) -> sqlite3.Row:
+        """Check an uploaded file by its own bytes, keep it in the library folder and record it."""
         declared = request.headers.get("content-length")
         if declared and declared.isdigit() and int(declared) > limit + 1_000_000:
             raise HTTPException(413, f"That file is too big (the limit is {limit // (1024 * 1024)} MB).")
         original = clean_filename(file.filename)
-        vals, errors = library_form_errors(kind, title or Path(original).stem, grade, subject, chapter_no, notes)
-        if kind not in LIBRARY_KINDS or kind == "link":
-            errors["kind"] = "Choose what kind of material this is."
-        if errors:
-            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
-
         settings.library_dir.mkdir(parents=True, exist_ok=True)
         incoming = settings.library_dir / f".incoming-{secrets.token_hex(8)}"
         sha = hashlib.sha256()
@@ -2015,10 +2416,9 @@ def create_app(
             with db.session(settings.db_path) as conn:
                 dup = conn.execute("SELECT title FROM content_sources WHERE sha256 = ?", (digest,)).fetchone()
             if dup is not None:
-                raise HTTPException(409, {
-                    "message": f"That exact file is already in the library as “{dup['title']}”.",
-                    "fields": {"file": "That file is already in the library."},
-                })
+                said = (f"That exact file is already in the library as “{dup['title']}”." if reveal_duplicate
+                        else "That exact file has already been shared.")
+                raise HTTPException(409, {"message": said, "fields": {"file": "That file is already in the library."}})
             os.replace(incoming, dest)
         finally:
             incoming.unlink(missing_ok=True)
@@ -2033,13 +2433,46 @@ def create_app(
         with db.session(settings.db_path) as conn:
             cur = conn.execute(
                 "INSERT INTO content_sources (kind, title, grade, subject, chapter_no, file_name, stored_as,"
-                " mime, bytes, sha256, pages, text_chars, status, notes, admin_id, created_at)"
-                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                " mime, bytes, sha256, pages, text_chars, status, notes, admin_id, created_at, parent_id,"
+                " consent_version, exam_year, exam_name, school, total_marks, has_answer_key, via, capture_batch,"
+                " page_no) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (kind, vals["title"], vals["grade"], vals["subject"], vals["chapter_no"], original,
                  f"{digest[:2]}/{digest}.{ext}", mime, size, digest, pages, chars, status, vals["notes"],
-                 admin["id"], db.now()),
+                 admin_id, db.now(), parent_id, consent_version, paper["exam_year"], paper["exam_name"],
+                 paper["school"], paper["total_marks"], paper["has_answer_key"], paper["via"],
+                 paper["capture_batch"], paper["page_no"]),
             )
-            row = conn.execute("SELECT * FROM content_sources WHERE id = ?", (cur.lastrowid,)).fetchone()
+            return conn.execute("SELECT * FROM content_sources WHERE id = ?", (cur.lastrowid,)).fetchone()
+
+    @app.post("/api/admin/library/files", status_code=201)
+    def library_upload(
+        request: Request,
+        file: UploadFile = File(...),
+        kind: str = Form(...),
+        title: str = Form(""),
+        grade: str = Form(""),
+        subject: str = Form(""),
+        chapter_no: str = Form(""),
+        notes: str = Form(""),
+        exam_year: str = Form(""),
+        exam_name: str = Form(""),
+        school: str = Form(""),
+        total_marks: str = Form(""),
+        has_answer_key: str = Form(""),
+        via: str = Form("upload"),
+        capture_batch: str = Form(""),
+        page_no: str = Form(""),
+        admin: sqlite3.Row = Depends(current_admin),
+    ) -> dict[str, Any]:
+        original = clean_filename(file.filename)
+        vals, errors = library_form_errors(kind, title or Path(original).stem, grade, subject, chapter_no, notes)
+        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, via, capture_batch, page_no)
+        errors.update(paper_errors)
+        if kind not in LIBRARY_KINDS or kind == "link":
+            errors["kind"] = "Choose what kind of material this is."
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        row = save_upload(request, file, limit=settings.max_upload_bytes, kind=kind, vals=vals, paper=paper, admin_id=admin["id"])
         return source_view(row)
 
     @app.post("/api/admin/library/links", status_code=201)
@@ -2095,6 +2528,200 @@ def create_app(
         if path is not None:
             path.unlink(missing_ok=True)
             path.with_name(f"{r['sha256']}.extracted.txt").unlink(missing_ok=True)
+
+    # ---- parents adding to the content library (needs consent, then the owner's approval) --------
+
+    PARENT_UPLOAD_LIMIT = 25 * 1024 * 1024
+    PARENT_UPLOAD_COUNT = 300
+    PARENT_KINDS = {
+        "question_paper": "Previous-year paper or question paper", "worksheet": "Worksheet",
+        "textbook": "Book or textbook (PDF)", "notes": "Notes or other material",
+    }
+
+    def log_access(conn: sqlite3.Connection, parent_id: int, event: str, *, version: str | None = None,
+                   admin_id: int | None = None, note: str | None = None) -> None:
+        conn.execute(
+            "INSERT INTO library_access_log (parent_id, event, consent_version, by_admin, note, at) VALUES (?, ?, ?, ?, ?, ?)",
+            (parent_id, event, version, admin_id, note, db.now()),
+        )
+
+    def access_view(conn: sqlite3.Connection, parent: sqlite3.Row) -> dict[str, Any]:
+        row = conn.execute("SELECT * FROM library_access WHERE parent_id = ?", (parent["id"],)).fetchone()
+        uploads = conn.execute("SELECT COUNT(*) FROM content_sources WHERE parent_id = ?", (parent["id"],)).fetchone()[0]
+        status = row["status"] if row else None
+        current = bool(row) and row["consent_version"] == consent.VERSION
+        return {
+            "status": status,
+            "consent": consent.view(),
+            "consent_current": current,  # false when they agreed to older wording
+            "consented_at": row["consented_at"] if row else None,
+            "agreed_version": row["consent_version"] if row else None,
+            "decided_at": row["decided_at"] if row else None,
+            "owner_note": row["owner_note"] if row else None,
+            "can_request": status in (None, "withdrawn") or (status in ("requested", "approved") and not current),
+            "can_upload": status == "approved" and current,
+            "uploads": uploads,
+            "kinds": [{"value": k, "label": v} for k, v in PARENT_KINDS.items()],
+        }
+
+    @app.get("/api/parent/library/access")
+    def library_access_status(parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            return access_view(conn, parent)
+
+    @app.post("/api/parent/library/access")
+    def library_access_request(body: AccessIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        """The parent agrees to the wording (every box ticked) and asks for access. Their answer is saved
+        with the exact text they were shown. The app owner then decides."""
+        missing = [c["id"] for c in consent.CHECKS if c["id"] not in set(body.agreed)]
+        if missing:
+            raise HTTPException(422, {
+                "message": "Please tick both boxes to agree. Without your agreement nothing can be shared.",
+                "fields": {"agreed": "Tick both boxes to agree."},
+            })
+        with db.session(settings.db_path) as conn:
+            row = conn.execute("SELECT * FROM library_access WHERE parent_id = ?", (parent["id"],)).fetchone()
+            now = db.now()
+            if row is None or row["status"] == "withdrawn":
+                conn.execute(
+                    "INSERT INTO library_access (parent_id, status, consent_version, consent_text, consented_at, requested_at,"
+                    " updated_at) VALUES (?, 'requested', ?, ?, ?, ?, ?) ON CONFLICT(parent_id) DO UPDATE SET"
+                    " status = 'requested', consent_version = excluded.consent_version, consent_text = excluded.consent_text,"
+                    " consented_at = excluded.consented_at, requested_at = excluded.requested_at, decided_at = NULL,"
+                    " decided_by = NULL, owner_note = NULL, updated_at = excluded.updated_at",
+                    (parent["id"], consent.VERSION, consent.text(), now, now, now),
+                )
+                log_access(conn, parent["id"], "consented", version=consent.VERSION)
+            elif row["status"] in ("requested", "approved") and row["consent_version"] != consent.VERSION:
+                conn.execute(
+                    "UPDATE library_access SET consent_version = ?, consent_text = ?, consented_at = ?, updated_at = ?"
+                    " WHERE parent_id = ?", (consent.VERSION, consent.text(), now, now, parent["id"]))
+                log_access(conn, parent["id"], "reconsented", version=consent.VERSION)
+            elif row["status"] in ("denied", "revoked"):
+                raise HTTPException(409, "The app owner has already decided about sharing. Please ask them.")
+            # already requested or approved on the current wording: nothing to change
+            return access_view(conn, parent)
+
+    @app.delete("/api/parent/library/access")
+    def library_access_withdraw(parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        """Take the consent back. New sharing stops at once; what was shared stays for the owner to deal with."""
+        with db.session(settings.db_path) as conn:
+            row = conn.execute("SELECT * FROM library_access WHERE parent_id = ?", (parent["id"],)).fetchone()
+            if row is None or row["status"] not in ("requested", "approved"):
+                raise HTTPException(409, "There is no consent to withdraw.")
+            conn.execute("UPDATE library_access SET status = 'withdrawn', updated_at = ? WHERE parent_id = ?", (db.now(), parent["id"]))
+            log_access(conn, parent["id"], "withdrawn", version=row["consent_version"])
+            return access_view(conn, parent)
+
+    @app.get("/api/parent/library/uploads")
+    def library_my_uploads(parent: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
+        with db.session(settings.db_path) as conn:
+            rows = conn.execute("SELECT * FROM content_sources WHERE parent_id = ? ORDER BY id DESC", (parent["id"],)).fetchall()
+        return [source_view(r) for r in rows]
+
+    @app.post("/api/parent/library/uploads", status_code=201)
+    def library_parent_upload(
+        request: Request,
+        file: UploadFile = File(...),
+        kind: str = Form(...),
+        title: str = Form(""),
+        grade: str = Form(""),
+        subject: str = Form(""),
+        notes: str = Form(""),
+        exam_year: str = Form(""),
+        exam_name: str = Form(""),
+        school: str = Form(""),
+        total_marks: str = Form(""),
+        has_answer_key: str = Form(""),
+        via: str = Form("upload"),
+        capture_batch: str = Form(""),
+        page_no: str = Form(""),
+        parent: sqlite3.Row = Depends(current_parent),
+    ) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            access = access_view(conn, parent)
+            mine = conn.execute("SELECT COUNT(*) FROM content_sources WHERE parent_id = ?", (parent["id"],)).fetchone()[0]
+        if not access["can_upload"]:
+            raise HTTPException(403, "Adding to the content library needs your agreement and the app owner's approval first.")
+        if mine >= PARENT_UPLOAD_COUNT:
+            raise HTTPException(409, f"That is the most that can be added ({PARENT_UPLOAD_COUNT} files).")
+        original = clean_filename(file.filename)
+        vals, errors = library_form_errors(kind, title or Path(original).stem, grade, subject, "", notes)
+        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, via, capture_batch, page_no)
+        errors.update(paper_errors)
+        if kind not in PARENT_KINDS:
+            errors["kind"] = "Choose what kind of material this is."
+        if vals["grade"] is None:
+            errors.setdefault("grade", "Choose the grade this is for.")
+        if vals["subject"] is None:
+            errors.setdefault("subject", "Choose the subject.")
+        if errors:
+            raise HTTPException(422, {"message": "Please fix the highlighted fields.", "fields": errors})
+        row = save_upload(
+            request, file, limit=min(PARENT_UPLOAD_LIMIT, settings.max_upload_bytes), kind=kind, vals=vals, paper=paper,
+            parent_id=parent["id"], consent_version=access["agreed_version"], reveal_duplicate=False,
+        )
+        return source_view(row)
+
+    @app.delete("/api/parent/library/uploads/{source_id}", status_code=204)
+    def library_parent_remove(source_id: int, parent: sqlite3.Row = Depends(current_parent)) -> None:
+        with db.session(settings.db_path) as conn:
+            r = conn.execute("SELECT * FROM content_sources WHERE id = ? AND parent_id = ?", (source_id, parent["id"])).fetchone()
+            if r is None:
+                raise HTTPException(404, "No such item")
+            conn.execute("DELETE FROM content_sources WHERE id = ?", (source_id,))
+        path = stored_path(r)
+        if path is not None:
+            path.unlink(missing_ok=True)
+            path.with_name(f"{r['sha256']}.extracted.txt").unlink(missing_ok=True)
+
+    # -- the owner decides who may share --
+
+    @app.get("/api/admin/library/access")
+    def library_access_list(_: sqlite3.Row = Depends(current_admin)) -> list[dict[str, Any]]:
+        with db.session(settings.db_path) as conn:
+            rows = conn.execute(
+                "SELECT a.*, p.first_name, p.last_name, p.email,"
+                " (SELECT COUNT(*) FROM students s WHERE s.parent_id = p.id) AS children,"
+                " (SELECT COUNT(*) FROM content_sources c WHERE c.parent_id = p.id) AS uploads"
+                " FROM library_access a JOIN parents p ON p.id = a.parent_id"
+                " ORDER BY (a.status = 'requested') DESC, a.updated_at DESC").fetchall()
+            out = []
+            for r in rows:
+                log = conn.execute(
+                    "SELECT event, consent_version, note, at FROM library_access_log WHERE parent_id = ? ORDER BY id",
+                    (r["parent_id"],)).fetchall()
+                out.append({
+                    "parent_id": r["parent_id"], "name": f"{r['first_name']} {r['last_name']}", "email": r["email"],
+                    "children": r["children"], "uploads": r["uploads"], "status": r["status"],
+                    "consent_version": r["consent_version"], "consent_current": r["consent_version"] == consent.VERSION,
+                    "consent_text": r["consent_text"], "consented_at": r["consented_at"], "requested_at": r["requested_at"],
+                    "decided_at": r["decided_at"], "owner_note": r["owner_note"],
+                    "history": [dict(h) for h in log],
+                })
+            return out
+
+    @app.post("/api/admin/library/access/{parent_id}")
+    def library_access_decide(
+        parent_id: int, body: AccessDecisionIn, admin: sqlite3.Row = Depends(current_admin)
+    ) -> dict[str, Any]:
+        allowed_from = {"approve": ("requested", "denied", "revoked"), "deny": ("requested",), "revoke": ("approved",)}
+        new_status = {"approve": "approved", "deny": "denied", "revoke": "revoked"}[body.action]
+        with db.session(settings.db_path) as conn:
+            row = conn.execute("SELECT * FROM library_access WHERE parent_id = ?", (parent_id,)).fetchone()
+            if row is None:
+                raise HTTPException(404, "That parent hasn't asked to add to the library.")
+            if row["status"] == "withdrawn":
+                raise HTTPException(409, "That parent has withdrawn their consent, so there is nothing to decide.")
+            if row["status"] not in allowed_from[body.action]:
+                raise HTTPException(409, f"That can't be done when the status is “{row['status']}”.")
+            note = body.note.strip() or None
+            conn.execute(
+                "UPDATE library_access SET status = ?, decided_at = ?, decided_by = ?, owner_note = ?, updated_at = ?"
+                " WHERE parent_id = ?", (new_status, db.now(), admin["id"], note, db.now(), parent_id))
+            log_access(conn, parent_id, {"approve": "approved", "deny": "denied", "revoke": "revoked"}[body.action],
+                       version=row["consent_version"], admin_id=admin["id"], note=note)
+        return {"parent_id": parent_id, "status": new_status}
 
     # ---- Pages -------------------------------------------------------------------------------
     # The screens are the Next.js app built into desktop/ui/out (static files), served from "/".

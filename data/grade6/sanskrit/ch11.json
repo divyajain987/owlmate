@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 11,
+    "chapter_title": "यः जानाति सः पण्डितः",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch11-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इस पाठ में संस्कृत साहित्य की किस विधा का परिचय दिया गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रहेलिकाएँ (पहेलियाँ)"
+        },
+        {
+          "key": "B",
+          "text": "पत्र-लेखन"
+        },
+        {
+          "key": "C",
+          "text": "कहानियाँ"
+        },
+        {
+          "key": "D",
+          "text": "नाटक"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ के आरंभ में कहा गया है कि संस्कृत साहित्य में प्रहेलिकाओं का विशिष्ट स्थान है। वे बुद्धि और तर्क-शक्ति को बढ़ाती हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पहेलियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पहली प्रहेलिका में 'भोजन के अंत में क्या पीना चाहिए?' का उत्तर क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रसम् (रस)"
+        },
+        {
+          "key": "B",
+          "text": "तक्रम् (छाछ)"
+        },
+        {
+          "key": "C",
+          "text": "क्षीरम् (दूध)"
+        },
+        {
+          "key": "D",
+          "text": "जलम् (पानी)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "प्रहेलिकाओं के उत्तर में पहला उत्तर है 'तक्रम्'। शब्दार्थ में तक्रम् का अर्थ मथितम् यानी छाछ दिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पहेलियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पहली प्रहेलिका में जयन्त किसका पुत्र है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विष्णु का"
+        },
+        {
+          "key": "B",
+          "text": "ब्रह्मा का"
+        },
+        {
+          "key": "C",
+          "text": "सूर्य का"
+        },
+        {
+          "key": "D",
+          "text": "शक्र (इन्द्र) का"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'जयन्तः कस्य वै सुतः' के उत्तर में 'शक्रस्य' आता है। शक्र इन्द्र का नाम है, और जयन्त इन्द्र का पुत्र है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पहेलियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "दूसरी प्रहेलिका का उत्तर क्या है, जिसके आदि में 'न', अंत में 'न' और बीच में 'य' है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नयनम् (आँख)"
+        },
+        {
+          "key": "B",
+          "text": "नदनम् (ध्वनि)"
+        },
+        {
+          "key": "C",
+          "text": "नमनम् (प्रणाम)"
+        },
+        {
+          "key": "D",
+          "text": "नगरम् (शहर)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "नयनम् शब्द न से शुरू और न पर समाप्त होता है तथा बीच में 'य' आता है। यह आँख सबके पास होती है, इसलिए पहेली में 'तव अपि, मम अपि' कहा गया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पहेलियाँ",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "तीसरी प्रहेलिका का उत्तर क्या है, जो 'अ' से शुरू होकर 'स' पर समाप्त होता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अरविन्दः"
+        },
+        {
+          "key": "B",
+          "text": "अम्रफलः"
+        },
+        {
+          "key": "C",
+          "text": "अनानसः"
+        },
+        {
+          "key": "D",
+          "text": "अश्वत्थः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "प्रहेलिकाओं के उत्तरों में तीसरा उत्तर 'अनानसः' दिया गया है। पहेली में कहा है कि फल के आगे वृक्ष और वृक्ष के आगे फल है, इसके अनुसार पूरा शब्द अकारादि और सकारान्त है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पहेलियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "चौथी प्रहेलिका में 'काशी में मनुष्य क्या चाहता है?' का उत्तर क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गृहम्"
+        },
+        {
+          "key": "B",
+          "text": "राज्यम्"
+        },
+        {
+          "key": "C",
+          "text": "मृत्युम्"
+        },
+        {
+          "key": "D",
+          "text": "धनम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "काश्यां किमिच्छति नरः का उत्तर 'मृत्युम्' दिया है। (काशी में मृत्यु को मोक्ष से जोड़ा जाता है।)",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पहेलियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "चौथी प्रहेलिका में 'युद्ध में राजाओं के लिए क्या हितकर है?' का उत्तर क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पलायनम्"
+        },
+        {
+          "key": "B",
+          "text": "भयम्"
+        },
+        {
+          "key": "C",
+          "text": "शान्तिः"
+        },
+        {
+          "key": "D",
+          "text": "जयः (विजय)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'भूपानां को रणे हितः' का उत्तर 'जयः' है, अर्थात् युद्ध में राजाओं को विजय हितकर है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पहेलियाँ",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "पाँचवीं प्रहेलिका का उत्तर क्या है, जो कुम्हार के घर का आधा और हस्तिनापुर का आधा मिलकर बनता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्णकुम्भः"
+        },
+        {
+          "key": "B",
+          "text": "कुम्भकर्णः"
+        },
+        {
+          "key": "C",
+          "text": "कुम्भवीरः"
+        },
+        {
+          "key": "D",
+          "text": "कुम्भसेनः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कुम्हार (कुलाल) के घर में आधा भाग 'कुम्भ' है और हस्तिनापुर में आधा 'कर्ण'। दोनों मिलकर लंका में कुम्भकर्ण बनते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सुतः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पिता"
+        },
+        {
+          "key": "B",
+          "text": "मित्र"
+        },
+        {
+          "key": "C",
+          "text": "भाई"
+        },
+        {
+          "key": "D",
+          "text": "पुत्र"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "शब्द-सारणी में सुतः का अर्थ 'पुत्रः' दिया है। इसी से 'सुता' (पुत्री) भी बनता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'कुलालस्य' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "व्यापारी का"
+        },
+        {
+          "key": "B",
+          "text": "कुम्हार का"
+        },
+        {
+          "key": "C",
+          "text": "किसान का"
+        },
+        {
+          "key": "D",
+          "text": "लोहार का"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शब्दार्थ में कुलालस्य का अर्थ कुम्भकारस्य यानी कुम्हार का दिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "गुरु-शिष्य",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "अवधेयांश के अनुसार कर्ण के गुरु कौन थे?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वसिष्ठ"
+        },
+        {
+          "key": "B",
+          "text": "द्रोण"
+        },
+        {
+          "key": "C",
+          "text": "चाणक्य"
+        },
+        {
+          "key": "D",
+          "text": "परशुराम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अवधेयांश में लिखा है 'कर्णस्य गुरुः परशुरामः'। अर्जुन के गुरु द्रोण और श्रीराम के गुरु वसिष्ठ बताए गए हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "ग्रन्थ और रचयिता",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अवधेयांश के अनुसार 'रघुवंशम्' के रचयिता कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भास"
+        },
+        {
+          "key": "B",
+          "text": "कालिदास"
+        },
+        {
+          "key": "C",
+          "text": "वाल्मीकि"
+        },
+        {
+          "key": "D",
+          "text": "व्यास"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सूची में 'रघुवंशस्य रचयिता कालिदासः' लिखा है। भास का नाटक कर्णभारम् है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "गुरु-शिष्य",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: अवधेयांश के अनुसार चन्द्रगुप्त के गुरु चाणक्य थे।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'चन्द्रगुप्तस्य गुरुः चाणक्यः' और 'चाणक्यस्य शिष्यः चन्द्रगुप्तः'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "ग्रन्थ और रचयिता",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: अवधेयांश के अनुसार हितोपदेश के रचयिता विष्णुशर्मा हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "हितोपदेश के रचयिता नारायणपण्डित हैं। पञ्चतन्त्र के रचयिता विष्णुशर्मा हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पति-पत्नी",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: अवधेयांश में सीता का पति श्रीराम को बताया गया है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'सीतायाः पतिः श्रीरामः' तथा 'श्रीरामस्य पत्नी सीता'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch11-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 11,
+      "chapter_title": "यः जानाति सः पण्डितः",
+      "sub_topic": "पहेलियाँ",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: प्रहेलिकाएँ बुद्धि की तार्किक शक्ति को बढ़ाती हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ की भूमिका के अनुसार प्रहेलिकाएँ बच्चों से बड़ों तक मानसिक आनंद देती हैं और तार्किक शक्ति बढ़ाती हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

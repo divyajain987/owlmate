@@ -59,12 +59,64 @@ export interface Source {
   status: SourceStatus;
   notes: string | null;
   created_at: string;
+  exam_year: number | null;
+  exam_name: string | null;
+  school: string | null;
+  total_marks: number | null;
+  has_answer_key: boolean | null;
+  via: "upload" | "camera";
+  capture_batch: string | null;
+  page_no: number | null;
+  parent_id: number | null;
+  from_parent: string | null; // who shared it, when a parent did
 }
 
 export interface AdminSummary {
   reports: { open: number };
   review: { drafts: number; pending: number; approved: number; rejected: number; approved_in_bulk: number };
-  library: { total: number; needs_ocr: number; by_kind: Record<string, number> };
+  library: { total: number; needs_ocr: number; by_kind: Record<string, number>; access_requests: number };
+}
+
+export type AccessStatus = "requested" | "approved" | "denied" | "revoked" | "withdrawn";
+
+export interface ConsentWording {
+  version: string;
+  title: string;
+  paragraphs: string[];
+  checks: { id: string; text: string }[];
+}
+
+/** A parent's view of their own permission to share papers. */
+export interface LibraryAccess {
+  status: AccessStatus | null;
+  consent: ConsentWording;
+  consent_current: boolean;
+  consented_at: string | null;
+  agreed_version: string | null;
+  decided_at: string | null;
+  owner_note: string | null;
+  can_request: boolean;
+  can_upload: boolean;
+  uploads: number;
+  kinds: { value: string; label: string }[];
+}
+
+/** The owner's view of one parent's request. */
+export interface AccessRequest {
+  parent_id: number;
+  name: string;
+  email: string;
+  children: number;
+  uploads: number;
+  status: AccessStatus;
+  consent_version: string;
+  consent_current: boolean;
+  consent_text: string;
+  consented_at: string;
+  requested_at: string;
+  decided_at: string | null;
+  owner_note: string | null;
+  history: { event: string; consent_version: string | null; note: string | null; at: string }[];
 }
 
 export interface Chapter {
@@ -92,11 +144,35 @@ export interface TopicMatch {
   not_found: string[];
 }
 
+export interface ReportContext {
+  student: { first_name: string; last_name: string; grade: number; section: string | null; school: string; board: string; board_name: string };
+  question: { id: string; subject: string; subject_name: string; chapter_no: number; chapter_title: string | null; sub_topic: string; difficulty: string; type: string };
+  practice: {
+    round_id: number; kind: string; difficulty_selected: string; count_selected: number | null; topics_selected: string[];
+    answer_given: string | null; answer_was_right: boolean | null;
+  } | null;
+  exams: { title: string; start_date: string; syllabus: string | null }[];
+}
+
+export interface NoticeItem {
+  id: number;
+  kind: "report_received" | "report_sent" | "report_decided";
+  title: string;
+  body: string;
+  report_id: number | null;
+  created_at: string;
+  read: boolean;
+}
+
 export interface Report {
   id: number;
   kind: "incorrect" | "out_of_syllabus";
   text: string;
   status: "open" | "resolved";
+  decision: "accepted" | "rejected" | null;
+  action: string | null;
+  context: ReportContext | null;
+  withheld: boolean;
   created_at: string;
   resolved_at: string | null;
   owner_note: string | null;
@@ -285,6 +361,8 @@ export interface CalendarEvent {
   subject_name: string | null;
   chapters: { key: string; chapter_no: number; title: string }[];
   notes: string | null;
+  syllabus_text: string | null;
+  syllabus_unmatched: string[]; // lines of the syllabus that matched no chapter
   reminders?: ReminderState; // exams, in the parent's view only
 }
 
@@ -297,6 +375,31 @@ export interface EventForm {
   subject: string | null;
   chapter_keys: string[];
   notes: string;
+  syllabus_text: string;
+  syllabus_unmatched: string[];
+}
+
+export interface SyllabusMatch {
+  matched: { key: string; chapter_no: number; title: string; subject: string; subject_name: string; because: string[] }[];
+  ambiguous: { text: string; candidates: { key: string; chapter_no: number; title: string }[] }[];
+  not_found: string[];
+}
+
+export type ChapterStatus = "not_started" | "weak" | "in_progress" | "covered";
+
+export interface Preparation {
+  student_id: number;
+  first_name: string;
+  days_left: number;
+  measured: boolean;
+  total?: number;
+  seen?: number;
+  right?: number;
+  coverage?: number;
+  accuracy?: number;
+  wanted_coverage?: number;
+  ready?: boolean;
+  chapters?: { key: string; chapter_no: number; title: string; subject_name: string; total: number; seen: number; right: number; status: ChapterStatus }[];
 }
 
 export interface Topic {

@@ -5,6 +5,7 @@ import { api } from "@/lib/api";
 import { dayLabel, isoDay } from "@/lib/format";
 import type { CalendarEvent } from "@/lib/types";
 import { EventCard, MonthCalendar, UpcomingList, eventsOn } from "@/components/calendar";
+import { PreparationToggle } from "@/components/preparation";
 import { Alert, Badge, Card, Loading, PageHeader, SectionTitle } from "@/components/ui";
 
 /** The student's Study plan: the academic calendar their parent built, read only. */
@@ -32,7 +33,7 @@ export default function StudyPlanPage() {
           {day.length === 0 ? (
             <p className="rounded-lg border border-dashed border-slate-300 p-4 text-sm text-slate-500">Nothing on this day.</p>
           ) : (
-            <ul className="space-y-3">{day.map((e) => <li key={e.id}><EventCard e={e} /></li>)}</ul>
+            <ul className="space-y-3">{day.map((e) => <li key={e.id}><EventCard e={e}>{e.kind === "exam" && <PreparationToggle eventId={e.id} parent={false} />}</EventCard></li>)}</ul>
           )}
         </aside>
       </div>

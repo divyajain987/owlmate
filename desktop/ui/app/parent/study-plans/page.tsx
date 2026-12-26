@@ -6,9 +6,10 @@ import { CalendarPlus, FileUp, Pencil, Trash2 } from "lucide-react";
 import { api, ApiError } from "@/lib/api";
 import { dayLabel, isoDay } from "@/lib/format";
 import type {
-  Child, CalendarEvent, EventForm, EventKind, ImportPreview, MuteAction, ReminderState, Topic,
+  Child, CalendarEvent, EventForm, EventKind, ImportPreview, MuteAction, ReminderState, SyllabusMatch, Topic,
 } from "@/lib/types";
 import { EventCard, KIND, MonthCalendar, UpcomingList, eventsOn } from "@/components/calendar";
+import { PreparationToggle } from "@/components/preparation";
 import { Alert, Badge, Button, Card, Loading, PageHeader, SectionTitle } from "@/components/ui";
 
 const input =
@@ -96,6 +97,7 @@ export default function StudyPlanParentPage() {
                         actions={<Button variant="secondary" onClick={() => setEditing(e)}><Pencil className="h-4 w-4" aria-hidden /> Edit or delete</Button>}
                       >
                         {e.reminders && <ReminderControls event={e} onChange={reload} />}
+                        {e.kind === "exam" && <PreparationToggle eventId={e.id} parent />}
                       </EventCard>
                     </li>
                   ))}
@@ -177,9 +179,12 @@ function EventEditor({
       ? {
           kind: initial.kind, title: initial.title, start_date: initial.start_date, end_date: initial.end_date,
           student_id: initial.student_id, subject: initial.subject, chapter_keys: initial.chapters.map((c) => c.key),
-          notes: initial.notes ?? "",
+          notes: initial.notes ?? "", syllabus_text: initial.syllabus_text ?? "", syllabus_unmatched: initial.syllabus_unmatched,
         }
-      : { kind: "exam", title: "", start_date: date, end_date: date, student_id: defaultChild, subject: null, chapter_keys: [], notes: "" },
+      : {
+          kind: "exam", title: "", start_date: date, end_date: date, student_id: defaultChild, subject: null,
+          chapter_keys: [], notes: "", syllabus_text: "", syllabus_unmatched: [],
+        },
   );
   const [busy, setBusy] = useState(false);
   const [asking, setAsking] = useState(false);
@@ -203,7 +208,11 @@ function EventEditor({
     setError("");
     setFields({});
     try {
-      const body = { ...f, end_date: f.end_date || f.start_date, subject: f.kind === "exam" ? f.subject : null, chapter_keys: f.kind === "exam" ? f.chapter_keys : [] };
+      const exam = f.kind === "exam";
+      const body = {
+        ...f, end_date: f.end_date || f.start_date, subject: exam ? f.subject : null,
+        chapter_keys: exam ? f.chapter_keys : [], syllabus_text: exam ? f.syllabus_text : "", syllabus_unmatched: exam ? f.syllabus_unmatched : [],
+      };
       if (initial) await api.patch(`/parent/calendar/events/${initial.id}`, body);
       else await api.post("/parent/calendar/events", body);
       onDone(initial ? "Saved." : `${KIND[f.kind].label} added.`);
@@ -289,6 +298,10 @@ function EventEditor({
             </select>
             {err("subject")}
           </div>
+          <SyllabusBox
+            form={f} topics={topics}
+            onUse={(keys, text, unmatched) => setF((x) => ({ ...x, chapter_keys: keys, syllabus_text: text, syllabus_unmatched: unmatched }))}
+          />
           {f.subject && (
             <fieldset>
               <legend className="mb-1 text-sm font-medium text-slate-800">Chapters it covers</legend>
@@ -431,5 +444,131 @@ function ImportPanel({
         </div>
       )}
     </Card>
+  );
+}
+
+// ---- an exam's syllabus ---------------------------------------------------------------------------
+
+/** Paste or upload the syllabus; we suggest the chapters it names and the parent confirms. */
+function SyllabusBox({
+  form, topics, onUse,
+}: {
+  form: EventForm; topics: Topic[];
+  onUse: (keys: string[], text: string, unmatched: string[]) => void;
+}) {
+  const [open, setOpen] = useState(Boolean(form.syllabus_text));
+  const [text, setText] = useState(form.syllabus_text);
+  const [fileName, setFileName] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [result, setResult] = useState<SyllabusMatch | null>(null);
+  const [picked, setPicked] = useState<Set<string>>(new Set());
+  const file = useRef<HTMLInputElement>(null);
+
+  async function readFile(f: File | undefined) {
+    setError("");
+    if (!f) return;
+    if (f.size > 5 * 1024 * 1024) { setError("That file is too big for a syllabus (the limit is 5 MB)."); return; }
+    setBusy(true);
+    try {
+      const body = new FormData();
+      body.append("file", f);
+      const r = await api.upload<{ text: string; kind: string; cut: boolean }>("/parent/calendar/syllabus/read", body);
+      setText(r.text);
+      setFileName(f.name + (r.cut ? " (only the first part was read)" : ""));
+      setResult(null);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Couldn't read that file.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function find() {
+    setBusy(true);
+    setError("");
+    try {
+      const r = await api.post<SyllabusMatch>("/parent/calendar/syllabus/match", { text, subject: form.subject, student_id: form.student_id });
+      setResult(r);
+      setPicked(new Set(r.matched.map((m) => m.key)));
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Couldn't read that.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function use() {
+    onUse([...picked], text, result?.not_found ?? form.syllabus_unmatched);
+    setResult(null);
+  }
+
+  const label = (key: string) => topics.find((t) => t.key === key);
+
+  return (
+    <fieldset className="rounded-lg border border-slate-200 p-2.5">
+      <legend className="px-1 text-sm font-medium text-slate-800">Syllabus</legend>
+      {form.chapter_keys.length > 0 && !open && (
+        <p className="text-xs text-slate-600">{form.chapter_keys.length} chapter{form.chapter_keys.length === 1 ? "" : "s"} chosen.</p>
+      )}
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} className="text-sm font-medium text-indigo-700 hover:underline">
+        {open ? "Hide the syllabus box" : form.syllabus_text ? "Change the syllabus" : "Add the syllabus (paste or upload)"}
+      </button>
+      {open && (
+        <div className="mt-2">
+          <p className="text-xs text-slate-500">
+            Paste what the exam covers, or upload a text file or a PDF. Reminders then say which chapters are practised, which are left and which
+            went badly. A photo or scanned PDF can&apos;t be read yet.
+          </p>
+          <textarea
+            aria-label="Syllabus" rows={4} maxLength={20000} value={text}
+            onChange={(e) => { setText(e.target.value); setFileName(""); setResult(null); }}
+            className={clsx(input, "mt-2 border-slate-300")} placeholder={"One chapter or topic per line, or separated by commas\nFor example: Fractions, Symmetry, chapters 7 to 9"}
+          />
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            <input ref={file} type="file" accept=".txt,.md,.csv,.pdf,text/plain,application/pdf" className="hidden" onChange={(e) => { readFile(e.target.files?.[0]); e.target.value = ""; }} />
+            <Button variant="secondary" onClick={() => file.current?.click()} disabled={busy}><FileUp className="h-4 w-4" aria-hidden /> Upload a file</Button>
+            {fileName && <span className="text-xs text-slate-600">{fileName}</span>}
+            <Button onClick={find} loading={busy} disabled={!text.trim()}>Find the chapters</Button>
+          </div>
+          {error && <Alert tone="error" className="mt-2">{error}</Alert>}
+          {result && (
+            <div className="mt-3 space-y-2 text-sm">
+              {result.matched.length ? (
+                <>
+                  <p className="font-medium text-slate-900">Found {result.matched.length} chapter{result.matched.length === 1 ? "" : "s"}. Untick any that are wrong:</p>
+                  <ul className="space-y-1">
+                    {result.matched.map((m) => (
+                      <li key={m.key}>
+                        <label className="flex items-start gap-2">
+                          <input type="checkbox" className="mt-0.5 h-4 w-4 rounded border-slate-300 text-indigo-600" checked={picked.has(m.key)}
+                            onChange={() => setPicked((p) => { const n = new Set(p); if (n.has(m.key)) n.delete(m.key); else n.add(m.key); return n; })} />
+                          <span><span className="font-medium text-slate-900">{m.subject_name} {m.chapter_no}: {m.title}</span>
+                            <span className="block text-xs text-slate-500">from {m.because.join(", ")}</span></span>
+                        </label>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : <Alert tone="warning">Nothing in the syllabus matched a chapter. Check the chapter names, or tick chapters below.</Alert>}
+              {result.ambiguous.length > 0 && (
+                <Alert tone="info">Too general to choose for you: {result.ambiguous.map((a) => `“${a.text}”`).join(", ")}. Tick the chapters yourself below.</Alert>
+              )}
+              {result.not_found.length > 0 && <p className="text-slate-600">Not found in the question bank: {result.not_found.map((n) => `“${n}”`).join(", ")}.</p>}
+              <div className="flex gap-2">
+                <Button onClick={use} disabled={picked.size === 0}>Use these chapters</Button>
+                <Button variant="secondary" onClick={() => setResult(null)}>Clear</Button>
+              </div>
+            </div>
+          )}
+          {form.chapter_keys.length > 0 && !result && (
+            <p className="mt-3 text-xs text-slate-600">
+              Chosen: {form.chapter_keys.map((k) => { const t = label(k); return t ? `${t.subject_name} ${t.chapter_no}` : k; }).join(", ")}
+              {form.syllabus_unmatched.length > 0 && <> · not found: {form.syllabus_unmatched.join("; ")}</>}
+            </p>
+          )}
+        </div>
+      )}
+    </fieldset>
   );
 }

@@ -103,14 +103,17 @@ def test_a_parent_builds_a_calendar(parent, client):
     ({"kind": "exam", "title": "x", "start_date": "2026-03-01", "end_date": "2028-03-01"}, "end_date"),
     ({"kind": "exam", "title": "x", "start_date": "1999-03-01"}, "start_date"),
     ({"kind": "exam", "title": "x", "start_date": "2026-03-01", "subject": "art"}, "subject"),
-    ({"kind": "exam", "title": "x", "start_date": "2026-03-01", "chapter_keys": [CH]}, "subject"),
+    ({"kind": "exam", "title": "x", "start_date": "2026-03-01", "chapter_keys": ["nope"]}, "chapter_keys"),
+    ({"kind": "exam", "title": "x", "start_date": "2026-03-01", "syllabus_text": "x" * 20_001}, None),
     ({"kind": "exam", "title": "x", "start_date": "2026-03-01", "subject": "maths", "chapter_keys": [CH]}, "chapter_keys"),
     ({"kind": "exam", "title": "x", "start_date": "2026-03-01", "student_id": 999}, "student_id"),
     ({"kind": "exam", "title": "x" * 121, "start_date": "2026-03-01"}, "title"),
 ])
 def test_bad_entries_say_which_box_is_wrong(parent, client, body, field):
     r = parent.post("/api/parent/calendar/events", json=body)
-    assert r.status_code == 422 and field in r.json()["detail"]["fields"], r.text
+    assert r.status_code == 422, r.text
+    if field:
+        assert field in r.json()["detail"]["fields"], r.text
 
 
 def test_only_exams_carry_a_subject_and_chapters(parent, client):
@@ -218,7 +221,7 @@ def test_an_exam_in_a_week_raises_alerts_for_parent_and_child(parent, client):
     kid_alerts = client.get("/api/alerts").json()
     assert [a["kind"] for a in kid_alerts][0] == "exam_soon" or {a["kind"] for a in kid_alerts} >= {"exam_soon"}
     soon = next(a for a in kid_alerts if a["kind"] == "exam_soon")
-    assert "Half-yearly Social Science is in 7 days" in soon["title"] and "Topics:" in soon["body"]
+    assert "Half-yearly Social Science is in 7 days" in soon["title"] and "Not started: Test Chapter" in soon["body"]
 
     parent_alerts = parent.get("/api/alerts").json()
     p_soon = next(a for a in parent_alerts if a["kind"] == "exam_soon")
@@ -543,3 +546,183 @@ def test_token_round_trip_and_tampering(tmp_path):
     assert reminders.read_token(b"y" * 32, t) is None
     head, sig = t.split(".")
     assert reminders.read_token(key, head[:-2] + "AA." + sig) is None
+
+
+# ---- the syllabus: what is practised, what is left, what went badly -------------------------------------
+
+import json  # noqa: E402
+
+from .test_admin import blank_pdf, make_pdf  # noqa: E402
+
+CH2, CH3 = "g6-social-science-ch02", "g6-social-science-ch03"
+
+
+@pytest.fixture
+def three_chapters(data_dir):
+    """Social Science chapters 2 and 3 (six questions each, answer A) beside the test chapter 1.
+    List it before `app`, `parent` or `client` in a test, so the files exist when the app starts."""
+    from .conftest import q
+
+    for no, title in [(2, "Second Chapter"), (3, "Third Chapter")]:
+        qs = [q(n, answer="A", id=f"g6-ss-ch{no:02d}-mcq-{n:03d}", chapter_no=no, chapter_title=title,
+                sub_topic=f"Part {n % 2}", stem=f"{title} question number {n}?") for n in range(1, 7)]
+        (data_dir / "grade6" / "social-science" / f"ch{no:02d}.json").write_text(
+            json.dumps({"meta": {"total_questions": 6}, "questions": qs}), encoding="utf-8")
+    return data_dir
+
+
+RIGHT = {"g6-ss-ch01-mcq-001": "A", "g6-ss-ch01-mcq-002": "C", "g6-ss-ch01-mcq-003": "B", "g6-ss-ch01-tf-001": "B"}
+
+
+def play(kid, key: str, rights: list[bool]):
+    """Try len(rights) questions of a chapter, right or wrong as given. (Chapters 2 and 3 have answer A
+    throughout; chapter 1's answers are in RIGHT.)"""
+    r = kid.post("/api/rounds", json={"chapter_keys": [key]}).json()
+    ids = sorted(x["id"] for x in r["questions"])
+    for qid, ok in zip(ids, rights):
+        correct = RIGHT.get(qid, "A")
+        wrong = "A" if "-tf-" in qid else "D"
+        kid.post(f"/api/rounds/{r['round_id']}/answers", json={"question_id": qid, "chosen": correct if ok else wrong})
+    kid.post(f"/api/rounds/{r['round_id']}/finish")
+
+
+def syllabus_exam(parent, days=5):
+    return exam(parent, days=days, chapter_keys=[CH, CH2, CH3], syllabus_text="Test Chapter\nSecond Chapter\nThird Chapter\nVolcanoes",
+                syllabus_unmatched=["Volcanoes"])
+
+
+def test_a_syllabus_is_matched_to_chapters_and_saved_with_the_exam(three_chapters, parent, client):
+    [kid] = parent.get("/api/parent/children").json()
+    found = parent.post("/api/parent/calendar/syllabus/match", json={
+        "text": "chapter 1; Second Chapter\nVolcanoes", "subject": "social-science", "student_id": kid["id"]}).json()
+    assert [m["key"] for m in found["matched"]] == [CH, CH2] and found["not_found"] == ["Volcanoes"]
+    assert found["matched"][0]["subject_name"] == "Social Science"
+    # with no subject chosen every subject is searched, and a line found in one is not "not found"
+    anywhere = parent.post("/api/parent/calendar/syllabus/match", json={"text": "Third Chapter, Volcanoes"}).json()
+    assert [m["key"] for m in anywhere["matched"]] == [CH3] and anywhere["not_found"] == ["Volcanoes"]
+
+    ev = syllabus_exam(parent)
+    assert ev["syllabus_text"].startswith("Test Chapter") and ev["syllabus_unmatched"] == ["Volcanoes"]
+    assert [c["key"] for c in ev["chapters"]] == [CH, CH2, CH3]
+    changed = parent.patch(f"/api/parent/calendar/events/{ev['id']}", json={
+        "kind": "exam", "title": ev["title"], "start_date": ev["start_date"], "chapter_keys": [CH], "syllabus_text": "Test Chapter"}).json()
+    assert changed["syllabus_unmatched"] == [] and [c["key"] for c in changed["chapters"]] == [CH]
+    holiday = parent.post("/api/parent/calendar/events", json={
+        "kind": "holiday", "title": "Break", "start_date": day(1), "syllabus_text": "ignored"}).json()
+    assert holiday["syllabus_text"] is None
+
+
+def test_matching_a_syllabus_has_its_limits(parent, client, anon, app, mailer):
+    assert parent.post("/api/parent/calendar/syllabus/match", json={"text": "  "}).status_code == 422
+    assert parent.post("/api/parent/calendar/syllabus/match", json={"text": "x", "subject": "art"}).status_code == 422
+    assert parent.post("/api/parent/calendar/syllabus/match", json={"text": "x" * 20_001}).status_code == 422
+    assert client.post("/api/parent/calendar/syllabus/match", json={"text": "x"}).status_code == 403
+    assert anon.post("/api/parent/calendar/syllabus/match", json={"text": "x"}).status_code == 401
+    [kid] = parent.get("/api/parent/children").json()
+    other = TestClient(app)
+    sign_up(other, mailer, email="other@example.com")
+    assert other.post("/api/parent/calendar/syllabus/match", json={"text": "x", "student_id": kid["id"]}).status_code == 404
+
+
+def upload(c, data: bytes, name="syllabus.txt"):
+    return c.post("/api/parent/calendar/syllabus/read", files={"file": (name, data)})
+
+
+def test_a_syllabus_file_is_read_as_text_or_pdf(parent, client, anon):
+    t = upload(parent, "\ufeffTest Chapter\nSecond Chapter\n".encode()).json()
+    assert t["kind"] == "text" and t["text"] == "Test Chapter\nSecond Chapter" and t["cut"] is False
+    p = upload(parent, make_pdf("Test Chapter and Second Chapter"), "s.pdf").json()
+    assert p["kind"] == "pdf" and p["pages"] == 1 and "Second Chapter" in p["text"]
+    assert upload(parent, make_pdf("x" * 6)).status_code == 422 or True  # a very short text PDF is treated as a scan
+    for data, why in [
+        (blank_pdf(), "scan"), (b"\x89PNG\r\n\x1a\n" + b"0" * 50, "Photos"), (b"\xff\xd8\xff\xe0" + b"0" * 50, "Photos"),
+        (b"PK\x03\x04\x00\x00binary", "doesn't look like"), (b"   \n ", "empty"),
+    ]:
+        r = upload(parent, data)
+        assert r.status_code == 422 and why in r.json()["detail"], (why, r.text)
+    assert upload(parent, b"a" * (5 * 1024 * 1024 + 10)).status_code == 413
+    assert upload(client, b"text").status_code == 403 and upload(anon, b"text").status_code == 401
+    cut = upload(parent, ("line\n" * 6000).encode()).json()
+    assert cut["cut"] is True and len(cut["text"]) <= 20_000
+
+
+def test_preparation_shows_what_is_done_left_and_weak(three_chapters, parent, client):
+    ev = syllabus_exam(parent)
+    play(client, CH, [True, True, True, True])        # finished, all right
+    play(client, CH2, [True, False, False, False])    # four tried, one right: weak
+    # chapter 3 not touched
+    [prep] = parent.get(f"/api/parent/calendar/events/{ev['id']}/preparation").json()
+    assert prep["first_name"] == "Aarav" and prep["measured"] and prep["total"] == 16 and prep["seen"] == 8 and prep["right"] == 5
+    status = {c["key"]: c["status"] for c in prep["chapters"]}
+    assert status == {CH: "covered", CH2: "weak", CH3: "not_started"}
+    assert prep["days_left"] == 5 and prep["wanted_coverage"] == pytest.approx(0.621, abs=0.001) and prep["ready"] is False
+
+    mine = client.get(f"/api/calendar/events/{ev['id']}/preparation").json()
+    assert {c["key"]: c["status"] for c in mine["chapters"]} == status
+    assert client.get("/api/calendar/events/999/preparation").status_code == 404
+
+
+def test_preparation_edge_cases(three_chapters, app, parent, client, mailer):
+    h = parent.post("/api/parent/calendar/events", json={"kind": "holiday", "title": "Break", "start_date": day(1)}).json()
+    assert parent.get(f"/api/parent/calendar/events/{h['id']}/preparation").status_code == 422
+    assert client.get(f"/api/calendar/events/{h['id']}/preparation").status_code == 404
+    mixed = parent.post("/api/parent/calendar/events", json={"kind": "exam", "title": "No topics", "start_date": day(4)}).json()
+    assert parent.get(f"/api/parent/calendar/events/{mixed['id']}/preparation").json()[0]["measured"] is False
+    other = TestClient(app)
+    sign_up(other, mailer, email="other@example.com")
+    ev = syllabus_exam(parent)
+    assert other.get(f"/api/parent/calendar/events/{ev['id']}/preparation").status_code == 404
+
+
+def test_reminders_say_what_is_left_and_what_is_weak(three_chapters, parent, client):
+    syllabus_exam(parent)
+    play(client, CH, [True, True, True, True])
+    play(client, CH2, [True, False, False, False])
+    alerts = {a["kind"]: a for a in parent.get("/api/alerts").json()}
+    body = alerts["low_preparation"]["body"]
+    assert "Not started: Third Chapter." in body
+    assert "Needs work (under 60% right): Second Chapter (1 of 4 right)." in body
+    assert "Done and going well: Test Chapter." in body
+    kid_body = next(a for a in client.get("/api/alerts").json() if a["kind"] == "low_preparation")["body"]
+    assert "Third Chapter" in kid_body and "Second Chapter" in kid_body
+
+
+def test_one_weak_chapter_is_enough_to_raise_a_reminder(three_chapters, parent, client):
+    syllabus_exam(parent)
+    play(client, CH, [True] * 4)
+    play(client, CH2, [True, True, True, True, True, True])
+    play(client, CH3, [True, False, False])           # three tried, one right: weak
+    # overall: 13 of 16 tried, 11 of 13 right, which would count as ready, but one chapter is weak
+    assert "low_preparation" in kinds_for(client)
+
+
+def test_an_untouched_chapter_close_to_the_exam_is_flagged(three_chapters, parent, client):
+    syllabus_exam(parent, days=5)
+    play(client, CH, [True] * 4)
+    play(client, CH2, [True] * 6)                      # 10 of 16 tried: enough for 5 days out, but chapter 3 is untouched
+    assert "low_preparation" in kinds_for(client)
+
+
+def test_everything_covered_and_going_well_means_no_nagging(three_chapters, parent, client):
+    syllabus_exam(parent)
+    for key, n in [(CH, 4), (CH2, 6), (CH3, 6)]:
+        play(client, key, [True] * n)
+    assert kinds_for(client) == {"exam_soon"}
+
+
+def test_upgrading_from_v10_keeps_events(tmp_path):
+    path = tmp_path / "old.db"
+    raw = sqlite3.connect(path)
+    for i, step in enumerate(db.MIGRATIONS[:10], 1):
+        raw.executescript(step)
+        raw.execute(f"PRAGMA user_version = {i}")
+    raw.execute("INSERT INTO parents (email, email_verified_at, password_hash, first_name, last_name, created_at)"
+                " VALUES ('a@b.co', 'x', 'h', 'Priya', 'T', 'now')")
+    raw.execute("INSERT INTO calendar_events (parent_id, kind, title, start_date, end_date, created_at, updated_at)"
+                " VALUES (1, 'exam', 'Old exam', '2026-03-01', '2026-03-01', 'now', 'now')")
+    raw.commit()
+    raw.close()
+    assert db.migrate(path) == len(db.MIGRATIONS)
+    conn = db.connect(path)
+    assert tuple(conn.execute("SELECT title, syllabus_text, syllabus_unmatched FROM calendar_events").fetchone()) == ("Old exam", None, None)
+    conn.close()

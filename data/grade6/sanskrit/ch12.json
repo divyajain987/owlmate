@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 12,
+    "chapter_title": "त्वम् आपणं गच्छ",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch12-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'आपणम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उद्यान"
+        },
+        {
+          "key": "B",
+          "text": "विद्यालय"
+        },
+        {
+          "key": "C",
+          "text": "बाज़ार"
+        },
+        {
+          "key": "D",
+          "text": "कार्यालय"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "शब्दार्थ-सारणी में आपणम् का अर्थ वस्तु-विक्रय-केन्द्रम् यानी बाज़ार दिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'स्यूतम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "थैला"
+        },
+        {
+          "key": "B",
+          "text": "चॉकलेट"
+        },
+        {
+          "key": "C",
+          "text": "सूची"
+        },
+        {
+          "key": "D",
+          "text": "पैसा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "स्यूतम् का अर्थ प्रसेवम् यानी थैला है। राकेश इसी में सामान रखता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'आनय' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ले जाओ"
+        },
+        {
+          "key": "B",
+          "text": "देखो"
+        },
+        {
+          "key": "C",
+          "text": "दो"
+        },
+        {
+          "key": "D",
+          "text": "लाओ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'आनय' का अर्थ आहर यानी 'लाओ' है। इसका विपरीत 'नय' है, जिसका अर्थ 'ले जाओ' है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'नय' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खाओ"
+        },
+        {
+          "key": "B",
+          "text": "ले जाओ"
+        },
+        {
+          "key": "C",
+          "text": "बैठो"
+        },
+        {
+          "key": "D",
+          "text": "लाओ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अम्बा कहती है 'धनम् अपि नय'। इसका अर्थ है 'धन भी ले जाओ'। शब्दार्थ में नय का अर्थ गृहाण (ले जाओ) है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'नामावली' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाज़ार"
+        },
+        {
+          "key": "B",
+          "text": "चित्र"
+        },
+        {
+          "key": "C",
+          "text": "थैला"
+        },
+        {
+          "key": "D",
+          "text": "सूची"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "नामावली का अर्थ नामसूचिः यानी नामों की सूची है। अम्बा ने राकेश को वस्तुओं की नामावली दी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'अवशिष्टम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाकी, शेष बचा हुआ"
+        },
+        {
+          "key": "B",
+          "text": "बहुत सारा"
+        },
+        {
+          "key": "C",
+          "text": "पूरा का पूरा"
+        },
+        {
+          "key": "D",
+          "text": "बिल्कुल नया"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'अवशिष्टम्' का अर्थ शेषभागः यानी बचा हुआ है। आपणिक ने कहा 'अवशिष्टं च ददातु'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'द्विदलम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुड़"
+        },
+        {
+          "key": "B",
+          "text": "दाल"
+        },
+        {
+          "key": "C",
+          "text": "सरसों"
+        },
+        {
+          "key": "D",
+          "text": "चीनी"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "द्विदलम् का अर्थ दाल है। 'मुद्गः' मूँग है, 'शर्करा' चीनी है और 'सर्षपः' सरसों है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ में माँ ने राकेश को बाज़ार जाने के लिए क्यों कहा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आज विद्यालय में छुट्टी की घोषणा हुई थी"
+        },
+        {
+          "key": "B",
+          "text": "पिता कार्यालय से देर से आएँगे और सामान मँगवाना था"
+        },
+        {
+          "key": "C",
+          "text": "राकेश को खेलने के लिए बाहर जाना था"
+        },
+        {
+          "key": "D",
+          "text": "घर में बहुत से मेहमान आने वाले थे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "माँ कहती है 'अद्य तव तातः कार्यालयात् विलम्बेन आगमिष्यति। त्वम् आपणं गच्छ, वस्तूनि आनय।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "माँ ने चॉकलेट के बारे में राकेश को क्या सलाह दी?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चॉकलेट खाने से पढ़ाई अच्छी होती है"
+        },
+        {
+          "key": "B",
+          "text": "चॉकलेट केवल रात को खाओ"
+        },
+        {
+          "key": "C",
+          "text": "अधिक चॉकलेट खाना स्वास्थ्य के लिए हानिकारक है"
+        },
+        {
+          "key": "D",
+          "text": "चॉकलेट रोज़ खाना चाहिए"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "माँ ने कहा 'अधिकं चाकलेह-खादनं स्वास्थ्याय हानिकरं भवति।' राकेश ने कहा कि वह केवल आज ही खाएगा।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "कथा",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "राकेश ने आपणिक को कुल कितने रूपये दिए, और उसके पास बाकी कितने बचे?",
+      "options": [
+        {
+          "key": "A",
+          "text": "४६० रूपये दिए और ४० रूपये बचे"
+        },
+        {
+          "key": "B",
+          "text": "४८० रूपये दिए और २० रूपये बचे"
+        },
+        {
+          "key": "C",
+          "text": "५०० रूपये दिए और कुछ नहीं बचा"
+        },
+        {
+          "key": "D",
+          "text": "४९० रूपये दिए और १० रूपये बचे"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सामान के ४६० रूपये, चॉकलेट के १० और लेखनी के २० मिलाकर ४९० रूपये हुए। राकेश के पास ५०० रूपये थे, इसलिए १० रूपये बचे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "व्याकरण",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पठ् धातु के लोट्लकार का मध्यम पुरुष एकवचन रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पठाम"
+        },
+        {
+          "key": "B",
+          "text": "पठ"
+        },
+        {
+          "key": "C",
+          "text": "पठानि"
+        },
+        {
+          "key": "D",
+          "text": "पठतु"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "लोट्लकार में पठ् के रूप हैं: प्रथम पुरुष पठतु-पठताम्-पठन्तु, मध्यम पुरुष पठ-पठतम्-पठत, उत्तम पुरुष पठानि-पठाव-पठाम।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "व्याकरण",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'वयं गच्छाम' में 'गच्छाम' किस पुरुष और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रथम पुरुष, एकवचन"
+        },
+        {
+          "key": "B",
+          "text": "मध्यम पुरुष, बहुवचन"
+        },
+        {
+          "key": "C",
+          "text": "उत्तम पुरुष, एकवचन"
+        },
+        {
+          "key": "D",
+          "text": "उत्तम पुरुष, बहुवचन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'वयम्' का अर्थ हम सब है, इसलिए क्रिया उत्तम पुरुष बहुवचन में है। पठ् के रूप में यही स्थान 'पठाम' का है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "व्याकरण",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: लोट्लकार में क्रिया आज्ञा या प्रार्थना के अर्थ में आती है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ में कहा गया है कि लोट्लकार भावसूचक (Mood) है और ये क्रियापद आज्ञा या प्रार्थना के अर्थ में हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "कथा",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: राकेश बाज़ार से मूँग, गुड़, चीनी, दाल और सरसों लाता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "आपणिक ने मुद्ग (आधा किलो), गुड़ (एक किलो), शर्करा (एक किलो), द्विदल (एक किलो) और सर्षप (पाव किलो) दिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "कथा",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: आपणिक ने बताया कि सामान के ४६० रूपये हुए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "आपणिक कहता है 'चत्वारि शतानि षष्टिं (४६०) च रूप्यकाणि ददातु'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch12-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 12,
+      "chapter_title": "त्वम् आपणं गच्छ",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'विपणिम्' का अर्थ 'विद्यालय' है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'विपणिम्' का अर्थ आपण-वीथिम् यानी बाज़ार है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -3,9 +3,9 @@
     "grade": 6,
     "subject": "sanskrit",
     "chapter_no": 2,
-    "chapter_title": "संख्याः",
-    "textbook": "Grade 6 Sanskrit basics (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
+    "chapter_title": "संयुक्त-व्यञ्जनानि",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
     "last_updated": "2026-12-24",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
@@ -16,32 +16,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 2,
-      "chapter_title": "संख्याः",
-      "sub_topic": "संख्याएँ",
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "संयुक्त-व्यञ्जन",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'पञ्च' का अर्थ क्या है?",
+      "stem": "दो या अधिक व्यञ्जन-वर्णों के मेल से क्या बनता है?",
       "options": [
         {
           "key": "A",
-          "text": "चार"
+          "text": "सन्ध्यक्षर स्वर"
         },
         {
           "key": "B",
-          "text": "पाँच"
+          "text": "संयुक्त-व्यञ्जन"
         },
         {
           "key": "C",
-          "text": "छह"
+          "text": "अयोगवाह वर्ण"
         },
         {
           "key": "D",
-          "text": "सात"
+          "text": "अनुनासिक स्वर"
         }
       ],
       "correct_answer": "B",
-      "explanation": "पञ्च का अर्थ 5 है।",
+      "explanation": "पाठ का आरंभ है: 'द्वयोः बहूनां वा व्यञ्जन-वर्णानां मेलनेन संयुक्त-व्यञ्जनानि भवन्ति।'",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -51,32 +51,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 2,
-      "chapter_title": "संख्याः",
-      "sub_topic": "संख्याएँ",
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "संयुक्त-व्यञ्जन",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'सप्त' का अर्थ क्या है?",
+      "stem": "'क्ष' किन वर्णों के मेल से बना है?",
       "options": [
         {
           "key": "A",
-          "text": "सात"
+          "text": "क् + ष् + अ"
         },
         {
           "key": "B",
-          "text": "नौ"
+          "text": "क् + श् + अ"
         },
         {
           "key": "C",
-          "text": "आठ"
+          "text": "च् + ष् + अ"
         },
         {
           "key": "D",
-          "text": "छह"
+          "text": "क् + स् + अ"
         }
       ],
       "correct_answer": "A",
-      "explanation": "सप्त का अर्थ 7 है। जैसे 'सप्तर्षि' यानी सात ऋषि।",
+      "explanation": "क् और ष् के मेल में अ जुड़ने से 'क्ष' बनता है, जैसे कक्षा।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -86,32 +86,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 2,
-      "chapter_title": "संख्याः",
-      "sub_topic": "संख्याएँ",
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "संयुक्त-व्यञ्जन",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'दश' का अर्थ क्या है?",
+      "stem": "'त्र' किन वर्णों के मेल से बना है?",
       "options": [
         {
           "key": "A",
-          "text": "दस"
+          "text": "त् + र् + अ"
         },
         {
           "key": "B",
-          "text": "आठ"
+          "text": "त् + ल् + अ"
         },
         {
           "key": "C",
-          "text": "नौ"
+          "text": "ट् + र् + अ"
         },
         {
           "key": "D",
-          "text": "बीस"
+          "text": "थ् + र् + अ"
         }
       ],
       "correct_answer": "A",
-      "explanation": "दश का अर्थ 10 है।",
+      "explanation": "त् और र् के मेल में अ जुड़ने से 'त्र' बनता है, जैसे पत्रम्।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -121,32 +121,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 2,
-      "chapter_title": "संख्याः",
-      "sub_topic": "संख्याएँ",
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "संयुक्त-व्यञ्जन",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "'आठ' को संस्कृत में क्या कहते हैं?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'ज्ञ' किन वर्णों के मेल से बना है?",
       "options": [
         {
           "key": "A",
-          "text": "अष्ट"
+          "text": "ज् + ञ् + अ"
         },
         {
           "key": "B",
-          "text": "नव"
+          "text": "ग् + ञ् + अ"
         },
         {
           "key": "C",
-          "text": "षट्"
+          "text": "ज् + ण् + अ"
         },
         {
           "key": "D",
-          "text": "सप्त"
+          "text": "ज् + न् + अ"
         }
       ],
       "correct_answer": "A",
-      "explanation": "अष्ट का अर्थ 8 है।",
+      "explanation": "ज्ञ = ज् + ञ् + अ। इसका उदाहरण 'ज्ञानम्' है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -156,32 +156,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 2,
-      "chapter_title": "संख्याः",
-      "sub_topic": "संख्याएँ",
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "संयुक्त-व्यञ्जन",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "'नौ' को संस्कृत में क्या कहते हैं?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'द्य' किन वर्णों के मेल से बना है?",
       "options": [
         {
           "key": "A",
-          "text": "अष्ट"
+          "text": "ध् + य् + अ"
         },
         {
           "key": "B",
-          "text": "सप्त"
+          "text": "त् + य् + अ"
         },
         {
           "key": "C",
-          "text": "दश"
+          "text": "द् + व् + अ"
         },
         {
           "key": "D",
-          "text": "नव"
+          "text": "द् + य् + अ"
         }
       ],
       "correct_answer": "D",
-      "explanation": "नव का अर्थ 9 है।",
+      "explanation": "द् और य् के मेल में अ जुड़ने से 'द्य' बनता है, जैसे विद्या।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -191,32 +191,242 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 2,
-      "chapter_title": "संख्याः",
-      "sub_topic": "संख्याएँ",
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "उदाहरण",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "'छह' को संस्कृत में क्या कहते हैं?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'कक्षा' शब्द में संयुक्त-व्यञ्जन कौन-सा है?",
       "options": [
         {
           "key": "A",
-          "text": "सप्त"
+          "text": "ज्ञ"
         },
         {
           "key": "B",
-          "text": "षट्"
+          "text": "क्ष"
         },
         {
           "key": "C",
-          "text": "अष्ट"
+          "text": "द्य"
         },
         {
           "key": "D",
-          "text": "पञ्च"
+          "text": "त्र"
         }
       ],
       "correct_answer": "B",
-      "explanation": "षट् का अर्थ 6 है।",
+      "explanation": "कक्षा = क् + अ + क्ष् + आ। उसमें 'क्ष' संयुक्त-व्यञ्जन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "उदाहरण",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पत्रम्' शब्द में संयुक्त-व्यञ्जन कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्ष"
+        },
+        {
+          "key": "B",
+          "text": "द्य"
+        },
+        {
+          "key": "C",
+          "text": "त्र"
+        },
+        {
+          "key": "D",
+          "text": "ज्ञ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पत्रम् = प् + अ + त्र + म्। यहाँ 'त्र' संयुक्त है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "उदाहरण",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'विद्या' शब्द में संयुक्त-व्यञ्जन कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "त्र"
+        },
+        {
+          "key": "B",
+          "text": "क्ष"
+        },
+        {
+          "key": "C",
+          "text": "द्य"
+        },
+        {
+          "key": "D",
+          "text": "ज्ञ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "विद्या = व् + इ + द्य + आ। 'द्य' दो व्यञ्जनों द् और य् का मेल है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'ज्ञानम्' का वर्ण-विच्छेद क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ज् + ञ् + अ + न् + अ + म्"
+        },
+        {
+          "key": "B",
+          "text": "ग् + ञ् + आ + न् + अ + म्"
+        },
+        {
+          "key": "C",
+          "text": "ज् + ञ् + आ + न् + अ + म्"
+        },
+        {
+          "key": "D",
+          "text": "ज् + न् + आ + न् + अ + म्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "ज्ञ के भाग ज् और ञ् हैं। उसके बाद आ, फिर न्, अ और म् आते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'अजः' का वर्ण-विच्छेद क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अ + झ् + अ + ः"
+        },
+        {
+          "key": "B",
+          "text": "अ + ज् + अ + ः"
+        },
+        {
+          "key": "C",
+          "text": "आ + ज् + अ + ः"
+        },
+        {
+          "key": "D",
+          "text": "अ + ज् + आ + ः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अजः में चार वर्ण-चिह्न हैं: अ, ज्, अ और विसर्ग (ः)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'इन्द्रः' में 'न्द्र' संयुक्त-व्यञ्जन का वर्ण-विच्छेद क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "न् + त् + र् + अ"
+        },
+        {
+          "key": "B",
+          "text": "म् + द् + र् + अ"
+        },
+        {
+          "key": "C",
+          "text": "न् + द् + र् + अ"
+        },
+        {
+          "key": "D",
+          "text": "न् + द् + ल् + अ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "इन्द्रः = इ + न् + द् + र् + अ + ः। यहाँ तीन व्यञ्जन मिले हुए हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "वर्ण-संयोग",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'द् + म् + अ' मिलकर कौन-सा संयुक्त-व्यञ्जन बनता है, जो 'पद्मम्' में है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ध्म"
+        },
+        {
+          "key": "B",
+          "text": "त्म"
+        },
+        {
+          "key": "C",
+          "text": "ब्म"
+        },
+        {
+          "key": "D",
+          "text": "द्म"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पद्मम् = प् + अ + द्म + म्। 'द्म' दो व्यञ्जनों द् और म् का मेल है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -226,12 +436,12 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 2,
-      "chapter_title": "संख्याः",
-      "sub_topic": "संख्याएँ",
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "संयुक्त-व्यञ्जन",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: 'त्रि' का अर्थ तीन है।",
+      "stem": "सही या गलत: संयुक्त-व्यञ्जन दो या अधिक व्यञ्जनों के मेल से बनते हैं।",
       "options": [
         {
           "key": "A",
@@ -243,7 +453,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "त्रि का अर्थ 3 है, जैसे 'त्रिभुज' यानी तीन भुजाओं वाला।",
+      "explanation": "ऐसे व्यञ्जन-समूह को संयुक्त-व्यञ्जन कहते हैं, जैसे क्ष, त्र, ज्ञ, द्य।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -253,12 +463,12 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 2,
-      "chapter_title": "संख्याः",
-      "sub_topic": "संख्याएँ",
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "संयुक्त-व्यञ्जन",
       "type": "true_false",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "सही या गलत: 'चत्वारः' का अर्थ पाँच है।",
+      "stem": "सही या गलत: 'ज्ञ' का निर्माण क् और ष् के मेल से होता है।",
       "options": [
         {
           "key": "A",
@@ -270,7 +480,61 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "'चत्वारः' का अर्थ चार है।",
+      "explanation": "क् + ष् से 'क्ष' बनता है। 'ज्ञ' ज् + ञ् के मेल से बनता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "संयुक्त-व्यञ्जन",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: संयुक्त-व्यञ्जन नए वर्ण नहीं हैं, वे अलग-अलग वर्णों को जोड़कर लिखने की विशेष शैली हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ की टिप्पणी में कहा गया है कि ये नए वर्ण नहीं हैं, बल्कि वर्णों की मिली हुई लेखन-शैली हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch02-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 2,
+      "chapter_title": "संयुक्त-व्यञ्जनानि",
+      "sub_topic": "उदाहरण",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'चाणक्यः' में 'क्य' संयुक्त-व्यञ्जन है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'क्य' क् और य् के मेल से बना है। चाणक्यः = च् + आ + ण् + अ + क्य + ः।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"

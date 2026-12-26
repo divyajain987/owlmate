@@ -3,9 +3,9 @@
     "grade": 6,
     "subject": "hindi",
     "chapter_no": 4,
-    "chapter_title": "व्याकरण: क्रिया और काल",
-    "textbook": "Grade 6 Hindi grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
+    "chapter_title": "हार की जीत",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
     "last_updated": "2026-12-24",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
@@ -16,32 +16,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 4,
-      "chapter_title": "व्याकरण: क्रिया और काल",
-      "sub_topic": "क्रिया",
+      "chapter_title": "हार की जीत",
+      "sub_topic": "लेखक परिचय",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "जिस शब्द से किसी काम का करना या होना पता चले, उसे क्या कहते हैं?",
+      "stem": "'हार की जीत' कहानी के लेखक कौन हैं?",
       "options": [
         {
           "key": "A",
-          "text": "क्रिया"
+          "text": "सुदर्शन"
         },
         {
           "key": "B",
-          "text": "सर्वनाम"
+          "text": "जयशंकर प्रसाद"
         },
         {
           "key": "C",
-          "text": "विशेषण"
+          "text": "यशपाल"
         },
         {
           "key": "D",
-          "text": "संज्ञा"
+          "text": "प्रेमचंद"
         }
       ],
       "correct_answer": "A",
-      "explanation": "'खाना', 'पढ़ना', 'सोना' क्रियाएँ हैं।",
+      "explanation": "यह हिंदी की प्रसिद्ध कहानी लेखक सुदर्शन ने लिखी है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -51,32 +51,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 4,
-      "chapter_title": "व्याकरण: क्रिया और काल",
-      "sub_topic": "काल",
+      "chapter_title": "हार की जीत",
+      "sub_topic": "लेखक परिचय",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "'वह खेल रहा है।' यह वाक्य किस काल का है?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लेखक सुदर्शन का वास्तविक नाम क्या था?",
       "options": [
         {
           "key": "A",
-          "text": "भविष्यत् काल"
+          "text": "बदरीदत्त पांडे"
         },
         {
           "key": "B",
-          "text": "संदिग्ध भूतकाल"
+          "text": "बलभद्र शर्मा"
         },
         {
           "key": "C",
-          "text": "वर्तमान काल"
+          "text": "बदरीनाथ भट्ट"
         },
         {
           "key": "D",
-          "text": "भूतकाल"
+          "text": "बनारसीदास चतुर्वेदी"
         }
       ],
       "correct_answer": "C",
-      "explanation": "जो काम अभी हो रहा हो, उसे वर्तमान काल कहते हैं।",
+      "explanation": "लेखक-परिचय के अनुसार सुदर्शन का वास्तविक नाम बदरीनाथ भट्ट था। उन्होंने पहली कहानी छठी कक्षा में पढ़ते समय लिखी थी।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -86,32 +86,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 4,
-      "chapter_title": "व्याकरण: क्रिया और काल",
-      "sub_topic": "काल",
+      "chapter_title": "हार की जीत",
+      "sub_topic": "पात्र",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'मैंने खाना खाया।' यह वाक्य किस काल का है?",
+      "stem": "बाबा भारती के घोड़े का नाम क्या था?",
       "options": [
         {
           "key": "A",
-          "text": "भूतकाल"
+          "text": "सुलतान"
         },
         {
           "key": "B",
-          "text": "आज्ञार्थ"
+          "text": "तूफ़ान"
         },
         {
           "key": "C",
-          "text": "भविष्यत् काल"
+          "text": "बादल"
         },
         {
           "key": "D",
-          "text": "वर्तमान काल"
+          "text": "शहज़ादा"
         }
       ],
       "correct_answer": "A",
-      "explanation": "जो काम बीत चुका हो, वह भूतकाल है।",
+      "explanation": "बाबा भारती अपने घोड़े सुलतान से बहुत प्यार करते थे और उसे अपने हाथ से खरहरा करते थे।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -121,32 +121,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 4,
-      "chapter_title": "व्याकरण: क्रिया और काल",
-      "sub_topic": "काल",
+      "chapter_title": "हार की जीत",
+      "sub_topic": "पात्र",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'कल हम घूमने जाएँगे।' यह वाक्य किस काल का है?",
+      "stem": "सुलतान को चुराने की कोशिश करने वाले डाकू का नाम क्या था?",
       "options": [
         {
           "key": "A",
-          "text": "वर्तमान काल"
+          "text": "दुर्गादत्त"
         },
         {
           "key": "B",
-          "text": "आज्ञार्थ"
+          "text": "मंगलसिंह"
         },
         {
           "key": "C",
-          "text": "भविष्यत् काल"
+          "text": "खड्गसिंह"
         },
         {
           "key": "D",
-          "text": "भूतकाल"
+          "text": "रामावाला"
         }
       ],
       "correct_answer": "C",
-      "explanation": "जो काम आगे होने वाला हो, वह भविष्यत् काल है। 'जाएँगे' इसकी पहचान है।",
+      "explanation": "खड्गसिंह उस इलाके का प्रसिद्ध डाकू था। सुलतान की प्रशंसा सुनकर वह उसे देखने के लिए अधीर हो उठा।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -156,32 +156,32 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 4,
-      "chapter_title": "व्याकरण: क्रिया और काल",
-      "sub_topic": "काल",
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
       "type": "mcq",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "'पढ़ना' क्रिया का भूतकाल का रूप (पुल्लिंग, एकवचन) कौन-सा है?",
+      "stem": "बाबा भारती ने रुपया, माल, ज़मीन आदि सब कुछ छोड़ दिया था, फिर भी वे किस चीज़ के बिना नहीं रह सकते थे?",
       "options": [
         {
           "key": "A",
-          "text": "पढ़ा"
+          "text": "अपने घोड़े सुलतान के बिना"
         },
         {
           "key": "B",
-          "text": "पढ़ो"
+          "text": "खड्गसिंह की मित्रता के बिना"
         },
         {
           "key": "C",
-          "text": "पढ़ेगा"
+          "text": "अपने मंदिर के बिना"
         },
         {
           "key": "D",
-          "text": "पढ़ता"
+          "text": "भगवान के भजन के बिना"
         }
       ],
       "correct_answer": "A",
-      "explanation": "'उसने पाठ पढ़ा' भूतकाल है। 'पढ़ता' वर्तमान और 'पढ़ेगा' भविष्यत् है।",
+      "explanation": "बाबा भारती घोड़े से बहुत प्रेम करते थे। वे कहते थे कि सुलतान के बिना वे नहीं रह सकेंगे।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -191,32 +191,242 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 4,
-      "chapter_title": "व्याकरण: क्रिया और काल",
-      "sub_topic": "क्रिया",
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
       "type": "mcq",
-      "difficulty": "easy",
-      "bloom_level": "remember",
-      "stem": "इनमें से क्रिया कौन-सी है?",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "खड्गसिंह ने बाबा भारती से घोड़ा कैसे ले लिया?",
       "options": [
         {
           "key": "A",
-          "text": "सुंदर"
+          "text": "बाबा भारती को डराकर, तलवार दिखाकर"
         },
         {
           "key": "B",
-          "text": "वह"
+          "text": "बाबा भारती को धन देकर, खरीदकर"
         },
         {
           "key": "C",
-          "text": "मेज़"
+          "text": "रात में अस्तबल से चुपचाप खोलकर"
         },
         {
           "key": "D",
-          "text": "दौड़ना"
+          "text": "अपाहिज बनकर, घोड़े पर चढ़ाने की प्रार्थना करके"
         }
       ],
       "correct_answer": "D",
-      "explanation": "'दौड़ना' काम बताता है, इसलिए क्रिया है।",
+      "explanation": "खड्गसिंह पेड़ के नीचे अपाहिज बनकर पड़ा था। दया करके बाबा ने उसे घोड़े पर बैठाया, और वह घोड़ा दौड़ा ले गया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "घोड़ा ले जाते हुए खड्गसिंह को रोककर बाबा भारती ने उससे क्या प्रार्थना की?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उन्हें मंदिर तक छोड़ आना"
+        },
+        {
+          "key": "B",
+          "text": "घोड़ा कभी वापस न करना"
+        },
+        {
+          "key": "C",
+          "text": "घोड़े को अच्छी तरह खिलाना"
+        },
+        {
+          "key": "D",
+          "text": "इस घटना को किसी के सामने प्रकट न करना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "बाबा ने कहा कि वे घोड़े के बारे में कुछ नहीं कहेंगे, केवल यह घटना किसी को न बताई जाए।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "बाबा भारती यह घटना किसी को बताने से क्यों रोक रहे थे?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ताकि लोग उनकी हँसी उड़ाएँ और बुरा कहें"
+        },
+        {
+          "key": "B",
+          "text": "ताकि खड्गसिंह पुलिस के हाथों पकड़ा न जाए"
+        },
+        {
+          "key": "C",
+          "text": "ताकि लोग सुलतान की कीमत कम न समझ लें"
+        },
+        {
+          "key": "D",
+          "text": "ताकि लोग गरीबों और दुखियों पर विश्वास करना न छोड़ दें"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "बाबा को डर था कि इस घटना का पता चलने पर लोग गरीबों की सहायता करना और उन पर विश्वास करना छोड़ देंगे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "खड्गसिंह के मन में पश्चात्ताप कब हुआ और उसने घोड़ा क्या किया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुलिस के पकड़ने पर उसने घोड़ा लौटाया"
+        },
+        {
+          "key": "B",
+          "text": "लालच में उसने घोड़ा किसी को बेच दिया"
+        },
+        {
+          "key": "C",
+          "text": "डरकर उसने घोड़ा अपने गाँव में छिपा दिया"
+        },
+        {
+          "key": "D",
+          "text": "बाबा के शब्दों से बदलकर उसने रात को घोड़ा लौटा दिया"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "बाबा के पवित्र विचारों से उसका हृदय बदल गया। रात के अँधेरे में वह सुलतान को मंदिर के अस्तबल में बाँध गया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सुलतान को वापस पाकर बाबा भारती ने क्या किया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "डर के मारे बाहर भगा दिया"
+        },
+        {
+          "key": "B",
+          "text": "उसे बेच दिया"
+        },
+        {
+          "key": "C",
+          "text": "उसके गले से लिपटकर रोने लगे"
+        },
+        {
+          "key": "D",
+          "text": "खड्गसिंह को सज़ा दी"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "सुलतान ने स्वामी के पैरों की चाप पहचानकर हिनहिनाया। बाबा उसके गले से लिपटकर रो पड़े।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "कहानी का नाम 'हार की जीत' क्यों उचित है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाबा भारती दौड़ में जीत गए थे"
+        },
+        {
+          "key": "B",
+          "text": "घोड़ा खोकर भी बाबा ने डाकू का हृदय जीत लिया"
+        },
+        {
+          "key": "C",
+          "text": "डाकू खेल में हार गया था"
+        },
+        {
+          "key": "D",
+          "text": "घोड़ा दौड़ में हार गया था"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बाबा भारती ने घोड़ा तो खोया, पर अपने सद्व्यवहार से खड्गसिंह का मन बदल दिया। यही उनकी असली जीत थी।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "खड्गसिंह के कहने पर बाबा भारती ने उसे सुलतान की चाल कैसे दिखाई?",
+      "options": [
+        {
+          "key": "A",
+          "text": "घोड़े को जंगल में छोड़कर"
+        },
+        {
+          "key": "B",
+          "text": "किसी और से घोड़ा दौड़वाकर"
+        },
+        {
+          "key": "C",
+          "text": "घोड़े के सारे गुण गिनाकर, बिना दिखाए"
+        },
+        {
+          "key": "D",
+          "text": "घोड़े को अस्तबल से निकालकर उस पर सवार होकर दौड़ाया"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अपने घोड़े की प्रशंसा सुनकर बाबा का हृदय अधीर हो गया। वे उसे बाहर लाए और स्वयं सवार होकर उसकी चाल दिखाई।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -226,12 +436,12 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 4,
-      "chapter_title": "व्याकरण: क्रिया और काल",
-      "sub_topic": "काल",
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: 'गाएगा' भविष्यत् काल की क्रिया है।",
+      "stem": "सही या गलत: बाबा भारती को घोड़ा देखकर वैसा ही आनंद आता था जैसा माँ को अपने बेटे को देखकर आता है।",
       "options": [
         {
           "key": "A",
@@ -243,7 +453,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "'-एगा' का रूप भविष्य में होने वाले काम को बताता है।",
+      "explanation": "कहानी की पहली पंक्तियों में यही तुलना की गई है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -253,12 +463,12 @@
       "grade": 6,
       "subject": "hindi",
       "chapter_no": 4,
-      "chapter_title": "व्याकरण: क्रिया और काल",
-      "sub_topic": "काल",
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
       "type": "true_false",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "सही या गलत: 'लिखा' वर्तमान काल की क्रिया है।",
+      "stem": "सही या गलत: घोड़ा छिन जाने के बाद बाबा भारती ने खड्गसिंह को सज़ा दिलवाई।",
       "options": [
         {
           "key": "A",
@@ -270,7 +480,61 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "'लिखा' भूतकाल की क्रिया है, क्योंकि काम हो चुका है। वर्तमान में 'लिखता है' कहते हैं।",
+      "explanation": "बाबा ने तो यह प्रार्थना की थी कि घटना किसी को न बताई जाए। उन्होंने खड्गसिंह को सज़ा नहीं दिलवाई।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "लेखक परिचय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: सुदर्शन ने कहानियों के अलावा कविताएँ, नाटक और उपन्यास भी लिखे।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "लेखक-परिचय में बताया गया है कि वे कविता, लेख, नाटक, उपन्यास, फ़िल्मों की पटकथा और गीत भी लिखते थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: खड्गसिंह ने सुलतान को रात के अँधेरे में बाबा भारती के अस्तबल में वापस बाँध दिया।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "रात में वह चुपचाप मंदिर के अस्तबल पहुँचा, फाटक खोला, सुलतान को बाँधा और पश्चात्ताप के आँसू लिए लौट गया।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"

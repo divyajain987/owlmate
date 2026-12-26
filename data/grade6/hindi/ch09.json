@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 9,
+    "chapter_title": "मैया मैं नहिं माखन खायो",
+    "textbook": "Malhar, Grade 6 Hindi (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch09-mcq-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "कवि परिचय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'मैया मैं नहिं माखन खायो' पद के रचयिता कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रहीम"
+        },
+        {
+          "key": "B",
+          "text": "तुलसीदास"
+        },
+        {
+          "key": "C",
+          "text": "सूरदास"
+        },
+        {
+          "key": "D",
+          "text": "कबीर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "यह पद महाकवि सूरदास ने लिखा है। उनकी रचनाओं में श्रीकृष्ण की बाल-लीलाओं का सुंदर वर्णन मिलता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "कवि परिचय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सूरदास की रचनाएँ मुख्य रूप से किस भाषा में हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "संस्कृत"
+        },
+        {
+          "key": "B",
+          "text": "ब्रजभाषा"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "D",
+          "text": "अवधी"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कवि-परिचय के अनुसार उनकी रचनाएँ ब्रजभाषा में उपलब्ध हैं। उन्होंने अधिकतर जीवन मथुरा और ब्रज क्षेत्र में बिताया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "पद में 'जसोदा' किसे कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुदामा की माँ को"
+        },
+        {
+          "key": "B",
+          "text": "श्रीकृष्ण की बहन को"
+        },
+        {
+          "key": "C",
+          "text": "श्रीकृष्ण की माँ यशोदा को"
+        },
+        {
+          "key": "D",
+          "text": "राधा को"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'जसोदा' यशोदा का ब्रजभाषा रूप है। यशोदा ने श्रीकृष्ण को पाला था।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'पहर' किसे कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "समय मापने की एक इकाई, जो तीन घंटे की होती है"
+        },
+        {
+          "key": "B",
+          "text": "केवल एक घंटे का छोटा-सा समय"
+        },
+        {
+          "key": "C",
+          "text": "दोपहर के भोजन का निश्चित समय"
+        },
+        {
+          "key": "D",
+          "text": "पूरे दिन-रात का चौबीस घंटे का समय"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "तीन घंटे का एक पहर होता है। एक दिन में आठ पहर होते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'छींको' क्या होता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रस्सियों का बुना जाल, जिसमें दूध-दही लटकाकर रखते हैं"
+        },
+        {
+          "key": "B",
+          "text": "माखन रखने की बड़ी पीतल की थाली"
+        },
+        {
+          "key": "C",
+          "text": "दही जमाने के लिए मिट्टी का बड़ा घड़ा"
+        },
+        {
+          "key": "D",
+          "text": "गायों को खूँटे से बाँधने की मोटी रस्सी"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "छींका छत से लटकाया जाता है ताकि उसमें रखी चीज़ें कुत्ते-बिल्ली से बची रहें।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'ग्वाल-बाल' किसे कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गाय पालने वालों के बच्चे, श्रीकृष्ण के संगी-साथी"
+        },
+        {
+          "key": "B",
+          "text": "श्रीकृष्ण के बड़े भाई बलराम और उनके मित्र"
+        },
+        {
+          "key": "C",
+          "text": "वन में रहने वाले पशु-पक्षी और हिरन"
+        },
+        {
+          "key": "D",
+          "text": "मथुरा के राजा कंस के सैनिक और दरबारी"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ग्वाल-बाल श्रीकृष्ण के गोपालक मित्र थे, जिनके साथ वे गाय चराने जाते थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'लकुटि-कमरिया' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गाय और बछड़ा"
+        },
+        {
+          "key": "B",
+          "text": "बाँसुरी और मोरपंख"
+        },
+        {
+          "key": "C",
+          "text": "माखन और मिश्री"
+        },
+        {
+          "key": "D",
+          "text": "लाठी और छोटा कंबल"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "मान्यता है कि श्रीकृष्ण गाय चराने जाते समय लाठी और कंबल साथ रखते थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'मधुबन' क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मधुमक्खियों का बड़ा छत्ता, जहाँ शहद मिलता है"
+        },
+        {
+          "key": "B",
+          "text": "मथुरा के पास यमुना किनारे का एक वन"
+        },
+        {
+          "key": "C",
+          "text": "एक प्रसिद्ध मिठाई, जो माखन से बनती है"
+        },
+        {
+          "key": "D",
+          "text": "गोकुल में श्रीकृष्ण का अपना घर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पद में श्रीकृष्ण कहते हैं कि सुबह होते ही माँ ने उन्हें गायों के पीछे मधुबन भेज दिया था।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्रीकृष्ण ने माखन न खाने के पक्ष में माँ को क्या तर्क दिया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मैं छोटा बालक हूँ, मेरे हाथ छींके तक कैसे पहुँचेंगे"
+        },
+        {
+          "key": "B",
+          "text": "आज घर में माखन था ही नहीं माँ"
+        },
+        {
+          "key": "C",
+          "text": "माखन गाय ने रात में ही खा लिया था"
+        },
+        {
+          "key": "D",
+          "text": "मुझे माखन बिल्कुल भी अच्छा नहीं लगता"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "श्रीकृष्ण कहते हैं कि वे छोटे बालक हैं। उनके हाथ ऊँचे छींके तक कैसे पहुँचेंगे?",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्रीकृष्ण ने अपनी शिकायत का दोष किस पर डाला?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बछड़ों पर, जिन्होंने छींका गिरा दिया"
+        },
+        {
+          "key": "B",
+          "text": "पड़ोसियों पर, जो माँ से शिकायत करने आए"
+        },
+        {
+          "key": "C",
+          "text": "ग्वाल-बालों पर, जिन्होंने ज़बरदस्ती मुख पर माखन लगा दिया"
+        },
+        {
+          "key": "D",
+          "text": "मथुरा के राजा पर, जिसने उन्हें बुलाया था"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "वे कहते हैं कि ग्वाल-बाल उनसे बैर रखते हैं, इसलिए ज़बरदस्ती उनके मुँह पर माखन लपेट दिया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"तू माता मन की अति भोरी, इनके कहे पतियायो।\" पंक्ति में श्रीकृष्ण माँ को क्या कह रहे हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुम बहुत गुस्से वाली हो और जल्दी डाँटती हो"
+        },
+        {
+          "key": "B",
+          "text": "तुम भोली हो और दूसरों की बातों पर विश्वास कर लेती हो"
+        },
+        {
+          "key": "C",
+          "text": "तुम मुझसे बिल्कुल भी प्यार नहीं करती हो"
+        },
+        {
+          "key": "D",
+          "text": "तुम बहुत चतुर हो और सब कुछ जान लेती हो"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "श्रीकृष्ण भोलेपन से कहते हैं कि माँ बहुत सीधी हैं और ग्वाल-बालों के कहने पर यकीन कर लेती हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-mcq-012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "पद के अंत में यशोदा ने क्या किया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्रीकृष्ण को डाँटा और कमरे में बंद किया"
+        },
+        {
+          "key": "B",
+          "text": "ग्वाल-बालों को बुलाकर उन्हें डाँट लगाई"
+        },
+        {
+          "key": "C",
+          "text": "छींका हटाकर माखन दूसरे घर भेज दिया"
+        },
+        {
+          "key": "D",
+          "text": "हँसकर श्रीकृष्ण को गले से लगा लिया"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'सूरदास तब बिहँसि जसोदा, लै उर कंठ लगायो' का अर्थ है कि यशोदा हँस पड़ीं और श्रीकृष्ण को हृदय से लगा लिया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-tf-001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "कवि परिचय",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: सूरदास को अपनी उत्कृष्ट रचनाओं के लिए महाकवि कहा जाता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कवि-परिचय में लिखा है कि अपनी उत्कृष्ट रचनाओं के कारण वे महाकवि सूरदास कहलाते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-tf-002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: एक दिन में आठ पहर होते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "एक पहर तीन घंटे का होता है। 24 घंटे में आठ पहर होते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-tf-003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: श्रीकृष्ण के अनुसार वे दिन भर मधुबन में गाय चराते रहे और शाम को घर आए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पद में वे कहते हैं कि सुबह उन्हें गायों के पीछे भेज दिया गया था और चार पहर भटकने के बाद साँझ को घर लौटे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-tf-004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: 'माता' शब्द का अर्थ पिता होता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'माता' का अर्थ जन्म देने वाली, यानी माँ है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

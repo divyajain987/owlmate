@@ -62,8 +62,8 @@ def test_approve_all_pending_leaves_rejected_ones_alone(admin, client):
     decide(admin, Q3, "reject")
     r = admin.post(f"/api/admin/review/chapters/{DRAFT}/approve-pending")
     assert r.json() == {"approved": 2}
-    ids = [q["id"] for q in client.post("/api/rounds", json={"chapter_key": DRAFT}).json()["questions"]]
-    assert ids == [Q1, Q2]
+    ids = sorted(q["id"] for q in client.post("/api/rounds", json={"chapter_key": DRAFT}).json()["questions"])
+    assert ids == [Q1, Q2]  # the order shown is random
     assert admin.post(f"/api/admin/review/chapters/{DRAFT}/approve-pending").json() == {"approved": 0}
 
 
@@ -137,8 +137,8 @@ def test_mark_all_as_reviewed_approves_everything_undecided_but_not_rejected_one
     decide(admin, Q3, "reject")
     r = admin.post("/api/admin/review/approve-all")
     assert r.json() == {"approved": 2}
-    ids = [q["id"] for q in client.post("/api/rounds", json={"chapter_key": DRAFT}).json()["questions"]]
-    assert ids == [Q1, Q2]  # the rejected one stays hidden
+    ids = sorted(q["id"] for q in client.post("/api/rounds", json={"chapter_key": DRAFT}).json()["questions"])
+    assert ids == [Q1, Q2]  # the rejected one stays hidden (the order shown is random)
     assert admin.post("/api/admin/review/approve-all").json() == {"approved": 0}  # nothing left; safe to repeat
     assert admin.get("/api/admin/review").json()["pending_total"] == 0
 

@@ -176,16 +176,16 @@ def test_out_of_syllabus_tells_the_owner_and_can_be_taken_back(rich, client, adm
     assert admin.get("/api/admin/reports").json() == []
 
 
-def test_owner_can_resolve_reports_and_sees_the_count(rich, client, admin):
+def test_owner_can_decide_reports_and_sees_the_count(rich, client, admin):
     client.post(f"/api/questions/{QID}/report", json={"text": "The explanation does not match."})
     assert admin.get("/api/admin/summary").json()["reports"] == {"open": 1}
     rid = admin.get("/api/admin/reports").json()[0]["id"]
-    done = admin.post(f"/api/admin/reports/{rid}/resolve", json={"note": "Fixed the wording."}).json()
-    assert done["status"] == "resolved" and done["owner_note"] == "Fixed the wording."
+    done = admin.post(f"/api/admin/reports/{rid}/decide", json={"decision": "rejected", "note": "It is fine."}).json()
+    assert done["status"] == "resolved" and done["decision"] == "rejected" and done["owner_note"] == "It is fine."
     assert admin.get("/api/admin/reports").json() == []
-    assert len(admin.get("/api/admin/reports?status=resolved").json()) == 1
+    assert len(admin.get("/api/admin/reports?status=rejected").json()) == 1
     assert admin.get("/api/admin/summary").json()["reports"] == {"open": 0}
-    assert admin.post("/api/admin/reports/999/resolve", json={}).status_code == 404
+    assert admin.post("/api/admin/reports/999/decide", json={"decision": "accepted"}).status_code == 404
 
 
 def test_reports_and_marks_belong_to_the_right_people(rich, client, parent, anon, admin):

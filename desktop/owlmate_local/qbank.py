@@ -23,6 +23,13 @@ PRACTICE_TYPES = frozenset({"mcq", "true_false"})
 PENDING_REVIEW = "pending_review"
 
 
+class Approved(set):
+    """The ids of approved drafts, as `live_questions` wants them. It can also carry `withheld`: questions
+    the owner has taken out of practice, which are left out even though they are otherwise live."""
+
+    withheld: frozenset[str] = frozenset()
+
+
 def content_hash(q: dict[str, Any]) -> str:
     """A fingerprint of the whole question. An approval only counts while this still matches, so
     editing a question's text or answer sends it back for review."""
@@ -56,9 +63,10 @@ class Chapter:
 
     def live_questions(self, approved: AbstractSet[str] = frozenset()) -> list[dict[str, Any]]:
         """What students can practise: playable types, and drafts only once approved."""
+        withheld = getattr(approved, "withheld", frozenset())
         return [
             q for q in self.questions
-            if q["type"] in PRACTICE_TYPES and (not is_draft(q) or q["id"] in approved)
+            if q["type"] in PRACTICE_TYPES and (not is_draft(q) or q["id"] in approved) and q["id"] not in withheld
         ]
 
     def awaiting_review(self, approved: AbstractSet[str] = frozenset()) -> list[dict[str, Any]]:

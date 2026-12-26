@@ -34,8 +34,8 @@ export function MarkChips({ marks }: { marks: Mark[] }) {
  * report is sent to the app owner. Each press is saved straight away.
  */
 export function QuestionMarks({
-  questionId, marks, onChange,
-}: { questionId: string; marks: Mark[]; onChange: (marks: Mark[]) => void }) {
+  questionId, marks, onChange, roundId,
+}: { questionId: string; marks: Mark[]; onChange: (marks: Mark[]) => void; roundId?: number }) {
   const [busy, setBusy] = useState<Mark | null>(null);
   const [reporting, setReporting] = useState(false);
   const [text, setText] = useState("");
@@ -51,7 +51,7 @@ export function QuestionMarks({
     }
     setBusy(mark);
     try {
-      const path = `/questions/${encodeURIComponent(questionId)}/marks/${mark}`;
+      const path = `/questions/${encodeURIComponent(questionId)}/marks/${mark}${roundId && !marks.includes(mark) ? `?round_id=${roundId}` : ""}`;
       const r = marks.includes(mark) ? await api.delete<{ marks: Mark[] }>(path) : await api.put<{ marks: Mark[] }>(path);
       onChange(r.marks);
     } catch (e) {
@@ -65,7 +65,7 @@ export function QuestionMarks({
     setError("");
     setBusy("incorrect");
     try {
-      const r = await api.post<{ marks: Mark[] }>(`/questions/${encodeURIComponent(questionId)}/report`, { text });
+      const r = await api.post<{ marks: Mark[] }>(`/questions/${encodeURIComponent(questionId)}/report`, { text, round_id: roundId ?? null });
       onChange(r.marks);
       setReporting(false);
       setText("");

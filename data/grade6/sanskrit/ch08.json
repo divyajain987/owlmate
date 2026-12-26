@@ -3,9 +3,9 @@
     "grade": 6,
     "subject": "sanskrit",
     "chapter_no": 8,
-    "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-    "textbook": "Grade 6 Sanskrit basics (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
+    "chapter_title": "सः एव महान् चित्रकारः",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
     "last_updated": "2026-12-24",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
@@ -16,32 +16,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 8,
-      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-      "sub_topic": "प्रश्नवाचक शब्द",
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'कः' का अर्थ क्या है?",
+      "stem": "'हरितः' किस रंग को कहते हैं?",
       "options": [
         {
           "key": "A",
-          "text": "क्या"
+          "text": "लाल"
         },
         {
           "key": "B",
-          "text": "कब"
+          "text": "पीला"
         },
         {
           "key": "C",
-          "text": "कौन (पुरुष)"
+          "text": "हरा"
         },
         {
           "key": "D",
-          "text": "कहाँ"
+          "text": "काला"
         }
       ],
       "correct_answer": "C",
-      "explanation": "'कः बालकः?' यानी कौन-सा बालक? 'कः' पुल्लिङ्ग में 'कौन' के लिए आता है।",
+      "explanation": "'हरितानि पर्णानि' का अर्थ है हरे पत्ते। हरितः यानी हरे रंग का।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -51,32 +51,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 8,
-      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-      "sub_topic": "प्रश्नवाचक शब्द",
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'किम्' का अर्थ क्या है?",
+      "stem": "'कृष्णः' किस रंग को कहते हैं?",
       "options": [
         {
           "key": "A",
-          "text": "कौन"
+          "text": "सफ़ेद"
         },
         {
           "key": "B",
-          "text": "क्या"
+          "text": "काला"
         },
         {
           "key": "C",
-          "text": "कहाँ"
+          "text": "नीला"
         },
         {
           "key": "D",
-          "text": "कब"
+          "text": "हरा"
         }
       ],
       "correct_answer": "B",
-      "explanation": "'किम् पठसि?' यानी क्या पढ़ते हो?",
+      "explanation": "पाठ में कौए और कोयल का रंग कृष्ण यानी काला बताया गया है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -86,32 +86,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 8,
-      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-      "sub_topic": "प्रश्नवाचक शब्द",
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'कुत्र' का अर्थ क्या है?",
+      "stem": "'रक्तः' किस रंग को कहते हैं?",
       "options": [
         {
           "key": "A",
-          "text": "कब"
+          "text": "पीला"
         },
         {
           "key": "B",
-          "text": "कैसे"
+          "text": "हरा"
         },
         {
           "key": "C",
-          "text": "कहाँ"
+          "text": "लाल"
         },
         {
           "key": "D",
-          "text": "क्यों"
+          "text": "नीला"
         }
       ],
       "correct_answer": "C",
-      "explanation": "'त्वं कुत्र गच्छसि?' यानी तुम कहाँ जाते हो?",
+      "explanation": "'रक्तवर्णः' लाल रंग है। पाठ में जपापुष्प (गुड़हल) और शुक की चोंच का रंग रक्त बताया गया है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -121,32 +121,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 8,
-      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-      "sub_topic": "प्रश्नवाचक शब्द",
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'कदा' का अर्थ क्या है?",
+      "stem": "'नीलः' किस रंग को कहते हैं?",
       "options": [
         {
           "key": "A",
-          "text": "कैसे"
+          "text": "सफ़ेद"
         },
         {
           "key": "B",
-          "text": "कहाँ"
+          "text": "काला"
         },
         {
           "key": "C",
-          "text": "कब"
+          "text": "नीला"
         },
         {
           "key": "D",
-          "text": "क्यों"
+          "text": "लाल"
         }
       ],
       "correct_answer": "C",
-      "explanation": "'सः कदा आगच्छति?' यानी वह कब आता है?",
+      "explanation": "पाठ में शुकों के पंखों के रंग बताते हुए नीले, पीले और लाल रंग गिनाए गए हैं।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -156,32 +156,32 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 8,
-      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-      "sub_topic": "अव्यय",
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'च' का अर्थ क्या है?",
+      "stem": "'श्वेतः' किस रंग को कहते हैं?",
       "options": [
         {
           "key": "A",
-          "text": "या"
+          "text": "लाल"
         },
         {
           "key": "B",
-          "text": "नहीं"
+          "text": "पीला"
         },
         {
           "key": "C",
-          "text": "भी"
+          "text": "काला"
         },
         {
           "key": "D",
-          "text": "और"
+          "text": "सफ़ेद"
         }
       ],
       "correct_answer": "D",
-      "explanation": "'रामः लक्ष्मणः च' यानी राम और लक्ष्मण।",
+      "explanation": "'हंसः श्वेतः' यानी हंस सफ़ेद होता है। बगुला और खरगोश भी श्वेत हैं।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -191,32 +191,242 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 8,
-      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-      "sub_topic": "अव्यय",
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
       "type": "mcq",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "'न' का अर्थ क्या है?",
+      "stem": "'पीतः' किस रंग को कहते हैं?",
       "options": [
         {
           "key": "A",
-          "text": "और"
+          "text": "हरा"
         },
         {
           "key": "B",
-          "text": "नहीं"
+          "text": "पीला"
         },
         {
           "key": "C",
-          "text": "भी"
+          "text": "नीला"
         },
         {
           "key": "D",
-          "text": "यहाँ"
+          "text": "सफ़ेद"
         }
       ],
       "correct_answer": "B",
-      "explanation": "'अहं न गच्छामि' यानी मैं नहीं जाता।",
+      "explanation": "पीतवर्ण का अर्थ पीला रंग है। पाठ में पीले रंग के गुलाब का उल्लेख है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch08-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 8,
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "शब्द-ज्ञान",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'शुकः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कौआ"
+        },
+        {
+          "key": "B",
+          "text": "कोयल"
+        },
+        {
+          "key": "C",
+          "text": "तोता"
+        },
+        {
+          "key": "D",
+          "text": "हंस"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'अत्र वृक्षस्य उपरि शुकः अस्ति' का अर्थ है, यहाँ वृक्ष के ऊपर तोता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch08-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 8,
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ के अनुसार 'काकः' (कौए) का वर्ण क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रक्त (लाल)"
+        },
+        {
+          "key": "B",
+          "text": "हरित (हरा)"
+        },
+        {
+          "key": "C",
+          "text": "श्वेत (सफ़ेद)"
+        },
+        {
+          "key": "D",
+          "text": "कृष्ण (काला)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "मेधा कहती है कि कौआ भी है, जिसका वर्ण कृष्ण है। कोयल का वर्ण भी कृष्ण है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch08-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 8,
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ में 'हंसः' किस रंग का बताया गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हरित"
+        },
+        {
+          "key": "B",
+          "text": "श्वेत"
+        },
+        {
+          "key": "C",
+          "text": "रक्त"
+        },
+        {
+          "key": "D",
+          "text": "कृष्ण"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शिक्षक कहते हैं 'हंसः श्वेतः'। बक और शश भी श्वेत वर्ण के बताए गए हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch08-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 8,
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "मनीषा के अनुसार 'जपापुष्पम्' का वर्ण क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्वेत (सफ़ेद)"
+        },
+        {
+          "key": "B",
+          "text": "कृष्ण (काला)"
+        },
+        {
+          "key": "C",
+          "text": "रक्त (लाल)"
+        },
+        {
+          "key": "D",
+          "text": "नील (नीला)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "मनीषा कहती है कि शुकस्य चञ्चुः (तोते की चोंच) और पाटलपुष्प भी रक्तवर्ण के होते हैं। जपापुष्प भी लाल होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch08-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 8,
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "पाठ के अनुसार इन्द्रधनुष में कितने वर्ण होते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तीन"
+        },
+        {
+          "key": "B",
+          "text": "पाँच"
+        },
+        {
+          "key": "C",
+          "text": "दस"
+        },
+        {
+          "key": "D",
+          "text": "सात"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "मञ्जुला कहती है 'इन्द्रधनुः तु बहुवर्णमयं खलु, तत्र सप्त वर्णाः भवन्ति।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch08-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 8,
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "पाठ का भाव",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'वर्णयोजकः चित्रकारः कः?' (रंग भरने वाला चित्रकार कौन?) के उत्तर में सब बच्चे क्या बोलते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शिक्षक"
+        },
+        {
+          "key": "B",
+          "text": "माली"
+        },
+        {
+          "key": "C",
+          "text": "राष्ट्रपति"
+        },
+        {
+          "key": "D",
+          "text": "परमेश्वर"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "बच्चे ऊँचे स्वर में कहते हैं 'परमेश्वरः'। शिक्षक कहते हैं, 'सः एव महान् चित्रकारः' (वही महान चित्रकार है)।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -226,12 +436,12 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 8,
-      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-      "sub_topic": "अव्यय",
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "पाठ की जानकारी",
       "type": "true_false",
       "difficulty": "easy",
       "bloom_level": "remember",
-      "stem": "सही या गलत: 'अपि' का अर्थ 'भी' है।",
+      "stem": "सही या गलत: राष्ट्रपति भवन के परिसर में अमृत-उद्यान है।",
       "options": [
         {
           "key": "A",
@@ -243,7 +453,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "'अपि' का अर्थ भी है। अव्यय शब्दों का रूप कभी नहीं बदलता।",
+      "explanation": "पाठ के आरंभ में बताया गया है कि यह उद्यान राष्ट्रपति भवन के परिसर में है।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"
@@ -253,12 +463,39 @@
       "grade": 6,
       "subject": "sanskrit",
       "chapter_no": 8,
-      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
-      "sub_topic": "प्रश्नवाचक शब्द",
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
       "type": "true_false",
       "difficulty": "medium",
       "bloom_level": "understand",
-      "stem": "सही या गलत: 'कथम्' का अर्थ 'कहाँ' है।",
+      "stem": "सही या गलत: पाठ में कोयल का वर्ण कृष्ण (काला) बताया गया है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मेधा कहती है कि 'पिकस्य अपि वर्णः कृष्णः'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch08-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 8,
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "रंग",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'हंसः श्वेतः' का अर्थ है 'हंस काला है'।",
       "options": [
         {
           "key": "A",
@@ -270,7 +507,34 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "'कथम्' का अर्थ 'कैसे' है। 'कहाँ' के लिए 'कुत्र' आता है।",
+      "explanation": "'श्वेतः' का अर्थ सफ़ेद है। इसलिए 'हंसः श्वेतः' का अर्थ है 'हंस सफ़ेद है'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch08-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 8,
+      "chapter_title": "सः एव महान् चित्रकारः",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: पाठ के अनुसार इन्द्रधनुष में केवल तीन वर्ण होते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "इन्द्रधनुष में सात वर्ण होते हैं।",
       "marks": 1,
       "source": "pending_review",
       "created_at": "2026-12-24"

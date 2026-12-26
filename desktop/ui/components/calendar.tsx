@@ -126,6 +126,12 @@ export function EventCard({ e, actions, children }: { e: CalendarEvent; actions?
       {e.chapters.length > 0 && (
         <p className="mt-1 text-slate-600"><span className="font-medium text-slate-700">Covers:</span> {e.chapters.map((c) => `${c.chapter_no}. ${c.title}`).join("; ")}</p>
       )}
+      {e.syllabus_text && (
+        <p className="mt-1 text-xs text-slate-500">
+          Syllabus added{e.chapters.length ? `: ${e.chapters.length} chapter${e.chapters.length === 1 ? "" : "s"} found` : ""}
+          {e.syllabus_unmatched.length > 0 && <> · not found in the question bank: {e.syllabus_unmatched.join("; ")}</>}
+        </p>
+      )}
       {e.notes && <p className="mt-1 whitespace-pre-wrap text-slate-600">{e.notes}</p>}
       {children}
       {actions && <div className="mt-3 flex flex-wrap gap-2">{actions}</div>}

@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 15,
+    "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+    "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-24",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch15-mcq-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "माधव ने सपने में क्या देखा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपने शरीर के अंगों को आपस में बहस करते हुए"
+        },
+        {
+          "key": "B",
+          "text": "एक बड़े मेले को"
+        },
+        {
+          "key": "C",
+          "text": "अपने मित्रों को खेलते हुए"
+        },
+        {
+          "key": "D",
+          "text": "एक पर्वत की यात्रा को"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाठ के आरंभ में लिखा है कि माधव ने स्वप्न में अपने शरीर के अंगों को देखा, जो आपस में चर्चा कर रहे थे।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "अंगों की बहस का विषय क्या था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कौन-सा अंग सबसे पुराना है"
+        },
+        {
+          "key": "B",
+          "text": "कौन-सा अंग सबसे श्रेष्ठ है"
+        },
+        {
+          "key": "C",
+          "text": "कौन-सा अंग सबसे सुंदर है"
+        },
+        {
+          "key": "D",
+          "text": "कौन-सा अंग सबसे छोटा है"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "उदर ने सबको शांत करके पूछा, 'कः श्रेष्ठः?' यानी सबसे श्रेष्ठ कौन है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाद (पैर) ने अपनी श्रेष्ठता में क्या कहा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मेरे कारण माधव चलता है"
+        },
+        {
+          "key": "B",
+          "text": "मेरे कारण माधव सुनता है"
+        },
+        {
+          "key": "C",
+          "text": "मेरे कारण माधव देखता है"
+        },
+        {
+          "key": "D",
+          "text": "मेरे कारण माधव लिखता है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पाद कहता है 'अहं श्रेष्ठः। मम कारणे माधवः चलति।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हस्त (हाथ) के अनुसार माधव उसकी सहायता से क्या-क्या करता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गाता है, सुनता है और खुलकर बातें करता है"
+        },
+        {
+          "key": "B",
+          "text": "चलता है, दौड़ता है और ऊँची कूद लगाता है"
+        },
+        {
+          "key": "C",
+          "text": "लिखता है, गृहकार्य करता है और वस्तुएँ लाता है"
+        },
+        {
+          "key": "D",
+          "text": "देखता है, सूँघता है और स्वाद चखता है"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "हस्त कहता है 'मम कारणेन माधवः लिखति, गृहकार्यं करोति, वस्तूनि आनयति च।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "नयन (आँख) ने अपनी श्रेष्ठता में क्या तर्क दिया?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मेरे बिना माधव कुछ भी नहीं देख सकता"
+        },
+        {
+          "key": "B",
+          "text": "मेरे बिना माधव सुन नहीं सकता"
+        },
+        {
+          "key": "C",
+          "text": "मेरे बिना माधव खा नहीं सकता"
+        },
+        {
+          "key": "D",
+          "text": "मेरे बिना माधव चल नहीं सकता"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "नयन ने कहा 'मां विना माधवः किमपि द्रष्टुं शक्नोति किम्?'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "कर्ण (कान) ने सड़क के बारे में क्या कहा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पीछे से आती गाड़ियों की ध्वनि न सुनने पर दुर्घटना हो सकती है"
+        },
+        {
+          "key": "B",
+          "text": "गाड़ियों की ध्वनि सुनना स्वास्थ्य के लिए हानिकारक है"
+        },
+        {
+          "key": "C",
+          "text": "सड़क पर चलना पूरी तरह सुरक्षित होता है"
+        },
+        {
+          "key": "D",
+          "text": "माधव को सड़क पर कभी भी नहीं चलना चाहिए"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कर्ण ने मुस्कुराते हुए कहा कि माधव जब मार्ग में चलता है और पीछे से यानों की ध्वनि न सुने तो दुर्घटना हो सकती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "अन्त में माधव ने सब अंगों से क्या कहा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "केवल उदर ही सबसे श्रेष्ठ अंग है"
+        },
+        {
+          "key": "B",
+          "text": "आप सभी श्रेष्ठ और मुझे प्रिय हैं"
+        },
+        {
+          "key": "C",
+          "text": "केवल नयन ही सबसे श्रेष्ठ अंग है"
+        },
+        {
+          "key": "D",
+          "text": "आप सब तो मेरे शत्रु और बाधक हैं"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "माधव बोला 'भवन्तः सर्वेऽपि श्रेष्ठाः। भवन्तः सर्वेऽपि मम प्रियाः।'",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'अङ्गानि' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खिलौने"
+        },
+        {
+          "key": "B",
+          "text": "शरीर के अवयव"
+        },
+        {
+          "key": "C",
+          "text": "विद्यालय के कक्ष"
+        },
+        {
+          "key": "D",
+          "text": "कपड़े"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शब्दार्थ में अङ्गानि का अर्थ अवयवाः यानी अंग दिया है। जैसे हाथ, पैर, आँख और कान।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'स्वप्ने' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सपने में"
+        },
+        {
+          "key": "B",
+          "text": "सुबह में"
+        },
+        {
+          "key": "C",
+          "text": "विद्यालय में"
+        },
+        {
+          "key": "D",
+          "text": "मार्ग में"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शब्दार्थ में स्वप्ने का अर्थ स्वप्नसमये यानी सपने के समय में दिया है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'कोलाहलम्' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शांति"
+        },
+        {
+          "key": "B",
+          "text": "संगीत"
+        },
+        {
+          "key": "C",
+          "text": "शोर"
+        },
+        {
+          "key": "D",
+          "text": "भोजन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कोलाहलम् का अर्थ आरवः यानी शोर है। उदर कहता है 'कोलाहलं न कुर्वन्तु' (शोर मत करो)।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'सबलाः' का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कमज़ोर"
+        },
+        {
+          "key": "B",
+          "text": "सुंदर"
+        },
+        {
+          "key": "C",
+          "text": "बलवान"
+        },
+        {
+          "key": "D",
+          "text": "छोटे"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "शब्दार्थ में सबलाः का अर्थ बलवन्तः यानी बलवान लिखा है। मुख ने कहा 'भवन्तः सर्वे सबलाः भवन्ति'।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-mcq-012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "शरीर के अंग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "मनुष्य के मुख में कुल कितने दाँत होते हैं (द्वात्रिंशत्)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बत्तीस"
+        },
+        {
+          "key": "B",
+          "text": "अट्ठाईस"
+        },
+        {
+          "key": "C",
+          "text": "अठारह"
+        },
+        {
+          "key": "D",
+          "text": "छत्तीस"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "द्वात्रिंशत् का अर्थ बत्तीस है। पाठ के अभ्यास में 'दन्ताः' के लिए संख्या विकल्पों में द्वात्रिंशत् एक है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-tf-001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "शरीर के अंग",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: 'पादाभ्याम्' शब्द का संबंध चलने से है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "माधव कहता है 'पादाभ्यां च चलामि' यानी मैं पैरों से चलता हूँ।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-tf-002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: कर्ण (कान) के अनुसार माधव शिक्षक का उपदेश और संगीत सुनता है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कर्ण कहता है कि माधव शिक्षक का उपदेश सुनकर ज्ञान बढ़ाता है और संगीत सुनकर आनंद पाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-tf-003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "पाठ की कथा",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: माधव ने उदर को सबसे अधिक महत्त्वपूर्ण माना और शेष अंगों को तुच्छ बताया।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "माधव ने सभी अंगों को सहायक, श्रेष्ठ और प्रिय बताया।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch15-tf-004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 15,
+      "chapter_title": "माधवस्य प्रियम् अङ्गम्",
+      "sub_topic": "शरीर के अंग",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सही या गलत: नासिका (नाक) का कार्य आघ्राण यानी सूँघना है।",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अभ्यास में नासिका के कार्य के रूप में 'आघ्राणं करोति' विकल्प दिया गया है, जिसका अर्थ है सूँघना।",
+      "marks": 1,
+      "source": "pending_review",
+      "created_at": "2026-12-24"
+    }
+  ]
+}

@@ -45,6 +45,29 @@ def required_coverage(days_left: int) -> float:
     return 0.8 - 0.5 * min(max(days_left, 0), WINDOW_DAYS) / WINDOW_DAYS
 
 
+WEAK_BELOW = 0.6  # a chapter is "weak" when under this share of what was tried is right...
+WEAK_MIN_SEEN = 3  # ...once at least this many of its questions have been tried
+
+
+@dataclass
+class ChapterPrep:
+    key: str
+    chapter_no: int
+    title: str
+    subject_name: str
+    total: int
+    seen: int
+    right: int
+
+    @property
+    def status(self) -> str:
+        if self.seen == 0:
+            return "not_started"
+        if self.seen >= WEAK_MIN_SEEN and self.right / self.seen < WEAK_BELOW:
+            return "weak"
+        return "covered" if self.seen >= self.total else "in_progress"
+
+
 @dataclass
 class Prep:
     total: int
@@ -53,6 +76,7 @@ class Prep:
     recent: int  # answers on these topics in the last QUIET_DAYS
     topics: list[str]
     subject_name: str | None
+    chapters: list[ChapterPrep]
 
     @property
     def coverage(self) -> float:
@@ -64,7 +88,13 @@ class Prep:
 
     @property
     def ready(self) -> bool:
-        return self.coverage >= READY_COVERAGE and self.accuracy >= READY_ACCURACY
+        return (
+            self.coverage >= READY_COVERAGE and self.accuracy >= READY_ACCURACY
+            and not self.with_status("weak") and not self.with_status("not_started")
+        )
+
+    def with_status(self, status: str) -> list[ChapterPrep]:
+        return [c for c in self.chapters if c.status == status]
 
 
 # ---- who an event is for, and whether it is quiet -------------------------------------------------
@@ -122,7 +152,8 @@ def prepare(
     ]
     if not chapters:
         return None
-    ids = {q["id"] for c in chapters for q in c.live_questions(approved)}
+    live = {c.key: [q["id"] for q in c.live_questions(approved)] for c in chapters}
+    ids = {qid for qids in live.values() for qid in qids}
     if not ids:
         return None
     latest: dict[str, bool] = {}
@@ -138,10 +169,19 @@ def prepare(
             if a["answered_at"][:10] >= since:
                 recent += 1
     subject = chapters[0].subject
+    detail = [
+        ChapterPrep(
+            key=c.key, chapter_no=c.chapter_no, title=c.title, subject_name=SUBJECT_NAMES.get(c.subject, c.subject),
+            total=len(live[c.key]), seen=sum(1 for q in live[c.key] if q in latest),
+            right=sum(1 for q in live[c.key] if latest.get(q)),
+        )
+        for c in sorted(chapters, key=lambda c: (c.subject, c.chapter_no)) if live[c.key]
+    ]
     return Prep(
         total=len(ids), seen=len(latest), right=sum(latest.values()), recent=recent,
         topics=[c.title for c in sorted(chapters, key=lambda c: c.chapter_no)],
         subject_name=SUBJECT_NAMES.get(subject, subject) if len({c.subject for c in chapters}) == 1 else None,
+        chapters=detail,
     )
 
 
@@ -159,8 +199,35 @@ def nice_date(iso: str) -> str:
 def prep_line(prep: Prep | None) -> str:
     if prep is None:
         return "No topics were chosen for this exam, so preparation can't be measured."
-    return (f"So far {prep.seen} of {prep.total} practice questions on these topics have been tried "
+    line = (f"So far {prep.seen} of {prep.total} practice questions on these topics have been tried "
             f"({round(100 * prep.coverage)}%) and {round(100 * prep.accuracy)}% of those were right.")
+    detail = breakdown(prep)
+    return f"{line} {detail}" if detail else line
+
+
+def _names(items: list[str], limit: int = 6) -> str:
+    return ", ".join(items[:limit]) + (f" and {len(items) - limit} more" if len(items) > limit else "")
+
+
+def breakdown(prep: Prep | None) -> str:
+    """What is done, what is left and what went badly, chapter by chapter."""
+    if prep is None or len(prep.chapters) < 1:
+        return ""
+    lines = []
+    not_started = prep.with_status("not_started")
+    weak = prep.with_status("weak")
+    unfinished = prep.with_status("in_progress")
+    covered = prep.with_status("covered")
+    if not_started:
+        lines.append("Not started: " + _names([c.title for c in not_started]) + ".")
+    if weak:
+        lines.append(f"Needs work (under {round(100 * WEAK_BELOW)}% right): "
+                     + _names([f"{c.title} ({c.right} of {c.seen} right)" for c in weak]) + ".")
+    if unfinished:
+        lines.append("Still to finish: " + _names([f"{c.title} ({c.seen} of {c.total} tried)" for c in unfinished]) + ".")
+    if covered:
+        lines.append("Done and going well: " + _names([c.title for c in covered]) + ".")
+    return " ".join(lines)
 
 
 def compose(
@@ -169,7 +236,7 @@ def compose(
     name = event["title"]
     dates = nice_date(event["start_date"]) + (
         f" to {nice_date(event['end_date'])}" if event["end_date"] != event["start_date"] else "")
-    topics = f" Topics: {', '.join(prep.topics)}." if prep and prep.topics else ""
+    topics = ""  # the chapters are listed, with how each is going, in prep_line()
     subject = f" ({prep.subject_name})" if prep and prep.subject_name else ""
     ahead = round(100 * required_coverage(days_left))
     if recipient == "parent":
@@ -225,8 +292,12 @@ def generate_alerts(
                 plan.append(("exam_soon", due.isoformat()))
             prep = prepare(conn, bank, approved, kid, ev, today)
             if prep is not None and days_left <= WINDOW_DAYS and not prep.ready:
-                behind = prep.coverage < required_coverage(days_left) or (
-                    prep.seen >= 5 and prep.accuracy < MIN_ACCURACY)
+                behind = (
+                    prep.coverage < required_coverage(days_left)
+                    or (prep.seen >= 5 and prep.accuracy < MIN_ACCURACY)
+                    or bool(prep.with_status("weak"))
+                    or (days_left <= max(MILESTONES) and bool(prep.with_status("not_started")))
+                )
                 if prep.recent == 0:
                     plan.append(("no_practice", today.isoformat()))
                 elif behind:

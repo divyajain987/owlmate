@@ -50,7 +50,7 @@ export function ResultsView({
                     )}
                     <p className="mt-2 text-sm text-slate-500">{i.explanation}</p>
                     {markable ? (
-                      <QuestionMarks questionId={i.id} marks={marks[i.id] ?? []} onChange={(m) => setMarks((all) => ({ ...all, [i.id]: m }))} />
+                      <QuestionMarks questionId={i.id} roundId={r.round_id} marks={marks[i.id] ?? []} onChange={(m) => setMarks((all) => ({ ...all, [i.id]: m }))} />
                     ) : (
                       <MarkChips marks={marks[i.id] ?? []} />
                     )}

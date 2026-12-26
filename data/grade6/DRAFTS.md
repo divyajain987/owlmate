@@ -11,17 +11,25 @@ Science (13 questions) is separate: it was written by hand and is already live.
 | Science | 1 to 12 | 96 | *Curiosity* (NCERT Grade 6) |
 | Social Science | 1 to 7, 9 to 14 | 104 | *Exploring Society: India and Beyond* (NCERT) |
 | English | 1 to 8 | 64 | Grammar and vocabulary topics, not book chapters |
-| Hindi | 1 to 8 | 64 | Grammar and vocabulary topics, not book chapters |
-| Sanskrit | 1 to 8 | 64 | Basics (alphabet, numbers, pronouns, verbs, cases, words), not book chapters |
+| Hindi | 1 to 13 | 209 | The 13 lessons of *Malhar* (NCERT Grade 6 Hindi), read from the book's pages |
+| Hindi | 14 to 21 | 64 | The earlier grammar and vocabulary drafts, renumbered |
+| Sanskrit | 1 to 16 | 253 | The 16 lessons of *Deepakam* (NCERT Grade 6 Sanskrit), read from the book's pages |
+| Sanskrit | 17 to 24 | 64 | The earlier basics drafts (alphabet, numbers, pronouns, verbs, cases, words), renumbered |
+
+**Hindi and Sanskrit were redone from the real lessons on 26 December 2026.** Every question in those
+chapters, including the renumbered grammar ones, has new ids, so the earlier bulk approval no longer
+applies: they all show as *awaiting review* until the owner approves them again.
 
 ## Please check these first
 
 1. **Chapter numbers and titles were written from memory.** The drafts could not be compared with
    the books. Compare each chapter's title with your son's textbook contents page. If a title or
    number is off, edit `chapter_no` / `chapter_title` in that file (and rename the file to match).
-2. **English, Hindi and Sanskrit are not tied to textbook chapters.** The exact stories, poems and
-   lessons of those books were not known, so these are grammar and vocabulary topics that fit the
-   Grade 6 syllabus. Compare them with what his school actually teaches.
+2. **English is not tied to textbook chapters.** Its stories and poems were not known, so those are
+   grammar and vocabulary topics. Hindi and Sanskrit follow the books' lessons, but I read the lesson
+   pages, not the exercises' answer keys, so check the questions against the lesson. In many
+   multiple-choice questions the right answer is a little longer than the others; the worst cases
+   were evened out, but a sharp student may still notice.
 3. **Maths, chapter 4 (Data Handling):** the questions on mean, range and mode may be ahead of what
    the chapter covers. Reject any that his class has not reached.
 4. **No page references** (`ncert_ref`) were added, because the real page numbers weren't available.
