@@ -1,0 +1,648 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 14,
+    "chapter_title": "Economic Activities Around Us",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 19,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch14-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Primary activities",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Farming, fishing and mining are examples of ... activities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "household"
+        },
+        {
+          "key": "B",
+          "text": "secondary"
+        },
+        {
+          "key": "C",
+          "text": "primary"
+        },
+        {
+          "key": "D",
+          "text": "tertiary"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Primary activities use natural resources directly.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Secondary activities",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Making cloth in a factory is a ... activity.",
+      "options": [
+        {
+          "key": "A",
+          "text": "tertiary"
+        },
+        {
+          "key": "B",
+          "text": "secondary"
+        },
+        {
+          "key": "C",
+          "text": "primary"
+        },
+        {
+          "key": "D",
+          "text": "household"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Secondary activities turn raw materials into finished goods.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Tertiary activities",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Teaching, banking and transport are examples of ... activities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "secondary"
+        },
+        {
+          "key": "B",
+          "text": "primary"
+        },
+        {
+          "key": "C",
+          "text": "household"
+        },
+        {
+          "key": "D",
+          "text": "tertiary"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Tertiary activities provide services to people.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Barter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Exchanging goods for other goods, without using money, is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "taxation"
+        },
+        {
+          "key": "B",
+          "text": "shopping"
+        },
+        {
+          "key": "C",
+          "text": "barter"
+        },
+        {
+          "key": "D",
+          "text": "banking"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Before money was used, a farmer might exchange grain for cloth.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Goods and services",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a service?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a bottle of fresh milk"
+        },
+        {
+          "key": "B",
+          "text": "a pair of leather shoes"
+        },
+        {
+          "key": "C",
+          "text": "a doctor treating patients"
+        },
+        {
+          "key": "D",
+          "text": "a bag of rice grown on a farm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Goods are things you can touch. A service is work done for someone.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Consumers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A person who buys and uses goods and services is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "manufacturer"
+        },
+        {
+          "key": "B",
+          "text": "seller"
+        },
+        {
+          "key": "C",
+          "text": "consumer"
+        },
+        {
+          "key": "D",
+          "text": "producer"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A producer makes or grows things, and a consumer uses them.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Primary activities",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A farmer who grows wheat is doing a primary activity.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Growing crops uses the land, which is a natural resource.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Money",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: People have always used money and never used barter.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Barter came first. Money was invented later to make exchange easier.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Economic activities in which people depend directly on nature to produce goods are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "non-economic activities"
+        },
+        {
+          "key": "B",
+          "text": "tertiary activities"
+        },
+        {
+          "key": "C",
+          "text": "secondary activities"
+        },
+        {
+          "key": "D",
+          "text": "primary activities"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Examples: farming, fishing and mining.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Secondary sector activities ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "only grow crops in the fields"
+        },
+        {
+          "key": "B",
+          "text": "transform primary outputs into other goods"
+        },
+        {
+          "key": "C",
+          "text": "have no use in the economy"
+        },
+        {
+          "key": "D",
+          "text": "only provide services to people"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cotton is made into cloth, and iron ore into steel.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Tertiary sector activities are also called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "factory sector"
+        },
+        {
+          "key": "B",
+          "text": "service sector"
+        },
+        {
+          "key": "C",
+          "text": "farming sector"
+        },
+        {
+          "key": "D",
+          "text": "raw-material sector"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "They support people involved in primary and secondary activities, like transportation and trading.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a tertiary activity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "making steel in a factory"
+        },
+        {
+          "key": "B",
+          "text": "fishing in the sea or in a river"
+        },
+        {
+          "key": "C",
+          "text": "transportation and retail selling"
+        },
+        {
+          "key": "D",
+          "text": "growing wheat in the fields"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Transportation, trading and retail are tertiary activities.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The AMUL story is about ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a mining company in the hills"
+        },
+        {
+          "key": "B",
+          "text": "a milk cooperative of farmers"
+        },
+        {
+          "key": "C",
+          "text": "a shipping line on the coast"
+        },
+        {
+          "key": "D",
+          "text": "a cloth factory in the city"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Farmers formed a cooperative so they did not depend on middlemen.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did dairy farmers earlier depend on middlemen?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Middlemen bought milk in bulk at low prices and sold it in the market."
+        },
+        {
+          "key": "B",
+          "text": "Middlemen were the ones who owned the cows."
+        },
+        {
+          "key": "C",
+          "text": "Farmers had no cows of their own."
+        },
+        {
+          "key": "D",
+          "text": "Milk could not be sold anywhere."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The cooperative changed this.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Milk produced by cows is a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "primary sector product"
+        },
+        {
+          "key": "B",
+          "text": "tertiary sector product"
+        },
+        {
+          "key": "C",
+          "text": "secondary sector product"
+        },
+        {
+          "key": "D",
+          "text": "non-economic product"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It is derived directly from a natural source (livestock).",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-108",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Recycling paper takes about how much less energy and water than making new paper from wood pulp?",
+      "options": [
+        {
+          "key": "A",
+          "text": "about 70 per cent less"
+        },
+        {
+          "key": "B",
+          "text": "the same"
+        },
+        {
+          "key": "C",
+          "text": "about 70 per cent more"
+        },
+        {
+          "key": "D",
+          "text": "about 7 per cent less"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The chapter notes this when discussing how books are made.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-109",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why are the three sectors called interdependent?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only the primary sector matters to the economy."
+        },
+        {
+          "key": "B",
+          "text": "Only the tertiary sector matters to the economy."
+        },
+        {
+          "key": "C",
+          "text": "Each sector depends on the others to turn raw materials into finished products."
+        },
+        {
+          "key": "D",
+          "text": "They never work together at all."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The chapter describes how they convert natural raw materials into finished products for consumers.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Wood from the forest is converted into furniture and paper by the secondary sector.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The secondary sector processes primary products.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Primary, secondary and tertiary sectors work completely independently.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "They depend on each other.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

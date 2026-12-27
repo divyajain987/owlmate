@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 16,
+    "chapter_title": "What a Bird Thought",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 9,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch16-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the poem 'What a Bird Thought' mostly about?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a hungry bird looking for some food"
+        },
+        {
+          "key": "B",
+          "text": "a bird that cannot fly at all"
+        },
+        {
+          "key": "C",
+          "text": "how a young bird's idea of the world keeps growing"
+        },
+        {
+          "key": "D",
+          "text": "a bird that loves the rain very much"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The bird thinks the world is a shell, then a nest, then leaves, and finally admits it does not know.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch16-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What was the shape of the bird's first house?",
+      "options": [
+        {
+          "key": "A",
+          "text": "round, like a shell"
+        },
+        {
+          "key": "B",
+          "text": "square like a box"
+        },
+        {
+          "key": "C",
+          "text": "long like a tube"
+        },
+        {
+          "key": "D",
+          "text": "flat like a leaf"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The poem says it thought the world was small and round, made of pale blue shell.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch16-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the second stanza, what did the bird think the world was made of?",
+      "options": [
+        {
+          "key": "A",
+          "text": "leaves"
+        },
+        {
+          "key": "B",
+          "text": "straw"
+        },
+        {
+          "key": "C",
+          "text": "wood"
+        },
+        {
+          "key": "D",
+          "text": "shell"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The nest was made of straw, so the bird thought the world was made of straw.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch16-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What did the bird think the world was made of when it fluttered from its nest?",
+      "options": [
+        {
+          "key": "A",
+          "text": "leaves"
+        },
+        {
+          "key": "B",
+          "text": "stones"
+        },
+        {
+          "key": "C",
+          "text": "shell"
+        },
+        {
+          "key": "D",
+          "text": "straw"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "After leaving the nest it saw leaves and said the world is made of leaves.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch16-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "What does 'I have been very blind' mean in the poem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The bird was fast asleep in the nest."
+        },
+        {
+          "key": "B",
+          "text": "The bird had not seen much of the world before."
+        },
+        {
+          "key": "C",
+          "text": "The bird enjoyed the dark of the night."
+        },
+        {
+          "key": "D",
+          "text": "The bird lost its eyesight in the wind."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It means the bird's earlier ideas were limited, because it had not seen much.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch16-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which pair of words rhymes in the third stanza?",
+      "options": [
+        {
+          "key": "A",
+          "text": "world and round"
+        },
+        {
+          "key": "B",
+          "text": "find and blind"
+        },
+        {
+          "key": "C",
+          "text": "nest and leaves"
+        },
+        {
+          "key": "D",
+          "text": "I and have"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Find' and 'blind' rhyme.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch16-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "What does the last stanza suggest?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neighbours of the bird should stay away."
+        },
+        {
+          "key": "B",
+          "text": "Grown-ups already know everything about it."
+        },
+        {
+          "key": "C",
+          "text": "Nobody fully knows how the world is made, so we should keep learning."
+        },
+        {
+          "key": "D",
+          "text": "The bird became sad and stopped flying."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The bird says neither it nor its neighbours know how the world is made.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch16-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Poetry",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The poem is written by a poet named Jill Wolf.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The poem is by an anonymous (unknown) poet.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch16-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 16,
+      "chapter_title": "What a Bird Thought",
+      "sub_topic": "Poetry",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: In the poem, the bird thought the world was made of straw because it lived in a straw nest.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The second stanza connects the bird's nest with its thinking that the world is straw.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

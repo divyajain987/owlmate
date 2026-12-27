@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 23,
+    "chapter_title": "The Kites",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 10,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch23-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "In 'The Kites', to what are the kites compared?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fishes swimming in a bright blue river"
+        },
+        {
+          "key": "B",
+          "text": "clouds floating in the summer sky"
+        },
+        {
+          "key": "C",
+          "text": "flowers moving in the morning wind"
+        },
+        {
+          "key": "D",
+          "text": "coloured birds"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The poem says the kites fly like coloured birds in the wind-whipped sky.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the child wish to be?",
+      "options": [
+        {
+          "key": "A",
+          "text": "small and light as air"
+        },
+        {
+          "key": "B",
+          "text": "big and strong like a kite"
+        },
+        {
+          "key": "C",
+          "text": "tall and strong like a tree"
+        },
+        {
+          "key": "D",
+          "text": "fast and bright like a bird"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The child says, 'I wish I were small and light as air.'",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'Like coloured birds' and 'light as air' are examples of ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "alliterations"
+        },
+        {
+          "key": "B",
+          "text": "stanzas"
+        },
+        {
+          "key": "C",
+          "text": "metaphors"
+        },
+        {
+          "key": "D",
+          "text": "similes"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A simile compares two things using 'like' or 'as'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the last stanza, what do the people below do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "run away because they are afraid of heights"
+        },
+        {
+          "key": "B",
+          "text": "go home because it has become dark"
+        },
+        {
+          "key": "C",
+          "text": "stand and stare at the child on the kite"
+        },
+        {
+          "key": "D",
+          "text": "fly their own kites high in the sky"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The people below would stand and stare and wish they were the child.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What would the child hear on the kite's paper wings?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the sound of the rain falling on the roofs"
+        },
+        {
+          "key": "B",
+          "text": "the songs that the wild wind sings"
+        },
+        {
+          "key": "C",
+          "text": "the cheers of the people below"
+        },
+        {
+          "key": "D",
+          "text": "the music of a band playing in the park"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The child would hear the songs that the wild wind sings.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why does the poet repeat 'high, high' in the last stanza?",
+      "options": [
+        {
+          "key": "A",
+          "text": "to show the kite is flying very high"
+        },
+        {
+          "key": "B",
+          "text": "to ask a question to the reader"
+        },
+        {
+          "key": "C",
+          "text": "to name the place where the kite flies"
+        },
+        {
+          "key": "D",
+          "text": "to make the poem a little longer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Repeating the word stresses how high the kite is in the air.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who wrote 'The Kites'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Daphne Lister"
+        },
+        {
+          "key": "B",
+          "text": "Georgia Heard"
+        },
+        {
+          "key": "C",
+          "text": "Jill Wolf"
+        },
+        {
+          "key": "D",
+          "text": "Subba Rao"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The poem is credited to Daphne Lister.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which pair of words from the poem shows alliteration?",
+      "options": [
+        {
+          "key": "A",
+          "text": "See and kites"
+        },
+        {
+          "key": "B",
+          "text": "fly and birds"
+        },
+        {
+          "key": "C",
+          "text": "coloured and sky"
+        },
+        {
+          "key": "D",
+          "text": "wild and wind"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'Wild wind' repeats the /w/ sound at the start of both words. That is alliteration.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: In the poem, the child wishes to climb on a kite.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The child says, 'I would climb on a kite and sail up there.'",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch23-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 23,
+      "chapter_title": "The Kites",
+      "sub_topic": "Poetry",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The poem describes a rainy day.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It describes a windy day with kites in the wind-whipped sky.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

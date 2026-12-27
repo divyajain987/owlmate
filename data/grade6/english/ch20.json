@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 20,
+    "chapter_title": "Yoga: A Way of Life",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 12,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch20-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "From which language does the word 'Yoga' come?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sanskrit"
+        },
+        {
+          "key": "B",
+          "text": "Persian"
+        },
+        {
+          "key": "C",
+          "text": "Hindi"
+        },
+        {
+          "key": "D",
+          "text": "Tamil"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The word 'Yoga' comes from the Sanskrit root 'yuj'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What does the root 'yuj' mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "to run fast and keep going"
+        },
+        {
+          "key": "B",
+          "text": "to count from one to ten"
+        },
+        {
+          "key": "C",
+          "text": "to join or to unite"
+        },
+        {
+          "key": "D",
+          "text": "to rest in a quiet room"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It means to join or unite, which stands for the unity of mind and body.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which sage presented yoga in a systematic way in the 'Yoga Sutras'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mahipati"
+        },
+        {
+          "key": "B",
+          "text": "Patanjali"
+        },
+        {
+          "key": "C",
+          "text": "Vyasa"
+        },
+        {
+          "key": "D",
+          "text": "Valmiki"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sage Patanjali presented yoga in the 'Yoga Sutras of Patanjali'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Where did yoga originate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ancient Egypt"
+        },
+        {
+          "key": "B",
+          "text": "ancient Greece"
+        },
+        {
+          "key": "C",
+          "text": "ancient India"
+        },
+        {
+          "key": "D",
+          "text": "ancient China"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Yoga is a practice that originated in ancient India.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a benefit of yoga given in the lesson?",
+      "options": [
+        {
+          "key": "A",
+          "text": "running faster than other children"
+        },
+        {
+          "key": "B",
+          "text": "growing taller in a few weeks"
+        },
+        {
+          "key": "C",
+          "text": "better sleep and concentration"
+        },
+        {
+          "key": "D",
+          "text": "having a louder voice in class"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Yoga's breathing and meditation calm the mind, improve sleep quality and increase concentration.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are yoga postures called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "sutras"
+        },
+        {
+          "key": "B",
+          "text": "mudras"
+        },
+        {
+          "key": "C",
+          "text": "mantras"
+        },
+        {
+          "key": "D",
+          "text": "asanas"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Yoga postures are called asanas.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "What was the 'WHO mYoga' app?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A shop that sells yoga mats and clothes."
+        },
+        {
+          "key": "B",
+          "text": "A free app with videos and audio to support yoga practice."
+        },
+        {
+          "key": "C",
+          "text": "A game about sports for children."
+        },
+        {
+          "key": "D",
+          "text": "A website for schools in many countries."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The World Health Organisation launched it on 20 June 2021 as an easy-to-use free tool.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the lesson, 'endurance' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "capacity to continue without giving up"
+        },
+        {
+          "key": "B",
+          "text": "a kind of slow and soft music"
+        },
+        {
+          "key": "C",
+          "text": "a type of food eaten before yoga"
+        },
+        {
+          "key": "D",
+          "text": "a short break between two classes"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The glossary gives this meaning.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why should yoga be practised without distractions?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yoga is a secret that must not be shared."
+        },
+        {
+          "key": "B",
+          "text": "Only adults are allowed to practise it."
+        },
+        {
+          "key": "C",
+          "text": "The mind has to be with the body during each stretch."
+        },
+        {
+          "key": "D",
+          "text": "Yoga needs very loud music to work."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The lesson says that when we practise asanas, we do not just stretch the body. The mind has to be with it.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Yoga is only a physical exercise with no mental benefits.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The lesson says yoga is a physical, mental and spiritual practice.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Yoga can help reduce stress and anxiety.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Breathing techniques and meditation calm the mind and reduce stress and anxiety.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch20-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 20,
+      "chapter_title": "Yoga: A Way of Life",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The lesson says yoga can boost the immune system.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It lists boosting the immune system and improving heart health among the benefits.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

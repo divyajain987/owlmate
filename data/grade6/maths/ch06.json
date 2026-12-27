@@ -1,0 +1,2481 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 6,
+    "chapter_title": "Perimeter and Area",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 80,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch06-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the perimeter of a rectangle 8 cm long and 5 cm wide?",
+      "options": [
+        {
+          "key": "A",
+          "text": "13 cm"
+        },
+        {
+          "key": "B",
+          "text": "18 cm"
+        },
+        {
+          "key": "C",
+          "text": "26 cm"
+        },
+        {
+          "key": "D",
+          "text": "40 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Perimeter = 2 × (length + breadth) = 2 × (8 + 5) = 26 cm.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the area of a rectangle 8 cm long and 5 cm wide?",
+      "options": [
+        {
+          "key": "A",
+          "text": "80 cm²"
+        },
+        {
+          "key": "B",
+          "text": "26 cm²"
+        },
+        {
+          "key": "C",
+          "text": "13 cm²"
+        },
+        {
+          "key": "D",
+          "text": "40 cm²"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Area = length × breadth = 8 × 5 = 40 square cm.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A square has a side of 7 cm. What is its perimeter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "28 cm"
+        },
+        {
+          "key": "B",
+          "text": "49 cm"
+        },
+        {
+          "key": "C",
+          "text": "21 cm"
+        },
+        {
+          "key": "D",
+          "text": "14 cm"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A square has four equal sides: 4 × 7 = 28 cm. (49 would be its area, in cm².)",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the area of a square with a side of 6 m?",
+      "options": [
+        {
+          "key": "A",
+          "text": "24 m²"
+        },
+        {
+          "key": "B",
+          "text": "36 m²"
+        },
+        {
+          "key": "C",
+          "text": "12 m²"
+        },
+        {
+          "key": "D",
+          "text": "36 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Area = side × side = 6 × 6 = 36 square metres. Area is always in square units.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Area is measured in ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "cubic units, such as cm³"
+        },
+        {
+          "key": "B",
+          "text": "square units, such as cm²"
+        },
+        {
+          "key": "C",
+          "text": "degrees"
+        },
+        {
+          "key": "D",
+          "text": "units of length, such as cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Area tells how much surface a shape covers, so it uses square units. Length uses cm, and volume uses cm³.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area of a triangle",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "What is the area of a triangle with base 10 cm and height 6 cm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 cm²"
+        },
+        {
+          "key": "B",
+          "text": "16 cm²"
+        },
+        {
+          "key": "C",
+          "text": "15 cm²"
+        },
+        {
+          "key": "D",
+          "text": "60 cm²"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Area of a triangle = ½ × base × height = ½ × 10 × 6 = 30 square cm.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The perimeter of a shape is the total length of its boundary.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Walking once all the way around the edge of a shape covers its perimeter.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter and area",
+      "type": "true_false",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "True or False: Two rectangles with the same perimeter always have the same area.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A 1 cm by 7 cm rectangle and a 4 cm by 4 cm one both have a perimeter of 16 cm, but their areas are 7 cm² and 16 cm².",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch06-mcq-808003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "What is the length of a ribbon required to decorate the frame of a square photograph of side 25 cm?",
+      "explanation": "The ribbon goes around the frame, so it equals the perimeter: 4 × 25 cm = 100 cm = 1 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-5-feb-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 m"
+        },
+        {
+          "key": "B",
+          "text": "10 m"
+        },
+        {
+          "key": "C",
+          "text": "10 cm"
+        },
+        {
+          "key": "D",
+          "text": "100 m"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch06-mcq-808004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter and area",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In which of the following is the concept of area not used?",
+      "explanation": "Fencing a ground needs the length around it, which is the perimeter. Levelling, colouring and decorating cover a surface, which uses area.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-5-feb-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "colouring a picture"
+        },
+        {
+          "key": "B",
+          "text": "fencing a ground"
+        },
+        {
+          "key": "C",
+          "text": "levelling a ground"
+        },
+        {
+          "key": "D",
+          "text": "decorating a surface"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch06-short-808008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A bulletin board is a rectangle 5 m long and 2.5 m wide. Its frame is to be coloured using metallic spray. Find the total length of the frame to be coloured.",
+      "explanation": "The frame is the boundary, so find the perimeter: 2 × (5 + 2.5) = 2 × 7.5 = 15 m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-5-feb-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "15 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-808009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Find the length of a rectangular plank if its area is 60 sq. m and its breadth is 75 cm.",
+      "explanation": "Change the breadth to metres: 75 cm = 0.75 m. Length = area ÷ breadth = 60 ÷ 0.75 = 80 m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-5-feb-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "80 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-808010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "An art room in a school measures 10 m × 5 m. How many square tiles of side 1 m will be required to cover the art room?",
+      "explanation": "Area of the room = 10 × 5 = 50 sq. m. Each tile covers 1 sq. m, so 50 tiles are needed.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-5-feb-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "50",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-808011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A public park in Surat is 254 m long and 146 m wide. There is a 2 m wide road inside the park running along its full length of 254 m. Find the perimeter of the road.",
+      "explanation": "The road is a rectangle 254 m long and 2 m wide. Perimeter = 2 × (254 + 2) = 2 × 256 = 512 m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-5-feb-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "512 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-808012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A square amphitheatre in a park has a side of 35 m. Find the area of the amphitheatre.",
+      "explanation": "Area of a square = side × side = 35 × 35 = 1225 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-5-feb-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1225 sq. m"
+    },
+    {
+      "id": "g6-math-ch06-short-808013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A flower bed in a park is a rectangle 60 m long and 25 m wide. If rose plants are planted at a distance of 5 m each around the flower bed, find the number of rose plants.",
+      "explanation": "The plants go along the boundary. Perimeter = 2 × (60 + 25) = 170 m. Number of plants = 170 ÷ 5 = 34.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-5-feb-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "34",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-810005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the length of a side of a regular hexagon whose perimeter is 48 cm.",
+      "explanation": "A regular hexagon has 6 equal sides, so each side = 48 ÷ 6 = 8 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "8 cm"
+    },
+    {
+      "id": "g6-math-ch06-short-810010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The area of a rectangular garden 40 m long is 1120 sq. m. Find the width of the garden. Also find its perimeter.",
+      "explanation": "Width = area ÷ length = 1120 ÷ 40 = 28 m. Perimeter = 2 × (40 + 28) = 136 m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Width 28 m; perimeter 136 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-810030",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A hall is a rectangle 28 m long and 12 m wide. Its floor is to be covered with square tiles each of side 16 cm. What will be the total cost of the tiles required to cover the floor if the cost of 100 tiles is ₹250?",
+      "explanation": "Floor area = 28 × 12 = 336 sq. m = 3360000 sq. cm. One tile = 16 × 16 = 256 sq. cm. Tiles = 3360000 ÷ 256 = 13125. Cost = 13125 × 2.50 = ₹32812.50.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹32812.50",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-811009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Arrange 5 squares of side 1 cm each, without overlapping, such that the resulting shape has a perimeter of 12 cm. Describe or illustrate the arrangement.",
+      "explanation": "Five separate squares have a perimeter of 5 × 4 = 20 cm; each shared side removes 2 cm. In a plus shape there are 4 shared sides, so perimeter = 20 − 4 × 2 = 12 cm.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Place one square in the middle and one on each of its four sides (a plus sign +)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-811024",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which of the two, a rectangle of length 15 cm and breadth 12 cm, or a square of side 14 cm, has more area and by how much? Also express the difference of their areas in sq. m. (Write necessary steps.)",
+      "explanation": "Rectangle area = 15 × 12 = 180 sq. cm. Square area = 14 × 14 = 196 sq. cm. The square is bigger by 196 − 180 = 16 sq. cm. Since 1 sq. m = 10000 sq. cm, 16 sq. cm = 0.0016 sq. m.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "The square, by 16 sq. cm = 0.0016 sq. m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-811030",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A rectangular field is 35 m wide. Its length is 25 m more than its width. Find the cost of levelling it at the rate of ₹2.75 per sq. m. (Write necessary steps.)",
+      "explanation": "Length = 35 + 25 = 60 m. Area = 60 × 35 = 2100 sq. m. Cost = 2100 × 2.75 = ₹5775.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹5775",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-811031",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A rectangular field is 35 m wide. Its length is 25 m more than its width. Find the cost of fencing it at the rate of ₹3.50 per m. (Write necessary steps.)",
+      "explanation": "Length = 60 m. Perimeter = 2 × (60 + 35) = 190 m. Cost = 190 × 3.50 = ₹665.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹665",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-811032",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "How many tiles whose length and breadth are 25 cm and 20 cm respectively will be needed to fit in a rectangular hall whose length and breadth are respectively 10.5 m and 14.4 m? Also find the cost of tiles required if the cost of each tile is ₹70. (Write necessary steps.)",
+      "explanation": "Hall: 10.5 m = 1050 cm and 14.4 m = 1440 cm, so area = 1050 × 1440 = 1512000 sq. cm. One tile = 25 × 20 = 500 sq. cm. Tiles = 1512000 ÷ 500 = 3024. Cost = 3024 × 70 = ₹211680.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3024 tiles; ₹211680",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-mcq-812007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter and area",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "The length and breadth of a rectangular field are 50 m and 30 m respectively. If a square field has the same perimeter as this field, the area of the square field is",
+      "explanation": "Perimeter of the rectangle = 2 × (50 + 30) = 160 m. The square has the same perimeter, so its side = 160 ÷ 4 = 40 m. Area = 40 × 40 = 1600 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "3200 sq. m"
+        },
+        {
+          "key": "B",
+          "text": "800 sq. m"
+        },
+        {
+          "key": "C",
+          "text": "1600 sq. m"
+        },
+        {
+          "key": "D",
+          "text": "400 sq. m"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch06-mcq-812008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The perimeter of a regular octagon is 1600 m. The length of its side is",
+      "explanation": "A regular octagon has 8 equal sides, so each side = 1600 ÷ 8 = 200 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "160 m"
+        },
+        {
+          "key": "B",
+          "text": "120 m"
+        },
+        {
+          "key": "C",
+          "text": "200 m"
+        },
+        {
+          "key": "D",
+          "text": "100 m"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch06-short-812016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the length of a rectangular park if its perimeter is 1.75 km and its breadth is 35 m.",
+      "explanation": "Perimeter = 1.75 km = 1750 m. Length + breadth = 1750 ÷ 2 = 875 m. Length = 875 − 35 = 840 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "840 m"
+    },
+    {
+      "id": "g6-math-ch06-short-812021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A hall measures 15 m × 9 m. Each square tile used for the floor has a perimeter of 120 cm. What is the area of one tile in m²?",
+      "explanation": "A square tile with perimeter 120 cm has side 120 ÷ 4 = 30 cm = 0.3 m. Area = 0.3 × 0.3 = 0.09 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "0.09 sq. m"
+    },
+    {
+      "id": "g6-math-ch06-short-812022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the area of a hall that measures 15 m × 9 m.",
+      "explanation": "Area = length × breadth = 15 × 9 = 135 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "135 sq. m"
+    },
+    {
+      "id": "g6-math-ch06-short-812023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A hall measures 15 m × 9 m. It is to be covered with square tiles of side 30 cm. How many tiles are required to cover the entire hall?",
+      "explanation": "Area of the hall = 135 sq. m. Area of one tile = 0.09 sq. m. Tiles = 135 ÷ 0.09 = 1500.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1500"
+    },
+    {
+      "id": "g6-math-ch06-short-812024",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A hall measures 15 m × 9 m and needs 1500 square tiles. Find the total cost of flooring the hall if the cost of each tile is ₹20.",
+      "explanation": "Cost = 1500 × 20 = ₹30000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹30000"
+    },
+    {
+      "id": "g6-math-ch06-short-813013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the area of a square having a perimeter of 320 cm.",
+      "explanation": "Side = 320 ÷ 4 = 80 cm. Area = 80 × 80 = 6400 sq. cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "6400 sq. cm"
+    },
+    {
+      "id": "g6-math-ch06-short-813026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the cost of fencing a square field with side 138 m at ₹14.50 per metre.",
+      "explanation": "Perimeter = 4 × 138 = 552 m. Cost = 552 × 14.50 = ₹8004.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹8004",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-813029",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A marble tile is 25 cm long and 20 cm broad. How many tiles will be required to cover a wall of size 4 m by 3 m? Also find the cost of the tiles required for tiling the wall if 20 tiles cost ₹250.",
+      "explanation": "Wall = 400 cm × 300 cm = 120000 sq. cm. One tile = 25 × 20 = 500 sq. cm. Tiles = 120000 ÷ 500 = 240. One tile costs 250 ÷ 20 = ₹12.50, so 240 tiles cost 240 × 12.50 = ₹3000.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "240 tiles; ₹3000",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-814001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A picture is placed in a frame. The outer edge of the frame is a rectangle 12 cm long and 10 cm wide, and the frame is 2 cm wide on every side. Find the perimeter of the picture (the part inside the frame).",
+      "explanation": "Inside the frame the picture is 12 − 2 − 2 = 8 cm long and 10 − 2 − 2 = 6 cm wide. Perimeter = 2 × (8 + 6) = 28 cm.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "28 cm",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-814002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The perimeter of a rectangular classroom is 30 m. Its breadth is 5 m. Find its length.",
+      "explanation": "Length + breadth = 30 ÷ 2 = 15 m. Length = 15 − 5 = 10 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "10 m"
+    },
+    {
+      "id": "g6-math-ch06-short-814003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A rectangular classroom has a length of 10 m and a breadth of 5 m. Find its area.",
+      "explanation": "Area = length × breadth = 10 × 5 = 50 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "50 sq. m"
+    },
+    {
+      "id": "g6-math-ch06-short-814004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Sapna walks around a square park 5 times daily and completes 1 km 200 m. Find the side of the park.",
+      "explanation": "1 km 200 m = 1200 m. One round = 1200 ÷ 5 = 240 m, which is the perimeter. Side = 240 ÷ 4 = 60 m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "60 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-mcq-814005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "If the perimeter of an equilateral triangle is 78 cm, then the side of the equilateral triangle is",
+      "explanation": "An equilateral triangle has 3 equal sides: 78 ÷ 3 = 26 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "36 cm"
+        },
+        {
+          "key": "B",
+          "text": "39 cm"
+        },
+        {
+          "key": "C",
+          "text": "26 cm"
+        },
+        {
+          "key": "D",
+          "text": "29 cm"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch06-mcq-814006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The perimeter of a closed rectilinear figure is",
+      "explanation": "The perimeter is the total length of the boundary, which is the sum of all its sides.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "sum of any two sides"
+        },
+        {
+          "key": "B",
+          "text": "sum of all its sides"
+        },
+        {
+          "key": "C",
+          "text": "sum of three sides"
+        },
+        {
+          "key": "D",
+          "text": "product of all sides"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch06-mcq-814007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The area of a square field is 196 sq. m. The side of the square is ______ m.",
+      "explanation": "Side × side = 196. Since 14 × 14 = 196, the side is 14 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "13"
+        },
+        {
+          "key": "B",
+          "text": "16"
+        },
+        {
+          "key": "C",
+          "text": "14"
+        },
+        {
+          "key": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch06-mcq-814008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The cost of fencing a square park of side 250 m at the rate of ₹20 per metre is",
+      "explanation": "Perimeter = 4 × 250 = 1000 m. Cost = 1000 × 20 = ₹20,000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "₹1000"
+        },
+        {
+          "key": "B",
+          "text": "₹20,000"
+        },
+        {
+          "key": "C",
+          "text": "₹10,000"
+        },
+        {
+          "key": "D",
+          "text": "₹2000"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch06-mcq-814009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A piece of string is 20 cm long. What will be the length of each side if the string is used to form a square?",
+      "explanation": "The string forms the perimeter. Side = 20 ÷ 4 = 5 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 cm"
+        },
+        {
+          "key": "B",
+          "text": "6 cm"
+        },
+        {
+          "key": "C",
+          "text": "4 cm"
+        },
+        {
+          "key": "D",
+          "text": "3 cm"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch06-mcq-814010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many square centimetres are there in a square metre?",
+      "explanation": "1 m = 100 cm, so 1 sq. m = 100 × 100 = 10,000 sq. cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-amns",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "100"
+        },
+        {
+          "key": "B",
+          "text": "10,000"
+        },
+        {
+          "key": "C",
+          "text": "1000"
+        },
+        {
+          "key": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch06-short-815001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The perimeter of a triangle is 42 cm. If two of its sides are 16 cm and 12 cm, find its third side.",
+      "explanation": "Third side = 42 − 16 − 12 = 14 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "14 cm"
+    },
+    {
+      "id": "g6-math-ch06-short-815002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the cost of flooring a square room with side 5 m at ₹10.50 per sq. m.",
+      "explanation": "Area = 5 × 5 = 25 sq. m. Cost = 25 × 10.50 = ₹262.50.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹262.50"
+    },
+    {
+      "id": "g6-math-ch06-fill-815003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Units",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "1 sq km = ______ sq cm.",
+      "explanation": "1 km = 1000 m = 100000 cm. So 1 sq km = 100000 × 100000 = 10000000000 sq cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "10,000,000,000 (10¹⁰) sq cm"
+    },
+    {
+      "id": "g6-math-ch06-short-815004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The area of a square is 100 cm². Find its perimeter.",
+      "explanation": "Side × side = 100, so the side is 10 cm. Perimeter = 4 × 10 = 40 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "40 cm"
+    },
+    {
+      "id": "g6-math-ch06-short-815005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The length and breadth of a plot are 31.5 m and 11.5 m respectively. Find the cost of fencing the plot at a rate of ₹2 per m.",
+      "explanation": "Perimeter = 2 × (31.5 + 11.5) = 2 × 43 = 86 m. Cost = 86 × 2 = ₹172.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹172"
+    },
+    {
+      "id": "g6-math-ch06-short-815006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter and area",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A rectangle has length 4.3 m and breadth 2.7 m. Find its perimeter in cm and its area in sq. cm.",
+      "explanation": "Perimeter = 2 × (4.3 + 2.7) = 14 m = 1400 cm. Area = 4.3 × 2.7 = 11.61 sq. m = 11.61 × 10000 = 116100 sq. cm.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Perimeter 1400 cm; area 116100 sq. cm",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-815007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter and area",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A rectangle has length 5.2 cm and perimeter 194 mm. Find its breadth in mm and its area in sq. mm.",
+      "explanation": "Length = 5.2 cm = 52 mm. Length + breadth = 194 ÷ 2 = 97 mm, so breadth = 97 − 52 = 45 mm. Area = 52 × 45 = 2340 sq. mm.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Breadth 45 mm; area 2340 sq. mm",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-815008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A rectangle 6 cm long and 2 cm wide has the same perimeter as a square. (a) Find the area of the rectangle. (b) Find the area of the square.",
+      "explanation": "(a) Area of rectangle = 6 × 2 = 12 sq. cm. (b) Perimeter = 2 × (6 + 2) = 16 cm, so the square's side = 16 ÷ 4 = 4 cm and its area = 4 × 4 = 16 sq. cm.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 12 sq. cm (b) 16 sq. cm",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-815009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area of paths",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A rectangular park is 45 m long and 30 m wide. Find the area of the park.",
+      "explanation": "Area = 45 × 30 = 1350 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1350 sq. m"
+    },
+    {
+      "id": "g6-math-ch06-short-815010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area of paths",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A rectangular park is 45 m long and 30 m wide. A path 2.5 m wide is constructed outside the park all around it. What are the dimensions of the park including the path around it?",
+      "explanation": "The path adds 2.5 m on each side, so 5 m to each dimension: length 45 + 5 = 50 m and breadth 30 + 5 = 35 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "50 m by 35 m"
+    },
+    {
+      "id": "g6-math-ch06-short-815011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area of paths",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A rectangular park is 45 m long and 30 m wide. A path 2.5 m wide is constructed outside the park all around it. What is the area of the path only?",
+      "explanation": "Area with the path = 50 × 35 = 1750 sq. m. Area of the park = 45 × 30 = 1350 sq. m. Area of path = 1750 − 1350 = 400 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-essar",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "400 sq. m"
+    },
+    {
+      "id": "g6-math-ch06-mcq-821006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Find the distance travelled by Riya if she takes 4 rounds of a square park of side 35 m.",
+      "explanation": "One round = perimeter = 4 × 35 = 140 m. 4 rounds = 4 × 140 = 560 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "550 m"
+        },
+        {
+          "key": "B",
+          "text": "540 m"
+        },
+        {
+          "key": "C",
+          "text": "570 m"
+        },
+        {
+          "key": "D",
+          "text": "560 m"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch06-short-821020",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The perimeter of a rectangular park is 56 m. Its length is 16 m. Find its area and the cost of levelling it at the rate of ₹2.25 per square metre.",
+      "explanation": "Length + breadth = 56 ÷ 2 = 28 m, so breadth = 28 − 16 = 12 m. Area = 16 × 12 = 192 sq. m. Cost = 192 × 2.25 = ₹432.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Area 192 sq. m; cost ₹432",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-821032",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Find the area and perimeter of an L-shaped polygon: it is 10 units long at the bottom, the left side is 5 units tall, the top (of the tall part) is 3 units wide, and the right side is 2.5 units tall.",
+      "explanation": "Split into a bottom rectangle 10 × 2.5 = 25 and a tall part 3 wide and (5 − 2.5) = 2.5 high = 7.5. Area = 25 + 7.5 = 32.5. Perimeter = 5 + 3 + 2.5 + 7 + 2.5 + 10 = 30 units.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Area 32.5 sq. units; perimeter 30 units",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-822004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "A square-shaped plot ABCD of side 100 m has 2 identical rectangular flower beds, each of size 10 m × 5 m, cut out of two opposite corners. Find the length of the boundary of the remaining part.",
+      "explanation": "Cutting a rectangle out of a corner takes away two sides and replaces them with two new sides of the same total length (10 + 5 on each bed), so the perimeter does not change. The boundary is the same as the square's perimeter: 4 × 100 = 400 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "400 m"
+    },
+    {
+      "id": "g6-math-ch06-short-822015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The perimeter of a square garden is 48 m. A small flower bed covers 18 sq. m inside this garden. What is the area of the garden that is not covered by the flower bed?",
+      "explanation": "Side = 48 ÷ 4 = 12 m. Area of garden = 12 × 12 = 144 sq. m. Not covered = 144 − 18 = 126 sq. m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "126 sq. m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-822016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and ratio",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The perimeter of a square garden is 48 m and a small flower bed covers 18 sq. m inside it. What fractional part of the garden is covered by the flower bed? Find also the ratio of the area covered by the flower bed to the remaining area.",
+      "explanation": "Garden area = 12 × 12 = 144 sq. m. Fraction covered = 18/144 = 1/8. Remaining area = 126 sq. m, so the ratio = 18 : 126 = 1 : 7.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1/8; ratio 1 : 7",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-823001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "According to FIFA guidelines, the length of a football field is at most 120 m (and at least 90 m) and its width is at most 90 m (and at least 45 m). What is the maximum area of a football field?",
+      "explanation": "Maximum area = maximum length × maximum width = 120 × 90 = 10800 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "10800 sq. m"
+    },
+    {
+      "id": "g6-math-ch06-short-823002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "According to FIFA guidelines, the length of a football field is at most 120 m and at least 90 m, and its width is at most 90 m and at least 45 m. What is the minimum perimeter of a football field?",
+      "explanation": "Minimum perimeter uses the minimum length and width: 2 × (90 + 45) = 2 × 135 = 270 m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "270 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-823003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the area of a square whose side is equal to the length of a rectangle. The area of the rectangle is 195 sq. cm and its breadth is 13 cm.",
+      "explanation": "Length = 195 ÷ 13 = 15 cm. The square has side 15 cm, so its area is 15 × 15 = 225 sq. cm.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "225 sq. cm",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-823004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "One room of a school is 6 m long and 4 m broad. How many tiles of length 50 cm and breadth 40 cm will be required to cover the floor? What will be the total cost if one tile costs ₹5?",
+      "explanation": "Room = 600 cm × 400 cm = 240000 sq. cm. One tile = 50 × 40 = 2000 sq. cm. Tiles = 240000 ÷ 2000 = 120. Cost = 120 × 5 = ₹600.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "120 tiles; ₹600",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-823005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A rectangular land is 7 m long and 5 m wide. Four square flower beds each of side 1 m are dug in the four corners of it and the remaining part of the land is filled with grass. Find the area of the land filled with grass.",
+      "explanation": "Area of the land = 7 × 5 = 35 sq. m. Area of 4 flower beds = 4 × 1 × 1 = 4 sq. m. Grass area = 35 − 4 = 31 sq. m.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "31 sq. m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-823006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Karan runs around a square park of side 85 m, whereas Babul runs around a rectangular park of length 100 m and breadth 65 m. Who covers more distance and by how much?",
+      "explanation": "Karan runs 4 × 85 = 340 m. Babul runs 2 × (100 + 65) = 330 m. Karan covers 340 − 330 = 10 m more.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-worksheet-3-mensuration-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Karan, by 10 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-824001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The Pentagon is a large, 5-sided building which is the headquarters of the Department of Defense in the U.S. Each of its outer walls is 281 m long. If you walk around the outside of the Pentagon, what is the minimum distance you would walk?",
+      "explanation": "The walk is the perimeter of a regular pentagon: 5 × 281 = 1405 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1405 m"
+    },
+    {
+      "id": "g6-math-ch06-mcq-824002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Raghu has a half-metre long wire which he bends to form a rectangle. Which of the following could be Raghu's rectangle?",
+      "explanation": "Half a metre is 50 cm, which is the perimeter. 2 × (14 + 11) = 50 cm ✓. The others have perimeters 30 cm, 100 cm and 100 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 cm by 20 cm"
+        },
+        {
+          "key": "B",
+          "text": "8 cm by 7 cm"
+        },
+        {
+          "key": "C",
+          "text": "25 cm by 25 cm"
+        },
+        {
+          "key": "D",
+          "text": "14 cm by 11 cm"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch06-short-824004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Two boxers go for jogging every morning. One goes around a square field of side 300 m. The second goes around a rectangular field of length 250 m and breadth 120 m. If they both take 3 rounds, who covers more distance and by how much?",
+      "explanation": "First: 4 × 300 = 1200 m a round, so 3 rounds = 3600 m. Second: 2 × (250 + 120) = 740 m a round, so 3 rounds = 2220 m. Difference = 3600 − 2220 = 1380 m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "The first boxer, by 1380 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-824005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the cost of polishing a table top with dimensions 556 cm by 2.75 m at the rate of ₹62 per sq. m.",
+      "explanation": "556 cm = 5.56 m. Area = 5.56 × 2.75 = 15.29 sq. m. Cost = 15.29 × 62 = ₹947.98.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹947.98",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-824006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The perimeter of a swimming pool is 240 m. If the length is twice its breadth, what is the length of the pool?",
+      "explanation": "Perimeter = 2 × (length + breadth) = 2 × (2b + b) = 6b = 240, so b = 40 m and the length is 2 × 40 = 80 m.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "80 m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-824007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The perimeter of a swimming pool is 240 m and its length is twice its breadth. Find the area covered by the pool.",
+      "explanation": "Breadth = 40 m and length = 80 m, so the area = 80 × 40 = 3200 sq. m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3200 sq. m"
+    },
+    {
+      "id": "g6-math-ch06-short-824008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "It costs ₹5200 to fence a rectangular park of breadth 8 m at the rate of ₹130 per metre. Find the length of the park and its perimeter. Also find its area.",
+      "explanation": "Perimeter = 5200 ÷ 130 = 40 m. Length + breadth = 20 m, so the length = 20 − 8 = 12 m. Area = 12 × 8 = 96 sq. m.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Length 12 m; perimeter 40 m; area 96 sq. m",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-short-824009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A wall 4.41 m long and 3.5 m high is to be covered with rectangular tiles of size 21 cm by 7 cm. Find the total cost of the tiles if a tile is available for ₹3.50.",
+      "explanation": "Wall = 441 cm × 350 cm = 154350 sq. cm. One tile = 21 × 7 = 147 sq. cm. Tiles = 154350 ÷ 147 = 1050. Cost = 1050 × 3.50 = ₹3675.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹3675",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch06-mcq-824010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The side of a square is 10 cm. How many times will the new perimeter increase if the side of the square is doubled?",
+      "explanation": "The old perimeter is 40 cm. The new side is 20 cm, so the new perimeter is 80 cm, which is 2 times the old one. The perimeter grows in the same proportion as the side.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 times"
+        },
+        {
+          "key": "B",
+          "text": "6 times"
+        },
+        {
+          "key": "C",
+          "text": "2 times"
+        },
+        {
+          "key": "D",
+          "text": "8 times"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch06-mcq-824011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The length of a rectangular field is thrice its breadth. If the perimeter of this field is 800 m, what is the length of the field?",
+      "explanation": "Perimeter = 2 × (3b + b) = 8b = 800, so b = 100 m and the length = 300 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "200 m"
+        },
+        {
+          "key": "B",
+          "text": "300 m"
+        },
+        {
+          "key": "C",
+          "text": "100 m"
+        },
+        {
+          "key": "D",
+          "text": "400 m"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch06-mcq-824012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Avneet buys 9 square paving slabs, each with a side of ½ m. He lays them in the form of a square (3 slabs by 3 slabs). Shari does not like his arrangement and gets him to lay them in the form of a cross (a centre slab with a bar of two slabs on each of its four sides). Which has the greater perimeter?",
+      "explanation": "Square: side 3 slabs = 1.5 m, perimeter = 6 m. Cross: it fits in a 5 slab by 5 slab box with the four corners missing, so its perimeter equals that of the box: 4 × 5 slabs = 20 × ½ = 10 m. The cross has the greater perimeter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "Square"
+        },
+        {
+          "key": "B",
+          "text": "Cross"
+        },
+        {
+          "key": "C",
+          "text": "Both have the same perimeter"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch06-mcq-824013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Area and perimeter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "If the area of a square is equal to its perimeter, then each side is",
+      "explanation": "Area = s × s and perimeter = 4s. Setting s² = 4s gives s = 4 units.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-6-feb-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 units"
+        },
+        {
+          "key": "B",
+          "text": "4 units"
+        },
+        {
+          "key": "C",
+          "text": "1 unit"
+        },
+        {
+          "key": "D",
+          "text": "2 units"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch06-fill-829014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 6,
+      "chapter_title": "Perimeter and Area",
+      "sub_topic": "Perimeter",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "If the side of a regular hexagon is 's' cm, then its perimeter is ______ cm.",
+      "explanation": "A regular hexagon has 6 equal sides, so its perimeter is 6 × s = 6s cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-ratio-proportion-test-misc",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "6s"
+    }
+  ]
+}

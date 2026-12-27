@@ -1,0 +1,2033 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 7,
+    "chapter_title": "Fractions",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 66,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch07-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Types of fractions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a proper fraction?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3/7"
+        },
+        {
+          "key": "B",
+          "text": "9/4"
+        },
+        {
+          "key": "C",
+          "text": "7/3"
+        },
+        {
+          "key": "D",
+          "text": "5/5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "In a proper fraction the top number (numerator) is smaller than the bottom number (denominator).",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which fraction is equivalent to 2/3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4/6"
+        },
+        {
+          "key": "B",
+          "text": "2/6"
+        },
+        {
+          "key": "C",
+          "text": "6/4"
+        },
+        {
+          "key": "D",
+          "text": "3/4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Multiply the top and bottom by 2: 2/3 = 4/6.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding fractions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is 3/8 + 2/8?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5/8"
+        },
+        {
+          "key": "B",
+          "text": "1/8"
+        },
+        {
+          "key": "C",
+          "text": "6/16"
+        },
+        {
+          "key": "D",
+          "text": "5/16"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The denominators are the same, so add the numerators: 3 + 2 = 5. The answer is 5/8.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Mixed fractions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "7/4 written as a mixed fraction is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 3/4"
+        },
+        {
+          "key": "B",
+          "text": "1 1/4"
+        },
+        {
+          "key": "C",
+          "text": "2 3/4"
+        },
+        {
+          "key": "D",
+          "text": "3 1/4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "7 ÷ 4 = 1 remainder 3, so 7/4 = 1 and 3/4.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the greatest of 1/2, 3/4, 2/5 and 1/3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2/5"
+        },
+        {
+          "key": "B",
+          "text": "1/2"
+        },
+        {
+          "key": "C",
+          "text": "1/3"
+        },
+        {
+          "key": "D",
+          "text": "3/4"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "As decimals: 3/4 = 0.75, 1/2 = 0.5, 2/5 = 0.4, 1/3 is about 0.33. So 3/4 is greatest.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding unlike fractions",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "What is 1/2 + 1/3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/6"
+        },
+        {
+          "key": "B",
+          "text": "2/5"
+        },
+        {
+          "key": "C",
+          "text": "5/6"
+        },
+        {
+          "key": "D",
+          "text": "2/6"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Use a common denominator, 6: 1/2 = 3/6 and 1/3 = 2/6, so the sum is 5/6.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Parts of a fraction",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: In the fraction 5/9, the number 9 is called the denominator.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The denominator is the bottom number. It tells into how many equal parts the whole is divided.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: 1/4 is greater than 1/3.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "When the numerators are the same, the fraction with the smaller denominator is bigger. 1/3 is a larger piece than 1/4.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch07-fill-804003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The simplest form of the fraction 18/45 is ______.",
+      "explanation": "The HCF of 18 and 45 is 9. Dividing both by 9: 18 ÷ 9 = 2 and 45 ÷ 9 = 5, giving 2/5.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2/5"
+    },
+    {
+      "id": "g6-math-ch07-fill-804004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions on the number line",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "On a number line, 21/8 lies between the whole numbers ______ and ______.",
+      "explanation": "21 ÷ 8 = 2 remainder 5, so 21/8 = 2 5/8, which lies between 2 and 3.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 and 3"
+    },
+    {
+      "id": "g6-math-ch07-short-804005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Arrange the fractions 3/4, 1/2, 5/6 and 2/3 in ascending order.",
+      "explanation": "Write each with denominator 12: 3/4 = 9/12, 1/2 = 6/12, 5/6 = 10/12, 2/3 = 8/12. In ascending order: 6/12, 8/12, 9/12, 10/12, that is 1/2, 2/3, 3/4, 5/6.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1/2, 2/3, 3/4, 5/6",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-804006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting mixed fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "When Sunil checked the fuel tank of his bike on Monday, it had 9 3/4 litres of petrol in it. After four days, 3 2/3 litres of petrol was left. Find the quantity of petrol used during these four days.",
+      "explanation": "Petrol used = 9 3/4 − 3 2/3 = 39/4 − 11/3 = 117/12 − 44/12 = 73/12 = 6 1/12 litres.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "6 1/12 litres",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-804010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A container had 20 3/5 litres of juice. Karan poured 2/3 litres of juice from it to one glass and 3/5 litres of juice to another glass. Find the quantity of juice left in the container.",
+      "explanation": "Juice poured out = 2/3 + 3/5 = 10/15 + 9/15 = 19/15 litres. Left = 20 3/5 − 19/15 = 309/15 − 19/15 = 290/15 = 58/3 = 19 1/3 litres.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "19 1/3 litres",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-810008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the equivalent fraction of 8/9 having (a) 63 as the denominator (b) 24 as the numerator.",
+      "explanation": "(a) 63 ÷ 9 = 7, so multiply top and bottom by 7: 56/63. (b) 24 ÷ 8 = 3, so multiply top and bottom by 3: 24/27.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 56/63 (b) 24/27",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-810022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding mixed fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: 7 2/3 + 3 3/4",
+      "explanation": "Add whole parts: 7 + 3 = 10. Add fractions: 2/3 + 3/4 = 8/12 + 9/12 = 17/12 = 1 5/12. Total = 11 5/12.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "11 5/12",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-810023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting mixed fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: 12 3/4 − 17/8",
+      "explanation": "12 3/4 = 51/4 = 102/8. So 102/8 − 17/8 = 85/8 = 10 5/8.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "10 5/8",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-810027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Mixed fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Simplify: 9 11/12 − 5 5/6 + 3 1/24",
+      "explanation": "Convert to 24ths: 9 11/12 = 238/24, 5 5/6 = 140/24, 3 1/24 = 73/24. So 238 − 140 + 73 = 171, giving 171/24 = 57/8 = 7 1/8.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "7 1/8",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-810028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Suresh purchased books worth ₹67 4/5 and gave a 200 rupee note to the shopkeeper. How much money was returned by the shopkeeper to Suresh?",
+      "explanation": "67 4/5 = 67.80. Change = 200 − 67.80 = ₹132.20 = ₹132 1/5.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹132 1/5 (₹132.20)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-811010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Aryan, Abhimanyu and Vivek are friends. Aryan has brought 2 sandwiches, one made of vegetable and one of jam. He agrees to share them so that each of the three boys has an equal share of each sandwich. (a) How can Aryan divide the sandwiches? Express in fractions. (b) What part of a sandwich will each boy receive?",
+      "explanation": "(a) Three boys sharing equally means each sandwich is cut into 3 equal parts, so each part is 1/3. (b) Each boy gets 1/3 of the vegetable sandwich and 1/3 of the jam sandwich: 1/3 + 1/3 = 2/3 of a sandwich in all.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) Cut each sandwich into 3 equal parts, each boy gets 1/3 of each (b) 1/3 of each sandwich, which is 2/3 of a sandwich altogether",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-811017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The total distance between Ajay's home and his office is 3 1/6 km. He covered first 1/2 km walking and then took a bus. He again walked 2/3 km to reach his office. What is the distance that Ajay covered by bus? (Write necessary steps.)",
+      "explanation": "Distance walked = 1/2 + 2/3 = 3/6 + 4/6 = 7/6 km. Distance by bus = 3 1/6 − 7/6 = 19/6 − 7/6 = 12/6 = 2 km.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 km",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-811033",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding mixed fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Katrina rode her bicycle 6 1/2 km in the morning and 8 3/4 km in the evening. Find the distance travelled by her altogether on that day. (Write necessary steps.)",
+      "explanation": "6 1/2 + 8 3/4 = (6 + 8) + (1/2 + 3/4) = 14 + (2/4 + 3/4) = 14 + 5/4 = 15 1/4 km.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "15 1/4 km",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-811034",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Arrange the following fractions in descending order: 13/35, 8/15, 10/21",
+      "explanation": "Use the common denominator 105: 13/35 = 39/105, 8/15 = 56/105, 10/21 = 50/105. In descending order: 56/105, 50/105, 39/105, that is 8/15, 10/21, 13/35.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "8/15, 10/21, 13/35",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-mcq-812005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions on the number line",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "On a number line from 0 to 4, point A lies between 0 and 1, point C between 1 and 2, point B between 2 and 3 and point D between 3 and 4. Which point shows the location of 5/2?",
+      "explanation": "5/2 = 2 1/2, which lies between 2 and 3, so it is shown by point B.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "A"
+        },
+        {
+          "key": "B",
+          "text": "D"
+        },
+        {
+          "key": "C",
+          "text": "C"
+        },
+        {
+          "key": "D",
+          "text": "B"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch07-short-812015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Write a fraction equivalent to 6/7 with numerator 54.",
+      "explanation": "54 ÷ 6 = 9, so multiply top and bottom by 9: 6 × 9 = 54 and 7 × 9 = 63.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "54/63"
+    },
+    {
+      "id": "g6-math-ch07-short-812026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "What fraction of an hour is 25 minutes?",
+      "explanation": "An hour has 60 minutes, so 25 minutes is 25/60 = 5/12 of an hour.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "5/12"
+    },
+    {
+      "id": "g6-math-ch07-short-812027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Shikha reads 40 pages of a book containing 100 pages. Nikhil reads 3/4 of the same book. Who reads more and by how much?",
+      "explanation": "Nikhil reads 3/4 × 100 = 75 pages. Shikha reads 40 pages. Nikhil reads 75 − 40 = 35 pages more.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Nikhil, by 35 pages"
+    },
+    {
+      "id": "g6-math-ch07-short-812042",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "An oil container had 2 3/5 L of oil. Meera put 1 1/3 L more oil in it. But later she found that there was a leakage in the container. She transferred the remaining oil into a new container and found that it was only 2 3/4 L. How much oil had leaked? (Write necessary statements.)",
+      "explanation": "Oil after adding = 2 3/5 + 1 1/3 = 13/5 + 4/3 = 39/15 + 20/15 = 59/15 L. Oil that remained = 2 3/4 = 11/4 L. Leaked = 59/15 − 11/4 = 236/60 − 165/60 = 71/60 = 1 11/60 L.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1 11/60 L",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-mcq-813001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The simplest form of 72/180 is",
+      "explanation": "The HCF of 72 and 180 is 36. Dividing both by 36 gives 2/5. (4/10 and 18/45 are equal to 2/5 but not in the simplest form.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "4/10"
+        },
+        {
+          "key": "B",
+          "text": "18/45"
+        },
+        {
+          "key": "C",
+          "text": "4/5"
+        },
+        {
+          "key": "D",
+          "text": "2/5"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch07-short-813009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Find the smallest fraction among the following fractions: 3/12, 5/9, 1/3, 4/6",
+      "explanation": "Using decimals: 3/12 = 0.25, 5/9 ≈ 0.556, 1/3 ≈ 0.333, 4/6 ≈ 0.667. The smallest is 3/12.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3/12 (that is 1/4)"
+    },
+    {
+      "id": "g6-math-ch07-short-813037",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding mixed fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Simplify: 2 1/5 + 3 4/7 + 1 7/15 − 4 3/5",
+      "explanation": "Whole parts: 2 + 3 + 1 − 4 = 2. Fractions with denominator 105: 21/105 + 60/105 + 49/105 − 63/105 = 67/105. Total = 2 67/105.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 67/105",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-816001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write a fraction equivalent to 15/35 with numerator 18.",
+      "explanation": "15/35 = 3/7 (dividing by 5). To get numerator 18, multiply 3 by 6: 3/7 = 18/42.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-unit-test-jan-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "18/42",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-816002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Reduce the fraction 42/98 to its simplest form.",
+      "explanation": "The HCF of 42 and 98 is 14. Dividing both by 14 gives 3/7.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-unit-test-jan-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3/7",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-816006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Arrange the following fractions in descending order: 7/9, 1/8, 23/24, 31/36",
+      "explanation": "With the common denominator 72: 7/9 = 56/72, 1/8 = 9/72, 23/24 = 69/72, 31/36 = 62/72. In descending order: 69, 62, 56, 9, that is 23/24, 31/36, 7/9, 1/8.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-unit-test-jan-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "23/24, 31/36, 7/9, 1/8",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-816007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding mixed fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Amit finished a race in 1 2/3 minutes. Anil finished 3/10 of a minute after Amit. How long did Anil take to finish the race?",
+      "explanation": "Anil's time = 1 2/3 + 3/10 = 5/3 + 3/10 = 50/30 + 9/30 = 59/30 = 1 29/30 minutes.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-unit-test-jan-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1 29/30 minutes",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-816014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting and adding fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Add the difference of 3 3/5 and 2 7/20 to the difference of 4 7/20 and 2 7/15.",
+      "explanation": "First difference: 18/5 − 47/20 = 72/20 − 47/20 = 25/20 = 5/4. Second difference: 87/20 − 37/15 = 261/60 − 148/60 = 113/60. Sum = 75/60 + 113/60 = 188/60 = 47/15 = 3 2/15.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-unit-test-jan-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3 2/15",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-817002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Shika and Priya have book shelves of the same size. Shika's shelf is 5/6 full of books and Priya's shelf is 2/5 full. Whose shelf has more books and by what fraction?",
+      "explanation": "5/6 = 25/30 and 2/5 = 12/30, so Shika's shelf has more. The difference is 25/30 − 12/30 = 13/30.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Shika's, by 13/30",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-817004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding and subtracting fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Ronald wrote 17 5/12 pages of his autobiography on Monday and 21 3/4 pages on Tuesday. How many more pages should he write on Wednesday to complete 50 pages?",
+      "explanation": "Pages written = 17 5/12 + 21 9/12 = 38 14/12 = 39 1/6. Pages still to write = 50 − 39 1/6 = 10 5/6.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "10 5/6 pages",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-817005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Arrange 3/8, 3/12, 3/6 and 3/4 in ascending order.",
+      "explanation": "The numerators are equal, so the fraction with the larger denominator is smaller: 3/12 < 3/8 < 3/6 < 3/4.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3/12, 3/8, 3/6, 3/4"
+    },
+    {
+      "id": "g6-math-ch07-short-817006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Arrange 4/6, 3/8, 6/12 and 5/16 in descending order.",
+      "explanation": "As decimals: 4/6 ≈ 0.667, 3/8 = 0.375, 6/12 = 0.5, 5/16 = 0.3125. In descending order: 4/6, 6/12, 3/8, 5/16.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4/6, 6/12, 3/8, 5/16"
+    },
+    {
+      "id": "g6-math-ch07-mcq-821003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which of the following is the smallest fraction?",
+      "explanation": "As decimals: 3/12 = 0.25, 1/3 ≈ 0.33, 5/30 ≈ 0.17 and 4/8 = 0.5. The smallest is 5/30 (= 1/6).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/3"
+        },
+        {
+          "key": "B",
+          "text": "5/30"
+        },
+        {
+          "key": "C",
+          "text": "4/8"
+        },
+        {
+          "key": "D",
+          "text": "3/12"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch07-short-821012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "The numbers of boys and girls in 4 sections of class 6 are: 6A has 20 boys and 10 girls; 6B has 18 boys and 9 girls; 6C has 18 boys and 8 girls; 6D has 19 boys and 9 girls. In which 2 sections is the fraction of girls the same?",
+      "explanation": "Fraction of girls = girls ÷ total. 6A: 10/30 = 1/3. 6B: 9/27 = 1/3. 6C: 8/26 = 4/13. 6D: 9/28. Only 6A and 6B are equal.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "6A and 6B"
+    },
+    {
+      "id": "g6-math-ch07-short-821015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding mixed fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "An empty box weighs 2 6/7 kg. An iron pan weighing 5 2/3 kg is placed inside it. What is the total weight of the box?",
+      "explanation": "Add the whole parts: 2 + 5 = 7. Add the fractions: 6/7 + 2/3 = 18/21 + 14/21 = 32/21 = 1 11/21. Total = 7 + 1 11/21 = 8 11/21 kg.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "8 11/21 kg",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-821016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Arrange the following fractions in descending order: 5/9, 7/12, 13/36, 17/18",
+      "explanation": "Use the denominator 36: 5/9 = 20/36, 7/12 = 21/36, 13/36, 17/18 = 34/36. In descending order: 34, 21, 20, 13, that is 17/18, 7/12, 5/9, 13/36.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "17/18, 7/12, 5/9, 13/36",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-821033",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions in real life",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Jennifer bought a total of 9 1/2 kg of candies of various kinds. She purchased 2 3/4 kg chocolate candies, 1 1/10 kg of milk candies, 3 1/2 kg jellybeans and some lollipops. Find the weight of the lollipops that she purchased.",
+      "explanation": "Other candies = 2 3/4 + 1 1/10 + 3 1/2 = 2.75 + 1.1 + 3.5 = 7.35 kg. Lollipops = 9.5 − 7.35 = 2.15 kg = 2 3/20 kg.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 3/20 kg",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-828001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Mixed fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The grip size of a tennis racquet is 11 9/80 cm. Express the size as an improper fraction.",
+      "explanation": "11 9/80 = (11 × 80 + 9)/80 = 889/80.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "889/80"
+    },
+    {
+      "id": "g6-math-ch07-short-828002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "If 6/11 = 42/p, then find the value of p.",
+      "explanation": "6 × 7 = 42, so multiply the denominator 11 by 7 as well: p = 11 × 7 = 77.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "p = 77"
+    },
+    {
+      "id": "g6-math-ch07-short-828007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting mixed fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify 7 2/5 − 3 1/4 and hence represent it as a decimal number.",
+      "explanation": "7 2/5 − 3 1/4 = (7 − 3) + (2/5 − 1/4) = 4 + (8/20 − 5/20) = 4 3/20. As a decimal, 3/20 = 0.15, so 4.15.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4 3/20 = 4.15",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-828008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Write the appropriate symbol <, > or = : 2 1/3 + 3 1/2 ____ 2 5/6 − 1 1/12",
+      "explanation": "Left side = 2 1/3 + 3 1/2 = 5 5/6. Right side = 2 5/6 − 1 1/12 = 34/12 − 13/12 = 21/12 = 1 3/4. Since 5 5/6 is bigger, the symbol is >.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": ">",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-828009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting mixed fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "What should be subtracted from 12 2/3 to get 7 1/6?",
+      "explanation": "The number is 12 2/3 − 7 1/6. Write 12 2/3 = 12 4/6, so 12 4/6 − 7 1/6 = 5 3/6 = 5 1/2.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "5 1/2",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-830001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The HCF of numbers a and b is 5. If the simplest form of the fraction a/b is 8/19, write the original fraction.",
+      "explanation": "Since a/b = 8/19 in simplest form and the HCF is 5, a = 8 × 5 = 40 and b = 19 × 5 = 95.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "40/95"
+    },
+    {
+      "id": "g6-math-ch07-short-830002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A teacher creates an assignment of 19 questions, out of which 7 are easy. The teacher now creates another assignment and wants the fraction of easy questions to be the same. If the new assignment has 76 questions, how many easy questions will there be?",
+      "explanation": "The fraction of easy questions is 7/19. 76 = 19 × 4, so the number of easy questions is 7 × 4 = 28.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "28"
+    },
+    {
+      "id": "g6-math-ch07-short-830003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Arrange the following fractions in descending order: 7/16, 9/18, 11/24",
+      "explanation": "As decimals: 7/16 = 0.4375, 9/18 = 0.5, 11/24 ≈ 0.458. Descending: 9/18, 11/24, 7/16.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "9/18, 11/24, 7/16",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-830004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Mixed fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "What do we get if we subtract the difference between 4 1/5 and 2 1/10 from the sum of 8 2/3 and 5 1/9?",
+      "explanation": "Difference = 4 1/5 − 2 1/10 = 4 2/10 − 2 1/10 = 2 1/10. Sum = 8 2/3 + 5 1/9 = 13 + (6/9 + 1/9) = 13 7/9. Result = 13 7/9 − 2 1/10 = 11 + (70/90 − 9/90) = 11 61/90.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "11 61/90",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-830009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding and subtracting fractions",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Ganesh bought 5 1/2 ml of milk from Gopal and 3 3/4 ml from Bhola. He mixed all the milk and sold 6 2/3 ml to a tea stall and the remaining to a sweet seller. How much milk did he sell to the sweet seller?",
+      "explanation": "Total milk = 5 1/2 + 3 3/4 = 9 1/4 ml (= 37/4). Sold to the sweet seller = 37/4 − 20/3 = 111/12 − 80/12 = 31/12 = 2 7/12 ml.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 7/12 ml",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-831005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Tripti, Priya and Kirti shared a pizza. They ate 3/8, 7/12 and 3/16 of the pizza respectively. Who ate the larger portion of the pizza?",
+      "explanation": "With the denominator 48: 3/8 = 18/48, 7/12 = 28/48 and 3/16 = 9/48. The largest is 28/48, so Priya ate the most.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Priya",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-831008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Subtracting fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Jaya takes 8 1/2 minutes to walk across the school ground. Rohan takes 15/4 minutes to do the same. Who takes less time and by what fraction?",
+      "explanation": "8 1/2 = 17/2 = 34/4. Jaya takes 34/4 minutes and Rohan takes 15/4 minutes. Rohan takes less, by 34/4 − 15/4 = 19/4 = 4 3/4 minutes.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Rohan, by 4 3/4 minutes",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-831017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Proper fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write 2 proper fractions whose sum of the numerator and denominator is 12.",
+      "explanation": "A proper fraction has a numerator smaller than the denominator. 5 + 7 = 12 and 4 + 8 = 12, so 5/7 and 4/8 work (so does 3/9).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 5/7 and 4/8"
+    },
+    {
+      "id": "g6-math-ch07-short-831021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Comparing fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Ramnath drilled a hole that is 3/8 inch wide. He has a screw that is 3/4 inch wide. Is the hole wide enough to fit the screw? Explain.",
+      "explanation": "3/4 = 6/8, which is more than 3/8. The screw is wider than the hole, so it will not fit.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "No: the hole (3/8 inch) is narrower than the screw (3/4 inch)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-831022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the equivalent fractions of 5/8 having (i) denominator 24 and (ii) numerator 45.",
+      "explanation": "(i) 24 ÷ 8 = 3, so multiply top and bottom by 3: 15/24. (ii) 45 ÷ 5 = 9, so multiply top and bottom by 9: 45/72.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(i) 15/24 (ii) 45/72"
+    },
+    {
+      "id": "g6-math-ch07-mcq-832026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The sum of the fractions 1/18 and 1/18 is",
+      "explanation": "1/18 + 1/18 = 2/18 = 1/9. (2/36 is not equal to it: the denominators are not added.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/18"
+        },
+        {
+          "key": "B",
+          "text": "1/9"
+        },
+        {
+          "key": "C",
+          "text": "36/18"
+        },
+        {
+          "key": "D",
+          "text": "2/36"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch07-mcq-832027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Javed was given 5/7th of a basket of oranges. What fraction of the oranges was left in the basket?",
+      "explanation": "The whole basket is 7/7. Left = 7/7 − 5/7 = 2/7.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "5/7"
+        },
+        {
+          "key": "B",
+          "text": "4/7"
+        },
+        {
+          "key": "C",
+          "text": "12/7"
+        },
+        {
+          "key": "D",
+          "text": "2/7"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch07-mcq-832028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions on the number line",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Between which two whole numbers does the fraction 16/5 lie?",
+      "explanation": "16 ÷ 5 = 3 remainder 1, so 16/5 = 3 1/5, which lies between 3 and 4.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 and 3"
+        },
+        {
+          "key": "B",
+          "text": "3 and 4"
+        },
+        {
+          "key": "C",
+          "text": "0 and 1"
+        },
+        {
+          "key": "D",
+          "text": "16 and 5"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch07-short-833001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Mixed fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Express 8 10/13 as an improper fraction.",
+      "explanation": "8 10/13 = (8 × 13 + 10)/13 = 114/13.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "114/13",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-833002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Equivalent fractions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write two equivalent fractions of 9/12: (i) with numerator 81 and (ii) with denominator 4.",
+      "explanation": "(i) 81 ÷ 9 = 9, so multiply top and bottom by 9: 81/108. (ii) 12 ÷ 3 = 4, so divide top and bottom by 3: 3/4.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(i) 81/108 (ii) 3/4",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-833003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Fractions in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "In a class A of 25 students, 20 passed in first class and in a class B of 30 students, 24 passed in first class. In which class was a greater fraction of students getting first class?",
+      "explanation": "Class A: 20/25 = 4/5. Class B: 24/30 = 4/5. The fractions are equal.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Neither: both classes have the same fraction, 4/5",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch07-short-833004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 7,
+      "chapter_title": "Fractions",
+      "sub_topic": "Adding mixed fractions",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Nazir travelled 3 1/2 km in a bus and then walked 1 1/8 km to reach a town. How much did he travel to reach the town?",
+      "explanation": "3 1/2 + 1 1/8 = 4 + (4/8 + 1/8) = 4 5/8 km.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4 5/8 km",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    }
+  ]
+}

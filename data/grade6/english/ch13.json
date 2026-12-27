@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 13,
+    "chapter_title": "A Friend's Prayer",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 9,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch13-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the poem 'A Friend's Prayer' mainly about?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a long journey through the forest"
+        },
+        {
+          "key": "B",
+          "text": "winning a race against other friends"
+        },
+        {
+          "key": "C",
+          "text": "a king and the army of his kingdom"
+        },
+        {
+          "key": "D",
+          "text": "being a good and caring friend"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The speaker wishes to be a caring friend who helps friends' wishes come true.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch13-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the poet want her friendships to always be?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a competition with other friends"
+        },
+        {
+          "key": "B",
+          "text": "a secret that nobody should know"
+        },
+        {
+          "key": "C",
+          "text": "a game that is played with friends"
+        },
+        {
+          "key": "D",
+          "text": "the most important thing to her"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The first lines say, 'May my friendships always be the most important thing to me.'",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch13-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the poet say we should do instead of making judgements from afar?",
+      "options": [
+        {
+          "key": "A",
+          "text": "love our friends the way they are"
+        },
+        {
+          "key": "B",
+          "text": "change our friends to be like us"
+        },
+        {
+          "key": "C",
+          "text": "avoid making any new friends"
+        },
+        {
+          "key": "D",
+          "text": "ask our friends to leave us alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The last lines say not to judge from afar but to love friends the way they are.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch13-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "In the poem, 'use my heart to see' means to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "keep our eyes closed while talking to friends"
+        },
+        {
+          "key": "B",
+          "text": "look at friends through a window"
+        },
+        {
+          "key": "C",
+          "text": "ignore what friends say to us"
+        },
+        {
+          "key": "D",
+          "text": "understand friends with kindness and care"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It means to understand friends with kindness rather than only by looking.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch13-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who wrote the poem 'A Friend's Prayer'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jill Wolf"
+        },
+        {
+          "key": "B",
+          "text": "Jean de La Fontaine"
+        },
+        {
+          "key": "C",
+          "text": "Sudha Murty"
+        },
+        {
+          "key": "D",
+          "text": "Subba Rao"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The poem is credited to Jill Wolf.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch13-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which pair of words rhymes in the poem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "care and prayer"
+        },
+        {
+          "key": "B",
+          "text": "share and heart"
+        },
+        {
+          "key": "C",
+          "text": "be and me"
+        },
+        {
+          "key": "D",
+          "text": "blessed and friend"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The first two lines end with 'be' and 'me', which rhyme.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch13-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Which line shows that the speaker wants to do more than just share hopes and plans?",
+      "options": [
+        {
+          "key": "A",
+          "text": "May my friendships always be"
+        },
+        {
+          "key": "B",
+          "text": "With special friends I feel I'm blessed"
+        },
+        {
+          "key": "C",
+          "text": "I'll try all that a friend can do"
+        },
+        {
+          "key": "D",
+          "text": "But love my friends the way they are"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "She promises to try everything a friend can do to make their wishes come true.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch13-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Poetry",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The poem says the speaker feels blessed with special friends.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A line reads, 'With special friends I feel I'm blessed.'",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch13-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 13,
+      "chapter_title": "A Friend's Prayer",
+      "sub_topic": "Theme",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The poet wants to judge friends from afar.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "She says not to make judgements from afar but to love friends the way they are.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 1,
+    "chapter_title": "The Wonderful World of Science",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 17,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch01-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A suggested explanation that can be tested by an experiment is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "conclusion"
+        },
+        {
+          "key": "B",
+          "text": "measurement"
+        },
+        {
+          "key": "C",
+          "text": "hypothesis"
+        },
+        {
+          "key": "D",
+          "text": "observation"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A hypothesis is an idea about why something happens. An experiment is then done to test whether it is right.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Observation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Looking carefully at things, using our senses, to find out about them is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "experiment"
+        },
+        {
+          "key": "B",
+          "text": "conclusion"
+        },
+        {
+          "key": "C",
+          "text": "hypothesis"
+        },
+        {
+          "key": "D",
+          "text": "observation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Observation is the starting point of science: noticing what is happening around us.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Experiments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do scientists repeat an experiment several times?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To check that the result is reliable"
+        },
+        {
+          "key": "B",
+          "text": "Because the first result is always wrong"
+        },
+        {
+          "key": "C",
+          "text": "To use up more materials"
+        },
+        {
+          "key": "D",
+          "text": "To make the experiment last longer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "If the same result comes again and again, we can trust it more.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientists",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which Indian scientist won the Nobel Prize in Physics in 1930 for his work on the scattering of light?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aryabhata"
+        },
+        {
+          "key": "B",
+          "text": "C. V. Raman"
+        },
+        {
+          "key": "C",
+          "text": "Homi J. Bhabha"
+        },
+        {
+          "key": "D",
+          "text": "A. P. J. Abdul Kalam"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "C. V. Raman won the 1930 Nobel Prize in Physics. The Raman effect is named after him.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science in India's past",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Sushruta, an ancient Indian physician, is known for his work in ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "surgery"
+        },
+        {
+          "key": "B",
+          "text": "mathematics"
+        },
+        {
+          "key": "C",
+          "text": "ship-building"
+        },
+        {
+          "key": "D",
+          "text": "astronomy"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Sushruta Samhita is an ancient text that describes surgery and medical care.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific attitude",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A good scientist should always ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hide mistakes"
+        },
+        {
+          "key": "B",
+          "text": "ignore results that look odd"
+        },
+        {
+          "key": "C",
+          "text": "report what was actually observed"
+        },
+        {
+          "key": "D",
+          "text": "change the results to match the guess"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Science is honest. Even surprising results must be recorded as they are.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Curiosity",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Science begins with curiosity and asking questions.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Asking 'why' and 'how' about the world around us is how scientific discoveries start.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science around us",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Science is done only in laboratories, by adults.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Anyone can observe, ask questions and test ideas, at home, in the garden or at school.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "According to the book, science is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a subject that is only for adults"
+        },
+        {
+          "key": "B",
+          "text": "only a list of facts to be memorised"
+        },
+        {
+          "key": "C",
+          "text": "a way of thinking, observing and doing things to understand the world"
+        },
+        {
+          "key": "D",
+          "text": "only experiments done inside a lab"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It is not just memorising facts or doing experiments, but following a step-by-step process.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When your pen stops writing, what is the first step of the scientific method?",
+      "options": [
+        {
+          "key": "A",
+          "text": "observing and wondering why"
+        },
+        {
+          "key": "B",
+          "text": "throwing the pen away at once"
+        },
+        {
+          "key": "C",
+          "text": "writing with a pencil instead"
+        },
+        {
+          "key": "D",
+          "text": "buying a new pen from the shop"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "First we observe something we find interesting or do not understand, and then form a question.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Guessing that the ink has finished is a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "measurement"
+        },
+        {
+          "key": "B",
+          "text": "guess to be tested"
+        },
+        {
+          "key": "C",
+          "text": "conclusion that is always true"
+        },
+        {
+          "key": "D",
+          "text": "law of nature"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "We test the guess by opening the pen and checking the refill. If it is wrong, we try another guess.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "If the ink refill is not empty, what should you do next?",
+      "options": [
+        {
+          "key": "A",
+          "text": "stop at once and give up the search"
+        },
+        {
+          "key": "B",
+          "text": "make another guess and test it"
+        },
+        {
+          "key": "C",
+          "text": "break the pen into small pieces"
+        },
+        {
+          "key": "D",
+          "text": "say that the pen has some magic"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Science works by guessing, testing and trying again.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Which person is working like a scientist?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a person who guesses and never tests the guess"
+        },
+        {
+          "key": "B",
+          "text": "a person who only copies other people's answers"
+        },
+        {
+          "key": "C",
+          "text": "an electrician finding why a light bulb is not working"
+        },
+        {
+          "key": "D",
+          "text": "a person who never asks any question"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Asking questions and finding out answers, in a way, makes us all scientists.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the book say about doing science?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only one person in the world makes discoveries."
+        },
+        {
+          "key": "B",
+          "text": "Scientists never share what they find out."
+        },
+        {
+          "key": "C",
+          "text": "Scientists across the world often work together in teams."
+        },
+        {
+          "key": "D",
+          "text": "Science is always done completely alone."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The book says science is rarely done alone, and it is more fun to discover things together.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The title 'Curiosity' of the book comes from ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the name of a famous Indian scientist"
+        },
+        {
+          "key": "B",
+          "text": "a kind of experiment done in class"
+        },
+        {
+          "key": "C",
+          "text": "the name of a city in India"
+        },
+        {
+          "key": "D",
+          "text": "the most important quality needed for science"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The book says the most important thing is to have curiosity.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Science is a kind of unending jigsaw puzzle where every new discovery adds a piece.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "New knowledge also leads to more questions.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: You will find answers to all your questions in Grade 6.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The book says you will not find answers to all questions in Grade 6, and this is the start of a longer journey.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 11,
+    "chapter_title": "Rama to the Rescue",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch11-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the job of the person called 'Rama' in the story?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a thief who lives in the village"
+        },
+        {
+          "key": "B",
+          "text": "the husband's brother who visits them"
+        },
+        {
+          "key": "C",
+          "text": "a teacher at the village school"
+        },
+        {
+          "key": "D",
+          "text": "the village kotwal (policeman)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Rama is the village kotwal. The story says he heard his name being called and ran to the house.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who tried to get into the house at night?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the kotwal"
+        },
+        {
+          "key": "B",
+          "text": "a thief"
+        },
+        {
+          "key": "C",
+          "text": "a neighbour"
+        },
+        {
+          "key": "D",
+          "text": "a guest"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Somebody tried to get in, and it was a thief who wanted the family's money.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the husband plan to do when the thief is inside the house?",
+      "options": [
+        {
+          "key": "A",
+          "text": "call out 'Rama' softly and then loudly"
+        },
+        {
+          "key": "B",
+          "text": "run away from the house with the children"
+        },
+        {
+          "key": "C",
+          "text": "lock the thief inside a room of the house"
+        },
+        {
+          "key": "D",
+          "text": "sell the family jewels the next morning"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "They plan to call the name Rama softly, then very loudly, so the real Rama, the kotwal, will come to help.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was the result of the family calling out loudly for Rama?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The children woke up the whole village."
+        },
+        {
+          "key": "B",
+          "text": "The thief ran away with all the jewels."
+        },
+        {
+          "key": "C",
+          "text": "The kotwal came and the thief was caught."
+        },
+        {
+          "key": "D",
+          "text": "Nobody in the village heard them at all."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The kotwal heard his name, came running, and the villagers caught the thief.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the story show about solving problems?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cleverness can help us in trouble."
+        },
+        {
+          "key": "B",
+          "text": "Being strong is the only answer."
+        },
+        {
+          "key": "C",
+          "text": "Sleep is more important than safety."
+        },
+        {
+          "key": "D",
+          "text": "Never ask for help."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The couple used a clever plan to get the kotwal's help without scaring the thief.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In 'They are saying something', the verb tense is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "past perfect, as it is already finished"
+        },
+        {
+          "key": "B",
+          "text": "present progressive"
+        },
+        {
+          "key": "C",
+          "text": "simple past, as it happened before"
+        },
+        {
+          "key": "D",
+          "text": "simple future, as it has not begun yet"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Verbs that describe what is happening at the moment of speaking, like 'are saying', are in the present progressive tense.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The contracted form of 'we will' is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "well"
+        },
+        {
+          "key": "B",
+          "text": "we'd"
+        },
+        {
+          "key": "C",
+          "text": "we're"
+        },
+        {
+          "key": "D",
+          "text": "we'll"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The apostrophe takes the place of the missing letters 'wi'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the apostrophe in a contraction like 'don't' show?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a question is asked"
+        },
+        {
+          "key": "B",
+          "text": "a word is repeated"
+        },
+        {
+          "key": "C",
+          "text": "a letter is missing"
+        },
+        {
+          "key": "D",
+          "text": "a name is used"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "In 'don't' the apostrophe replaces the missing letter 'o' from 'do not'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In 'I'd better listen closely', which word is the adverb?",
+      "options": [
+        {
+          "key": "A",
+          "text": "closely"
+        },
+        {
+          "key": "B",
+          "text": "listen"
+        },
+        {
+          "key": "C",
+          "text": "better"
+        },
+        {
+          "key": "D",
+          "text": "I'd"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'Closely' tells us how he listens. Adverbs give more information about the verb.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Which sentence is an exclamatory sentence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "What is your favourite story?"
+        },
+        {
+          "key": "B",
+          "text": "Do you like comic books?"
+        },
+        {
+          "key": "C",
+          "text": "Oh, how big the hole is!"
+        },
+        {
+          "key": "D",
+          "text": "He solved the problem."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "An exclamatory sentence shows strong feeling and ends with an exclamation mark.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-111",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which sentence is interrogative?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The thief ran away."
+        },
+        {
+          "key": "B",
+          "text": "What should we do?"
+        },
+        {
+          "key": "C",
+          "text": "Ah, at last they've stopped!"
+        },
+        {
+          "key": "D",
+          "text": "What a hard day it has been!"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "An interrogative sentence asks a question and ends with a question mark.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-mcq-112",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the story, the word 'rescue' means to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "save someone"
+        },
+        {
+          "key": "B",
+          "text": "hide from someone"
+        },
+        {
+          "key": "C",
+          "text": "make fun of someone"
+        },
+        {
+          "key": "D",
+          "text": "ask someone for help"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "To rescue is to save someone from danger or trouble.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Grammar",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The word 'quickly' is an adverb.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It tells us how an action is done.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Grammar",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: We use contracted forms of verbs more in careful writing than in speaking.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The book says contractions are used while speaking and the expanded forms while writing.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch11-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 11,
+      "chapter_title": "Rama to the Rescue",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The couple were able to fall asleep easily that night.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "They could not sleep because they heard someone trying to get into the house.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 12,
+    "chapter_title": "The Unlikely Best Friends",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch12-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Characters",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who is Gajaraj in the story 'The Unlikely Best Friends'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the king's minister who visits the stables"
+        },
+        {
+          "key": "B",
+          "text": "a farmer's dog that wanders in"
+        },
+        {
+          "key": "C",
+          "text": "the elephant trainer who looks after him"
+        },
+        {
+          "key": "D",
+          "text": "an elephant in the royal stables"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Gajaraj is the elephant who lived in the best booth of the royal stables.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Characters",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is a 'mahout'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "an elephant trainer"
+        },
+        {
+          "key": "B",
+          "text": "a stable owner"
+        },
+        {
+          "key": "C",
+          "text": "a king's guard"
+        },
+        {
+          "key": "D",
+          "text": "a farmer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The story explains that the mahout is the elephant trainer.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why was Gajaraj sad in spite of his royal comforts?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He was hungry."
+        },
+        {
+          "key": "B",
+          "text": "He was ill."
+        },
+        {
+          "key": "C",
+          "text": "He had no friends."
+        },
+        {
+          "key": "D",
+          "text": "He did not like the king."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The mahout looked after him well, but Gajaraj had no friend to play with.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "How did Gajaraj first help the stray dog?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He carried the dog on his back at once."
+        },
+        {
+          "key": "B",
+          "text": "He pushed some of his food towards it."
+        },
+        {
+          "key": "C",
+          "text": "He gave the dog a long bath in the pond."
+        },
+        {
+          "key": "D",
+          "text": "He called the mahout to come and help."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The dog was tired and hungry, so Gajaraj pushed some of his food towards him.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did the dog yelp when the elephant splashed water on him?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The water was very hot."
+        },
+        {
+          "key": "B",
+          "text": "He hated taking showers."
+        },
+        {
+          "key": "C",
+          "text": "He wanted to play more."
+        },
+        {
+          "key": "D",
+          "text": "He was hurt by the trunk."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The story says the dog yelped because he hated taking showers.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was the dog's real name?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gajaraj"
+        },
+        {
+          "key": "B",
+          "text": "Reynard"
+        },
+        {
+          "key": "C",
+          "text": "Mahipati"
+        },
+        {
+          "key": "D",
+          "text": "Buntee"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The farmer called out 'Buntee', and the dog ran to him.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What happened after the farmer took Buntee home?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The dog soon forgot all about Gajaraj."
+        },
+        {
+          "key": "B",
+          "text": "Both the dog and the elephant stopped eating."
+        },
+        {
+          "key": "C",
+          "text": "Both of them became friends with the farmer."
+        },
+        {
+          "key": "D",
+          "text": "The elephant ran away from the stables."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Gajaraj left his food untouched and Buntee also refused his food because each missed the other.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did the farmer help the two friends reunite?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He tied the dog up inside the stable."
+        },
+        {
+          "key": "B",
+          "text": "He removed the rope and let the dog go to Gajaraj."
+        },
+        {
+          "key": "C",
+          "text": "He bought the elephant from the king."
+        },
+        {
+          "key": "D",
+          "text": "He went and told the king everything."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The farmer saw Buntee was missing his friend, removed the rope, and told him to go.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the main idea of the story?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kings always choose the friends of their elephants."
+        },
+        {
+          "key": "B",
+          "text": "Dogs must always stay with their farmers."
+        },
+        {
+          "key": "C",
+          "text": "True friendship can form between very different creatures."
+        },
+        {
+          "key": "D",
+          "text": "Elephants should never bathe in a pond."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "An elephant and a stray dog became best friends, even though they are very different.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the story, the word 'winced' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "jumped up with great joy and delight"
+        },
+        {
+          "key": "B",
+          "text": "laughed out loudly at everyone"
+        },
+        {
+          "key": "C",
+          "text": "shrank back in pain or distress"
+        },
+        {
+          "key": "D",
+          "text": "fell fast asleep in the afternoon"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The glossary says winced means shrunk back in pain or distress.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-111",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The word 'strayed' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "looked back"
+        },
+        {
+          "key": "B",
+          "text": "came by mistake"
+        },
+        {
+          "key": "C",
+          "text": "stood still"
+        },
+        {
+          "key": "D",
+          "text": "ran fast"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The glossary says strayed means came by mistake.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-mcq-112",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "How can you tell the mahout was kind and observant?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He ignored Gajaraj's mood and walked away."
+        },
+        {
+          "key": "B",
+          "text": "He sold the elephant's food in the market."
+        },
+        {
+          "key": "C",
+          "text": "He scolded the dog for entering the stable."
+        },
+        {
+          "key": "D",
+          "text": "He guessed Gajaraj was missing his friend."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "He noticed Gajaraj did not eat, checked his tummy, and guessed that he missed the dog.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Gajaraj lived in the royal stables.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The story begins by saying he lived in the best booth of the royal stables.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The farmer was angry with the mahout for keeping the dog.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The farmer was glad to find his lost dog, and the mahout had no objection.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch12-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 12,
+      "chapter_title": "The Unlikely Best Friends",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: At the end, the mahout also found a new friend.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The mahout hugged the farmer and said he had also found a friend.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

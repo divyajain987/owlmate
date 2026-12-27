@@ -1,0 +1,745 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 11,
+    "chapter_title": "Nature's Treasures",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 22,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch11-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Renewable resources",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a renewable resource?",
+      "options": [
+        {
+          "key": "A",
+          "text": "petroleum"
+        },
+        {
+          "key": "B",
+          "text": "coal"
+        },
+        {
+          "key": "C",
+          "text": "natural gas"
+        },
+        {
+          "key": "D",
+          "text": "sunlight"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sunlight will not run out. Coal, petroleum and natural gas take millions of years to form.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Coal and petroleum are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "fossil fuels"
+        },
+        {
+          "key": "B",
+          "text": "renewable fuels"
+        },
+        {
+          "key": "C",
+          "text": "biogas"
+        },
+        {
+          "key": "D",
+          "text": "metals"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "They formed from the remains of plants and animals buried for millions of years.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which gas makes up the largest part (about 78%) of the air?",
+      "options": [
+        {
+          "key": "A",
+          "text": "hydrogen"
+        },
+        {
+          "key": "B",
+          "text": "oxygen"
+        },
+        {
+          "key": "C",
+          "text": "carbon dioxide"
+        },
+        {
+          "key": "D",
+          "text": "nitrogen"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Air is about 78% nitrogen and 21% oxygen.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Soil",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The top layer of soil, rich in humus, is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "subsoil"
+        },
+        {
+          "key": "B",
+          "text": "topsoil"
+        },
+        {
+          "key": "C",
+          "text": "sand"
+        },
+        {
+          "key": "D",
+          "text": "bedrock"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Topsoil has decayed plants and animals (humus) and is where most plants grow.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Saving water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these helps to save water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "rainwater harvesting"
+        },
+        {
+          "key": "B",
+          "text": "washing a car daily with a hose"
+        },
+        {
+          "key": "C",
+          "text": "watering plants at noon"
+        },
+        {
+          "key": "D",
+          "text": "leaving the tap running"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Collecting rainwater stores it for later use and reduces the use of other water.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Conservation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The three Rs for protecting resources are Reduce, Reuse and ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rebuild"
+        },
+        {
+          "key": "B",
+          "text": "Rename"
+        },
+        {
+          "key": "C",
+          "text": "Remove"
+        },
+        {
+          "key": "D",
+          "text": "Recycle"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Recycling turns used things into new ones, which saves natural resources.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural resources",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Forests are natural resources.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Forests give us wood, food, medicines and clean air.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Petroleum can be made again in a few years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Petroleum takes millions of years to form, so it is non-renewable and must be used carefully.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The air around the Earth is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a single gas called oxygen"
+        },
+        {
+          "key": "B",
+          "text": "a liquid that fills the sky"
+        },
+        {
+          "key": "C",
+          "text": "a solid layer around the Earth"
+        },
+        {
+          "key": "D",
+          "text": "a mixture of gases"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Oxygen is one of the gases we cannot live without for even a few minutes.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Windmills can be used to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melt ice on a cold day"
+        },
+        {
+          "key": "B",
+          "text": "grind flour, lift water from a well or generate electricity"
+        },
+        {
+          "key": "C",
+          "text": "make rain fall from the clouds"
+        },
+        {
+          "key": "D",
+          "text": "grow crops in the dark"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A windmill farm has many windmills using wind energy to generate electricity.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a windmill farm in India mentioned in the book?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Silent Valley forest in Kerala"
+        },
+        {
+          "key": "B",
+          "text": "the Chilika Lake in Odisha"
+        },
+        {
+          "key": "C",
+          "text": "the Lonar Lake in Maharashtra"
+        },
+        {
+          "key": "D",
+          "text": "Muppandal Wind Farm in Tamil Nadu"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Muppandal in Tamil Nadu, Jaisalmer in Rajasthan and Brahmanvel in Maharashtra are listed.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "About how much of the Earth's surface is covered with water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "almost all"
+        },
+        {
+          "key": "B",
+          "text": "about one-fourth"
+        },
+        {
+          "key": "C",
+          "text": "about two-thirds"
+        },
+        {
+          "key": "D",
+          "text": "about one-tenth"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The book says water covers about two-thirds of the Earth's surface.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Collecting and storing rainwater for later use is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "desalination of water from the sea"
+        },
+        {
+          "key": "B",
+          "text": "rainwater harvesting"
+        },
+        {
+          "key": "C",
+          "text": "irrigation of crops in the field"
+        },
+        {
+          "key": "D",
+          "text": "evaporation of water from a pond"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Stepwells like Bawadi in Rajasthan and Vav in Gujarat were built for water harvesting.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are stepwells called in Gujarat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kund"
+        },
+        {
+          "key": "B",
+          "text": "Bawadi"
+        },
+        {
+          "key": "C",
+          "text": "Johad"
+        },
+        {
+          "key": "D",
+          "text": "Vav"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Stepwells are known as Bawadi in Rajasthan and Vav in Gujarat.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Sun",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the main source of energy on the Earth?",
+      "options": [
+        {
+          "key": "A",
+          "text": "coal"
+        },
+        {
+          "key": "B",
+          "text": "the Moon"
+        },
+        {
+          "key": "C",
+          "text": "the wind"
+        },
+        {
+          "key": "D",
+          "text": "the Sun"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sunlight helps plants prepare food, and the Sun gives heat and light.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-108",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Forests",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Van Mahotsav is a forest festival celebrated in which month?",
+      "options": [
+        {
+          "key": "A",
+          "text": "March"
+        },
+        {
+          "key": "B",
+          "text": "November"
+        },
+        {
+          "key": "C",
+          "text": "January"
+        },
+        {
+          "key": "D",
+          "text": "July"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It is a week-long event when new trees are planted and awareness about forests is raised.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-109",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Forests",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which movement was famous for protecting trees by hugging them?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Silent Valley movement only"
+        },
+        {
+          "key": "B",
+          "text": "the Chipko movement"
+        },
+        {
+          "key": "C",
+          "text": "Van Mahotsav"
+        },
+        {
+          "key": "D",
+          "text": "the Quit India movement"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The book mentions the Chipko movement as an effort to protect forests.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-110",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Soil",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How is soil formed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is made in a factory by big machines."
+        },
+        {
+          "key": "B",
+          "text": "It falls from the sky along with rain."
+        },
+        {
+          "key": "C",
+          "text": "Rocks break apart slowly through the action of the Sun, water and living organisms."
+        },
+        {
+          "key": "D",
+          "text": "It grows from tiny seeds in the ground."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The disintegration of rocks takes thousands of years.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-111",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Soil",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which rock is used for roofing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "slate"
+        },
+        {
+          "key": "B",
+          "text": "chalk"
+        },
+        {
+          "key": "C",
+          "text": "marble"
+        },
+        {
+          "key": "D",
+          "text": "laterite"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Slate is used for roofing and laterite can be used as a building material like bricks.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: We can live for a few minutes without oxygen.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "We cannot survive without oxygen for even a few minutes, though we can live without food or water for days.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Soil",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Soil from different places may have different colours.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "They may contain different materials.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-tf-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Freshwater sources are unlimited, so there is no shortage of water in India.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "There is a shortage of water in many parts of India as freshwater sources are limited.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

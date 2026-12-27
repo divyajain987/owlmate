@@ -1,0 +1,718 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 8,
+    "chapter_title": "A Journey through States of Water",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 21,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch08-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Changes of state",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The change of liquid water into water vapour is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melting"
+        },
+        {
+          "key": "B",
+          "text": "freezing"
+        },
+        {
+          "key": "C",
+          "text": "condensation"
+        },
+        {
+          "key": "D",
+          "text": "evaporation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Evaporation happens when water turns into a gas, as when wet clothes dry in the Sun.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Changes of state",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The change of water vapour into liquid water is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melting"
+        },
+        {
+          "key": "B",
+          "text": "evaporation"
+        },
+        {
+          "key": "C",
+          "text": "boiling"
+        },
+        {
+          "key": "D",
+          "text": "condensation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Water droplets forming on the outside of a cold glass are condensation.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Freezing point",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "At what temperature does water freeze, at normal pressure?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0°C"
+        },
+        {
+          "key": "B",
+          "text": "−10°C"
+        },
+        {
+          "key": "C",
+          "text": "100°C"
+        },
+        {
+          "key": "D",
+          "text": "10°C"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Water freezes into ice at 0°C, and ice melts at 0°C.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Clouds",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Clouds form when ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Sun cools down at the end of the day"
+        },
+        {
+          "key": "B",
+          "text": "wind blows dust high up in the air"
+        },
+        {
+          "key": "C",
+          "text": "ice melts on the ground and rises"
+        },
+        {
+          "key": "D",
+          "text": "water vapour cools and condenses into tiny droplets"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Water vapour rises, cools high up in the air and condenses into droplets that make clouds.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water cycle",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Rain, snow and hail falling from clouds are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "precipitation"
+        },
+        {
+          "key": "B",
+          "text": "sublimation"
+        },
+        {
+          "key": "C",
+          "text": "condensation"
+        },
+        {
+          "key": "D",
+          "text": "evaporation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Precipitation is water falling from the sky. It is one part of the water cycle.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Wet clothes dry fastest on a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hot, dry and windy day"
+        },
+        {
+          "key": "B",
+          "text": "cold and rainy day"
+        },
+        {
+          "key": "C",
+          "text": "cold, damp and still day"
+        },
+        {
+          "key": "D",
+          "text": "humid, cloudy day"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Warmth, dry air and wind all speed up evaporation.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of water",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Ice is water in its solid state.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Water can be a solid (ice), a liquid (water) or a gas (water vapour).",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Boiling point",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Water boils at 0°C.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Water boils at 100°C. At 0°C it freezes.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The process of changing water into water vapour is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "evaporation"
+        },
+        {
+          "key": "B",
+          "text": "melting"
+        },
+        {
+          "key": "C",
+          "text": "condensation"
+        },
+        {
+          "key": "D",
+          "text": "freezing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Evaporation converts liquid water into gaseous water vapour.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The process of changing water vapour into liquid water is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "condensation"
+        },
+        {
+          "key": "B",
+          "text": "melting"
+        },
+        {
+          "key": "C",
+          "text": "evaporation"
+        },
+        {
+          "key": "D",
+          "text": "freezing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Water droplets on the outside of a cold glass form by condensation of water vapour from the air.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do water droplets appear on the outside of a glass of cold lemonade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The glass itself makes the water."
+        },
+        {
+          "key": "B",
+          "text": "Water vapour in the air condenses on the cold surface."
+        },
+        {
+          "key": "C",
+          "text": "The ice melts and passes through the glass."
+        },
+        {
+          "key": "D",
+          "text": "Water leaks through tiny holes in the glass."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Vapour in the air cools on touching the cold glass and condenses into droplets.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The process of a solid changing to a liquid is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melting"
+        },
+        {
+          "key": "B",
+          "text": "freezing"
+        },
+        {
+          "key": "C",
+          "text": "condensation"
+        },
+        {
+          "key": "D",
+          "text": "evaporation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Ice melts into water.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The process of a liquid changing to a solid is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "condensation"
+        },
+        {
+          "key": "B",
+          "text": "evaporation"
+        },
+        {
+          "key": "C",
+          "text": "freezing"
+        },
+        {
+          "key": "D",
+          "text": "melting"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Water placed in a cold place such as a freezer becomes ice.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How many states is water commonly found in daily life?",
+      "options": [
+        {
+          "key": "A",
+          "text": "only one: the liquid state"
+        },
+        {
+          "key": "B",
+          "text": "only two: solid and liquid"
+        },
+        {
+          "key": "C",
+          "text": "four: solid, liquid, gas and fire"
+        },
+        {
+          "key": "D",
+          "text": "three: solid, liquid and gas"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Ice, water and water vapour are the three states of water.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How does wind help us feel cool when we sweat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It stops us from sweating completely."
+        },
+        {
+          "key": "B",
+          "text": "It makes our sweat more salty."
+        },
+        {
+          "key": "C",
+          "text": "It makes the sweat freeze on the skin."
+        },
+        {
+          "key": "D",
+          "text": "It helps the sweat evaporate and cools us."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Evaporation takes heat away from the body.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-108",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which pot is used in many Indian homes to keep water cool?",
+      "options": [
+        {
+          "key": "A",
+          "text": "glass jug"
+        },
+        {
+          "key": "B",
+          "text": "plastic bucket"
+        },
+        {
+          "key": "C",
+          "text": "Surahi (clay pot)"
+        },
+        {
+          "key": "D",
+          "text": "steel bottle"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The clay pot cools its contents as water evaporates through the walls.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-109",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why can we smell food cooking in the kitchen from another room?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The smell of food is a liquid in the air."
+        },
+        {
+          "key": "B",
+          "text": "Pieces of food fly into the room."
+        },
+        {
+          "key": "C",
+          "text": "Our nose reaches out to the kitchen."
+        },
+        {
+          "key": "D",
+          "text": "Gases from the food spread through the air to us."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Gases spread through the air and reach our nostrils.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-110",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the circulation of water between the Earth's surface and the atmosphere called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the rock cycle"
+        },
+        {
+          "key": "B",
+          "text": "the water cycle"
+        },
+        {
+          "key": "C",
+          "text": "the food chain"
+        },
+        {
+          "key": "D",
+          "text": "the carbon cycle"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Clouds form by condensation, and rain, hail or snow fall back to Earth.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-111",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Most of the water on Earth is in the oceans. Why can it not be used directly by us?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is too cold."
+        },
+        {
+          "key": "B",
+          "text": "It is salty."
+        },
+        {
+          "key": "C",
+          "text": "It is too deep to exist."
+        },
+        {
+          "key": "D",
+          "text": "It is not wet."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Only a small portion of water on Earth is fit for use by plants, animals and humans.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Ice and water are two forms of the same substance.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Ice, water and water vapour are all the same substance in different states.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Clouds are made of tiny droplets of water.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Water vapour condenses to form tiny droplets that appear as clouds.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

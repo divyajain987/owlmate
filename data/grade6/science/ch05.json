@@ -1,0 +1,753 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 5,
+    "chapter_title": "Measurement of Length and Motion",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 22,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch05-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The SI unit of length is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "foot"
+        },
+        {
+          "key": "B",
+          "text": "kilometre"
+        },
+        {
+          "key": "C",
+          "text": "metre"
+        },
+        {
+          "key": "D",
+          "text": "centimetre"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Scientists everywhere use the metre (m) as the standard unit of length.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "1 metre is equal to how many centimetres?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10000"
+        },
+        {
+          "key": "B",
+          "text": "1000"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "100"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "1 m = 100 cm.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "1 kilometre is equal to how many metres?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10"
+        },
+        {
+          "key": "B",
+          "text": "100"
+        },
+        {
+          "key": "C",
+          "text": "1000"
+        },
+        {
+          "key": "D",
+          "text": "10000"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Kilo means one thousand, so 1 km = 1000 m.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "While reading a ruler, your eye should be placed ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "directly above the mark being read"
+        },
+        {
+          "key": "B",
+          "text": "slightly to the left of the mark being read"
+        },
+        {
+          "key": "C",
+          "text": "below the scale being used"
+        },
+        {
+          "key": "D",
+          "text": "far away from the scale being used"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Looking from the side makes the reading wrong. This is a parallax error.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A child going up and down on a swing shows ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "back-and-forth (periodic) motion"
+        },
+        {
+          "key": "B",
+          "text": "random motion in every direction"
+        },
+        {
+          "key": "C",
+          "text": "circular motion around a point"
+        },
+        {
+          "key": "D",
+          "text": "motion along a straight line"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A swing repeats the same movement again and again, which is periodic motion.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A car moving along a straight road shows ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "circular motion around a point"
+        },
+        {
+          "key": "B",
+          "text": "motion in a straight line"
+        },
+        {
+          "key": "C",
+          "text": "periodic motion to and fro"
+        },
+        {
+          "key": "D",
+          "text": "random motion with no pattern"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Moving along a straight path is linear motion.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch05-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Standard units",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A handspan is a standard unit of length.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Handspans differ from person to person. Standard units such as the metre are the same for everyone.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch05-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring curves",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: A curved line can be measured by laying a thread along it and then measuring the thread against a ruler.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The thread follows every bend. Straightening it out and measuring it gives the length of the curve.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "If a table is 13 handspans long, what is the unit?",
+      "options": [
+        {
+          "key": "A",
+          "text": "13"
+        },
+        {
+          "key": "B",
+          "text": "handspan"
+        },
+        {
+          "key": "C",
+          "text": "table"
+        },
+        {
+          "key": "D",
+          "text": "length"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "13 is the number and 'handspan' is the unit chosen for the measurement.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do we need a standard unit of length?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because handspans are not allowed by law."
+        },
+        {
+          "key": "B",
+          "text": "So that measurements made by different people do not differ."
+        },
+        {
+          "key": "C",
+          "text": "So that we can avoid measuring at all."
+        },
+        {
+          "key": "D",
+          "text": "So that objects become longer when measured."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Handspans differ from person to person, so a common unit is needed.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the system of units now used in science called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "International System of Units (SI)"
+        },
+        {
+          "key": "B",
+          "text": "Metric guess system used in markets"
+        },
+        {
+          "key": "C",
+          "text": "Local system of each village"
+        },
+        {
+          "key": "D",
+          "text": "Handspan system of each person"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "SI units are used around the world.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "1 millimetre (mm) is equal to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "one metre"
+        },
+        {
+          "key": "B",
+          "text": "one-hundredth of a metre"
+        },
+        {
+          "key": "C",
+          "text": "one-tenth of a centimetre"
+        },
+        {
+          "key": "D",
+          "text": "ten centimetres"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "1 mm = 0.1 cm.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "1 kilometre is equal to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "10000 metres"
+        },
+        {
+          "key": "B",
+          "text": "100 metres"
+        },
+        {
+          "key": "C",
+          "text": "1000 metres"
+        },
+        {
+          "key": "D",
+          "text": "10 metres"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The kilometre is a larger unit equal to 1000 metres.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How should you place your eye while reading a scale?",
+      "options": [
+        {
+          "key": "A",
+          "text": "directly above the mark being read"
+        },
+        {
+          "key": "B",
+          "text": "at an angle from the left side of the mark"
+        },
+        {
+          "key": "C",
+          "text": "as far away from the scale as possible"
+        },
+        {
+          "key": "D",
+          "text": "from the side of the scale"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Viewing from directly above avoids reading errors.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "How can the length of a curved line be measured?",
+      "options": [
+        {
+          "key": "A",
+          "text": "by adding up the numbers of the corners"
+        },
+        {
+          "key": "B",
+          "text": "by guessing the length by eye"
+        },
+        {
+          "key": "C",
+          "text": "by using a straight scale only"
+        },
+        {
+          "key": "D",
+          "text": "by using a thread, then straightening it against a scale"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A flexible tape or a thread can follow the curve and then be measured.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-108",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which is the correct way to write 5 centimetres?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 cm"
+        },
+        {
+          "key": "B",
+          "text": "5 Cm"
+        },
+        {
+          "key": "C",
+          "text": "5 cms"
+        },
+        {
+          "key": "D",
+          "text": "5cm."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Symbols are in lowercase and are never followed by 's'. A space is left between the number and unit.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-109",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Motion",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Motion along a straight line is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "linear motion"
+        },
+        {
+          "key": "B",
+          "text": "oscillatory motion"
+        },
+        {
+          "key": "C",
+          "text": "circular motion"
+        },
+        {
+          "key": "D",
+          "text": "rotation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Examples include a car on a straight road.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-110",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Motion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Motion to and fro about a fixed position is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "straight motion"
+        },
+        {
+          "key": "B",
+          "text": "circular motion"
+        },
+        {
+          "key": "C",
+          "text": "linear motion"
+        },
+        {
+          "key": "D",
+          "text": "oscillatory motion"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A swing moving back and forth shows oscillatory motion.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-111",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Motion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The motion of a point on the rim of a wheel going round is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "circular motion"
+        },
+        {
+          "key": "B",
+          "text": "no motion"
+        },
+        {
+          "key": "C",
+          "text": "oscillatory motion"
+        },
+        {
+          "key": "D",
+          "text": "linear motion"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Moving along a circular path is circular motion.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-112",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Motion",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "A kilometre stone reads 'Delhi 60 km'. In this case Delhi is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the scale of the map"
+        },
+        {
+          "key": "B",
+          "text": "reference point"
+        },
+        {
+          "key": "C",
+          "text": "the speed of the vehicle"
+        },
+        {
+          "key": "D",
+          "text": "the unit of length"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A fixed point with respect to which position is stated is a reference point.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: 1 km = 100 cm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "1 km = 1000 m.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Motion",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: An object that changes its position with respect to a reference point with time is in motion.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "That is how motion is defined.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,3289 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 3,
+    "chapter_title": "Number Play",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 112,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch03-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the greatest 4-digit number?",
+      "options": [
+        {
+          "key": "A",
+          "text": "9099"
+        },
+        {
+          "key": "B",
+          "text": "9990"
+        },
+        {
+          "key": "C",
+          "text": "9999"
+        },
+        {
+          "key": "D",
+          "text": "10000"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "9999 is the greatest number with four digits. 10000 has five digits.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Indian place value",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How many zeros are there in one lakh (1,00,000)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "One lakh is written 1,00,000: a 1 followed by five zeros.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Indian place value",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "One crore is equal to how many lakhs?",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 lakhs"
+        },
+        {
+          "key": "B",
+          "text": "1000 lakhs"
+        },
+        {
+          "key": "C",
+          "text": "10 lakhs"
+        },
+        {
+          "key": "D",
+          "text": "50 lakhs"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "1 crore = 1,00,00,000 and 1 lakh = 1,00,000, so 1 crore = 100 lakhs.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Odd and even",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The sum of two odd numbers is always ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "even"
+        },
+        {
+          "key": "B",
+          "text": "a multiple of 3"
+        },
+        {
+          "key": "C",
+          "text": "a prime number"
+        },
+        {
+          "key": "D",
+          "text": "odd"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "For example 3 + 5 = 8 and 7 + 9 = 16. Two odd numbers always add up to an even number.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Odd and even",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When an even number is multiplied by an odd number, the product is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sometimes odd and sometimes even"
+        },
+        {
+          "key": "B",
+          "text": "always even"
+        },
+        {
+          "key": "C",
+          "text": "always zero"
+        },
+        {
+          "key": "D",
+          "text": "always odd"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "For example 4 × 3 = 12 and 6 × 5 = 30. Any number multiplied by an even number is even.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Reading numbers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the Indian system, 3,45,678 is read as ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "three thousand four hundred fifty-six lakh seventy-eight"
+        },
+        {
+          "key": "B",
+          "text": "three crore forty-five lakh sixty-seven thousand eight"
+        },
+        {
+          "key": "C",
+          "text": "three lakh forty-five thousand six hundred seventy-eight"
+        },
+        {
+          "key": "D",
+          "text": "thirty-four lakh fifty-six thousand seven hundred eighty"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The commas show the places: 3 lakh, 45 thousand, 678.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The smallest 5-digit number is 10000.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "10000 is the first number with five digits. The number before it, 9999, has only four.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Successor and predecessor",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The predecessor of a number is 1 more than the number.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The predecessor is 1 less. The successor is 1 more. For 10, the predecessor is 9 and the successor is 11.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch03-mcq-801001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Whole numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of the following is not defined?",
+      "explanation": "Division by zero has no meaning, so 21 ÷ 0 is not defined. The other three are 21, 0 and 21.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "21 − 0"
+        },
+        {
+          "key": "B",
+          "text": "0 + 21"
+        },
+        {
+          "key": "C",
+          "text": "21 × 0"
+        },
+        {
+          "key": "D",
+          "text": "21 ÷ 0"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch03-mcq-801002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The largest 6-digit number formed by using three different digits is",
+      "explanation": "Using the three digits 9, 8 and 7, make the number as big as possible: put 9 in the first four places, then 8, then 7, giving 999987.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "998877"
+        },
+        {
+          "key": "B",
+          "text": "999987"
+        },
+        {
+          "key": "C",
+          "text": "999887"
+        },
+        {
+          "key": "D",
+          "text": "987987"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch03-mcq-801003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Roman numerals",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which of the following Roman numerals represents 2413?",
+      "explanation": "2413 = 2000 + 400 + 13 = MM + CD + XIII = MMCDXIII.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "MCMDXIII"
+        },
+        {
+          "key": "B",
+          "text": "MMCDXIII"
+        },
+        {
+          "key": "C",
+          "text": "MCCDXIII"
+        },
+        {
+          "key": "D",
+          "text": "MMDCXIII"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch03-short-801004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Indian place value",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The number of people who watched IPL matches on a given day is given below. Write the names of the days in descending order of the number of people watching: Monday 6,52,25,325; Tuesday 6,25,52,235; Wednesday 6,52,25,523; Thursday 65,23,232.",
+      "explanation": "Compare the numbers in the Indian system: Wednesday 6,52,25,523 > Monday 6,52,25,325 > Tuesday 6,25,52,235 > Thursday 65,23,232 (only 7 digits fewer: 65 lakh).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Wednesday, Monday, Tuesday, Thursday"
+    },
+    {
+      "id": "g6-math-ch03-short-801005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Mr. Aniket says that the amount in his bank account is the sum of the smallest 5-digit number and the largest 6-digit number. Find how much money is in Mr. Aniket's account.",
+      "explanation": "Smallest 5-digit number = 10000. Largest 6-digit number = 999999. Sum = 10000 + 999999 = 1009999, that is ₹10,09,999.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹10,09,999",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A box contains 12 bottles of cough syrup. Each bottle has 125 ml syrup. What will be the total quantity of syrup in 25 such boxes?",
+      "explanation": "Syrup in one box = 12 × 125 = 1500 ml. In 25 boxes = 1500 × 25 = 37500 ml = 37.5 litres.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "37500 ml (37.5 litres)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the sum using properties of whole numbers: 265 + 207 + 135",
+      "explanation": "Rearrange (commutative property) and group (associative property): (265 + 135) + 207 = 400 + 207 = 607.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "607",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the digits 1, 3, 9, 8, 6 and 4, write the largest and the smallest 6-digit numbers. Also find the difference between these numbers.",
+      "explanation": "Largest: arrange the digits in descending order, 986431. Smallest: ascending order, 134689. Difference = 986431 − 134689 = 851742.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Largest 986431, smallest 134689, difference 851742",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Place value",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Interchange the digits 7 and 5 in the number 176945 and form a new number. Also find the sum of both numbers.",
+      "explanation": "Swapping 7 and 5 in 176945 gives 156947. Sum = 176945 + 156947 = 333892.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "New number 156947; sum 333892",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Rounding off",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "According to a code, if the alphabet M = 123, A = 345, Y = 789 and D = 676, then MAY = 123345789. Decode the words MAD and DAY. Round off the number formed by MAD to the nearest thousands and the number formed by DAY to the nearest hundreds.",
+      "explanation": "Write the codes side by side: MAD = 123 345 676 = 123345676, DAY = 676 345 789 = 676345789. 123345676 rounded to thousands: the hundreds digit is 6, so round up to 123346000. 676345789 rounded to hundreds: the tens digit is 8, so round up to 676345800.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "MAD = 123345676 (rounds to 123346000); DAY = 676345789 (rounds to 676345800)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Estimation and word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Shiven Retails sells grocery items on online platforms. It achieved sales of ₹365479 in January and ₹435687 in February. Find the total sales done by Shiven Retails. Also find what its sales should be in March if it has to achieve a target of ₹1000000.",
+      "explanation": "January + February = 365479 + 435687 = 801166. Needed in March = 1000000 − 801166 = 198834.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Total ₹801166; March sales needed ₹198834",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "An auditorium has rows A to C at ₹800, rows D to E at ₹700 and rows F to G at ₹500 per ticket. Out of a total of 99 seats in rows F and G, 9 seats were not booked. What was the total amount collected from these rows?",
+      "explanation": "Seats booked = 99 − 9 = 90. Amount = 90 × 500 = ₹45000.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹45000",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "An auditorium has rows D to E at ₹700 per ticket. If the total collection from rows D and E was ₹56000, how many seats were booked from these two rows?",
+      "explanation": "Seats booked = 56000 ÷ 700 = 80.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "80 seats",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-801014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In an auditorium, 80 seats were booked in rows D and E, and 90 seats were booked in rows F and G. What is the total number of seats booked from rows D to G?",
+      "explanation": "Total = 80 + 90 = 170.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "170 seats"
+    },
+    {
+      "id": "g6-math-ch03-short-802006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "There were 12 red and 18 blue balls in a bag. How many balls are there in 15 such bags? Write the mathematical statement.",
+      "explanation": "Balls in one bag = 12 + 18 = 30. In 15 bags = 15 × (12 + 18) = 15 × 30 = 450.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "15 × (12 + 18) = 450 balls",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-802007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: 18[59 − {7 × 8(11 − 2 × 5)}]",
+      "explanation": "Innermost bracket: 2 × 5 = 10, so 11 − 10 = 1. Then 8(1) = 8 and 7 × 8 = 56. Then 59 − 56 = 3. Finally 18 × 3 = 54.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "54",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-mcq-803001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Roman numerals",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The Harappan civilization was established around 3300 BCE. In the Roman system, this year is written as",
+      "explanation": "3300 = 3000 + 300 = MMM + CCC = MMMCCC.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "MCCMMM"
+        },
+        {
+          "key": "B",
+          "text": "MCMMCC"
+        },
+        {
+          "key": "C",
+          "text": "MMMCCC"
+        },
+        {
+          "key": "D",
+          "text": "MMCCCM"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch03-mcq-803002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which of the following is not a true statement with reference to whole numbers a, b and c?",
+      "explanation": "Addition does not distribute over multiplication. For example a = 1, b = 2, c = 3: a + (b × c) = 7 but (a + b) × (a + c) = 3 × 4 = 12. The other three are true.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "a + (b × c) = (a + b) × (a + c)"
+        },
+        {
+          "key": "B",
+          "text": "1 × (a + b) = (a + b) × 1"
+        },
+        {
+          "key": "C",
+          "text": "a + (b + c) = (a + c) + b"
+        },
+        {
+          "key": "D",
+          "text": "a × (b − c) = (a × b) − (a × c)"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch03-short-803011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Estimation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "There are 364 snowman toys in a shop. The selling price of each snowman toy is ₹47. Find the estimated amount that can be earned by selling all such toys.",
+      "explanation": "Round 364 to 400 and 47 to 50. Estimated amount = 400 × 50 = ₹20000. (The exact amount is 364 × 47 = ₹17108.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "About ₹20000"
+    },
+    {
+      "id": "g6-math-ch03-short-803012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "How many millions make 5 crores?",
+      "explanation": "1 crore = 10 million, so 5 crores = 50 million.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "50"
+    },
+    {
+      "id": "g6-math-ch03-short-803013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the sum using a suitable property: 417 + 193 + 583 + 807",
+      "explanation": "Group the numbers that add to round values: (417 + 583) + (193 + 807) = 1000 + 1000 = 2000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2000"
+    },
+    {
+      "id": "g6-math-ch03-short-803014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the commutative property? Give one example to prove that the commutative property does not hold true for subtraction of whole numbers.",
+      "explanation": "The commutative property says a + b = b + a and a × b = b × a. For subtraction, 5 − 3 = 2, but 3 − 5 is not even a whole number, so the order matters.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Changing the order of numbers does not change the sum (or product); e.g. 5 − 3 = 2 but 3 − 5 is not a whole number"
+    },
+    {
+      "id": "g6-math-ch03-short-803017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The picture shows my car's odometer. The number of kilometres travelled is hidden, but it is the greatest 6-digit number having 7 at the thousands place. What is the number? Is it divisible by 9? Justify.",
+      "explanation": "Fill every other place with 9 and put 7 at the thousands place: 997999. Digit sum = 9 + 9 + 7 + 9 + 9 + 9 = 52, which is not a multiple of 9, so 997999 is not divisible by 9.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "997999; not divisible by 9",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803018",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Arun runs a print shop. One of his printing machines printed 300 copies every hour for 11 hours daily. Find the number of copies printed in the month of February 2024, considering that his shop was closed for three days during the month.",
+      "explanation": "February 2024 had 29 days (a leap year). Working days = 29 − 3 = 26. Copies per day = 300 × 11 = 3300. Total = 3300 × 26 = 85800.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "85800 copies",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803019",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "125430 devotees visited a temple in April 2025. On average, how many devotees visited the temple daily?",
+      "explanation": "April has 30 days. Average per day = 125430 ÷ 30 = 4181.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4181",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Numerical expressions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write a numerical expression for each statement: (a) Divide 36 by the sum of 11 and 7. (b) Add 15 to 2 less than the difference of 13 and 14. Also find their values.",
+      "explanation": "(a) The sum of 11 and 7 is 18, so 36 ÷ (11 + 7) = 36 ÷ 18 = 2. (b) The difference of 13 and 14 is 13 − 14 = −1; 2 less than that is −1 − 2 = −3; adding 15 gives 15 + (−3) = 12.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 36 ÷ (11 + 7) = 2; (b) 15 + {(13 − 14) − 2} = 12",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Pragati purchased 29 kg cashews at ₹1335 per kg. By mistake, the shopkeeper made a bill for 29 kg at ₹1353 per kg. How much more money did Pragati pay?",
+      "explanation": "Extra per kg = 1353 − 1335 = ₹18. For 29 kg: 18 × 29 = ₹522.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹522",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A company gave gifts worth ₹497 to each of its 1250 employees, as a token of appreciation. Find the amount spent by the company for purchasing these gifts.",
+      "explanation": "Total = 497 × 1250 = (500 − 3) × 1250 = 625000 − 3750 = ₹621250.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹621250",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the sum using the associative property: (a) 245 + 123 + 155 (b) 689 + 82 + 311",
+      "explanation": "(a) (245 + 155) + 123 = 400 + 123 = 523. (b) (689 + 311) + 82 = 1000 + 82 = 1082.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 523 (b) 1082",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Distributive property",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "XYZ Communications Ltd is organizing a seminar for employees. They need to provide a pen costing ₹32 and a notepad costing ₹58 to each of its 250 employees. Find the total expenditure for providing these stationery items. (Use properties of whole numbers.)",
+      "explanation": "Cost per employee = 32 + 58 = 90. Total = 250 × 90 = ₹22500 (or 250 × 32 + 250 × 58 = 8000 + 14500).",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹22500",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803033",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Distributive property",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Solve using the distributive property: (a) 998 × 1234 (b) 9876 × 94 + 9876 × 5 + 9876",
+      "explanation": "(a) 998 × 1234 = (1000 − 2) × 1234 = 1234000 − 2468 = 1231532. (b) Take 9876 common: 9876 × (94 + 5 + 1) = 9876 × 100 = 987600.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 1231532 (b) 987600",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803034",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Forming numbers",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Using the digits 4, 7, 8, 6 and 5 (each used once): (a) Form the largest 5-digit number such that 5 is at the ten-thousands place. (b) Form the smallest 5-digit number such that 8 is at the tens place. (c) Form a 5-digit number divisible by 4. (d) Form a 6-digit number divisible by 9 (any one digit may be repeated).",
+      "explanation": "(a) After 5, arrange the rest in descending order: 58764. (b) 8 is at the tens place; arrange the others ascending: 45687. (c) A number is divisible by 4 if its last two digits are: 45876 ends in 76 = 4 × 19. (d) The digit sum is 4 + 7 + 8 + 6 + 5 = 30; repeat 6 to get 36, a multiple of 9: 456786.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 58764 (b) 45687 (c) 45876 (for example) (d) 456786 (for example)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803035",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: 36 − [18 − {14 − (15 − 4 ÷ 2 × 2)}]",
+      "explanation": "4 ÷ 2 × 2 = 4, so 15 − 4 = 11. Then 14 − 11 = 3. Then 18 − 3 = 15. Finally 36 − 15 = 21.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "21",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-803036",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A school administration purchases 65 tablets and 35 smart boards. If each tablet costs ₹15,500 and each smart board costs ₹42,000, find the total expenditure made by the school.",
+      "explanation": "Tablets: 65 × 15500 = 1007500. Smart boards: 35 × 42000 = 1470000. Total = 1007500 + 1470000 = ₹2477500.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹24,77,500",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-810006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify using BODMAS: 40 + [20 − {28 ÷ 7 + (30 − 5 of 4)}]",
+      "explanation": "5 of 4 = 20, so (30 − 20) = 10. 28 ÷ 7 = 4, and 4 + 10 = 14. Then 20 − 14 = 6. Finally 40 + 6 = 46.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "46",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-811028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Solve using the BODMAS rule: 7 + [12 − {8 + 3 − (9 of 6 − 13 of 4 + 1)}]",
+      "explanation": "9 of 6 = 54 and 13 of 4 = 52, so 54 − 52 + 1 = 3. Then 8 + 3 − 3 = 8. Then 12 − 8 = 4. Finally 7 + 4 = 11.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "11",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-812025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: 128 − [56 − {3 × 5 + (19 − 2 of 3)}]",
+      "explanation": "2 of 3 = 6, so 19 − 6 = 13. Then 3 × 5 = 15, and 15 + 13 = 28. Then 56 − 28 = 28. Finally 128 − 28 = 100.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "100",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-mcq-813003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The value of 36 ÷ {12 − 5 + (8 − 3)} is",
+      "explanation": "Work from the inside: (8 − 3) = 5, then 12 − 5 + 5 = 12, and 36 ÷ 12 = 3.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "48"
+        },
+        {
+          "key": "B",
+          "text": "24"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "none of these"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch03-short-821022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify the expression: [25 − 3 (6 + 1)] ÷ 4 + 9",
+      "explanation": "6 + 1 = 7 and 3 × 7 = 21. Then 25 − 21 = 4. Then 4 ÷ 4 = 1, and 1 + 9 = 10.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "10"
+    },
+    {
+      "id": "g6-math-ch03-mcq-833010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Natural numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Statement (i): All natural numbers are whole numbers. Statement (ii): 1 is the smallest natural number. Which is correct?",
+      "explanation": "Whole numbers are 0, 1, 2, 3, … and natural numbers are 1, 2, 3, …, so every natural number is a whole number. The smallest natural number is 1. Both statements are true.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only statement (i) is true"
+        },
+        {
+          "key": "B",
+          "text": "Only statement (ii) is true"
+        },
+        {
+          "key": "C",
+          "text": "Both statements (i) and (ii) are true"
+        },
+        {
+          "key": "D",
+          "text": "Both statements (i) and (ii) are false"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch03-short-833011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Kirti Bookstore sold books worth ₹2,85,891 in the first week of June and books worth ₹4,00,768 in the second week of the month. How much was the sale for the two weeks together? In which week was the sale greater and by how much?",
+      "explanation": "Total = 285891 + 400768 = 686659. The second week's sale was greater by 400768 − 285891 = 114877.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹6,86,659; the second week, by ₹1,14,877",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-833012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Estimation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Give a rough estimate (by rounding the numbers to the nearest 100) and a closer estimate (by rounding the numbers to the nearest 10s) of 439 + 943 + 9572.",
+      "explanation": "Nearest 100: 400 + 900 + 9600 = 10900. Nearest 10: 440 + 940 + 9570 = 10950. (The exact sum is 10954.)",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Rough estimate 10,900; closer estimate 10,950",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-833014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: 36 ÷ [5 + {4 × 5 ÷ 2} + 3]",
+      "explanation": "4 × 5 ÷ 2 = 10. Then 5 + 10 + 3 = 18. Finally 36 ÷ 18 = 2.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-833015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Measurement",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A box of noodles weighs 5 kg 200 g. How many such boxes can be transported in a truck with a maximum capacity of 1500 kg?",
+      "explanation": "1500 kg ÷ 5.2 kg = 288.46…, so only 288 whole boxes fit.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "288 boxes",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-833016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "The population of a town was 9,75,689. In the first year it increased by 11,563 and in the second year it decreased by 8,976. What was the population of the town at the end of the second year? Write the population in words in the International system of numeration.",
+      "explanation": "975689 + 11563 = 987252. Then 987252 − 8976 = 978276. In the International system: 978,276 = nine hundred seventy-eight thousand, two hundred seventy-six.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "9,78,276: nine hundred seventy-eight thousand, two hundred seventy-six",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-mcq-833022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "When 1 is subtracted from the smallest 5-digit number, what is the result?",
+      "explanation": "The smallest 5-digit number is 10000. 10000 − 1 = 9999, the greatest 4-digit number.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "Greatest 5-digit number"
+        },
+        {
+          "key": "B",
+          "text": "Smallest 5-digit number"
+        },
+        {
+          "key": "C",
+          "text": "Smallest 4-digit number"
+        },
+        {
+          "key": "D",
+          "text": "Greatest 4-digit number"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch03-mcq-833024",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Whole numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which whole number has no predecessor?",
+      "explanation": "The predecessor of a number is one less. For 0 it would be −1, which is not a whole number, so 0 has no predecessor among whole numbers.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "99"
+        },
+        {
+          "key": "C",
+          "text": "1"
+        },
+        {
+          "key": "D",
+          "text": "100"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch03-mcq-833027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Roman numerals",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The Roman numeral for 178 − 56 is",
+      "explanation": "178 − 56 = 122 = 100 + 20 + 2 = C + XX + II = CXXII.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "CXXII"
+        },
+        {
+          "key": "B",
+          "text": "LVI"
+        },
+        {
+          "key": "C",
+          "text": "CCXII"
+        },
+        {
+          "key": "D",
+          "text": "CLXXVIII"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch03-short-833030",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A taxi driver filled his car petrol tank with 62 litres of petrol on Monday. The next day, he filled the tank with 38 litres of petrol. If the petrol costs ₹76 per litre, how much did he spend in all on petrol?",
+      "explanation": "Total litres = 62 + 38 = 100. Cost = 100 × 76 = ₹7600. (Distributive property: 62 × 76 + 38 × 76 = (62 + 38) × 76.)",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹7600",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-833031",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "There are 40 classes in a school. The number of students in each class is 25. Find the total fee collection in a month, if each student is charged a monthly fee of ₹635.",
+      "explanation": "Students = 40 × 25 = 1000. Fee = 1000 × 635 = ₹635000.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹6,35,000",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-833032",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Evaluate using suitable properties of whole numbers: 743 × 102",
+      "explanation": "743 × 102 = 743 × (100 + 2) = 74300 + 1486 = 75786.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "75786"
+    },
+    {
+      "id": "g6-math-ch03-short-833033",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Evaluate using suitable properties of whole numbers: 1568 × 184 − 1568 × 84",
+      "explanation": "Take 1568 common: 1568 × (184 − 84) = 1568 × 100 = 156800.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "156800"
+    },
+    {
+      "id": "g6-math-ch03-short-833034",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Evaluate using suitable properties of whole numbers: 125 × 683 × 8",
+      "explanation": "Rearrange: (125 × 8) × 683 = 1000 × 683 = 683000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "683000"
+    },
+    {
+      "id": "g6-math-ch03-short-833035",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Evaluate using suitable properties of whole numbers: 1 + 2 + 3 + 4 + 1996 + 1997 + 1998 + 1999",
+      "explanation": "Pair them: (1 + 1999) + (2 + 1998) + (3 + 1997) + (4 + 1996) = 4 × 2000 = 8000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "8000"
+    },
+    {
+      "id": "g6-math-ch03-mcq-834019",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Whole numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The product of a non-zero whole number and its successor is always",
+      "explanation": "A number and its successor are consecutive, so one of them is even, and the product is even. (For example 3 × 4 = 12, 5 × 6 = 30.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "a prime number"
+        },
+        {
+          "key": "B",
+          "text": "divisible by 3"
+        },
+        {
+          "key": "C",
+          "text": "an even number"
+        },
+        {
+          "key": "D",
+          "text": "an odd number"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch03-mcq-834020",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Place value",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The smallest number obtained by rearranging the digits of the number 6350947 keeping the place value of 6 the same is",
+      "explanation": "6 stays in the millions place. Arrange the other digits 3, 5, 0, 9, 4, 7 in ascending order: 0, 3, 4, 5, 7, 9. The number is 6034579.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "6043579"
+        },
+        {
+          "key": "B",
+          "text": "6034975"
+        },
+        {
+          "key": "C",
+          "text": "6034759"
+        },
+        {
+          "key": "D",
+          "text": "6034579"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch03-mcq-834021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Roman numerals",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which of the following numerals in the Roman numeral system is incorrect?",
+      "explanation": "L (50) can never be subtracted from C (100): 50 is written L. So 'LC' is incorrect. LXII = 62, XCI = 91 and XLIV = 44 are correct.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "XCI"
+        },
+        {
+          "key": "B",
+          "text": "XLIV"
+        },
+        {
+          "key": "C",
+          "text": "LXII"
+        },
+        {
+          "key": "D",
+          "text": "LC"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch03-mcq-834022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Distributive property",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "To find the product of 54 and 9, which of the following expressions correctly shows the use of the distributive property?",
+      "explanation": "Distributive property: a × (b + c) = a × b + a × c. Writing 54 = 50 + 4 gives 9 × 54 = (9 × 50) + (9 × 4).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "9 × 54 = 9 + (50 + 4)"
+        },
+        {
+          "key": "B",
+          "text": "9 × 54 = (9 × 50) + (9 × 4)"
+        },
+        {
+          "key": "C",
+          "text": "9 × 54 = 54 × 9"
+        },
+        {
+          "key": "D",
+          "text": "9 × 54 = (9 × 4) × 50"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch03-short-834027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Estimation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Estimate by rounding off the numbers to the place value indicated: 3640 + 5283 (hundreds).",
+      "explanation": "3640 ≈ 3600 and 5283 ≈ 5300. 3600 + 5300 = 8900.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "8900"
+    },
+    {
+      "id": "g6-math-ch03-short-834028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Estimation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Estimate by rounding off the numbers to the place value indicated: 38704 − 24594 (thousands).",
+      "explanation": "38704 ≈ 39000 and 24594 ≈ 25000. 39000 − 25000 = 14000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "14000"
+    },
+    {
+      "id": "g6-math-ch03-short-835009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Whole numbers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "evaluate",
+      "stem": "State true or false, and correct the statement if it is false: Every whole number has its predecessor.",
+      "explanation": "The predecessor of 0 would be −1, which is not a whole number. So 0 has no predecessor. Correct statement: every whole number except 0 has a predecessor.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "False: 0 has no predecessor among the whole numbers"
+    },
+    {
+      "id": "g6-math-ch03-short-835013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the product using suitable rearrangement: 625 × 20 × 8 × 50",
+      "explanation": "Rearrange: (625 × 8) × (20 × 50) = 5000 × 1000 = 5000000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "5000000"
+    },
+    {
+      "id": "g6-math-ch03-short-835014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the sum using suitable rearrangement: 1962 + 453 + 1538 + 647",
+      "explanation": "(1962 + 1538) + (453 + 647) = 3500 + 1100 = 4600.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4600"
+    },
+    {
+      "id": "g6-math-ch03-short-835015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the product using suitable properties: 1005 × 168",
+      "explanation": "1005 × 168 = (1000 + 5) × 168 = 168000 + 840 = 168840.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "168840",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-835016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Yukti and Harshima play with cards having the digits 3, 4, 5, 0, 6, 7. What is the greatest 6-digit number they can form using these digits (once each)?",
+      "explanation": "Arrange the digits in descending order: 7, 6, 5, 4, 3, 0 gives 765430.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "765430"
+    },
+    {
+      "id": "g6-math-ch03-short-835017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the cards 3, 4, 5, 0, 6, 7 (once each), what is the smallest 6-digit number according to the International system of numeration (write it in words)?",
+      "explanation": "The smallest 6-digit number cannot start with 0. Take the smallest non-zero digit 3 first, then the rest in ascending order: 3, 0, 4, 5, 6, 7 gives 304567. Written in words: three hundred four thousand, five hundred sixty-seven.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "304567: three hundred four thousand, five hundred sixty-seven"
+    },
+    {
+      "id": "g6-math-ch03-short-835018",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the cards 3, 4, 5, 0, 6, 7 (once each), find the difference between the largest and the smallest 6-digit numbers that can be formed.",
+      "explanation": "Largest = 765430 and smallest = 304567. Difference = 765430 − 304567 = 460863.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "460863"
+    },
+    {
+      "id": "g6-math-ch03-short-835019",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write the number name of the greatest 6-digit number 765430 in the Indian system of numeration.",
+      "explanation": "765430 = 7 lakh 65 thousand 4 hundred 30.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Seven lakh sixty-five thousand four hundred thirty"
+    },
+    {
+      "id": "g6-math-ch03-short-835025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "What is the predecessor of two million thirty thousand eighty?",
+      "explanation": "Two million thirty thousand eighty is 2,030,080. Its predecessor is 2,030,079.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2,030,079"
+    },
+    {
+      "id": "g6-math-ch03-short-835026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Rounding off",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "What is the greatest number which on rounding off to the nearest thousands gives 5000?",
+      "explanation": "Numbers from 4500 up to 5499 round to 5000. The greatest of them is 5499 (5500 would round up to 6000).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "5499"
+    },
+    {
+      "id": "g6-math-ch03-short-835027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write the number 6857674 in words in the International system.",
+      "explanation": "6857674 = 6 million + 857 thousand + 674.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Six million, eight hundred fifty-seven thousand, six hundred seventy-four"
+    },
+    {
+      "id": "g6-math-ch03-short-835028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Units",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The length of the river Narmada is 1290 km. What is its length in metres?",
+      "explanation": "1 km = 1000 m, so 1290 km = 1290 × 1000 = 1,290,000 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1,290,000 m"
+    },
+    {
+      "id": "g6-math-ch03-short-835029",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the product of the successor and the predecessor of 999.",
+      "explanation": "Successor = 1000 and predecessor = 998. Product = 1000 × 998 = 998000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "998000"
+    },
+    {
+      "id": "g6-math-ch03-short-835030",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Arrange the following in descending order: 2,37,045; 2,37,504; 2,37,540; 2,37,405",
+      "explanation": "All have 2 lakh 37 thousand. Compare the last three digits: 540 > 504 > 405 > 045.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2,37,540; 2,37,504; 2,37,405; 2,37,045"
+    },
+    {
+      "id": "g6-math-ch03-short-835031",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Estimation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The population of a city was 4,56,890 in a particular year and in the next year it was 5,78,924. Estimate the increase in population to the nearest 10,000s.",
+      "explanation": "To the nearest 10,000: 5,78,924 ≈ 5,80,000 and 4,56,890 ≈ 4,60,000. Increase ≈ 5,80,000 − 4,60,000 = 1,20,000.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "About 1,20,000",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-835032",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Roman numerals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Solve and express your answer in Roman numerals: LXVI ÷ XI",
+      "explanation": "LXVI = 66 and XI = 11. 66 ÷ 11 = 6 = VI.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "VI"
+    },
+    {
+      "id": "g6-math-ch03-short-835033",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Roman numerals",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Solve and express your answer in Roman numerals: MDCCV − CMXLIII",
+      "explanation": "MDCCV = 1705 and CMXLIII = 943. 1705 − 943 = 762 = DCCLXII.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "DCCLXII"
+    },
+    {
+      "id": "g6-math-ch03-short-835034",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Distributive property",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find 5275 × 105 using the distributive property.",
+      "explanation": "5275 × 105 = 5275 × (100 + 5) = 527500 + 26375 = 553875.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "553875",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-835035",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Find the sum and difference between the largest and the smallest possible numbers formed by the digits 6, 0, 8, 2, 5, 3, 1, without repeating the digits. Write the number name of the sum in the Indian system and of the difference in the International system.",
+      "explanation": "Largest: digits in descending order 8653210. Smallest: the first digit cannot be 0, so 1 then 0, 2, 3, 5, 6, 8: 1023568. Sum = 9676778. Difference = 8653210 − 1023568 = 7629642.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Largest 8653210, smallest 1023568; sum 9676778 (ninety-six lakh seventy-six thousand seven hundred seventy-eight); difference 7629642 (seven million, six hundred twenty-nine thousand, six hundred forty-two)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-835036",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Solve using suitable properties: 125 × 437 × 8",
+      "explanation": "(125 × 8) × 437 = 1000 × 437 = 437000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "437000"
+    },
+    {
+      "id": "g6-math-ch03-short-835037",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Solve using suitable properties: 451 + 137 + 549 + 63",
+      "explanation": "(451 + 549) + (137 + 63) = 1000 + 200 = 1200.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1200"
+    },
+    {
+      "id": "g6-math-ch03-short-835038",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A book fair was held for four days in a school. The numbers of tickets sold on the first, second, third and final day were 1094, 1812, 2050 and 2751. Find the total number of tickets sold on all four days. If the school got ₹192675 after the sale, what is the cost of one ticket?",
+      "explanation": "Total = 1094 + 1812 + 2050 + 2751 = 7707 tickets. Cost of one ticket = 192675 ÷ 7707 = ₹25.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "7707 tickets; ₹25 each",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-835039",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A construction company ordered building blocks: Category A 6721 blocks, Category B 9539 blocks and Category C 11,088 blocks for one structure. Calculate the total number of blocks ordered to complete a structure.",
+      "explanation": "6721 + 9539 + 11088 = 27348 blocks.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "27348"
+    },
+    {
+      "id": "g6-math-ch03-short-835040",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Distributive property",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "One structure needs 27348 building blocks. Using the distributive property, find the total number of blocks required to build 3 such structures.",
+      "explanation": "3 × 27348 = 3 × (6721 + 9539 + 11088) = 20163 + 28617 + 33264 = 82044.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "82044"
+    },
+    {
+      "id": "g6-math-ch03-short-835043",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Roman numerals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Solve and express your answer in Roman numerals: LXX + CDXV",
+      "explanation": "LXX = 70 and CDXV = 415. 70 + 415 = 485 = CD + LXXX + V = CDLXXXV.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "CDLXXXV",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-835044",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Units",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A box of medicine contains 2,50,000 tablets each weighing 20 mg. What is the weight of all the tablets in the box in grams and in kilograms?",
+      "explanation": "Total = 250000 × 20 = 5,000,000 mg. 1000 mg = 1 g, so 5000 g. 1000 g = 1 kg, so 5 kg.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "5000 g and 5 kg",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-835045",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Mrs Saxena withdrew ₹100000 from her bank account. She purchased a TV set for ₹38750, a refrigerator for ₹23890 and jewellery worth ₹35560. How much money was left with her?",
+      "explanation": "Spent = 38750 + 23890 + 35560 = 98200. Left = 100000 − 98200 = ₹1800.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹1800",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-835048",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Simplify using BODMAS: 81 of [59 − {7 × 8 + (13 − 2 of 5)}]",
+      "explanation": "2 of 5 = 10, so 13 − 10 = 3. Then 7 × 8 = 56 and 56 + 3 = 59. So 59 − 59 = 0, and 81 of 0 = 0.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "0",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-836001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Distributive property",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the distributive property find the value of 132 × 15 + 132 × 14 + 132.",
+      "explanation": "Take 132 common: 132 × (15 + 14 + 1) = 132 × 30 = 3960.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3960"
+    },
+    {
+      "id": "g6-math-ch03-short-836002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Distributive property",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the distributive property find the value of 125 × 1002.",
+      "explanation": "125 × 1002 = 125 × (1000 + 2) = 125000 + 250 = 125250.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "125250"
+    },
+    {
+      "id": "g6-math-ch03-short-836003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Distributive property",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the distributive property find the value of 504 × 98.",
+      "explanation": "504 × 98 = 504 × (100 − 2) = 50400 − 1008 = 49392.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "49392"
+    },
+    {
+      "id": "g6-math-ch03-short-836004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Large numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "₹6,78,90,435 was spent to set up a factory. Out of this ₹2,04,68,970 was the cost of land, ₹34,98,765 was the cost of construction and the rest was the cost of machines. Find the cost of machines.",
+      "explanation": "Land + construction = 20468970 + 3498765 = 23967735. Machines = 67890435 − 23967735 = 43922700 = ₹4,39,22,700.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹4,39,22,700",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-836005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Shally spends ₹4000 per month on petrol. What is her yearly petrol expenditure?",
+      "explanation": "A year has 12 months: 4000 × 12 = ₹48000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹48,000"
+    },
+    {
+      "id": "g6-math-ch03-short-836006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Estimation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Shally plans to buy a house costing ₹23,70,000 and a car costing ₹6,12,500. Find the total amount spent on house and car, rounded off to the thousands place.",
+      "explanation": "23,70,000 + 6,12,500 = 29,82,500. Rounding to the nearest thousand: the hundreds digit is 5, so round up to 29,83,000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹29,83,000"
+    },
+    {
+      "id": "g6-math-ch03-short-836007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Shally's miscellaneous expenditure is ₹7000 per month. What is her yearly miscellaneous expenditure?",
+      "explanation": "7000 × 12 = ₹84000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹84,000"
+    },
+    {
+      "id": "g6-math-ch03-short-836008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Shally spends ₹1,50,000 a year on the education of her children. What is the monthly expenditure on education?",
+      "explanation": "1,50,000 ÷ 12 = ₹12500.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹12,500"
+    },
+    {
+      "id": "g6-math-ch03-short-836009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Roman numerals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "There are CM people in one village of a town and CCCL in another village. How many people are there in total?",
+      "explanation": "CM = 1000 − 100 = 900 and CCCL = 350. Total = 900 + 350 = 1250.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1250"
+    },
+    {
+      "id": "g6-math-ch03-short-836010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Place value",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A lottery ticket bearing the 9-digit number 272545619 was won by Mary. Rewrite the number using commas and write its number name in both the Indian and International systems.",
+      "explanation": "Indian: 27,25,45,619 = twenty-seven crore twenty-five lakh forty-five thousand six hundred nineteen. International: 272,545,619 = two hundred seventy-two million, five hundred forty-five thousand, six hundred nineteen.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "27,25,45,619 (Indian) and 272,545,619 (International)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-836011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which property will you use to solve 324 + 193 + 286 + 127? Solve it with the appropriate steps.",
+      "explanation": "Rearrange and group: (324 + 286) + (193 + 127) = 610 + 320 = 930.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Commutative and associative properties; 930"
+    },
+    {
+      "id": "g6-math-ch03-short-836012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Properties of whole numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which property will you use to solve 125 × 40 × 8 × 25? Solve it with the appropriate steps.",
+      "explanation": "(125 × 8) × (40 × 25) = 1000 × 1000 = 1000000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Commutative and associative properties; 1000000"
+    },
+    {
+      "id": "g6-math-ch03-short-836013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A portable 1000 L water tank is full of water. If the capacity of a bucket is 12 L 500 mL, find the maximum number of buckets that can be filled by the water in the tank.",
+      "explanation": "12 L 500 mL = 12.5 L. Number of buckets = 1000 ÷ 12.5 = 80.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "80",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-836014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Word problems",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The Pacific Ocean has a maximum depth of 10911 m and the Atlantic Ocean has a maximum depth of 8605 m. How much deeper is the Pacific Ocean than the Atlantic Ocean?",
+      "explanation": "10911 − 8605 = 2306 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2306 m"
+    },
+    {
+      "id": "g6-math-ch03-short-836027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Simplify using BODMAS: 1250 − 3{2 + 3[2 + 3(36 ÷ 4 of 3)]}",
+      "explanation": "'4 of 3' = 12 first, so 36 ÷ 12 = 3. Then 3(3) = 9 and 2 + 9 = 11. Then 3[11] = 33 and 2 + 33 = 35. Then 3{35} = 105. Finally 1250 − 105 = 1145.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1145",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch03-short-837005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 3,
+      "chapter_title": "Number Play",
+      "sub_topic": "Order of operations",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Simplify using BODMAS: 50 + [70 − {3 × 18 ÷ 9 − 3 + 5(20 − 4 of 2)}]",
+      "explanation": "4 of 2 = 8, so 20 − 8 = 12 and 5 × 12 = 60. Also 3 × 18 ÷ 9 = 6. So 6 − 3 + 60 = 63. Then 70 − 63 = 7 and 50 + 7 = 57.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "57",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    }
+  ]
+}

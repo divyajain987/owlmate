@@ -1,0 +1,417 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "maths",
+    "chapter_no": 1,
+    "chapter_title": "Patterns in Mathematics",
+    "textbook": "Ganita Prakash, Grade 6 (NCERT)",
+    "total_questions": 13,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-math-ch01-mcq-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Number sequences",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the next number in the pattern 3, 6, 9, 12, ...?",
+      "options": [
+        {
+          "key": "A",
+          "text": "13"
+        },
+        {
+          "key": "B",
+          "text": "14"
+        },
+        {
+          "key": "C",
+          "text": "15"
+        },
+        {
+          "key": "D",
+          "text": "16"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Each number is 3 more than the one before, so the next is 12 + 3 = 15.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch01-mcq-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Triangular numbers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The triangular numbers are 1, 3, 6, 10, 15, ... What is the next one?",
+      "options": [
+        {
+          "key": "A",
+          "text": "22"
+        },
+        {
+          "key": "B",
+          "text": "25"
+        },
+        {
+          "key": "C",
+          "text": "21"
+        },
+        {
+          "key": "D",
+          "text": "20"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The amount added goes up by one each time (+2, +3, +4, +5), so the next is 15 + 6 = 21.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch01-mcq-003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Square numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is a square number?",
+      "options": [
+        {
+          "key": "A",
+          "text": "48"
+        },
+        {
+          "key": "B",
+          "text": "50"
+        },
+        {
+          "key": "C",
+          "text": "45"
+        },
+        {
+          "key": "D",
+          "text": "49"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "49 = 7 × 7. A square number is a number multiplied by itself.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch01-mcq-004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Sums of odd numbers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is 1 + 3 + 5 + 7, the sum of the first four odd numbers?",
+      "options": [
+        {
+          "key": "A",
+          "text": "15"
+        },
+        {
+          "key": "B",
+          "text": "16"
+        },
+        {
+          "key": "C",
+          "text": "18"
+        },
+        {
+          "key": "D",
+          "text": "14"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "1 + 3 + 5 + 7 = 16, which is 4 × 4. The sum of the first n odd numbers is n × n.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch01-mcq-005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Virahanka numbers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In 1, 2, 3, 5, 8, 13, ... each number after the first two is the sum of the two numbers before it. What comes next?",
+      "options": [
+        {
+          "key": "A",
+          "text": "18"
+        },
+        {
+          "key": "B",
+          "text": "26"
+        },
+        {
+          "key": "C",
+          "text": "21"
+        },
+        {
+          "key": "D",
+          "text": "20"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "8 + 13 = 21. These are the Virahanka numbers (also called Fibonacci numbers).",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch01-mcq-006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Doubling patterns",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the next number in 1, 2, 4, 8, 16, 32, ...?",
+      "options": [
+        {
+          "key": "A",
+          "text": "48"
+        },
+        {
+          "key": "B",
+          "text": "64"
+        },
+        {
+          "key": "C",
+          "text": "52"
+        },
+        {
+          "key": "D",
+          "text": "62"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Each number is double the one before, so the next is 32 × 2 = 64.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch01-tf-001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Square numbers",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The numbers 1, 4, 9, 16 and 25 are all square numbers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "1 = 1×1, 4 = 2×2, 9 = 3×3, 16 = 4×4, 25 = 5×5.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch01-tf-002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Number sequences",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Every number in the pattern 2, 4, 6, 8, 10 is an odd number.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "They are all even numbers: each can be divided by 2 with nothing left over.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch01-mcq-803003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Number patterns",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "During an event, chairs in an auditorium are arranged in a pattern: 1st row has 4 chairs, 2nd row has 7 chairs, 3rd row has 10 chairs. How many chairs will there be in the 18th row?",
+      "explanation": "Each row has 3 more chairs than the one before, so row n has 4 + 3 × (n − 1) chairs. For the 18th row: 4 + 3 × 17 = 4 + 51 = 55.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "54"
+        },
+        {
+          "key": "B",
+          "text": "37"
+        },
+        {
+          "key": "C",
+          "text": "57"
+        },
+        {
+          "key": "D",
+          "text": "55"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch01-short-834001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Number patterns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Observe the pattern and extend it by two more steps: 6 × 2 − 5 = 7; 7 × 3 − 12 = 9; 8 × 4 − 21 = 11; 9 × 5 − 32 = 13.",
+      "explanation": "The first numbers go 6, 7, 8, 9, 10, 11 and the second numbers go 2, 3, 4, 5, 6, 7. The numbers subtracted are 5, 12, 21, 32 (the differences 7, 9, 11 grow by 2), so the next are 32 + 13 = 45 and 45 + 15 = 60. The answers go up by 2: 15 and 17.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "10 × 6 − 45 = 15; 11 × 7 − 60 = 17",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch01-short-834002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Number patterns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "By observing the pattern 1 + 3 = 2 × 2, 1 + 3 + 5 = 3 × 3, 1 + 3 + 5 + 7 = 4 × 4, 1 + 3 + 5 + 7 + 9 = 5 × 5, find the value of 1 + 3 + 5 + 7 + 9 + 11.",
+      "explanation": "The sum of the first n odd numbers is n × n. Here there are 6 odd numbers, so the sum is 6 × 6 = 36.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "6 × 6 = 36"
+    },
+    {
+      "id": "g6-math-ch01-short-834003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Number patterns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "By observing the pattern (the sum of the first n odd numbers is n × n), find the value of 1 + 3 + 5 + 7 + 9 + 11 + 13.",
+      "explanation": "There are 7 odd numbers, so the sum is 7 × 7 = 49.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "7 × 7 = 49"
+    },
+    {
+      "id": "g6-math-ch01-short-834029",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 1,
+      "chapter_title": "Patterns in Mathematics",
+      "sub_topic": "Number patterns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Observe the number pattern and extend it by one more step: 1 × 8 + 1 = 9; 12 × 8 + 2 = 98; 123 × 8 + 3 = 987.",
+      "explanation": "Each step adds one more digit to the first number (1, 12, 123, 1234) and adds that count at the end. 1234 × 8 = 9872 and 9872 + 4 = 9876.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1234 × 8 + 4 = 9876"
+    }
+  ]
+}

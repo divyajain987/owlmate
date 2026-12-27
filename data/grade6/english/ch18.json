@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 18,
+    "chapter_title": "Change of Heart",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch18-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Characters",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What was Prabhat's main problem at the start of the story?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He could not play badminton."
+        },
+        {
+          "key": "B",
+          "text": "He was afraid of the coach."
+        },
+        {
+          "key": "C",
+          "text": "He could not bear to lose."
+        },
+        {
+          "key": "D",
+          "text": "He never played games."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "His parents, teachers and friends said he did not know how to accept defeat.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What did Prabhat do if he sensed he might lose a game?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He asked for help."
+        },
+        {
+          "key": "B",
+          "text": "He played harder."
+        },
+        {
+          "key": "C",
+          "text": "He changed the rules openly."
+        },
+        {
+          "key": "D",
+          "text": "He did not play it."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "He took part only when he was sure of winning.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who was the new student who was an excellent badminton player?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mario"
+        },
+        {
+          "key": "B",
+          "text": "Rama"
+        },
+        {
+          "key": "C",
+          "text": "Gajaraj"
+        },
+        {
+          "key": "D",
+          "text": "Surya"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Surya joined the school and was an excellent badminton player.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was special about the last Friday of every month?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The school held its yearly exams for everyone."
+        },
+        {
+          "key": "B",
+          "text": "The coach held friendly matches in the games period."
+        },
+        {
+          "key": "C",
+          "text": "There was a holiday for the whole school."
+        },
+        {
+          "key": "D",
+          "text": "The school went on a picnic to a park."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The coach conducted friendly matches on the last Friday of the month.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did Prabhat win the match against Surya?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He scored more points than Surya in the game."
+        },
+        {
+          "key": "B",
+          "text": "He cheated by changing the scoreboard."
+        },
+        {
+          "key": "C",
+          "text": "Surya was absent on the day of the match."
+        },
+        {
+          "key": "D",
+          "text": "The coach helped him to score more points."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Prabhat was keeping the score and changed the scoreboard while Surya was looking elsewhere.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why could Prabhat not sleep well that night?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He was afraid of what the coach would say."
+        },
+        {
+          "key": "B",
+          "text": "He did not feel as happy about winning as he usually did."
+        },
+        {
+          "key": "C",
+          "text": "He had lost the match to Surya."
+        },
+        {
+          "key": "D",
+          "text": "He was ill with a fever that night."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "He had won by cheating and did not feel as happy as before.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did Surya feel about losing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He was very angry and shouted at Prabhat."
+        },
+        {
+          "key": "B",
+          "text": "He cried and left the court."
+        },
+        {
+          "key": "C",
+          "text": "He refused to ever play badminton again."
+        },
+        {
+          "key": "D",
+          "text": "He did not mind and enjoyed the game."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Surya said, 'It's been fun. We should play again some other time.'",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What did Prabhat realise by watching Surya?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only the players who win are ever liked."
+        },
+        {
+          "key": "B",
+          "text": "Cheating always works if no one sees it."
+        },
+        {
+          "key": "C",
+          "text": "Enjoying the game matters more than winning."
+        },
+        {
+          "key": "D",
+          "text": "Basketball is an easier game than badminton."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "He saw that Surya enjoyed everything equally and needed no scoreboard.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The expression 'on the contrary' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "by mistake"
+        },
+        {
+          "key": "B",
+          "text": "after some time"
+        },
+        {
+          "key": "C",
+          "text": "in the same way"
+        },
+        {
+          "key": "D",
+          "text": "just the opposite"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The glossary gives 'just the opposite'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'hopeless' as used in the story means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "having no skill in something"
+        },
+        {
+          "key": "B",
+          "text": "being very lucky at every game"
+        },
+        {
+          "key": "C",
+          "text": "being very tall for one's age"
+        },
+        {
+          "key": "D",
+          "text": "feeling very sad about the match"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The glossary says hopeless means having no skill in something.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-111",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "What does 'sporting spirit' mean in this story?",
+      "options": [
+        {
+          "key": "A",
+          "text": "playing for the joy of it and accepting a win or a loss gracefully"
+        },
+        {
+          "key": "B",
+          "text": "avoiding matches that one may lose"
+        },
+        {
+          "key": "C",
+          "text": "always winning every game one plays"
+        },
+        {
+          "key": "D",
+          "text": "practising alone to become the best"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Other students said Prabhat had a great sporting spirit once he started enjoying games and no longer cared about losing.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-mcq-112",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "What shows that Prabhat's behaviour had changed at the end?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He asked Surya to leave the school."
+        },
+        {
+          "key": "B",
+          "text": "He stopped playing badminton altogether."
+        },
+        {
+          "key": "C",
+          "text": "He enjoyed hide and seek and joked while playing badminton."
+        },
+        {
+          "key": "D",
+          "text": "He kept the scoreboard at every match."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "He started joking, and felt sad when games ended, not worried about winning.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Prabhat was responsible for keeping the score in the match.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The story says he was given the responsibility of keeping the score.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Surya played badminton very seriously and did not smile.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Surya was relaxed, smiling and cracking jokes all the time.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch18-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 18,
+      "chapter_title": "Change of Heart",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Surya was good at basketball.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The story says he was so hopeless at it that he couldn't score a basket for ten minutes, yet he enjoyed it.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "science",
+    "chapter_no": 10,
+    "chapter_title": "Living Creatures: Exploring their Characteristics",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 21,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-sci-ch10-mcq-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Characteristics of living things",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these do all living things do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fly from one place to another"
+        },
+        {
+          "key": "B",
+          "text": "walk on the ground"
+        },
+        {
+          "key": "C",
+          "text": "make sounds to talk to each other"
+        },
+        {
+          "key": "D",
+          "text": "reproduce (make more of their own kind)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Living things grow, need food, respond to their surroundings, reproduce and eventually die.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Green plants make their own food using sunlight, water and ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hydrogen from the air"
+        },
+        {
+          "key": "B",
+          "text": "nitrogen from the air"
+        },
+        {
+          "key": "C",
+          "text": "oxygen from the air"
+        },
+        {
+          "key": "D",
+          "text": "carbon dioxide"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Plants take in carbon dioxide from the air through their leaves.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The process by which green plants make their food is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "germination"
+        },
+        {
+          "key": "B",
+          "text": "photosynthesis"
+        },
+        {
+          "key": "C",
+          "text": "digestion"
+        },
+        {
+          "key": "D",
+          "text": "respiration"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Photo means light, so photosynthesis is making food using light.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Response to stimuli",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The leaves of a touch-me-not plant fold when touched. This shows that plants ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "make their own food using sunlight"
+        },
+        {
+          "key": "B",
+          "text": "respond to their surroundings"
+        },
+        {
+          "key": "C",
+          "text": "reproduce only by making seeds"
+        },
+        {
+          "key": "D",
+          "text": "grow roots into the soil"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Living things respond to changes around them, which are called stimuli.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Adaptation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A cactus has thick stems that store water and spines instead of leaves. This is an ... to life in the desert.",
+      "options": [
+        {
+          "key": "A",
+          "text": "migration"
+        },
+        {
+          "key": "B",
+          "text": "germination"
+        },
+        {
+          "key": "C",
+          "text": "excretion"
+        },
+        {
+          "key": "D",
+          "text": "adaptation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Features that help a living thing survive in its habitat are adaptations.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Living and non-living",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is NOT a living thing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a pebble"
+        },
+        {
+          "key": "B",
+          "text": "a mushroom"
+        },
+        {
+          "key": "C",
+          "text": "an earthworm"
+        },
+        {
+          "key": "D",
+          "text": "a fern"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A pebble does not eat, grow, breathe or reproduce.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-tf-001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Seeds",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Seeds need water, air and a suitable temperature to germinate.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A seed begins to grow into a plant only when these conditions are right.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-tf-002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Food",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Only animals need food.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "All living things need food. Plants make their own, and animals get theirs by eating.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Breathing is a part of a process called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "respiration"
+        },
+        {
+          "key": "B",
+          "text": "germination"
+        },
+        {
+          "key": "C",
+          "text": "excretion"
+        },
+        {
+          "key": "D",
+          "text": "reproduction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Respiration is the process of taking in air and releasing it.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Tiny pores on the surface of leaves that help plants take air in and out are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "roots"
+        },
+        {
+          "key": "B",
+          "text": "stomata"
+        },
+        {
+          "key": "C",
+          "text": "veins"
+        },
+        {
+          "key": "D",
+          "text": "seeds"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Stomata help plants exchange air.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The removal of waste products from the body is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "excretion"
+        },
+        {
+          "key": "B",
+          "text": "respiration"
+        },
+        {
+          "key": "C",
+          "text": "reproduction"
+        },
+        {
+          "key": "D",
+          "text": "growth"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "All living beings remove waste products.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Anything that prompts a living being to respond is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "habitat"
+        },
+        {
+          "key": "B",
+          "text": "seed"
+        },
+        {
+          "key": "C",
+          "text": "pore"
+        },
+        {
+          "key": "D",
+          "text": "stimulus"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Light, touch and heat are examples of stimuli.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which tree has leaves that fold at night in response to a change in light?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the mango tree in the orchard"
+        },
+        {
+          "key": "B",
+          "text": "amla (Indian gooseberry)"
+        },
+        {
+          "key": "C",
+          "text": "the banyan tree near the road"
+        },
+        {
+          "key": "D",
+          "text": "the coconut tree near the sea"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The sleeping leaves of the amla tree are an example of a response to stimuli.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Producing new ones of one's own kind is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "reproduction"
+        },
+        {
+          "key": "B",
+          "text": "germination"
+        },
+        {
+          "key": "C",
+          "text": "respiration"
+        },
+        {
+          "key": "D",
+          "text": "excretion"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Living things reproduce to continue their kind.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the outer covering of a seed called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "embryo"
+        },
+        {
+          "key": "B",
+          "text": "seed coat"
+        },
+        {
+          "key": "C",
+          "text": "stalk"
+        },
+        {
+          "key": "D",
+          "text": "stem"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Water softens the seed coat and helps the embryo to develop.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-108",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why do the shoots bend towards a window when a plant gets light from only one side?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The roots pull the shoot towards it."
+        },
+        {
+          "key": "B",
+          "text": "The shoot grows in the direction of light."
+        },
+        {
+          "key": "C",
+          "text": "Gravity pushes the shoot sideways."
+        },
+        {
+          "key": "D",
+          "text": "The window attracts the shoot like a magnet."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A plant is sensitive to the direction of light and the shoot grows towards it.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-109",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who built the crescograph to record plant responses?",
+      "options": [
+        {
+          "key": "A",
+          "text": "C. V. Raman"
+        },
+        {
+          "key": "B",
+          "text": "J. C. Bose"
+        },
+        {
+          "key": "C",
+          "text": "Aryabhata"
+        },
+        {
+          "key": "D",
+          "text": "Anna Mani"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Jagadish Chandra Bose's crescograph recorded how plants respond to light, heat, electricity and gravity.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-110",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The jelly-like cluster of frog's eggs is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pupa"
+        },
+        {
+          "key": "B",
+          "text": "spawn"
+        },
+        {
+          "key": "C",
+          "text": "tadpole"
+        },
+        {
+          "key": "D",
+          "text": "froglet"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Eggs hatch into tadpoles that grow into froglets and then adult frogs.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-111",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Which is the correct order of a frog's life cycle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "adult → eggs (spawn) → froglet → tadpole"
+        },
+        {
+          "key": "B",
+          "text": "eggs (spawn) → tadpole → froglet → adult frog"
+        },
+        {
+          "key": "C",
+          "text": "froglet → tadpole → eggs (spawn) → adult frog"
+        },
+        {
+          "key": "D",
+          "text": "tadpole → eggs (spawn) → adult frog → froglet"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The tadpole gradually develops legs and becomes a froglet and then an adult.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Plants show some movements even though they do not move from place to place.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "For example, leaves of some plants fold in response to touch or light.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The entire process from seed to plant and then to the next generation of seeds is the life cycle of a plant.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "This is how the life cycle of a plant is defined.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

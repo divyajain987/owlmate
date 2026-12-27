@@ -1,0 +1,691 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 10,
+    "chapter_title": "Grassroots Democracy: Governance",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 20,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch10-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The government that works for the whole country is called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Village Panchayat"
+        },
+        {
+          "key": "B",
+          "text": "Local Government"
+        },
+        {
+          "key": "C",
+          "text": "State Government"
+        },
+        {
+          "key": "D",
+          "text": "Union Government"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Union Government, in Delhi, makes decisions that apply to the whole country.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "India has government at three levels: the Union, the State and the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "school level"
+        },
+        {
+          "key": "B",
+          "text": "religious level"
+        },
+        {
+          "key": "C",
+          "text": "international level"
+        },
+        {
+          "key": "D",
+          "text": "local level"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Local governments, such as panchayats and municipalities, look after villages and towns.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'Democracy' means rule by ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "rich people only"
+        },
+        {
+          "key": "B",
+          "text": "the army"
+        },
+        {
+          "key": "C",
+          "text": "the people"
+        },
+        {
+          "key": "D",
+          "text": "one king"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "In a democracy, people choose their own leaders and have a say in decisions.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Voting",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "At what age can an Indian citizen vote in elections?",
+      "options": [
+        {
+          "key": "A",
+          "text": "16"
+        },
+        {
+          "key": "B",
+          "text": "18"
+        },
+        {
+          "key": "C",
+          "text": "21"
+        },
+        {
+          "key": "D",
+          "text": "25"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Every citizen aged 18 or more has the right to vote.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The document that sets out how India is governed is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Constitution"
+        },
+        {
+          "key": "B",
+          "text": "Ramayana"
+        },
+        {
+          "key": "C",
+          "text": "atlas"
+        },
+        {
+          "key": "D",
+          "text": "census"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Constitution lists our rights and duties and the rules for the government.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Elections",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In a democracy, leaders are chosen through ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a lottery"
+        },
+        {
+          "key": "B",
+          "text": "birth into a certain family"
+        },
+        {
+          "key": "C",
+          "text": "a race"
+        },
+        {
+          "key": "D",
+          "text": "elections"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "People vote, and those with the most support are elected to govern for a fixed period.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Voting",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: In India, every adult citizen has the right to vote.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "This is called universal adult franchise.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: The Constitution of India was adopted in 1947.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It was adopted on 26 November 1949 and came into force on 26 January 1950. India became independent in 1947.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The process of taking decisions, organising society's life with rules and ensuring they are followed is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "governance"
+        },
+        {
+          "key": "B",
+          "text": "democracy"
+        },
+        {
+          "key": "C",
+          "text": "citizenship"
+        },
+        {
+          "key": "D",
+          "text": "election"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The system or group that makes the rules and ensures they are followed is called a government.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Some of the more important rules are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "slogans"
+        },
+        {
+          "key": "B",
+          "text": "laws"
+        },
+        {
+          "key": "C",
+          "text": "fines"
+        },
+        {
+          "key": "D",
+          "text": "tests"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Governments pass new laws, for example against cybercrime.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which organ of the government makes new laws?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the judiciary"
+        },
+        {
+          "key": "B",
+          "text": "the legislature"
+        },
+        {
+          "key": "C",
+          "text": "the executive"
+        },
+        {
+          "key": "D",
+          "text": "the police"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The executive implements laws.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which organ of the government implements (executes) the laws?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the voters"
+        },
+        {
+          "key": "B",
+          "text": "the executive"
+        },
+        {
+          "key": "C",
+          "text": "the legislature"
+        },
+        {
+          "key": "D",
+          "text": "the judiciary"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The judiciary interprets laws and settles disputes.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The three organs of government are kept separate. This is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "separation of powers"
+        },
+        {
+          "key": "B",
+          "text": "balance of trade"
+        },
+        {
+          "key": "C",
+          "text": "division of land"
+        },
+        {
+          "key": "D",
+          "text": "federalism only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Each organ can check the others and restore balance if one acts beyond its role.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the motto of the Government of India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vasudhaiva Kutumbakam"
+        },
+        {
+          "key": "B",
+          "text": "Sarve Bhavantu Sukhinah"
+        },
+        {
+          "key": "C",
+          "text": "Jai Hind"
+        },
+        {
+          "key": "D",
+          "text": "Satyameva Jayate"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It means 'Truth alone triumphs'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'democracy' comes from Greek words meaning ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "'land' and 'water' from the old Greek"
+        },
+        {
+          "key": "B",
+          "text": "'war' and 'peace' from the old Greek"
+        },
+        {
+          "key": "C",
+          "text": "'people' and 'rule/power'"
+        },
+        {
+          "key": "D",
+          "text": "'king' and 'law' from the old Greek"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'Dēmos' means people and 'kratos' means rule or power.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-108",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are elected members at the State level called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Collectors, who run a district"
+        },
+        {
+          "key": "B",
+          "text": "Governors, who head a State"
+        },
+        {
+          "key": "C",
+          "text": "Members of Legislative Assembly (MLAs)"
+        },
+        {
+          "key": "D",
+          "text": "Members of Parliament (MPs)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "At the national level they are called Members of Parliament (MPs).",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-109",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "India is a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "monarchy"
+        },
+        {
+          "key": "B",
+          "text": "dictatorship"
+        },
+        {
+          "key": "C",
+          "text": "direct democracy only"
+        },
+        {
+          "key": "D",
+          "text": "representative democracy"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "People vote for representatives who sit in the assemblies.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-110",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "When a class decides by raising hands for an option, this is an example of ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the judiciary"
+        },
+        {
+          "key": "B",
+          "text": "direct democracy"
+        },
+        {
+          "key": "C",
+          "text": "monarchy"
+        },
+        {
+          "key": "D",
+          "text": "representative democracy"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A decision is taken by the option with the larger number of raised hands.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-111",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "If a massive flood affects vast areas, which government may help with relief supplies and the army?",
+      "options": [
+        {
+          "key": "A",
+          "text": "only the Gram Sabha"
+        },
+        {
+          "key": "B",
+          "text": "only a private company"
+        },
+        {
+          "key": "C",
+          "text": "only the school"
+        },
+        {
+          "key": "D",
+          "text": "the Central Government"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A smaller flood is handled locally, and a larger one by the State Government.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The President of India is the actual executive head, according to the chapter.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The book says the President and the Governor are not the actual executive heads.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

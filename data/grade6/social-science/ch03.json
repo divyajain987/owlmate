@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 3,
+    "chapter_title": "Landforms and Life",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 23,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch03-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which mountain range lies along the north of India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Vindhyas"
+        },
+        {
+          "key": "B",
+          "text": "the Himalayas"
+        },
+        {
+          "key": "C",
+          "text": "the Western Ghats"
+        },
+        {
+          "key": "D",
+          "text": "the Aravallis"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Himalayas are the highest mountain range in the world.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plateaus",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A flat, raised area of land with steep sides is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "plateau"
+        },
+        {
+          "key": "B",
+          "text": "delta"
+        },
+        {
+          "key": "C",
+          "text": "plain"
+        },
+        {
+          "key": "D",
+          "text": "valley"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A plateau is a table-like highland. Plains are low, flat lands.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plateaus",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a plateau in peninsular India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Indo-Gangetic Plain"
+        },
+        {
+          "key": "B",
+          "text": "the Himalayas"
+        },
+        {
+          "key": "C",
+          "text": "the Thar Desert"
+        },
+        {
+          "key": "D",
+          "text": "the Deccan Plateau"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Deccan Plateau covers much of southern India.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "River plains are good for farming because ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "they are covered in snow"
+        },
+        {
+          "key": "B",
+          "text": "it never rains in them at all"
+        },
+        {
+          "key": "C",
+          "text": "the land is high and rocky"
+        },
+        {
+          "key": "D",
+          "text": "rivers bring fertile soil"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Rivers carry soil from the mountains and spread it over the plains, making them very fertile.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Deltas",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The triangle-shaped land formed where a river meets the sea is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "delta"
+        },
+        {
+          "key": "B",
+          "text": "island"
+        },
+        {
+          "key": "C",
+          "text": "plateau"
+        },
+        {
+          "key": "D",
+          "text": "peninsula"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A river drops soil as it slows near the sea, which builds up a delta. The Sundarbans is one.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Deserts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "In which part of India is the Thar Desert?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the west (Rajasthan)"
+        },
+        {
+          "key": "B",
+          "text": "the north-east, in Assam"
+        },
+        {
+          "key": "C",
+          "text": "the far south, in Tamil Nadu"
+        },
+        {
+          "key": "D",
+          "text": "the east coast, in Odisha"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Most of the Thar Desert lies in Rajasthan.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Life and landforms",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Life in the mountains is exactly the same as life in the plains.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Landforms shape how people live: the food they grow, their houses, clothes and work.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Rivers",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Rivers carry soil and deposit it to form fertile plains.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Indo-Gangetic Plain was formed in this way by the Indus, Ganga and Brahmaputra.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A physical feature on the surface of the Earth is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "latitude"
+        },
+        {
+          "key": "B",
+          "text": "continent"
+        },
+        {
+          "key": "C",
+          "text": "landform"
+        },
+        {
+          "key": "D",
+          "text": "landmark"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Landforms take shape over millions of years and have a significant connection with life.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which description fits a mountain?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a long coastal strip beside the sea"
+        },
+        {
+          "key": "B",
+          "text": "a wide river valley with fertile soil"
+        },
+        {
+          "key": "C",
+          "text": "a broad base, steep slopes and a narrow summit"
+        },
+        {
+          "key": "D",
+          "text": "a flat top with gentle slopes all round"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Hills have lower height, less steep slopes and rounded tops.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the height of Mount Everest?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4,848 m"
+        },
+        {
+          "key": "B",
+          "text": "8,848 m"
+        },
+        {
+          "key": "C",
+          "text": "10,000 m"
+        },
+        {
+          "key": "D",
+          "text": "6,000 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Mount Everest is the highest mountain in the world.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do Tibetans call Mount Everest?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aconcagua"
+        },
+        {
+          "key": "B",
+          "text": "Kilimanjaro"
+        },
+        {
+          "key": "C",
+          "text": "Chomolungma"
+        },
+        {
+          "key": "D",
+          "text": "Kanchenjunga"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It means 'Mother Goddess of the World'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which mountain is in Africa and is not part of any range?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mount Aconcagua"
+        },
+        {
+          "key": "B",
+          "text": "Kanchenjunga"
+        },
+        {
+          "key": "C",
+          "text": "Mount Kilimanjaro"
+        },
+        {
+          "key": "D",
+          "text": "Mont Blanc"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It is an isolated mountain in eastern Africa.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the highest peak of the Andes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kanchenjunga"
+        },
+        {
+          "key": "B",
+          "text": "Mount Aconcagua"
+        },
+        {
+          "key": "C",
+          "text": "Mount Everest"
+        },
+        {
+          "key": "D",
+          "text": "Mont Blanc"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Mont Blanc is the highest mountain of the Alps.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a plateau?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a very low and wet land near a river"
+        },
+        {
+          "key": "B",
+          "text": "a small piece of land inside the sea"
+        },
+        {
+          "key": "C",
+          "text": "a raised landform with a more or less flat surface and some steep sides"
+        },
+        {
+          "key": "D",
+          "text": "a long narrow valley between two hills"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Plateaus rise from the surrounding land.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-108",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the largest and highest plateau in the world?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Cherrapunji Plateau"
+        },
+        {
+          "key": "B",
+          "text": "the Deccan Plateau"
+        },
+        {
+          "key": "C",
+          "text": "the Tibetan Plateau"
+        },
+        {
+          "key": "D",
+          "text": "the Chhota Nagpur Plateau"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Deccan Plateau is one of the oldest, formed by volcanic activity.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-109",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are plateaus called 'storehouses of minerals'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are rich in mineral deposits, so mining is a major activity."
+        },
+        {
+          "key": "B",
+          "text": "They store a lot of grain for the whole country."
+        },
+        {
+          "key": "C",
+          "text": "They are always very cold in all seasons."
+        },
+        {
+          "key": "D",
+          "text": "They hold large lakes full of fresh water."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Many of the world's largest mines are found on plateaus.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-110",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are plains ideal for farming?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They have rocky soil that is hard to dig."
+        },
+        {
+          "key": "B",
+          "text": "Rivers deposit sediments that make the land fertile."
+        },
+        {
+          "key": "C",
+          "text": "They are very steep and cold throughout the year."
+        },
+        {
+          "key": "D",
+          "text": "They are always covered with snow."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Floodplains are formed from sediments of rock, sand and silt carried by rivers.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-111",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why did the first civilisations develop around rivers in plains?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The land was fertile and rivers helped farming and travel."
+        },
+        {
+          "key": "B",
+          "text": "Rivers were easy to cross by walking."
+        },
+        {
+          "key": "C",
+          "text": "There were no mountains anywhere nearby."
+        },
+        {
+          "key": "D",
+          "text": "People disliked living near the forests."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Plains have a gentle slope, so river navigation is easy and supports many activities.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-112",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the Ganga's length, according to the book?",
+      "options": [
+        {
+          "key": "A",
+          "text": "nearly 2,500 km"
+        },
+        {
+          "key": "B",
+          "text": "nearly 25 km"
+        },
+        {
+          "key": "C",
+          "text": "nearly 250 km"
+        },
+        {
+          "key": "D",
+          "text": "nearly 25,000 km"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Ganga has numerous tributaries.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Hills are usually lower and less steep than mountains.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Hills have lower height, less steep slopes and rounded tops.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Herding is often preferred to agriculture in many mountainous regions.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Regular farming can only be practised in some valleys.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-tf-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Jog Falls is on the Sharavati River in the Western Ghats.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Waterfalls occur where rivers fall from plateaus.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

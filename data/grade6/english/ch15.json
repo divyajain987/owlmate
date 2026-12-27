@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 15,
+    "chapter_title": "Neem Baba",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch15-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who is the neem tree called by Amber in the lesson?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nimb Dada"
+        },
+        {
+          "key": "B",
+          "text": "Arishta Maa"
+        },
+        {
+          "key": "C",
+          "text": "Neem Baba"
+        },
+        {
+          "key": "D",
+          "text": "Baba Neem Ji"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Neem Baba told Amber to call him 'Neem Baba'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a Sanskrit name for the neem tree mentioned in the lesson?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Leemba"
+        },
+        {
+          "key": "B",
+          "text": "Arishta"
+        },
+        {
+          "key": "C",
+          "text": "Nimori"
+        },
+        {
+          "key": "D",
+          "text": "Neem"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Arishta means 'the one who cures diseases'. The name 'Neem' was given by the Iranians.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who gave the tree the name 'Neem'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Iranians"
+        },
+        {
+          "key": "B",
+          "text": "the Chinese"
+        },
+        {
+          "key": "C",
+          "text": "the Romans"
+        },
+        {
+          "key": "D",
+          "text": "the Greeks"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The lesson says the name 'Neem' was given by the Iranians.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What did Amber's doctor ask them to put on her brother's bed when he had measles?",
+      "options": [
+        {
+          "key": "A",
+          "text": "banana leaves"
+        },
+        {
+          "key": "B",
+          "text": "neem leaves"
+        },
+        {
+          "key": "C",
+          "text": "rose petals"
+        },
+        {
+          "key": "D",
+          "text": "tulsi leaves"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Neem leaves have chemical properties that destroy germs and give comfort from itching.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Uses",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How does neem help farmers?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It attracts many birds to the fields at once."
+        },
+        {
+          "key": "B",
+          "text": "It makes crops grow without any water."
+        },
+        {
+          "key": "C",
+          "text": "It makes the soil of the field very salty."
+        },
+        {
+          "key": "D",
+          "text": "Neem seed powder in water keeps locusts and many insects away from crops."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Neem seed powder mixed in water and sprayed keeps locusts off, and in rice fields it stops mosquito breeding.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Uses",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why can neem seed powder be put into stagnant water around homes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It makes the stagnant water taste sweet."
+        },
+        {
+          "key": "B",
+          "text": "It makes the stagnant water start to flow."
+        },
+        {
+          "key": "C",
+          "text": "It cools the stagnant water around homes."
+        },
+        {
+          "key": "D",
+          "text": "It stops mosquitoes from breeding."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Stagnant water means water that is not flowing, where mosquitoes breed. Neem stops this.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Uses",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Furniture made from neem wood is not eaten by ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "termites"
+        },
+        {
+          "key": "B",
+          "text": "bees"
+        },
+        {
+          "key": "C",
+          "text": "locusts"
+        },
+        {
+          "key": "D",
+          "text": "mosquitoes"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The lesson says furniture made from neem wood is not eaten by termites.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Uses",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is a daily-life use of neem listed in the lesson?",
+      "options": [
+        {
+          "key": "A",
+          "text": "making soaps and toothpaste from neem oil"
+        },
+        {
+          "key": "B",
+          "text": "making plastic bottles for drinking water"
+        },
+        {
+          "key": "C",
+          "text": "making glass for windows and doors"
+        },
+        {
+          "key": "D",
+          "text": "making cloth for shirts and sarees"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The lesson says neem oil is used to make soaps and toothpaste.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the lesson, 'stagnant' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "very deep"
+        },
+        {
+          "key": "B",
+          "text": "not flowing"
+        },
+        {
+          "key": "C",
+          "text": "very hot"
+        },
+        {
+          "key": "D",
+          "text": "very clean"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The glossary says stagnant means not flowing.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'Cost-effective' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a good outcome with the least amount of resources"
+        },
+        {
+          "key": "B",
+          "text": "made and sold only in a shop"
+        },
+        {
+          "key": "C",
+          "text": "very expensive and hard to afford"
+        },
+        {
+          "key": "D",
+          "text": "useful only during the winter season"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The glossary gives this meaning.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-111",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why does Neem Baba say that remedies should be used only by trained people?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Medicines work only if taken at night."
+        },
+        {
+          "key": "B",
+          "text": "Only doctors are able to see neem trees."
+        },
+        {
+          "key": "C",
+          "text": "Neem is a poison that harms people."
+        },
+        {
+          "key": "D",
+          "text": "Using medicines without proper knowledge can be unsafe."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "He warns that the remedies should be used only by people who are well trained and experienced.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-mcq-112",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "What does Neem Baba mean by 'we become well known for what we do'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trees should become famous like film stars."
+        },
+        {
+          "key": "B",
+          "text": "Only the very old trees are known to people."
+        },
+        {
+          "key": "C",
+          "text": "People know us because we are useful to them."
+        },
+        {
+          "key": "D",
+          "text": "Names are given to trees at birth only."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "He says people find the neem useful and that is why they know it.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The neem tree is found only in India.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The neem family is found in many Asian and African countries and even some parts of America.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Uses",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Neem leaves, bark, flowers, fruits and roots can all be used to make medicines.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Neem Baba says all these parts can be used to make medicines for many diseases.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch15-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 15,
+      "chapter_title": "Neem Baba",
+      "sub_topic": "Uses",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Neem purifies the air.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The lesson says neem also purifies the air.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

@@ -27,6 +27,12 @@ home tutor would. Parents get a live dashboard showing where their child is stru
 
 ---
 
+## Run it on this Mac (current)
+
+OwlMate is **local-first** for now: one Python process, SQLite and the JSON question bank, all on one Mac.
+Run `desktop/start.sh` (see [desktop/README.md](desktop/README.md)), and [docs/blueprint/phases.md](docs/blueprint/phases.md)
+for the plan. The cloud services and AWS deploys below are parked until more than one login is needed.
+
 ## Repositories
 
 OwlMate is a set of independently deployable services. **This repo** holds the architecture docs,

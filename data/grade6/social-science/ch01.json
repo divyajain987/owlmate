@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 1,
+    "chapter_title": "Locating Places on the Earth",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch01-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The imaginary line that divides the Earth into the Northern and Southern Hemispheres is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Prime Meridian"
+        },
+        {
+          "key": "B",
+          "text": "Tropic of Capricorn"
+        },
+        {
+          "key": "C",
+          "text": "Equator"
+        },
+        {
+          "key": "D",
+          "text": "Tropic of Cancer"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Equator is the line of 0° latitude, halfway between the North and South Poles.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the latitude of the Equator?",
+      "options": [
+        {
+          "key": "A",
+          "text": "90° N"
+        },
+        {
+          "key": "B",
+          "text": "0°"
+        },
+        {
+          "key": "C",
+          "text": "66½° N"
+        },
+        {
+          "key": "D",
+          "text": "23½° N"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Equator is 0°. The North Pole is 90° N.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Prime Meridian (0° longitude) passes through the town of ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cairo"
+        },
+        {
+          "key": "B",
+          "text": "New York"
+        },
+        {
+          "key": "C",
+          "text": "Delhi"
+        },
+        {
+          "key": "D",
+          "text": "Greenwich"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Greenwich, near London, was chosen as the starting line for measuring longitude, and it divides the Earth into the Eastern and Western Hemispheres.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "India's location",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which line of latitude passes through the middle of India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Tropic of Cancer"
+        },
+        {
+          "key": "B",
+          "text": "the Tropic of Capricorn"
+        },
+        {
+          "key": "C",
+          "text": "the Arctic Circle"
+        },
+        {
+          "key": "D",
+          "text": "the Equator"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Tropic of Cancer (23½° N) passes through eight states of India, including Gujarat, Madhya Pradesh and West Bengal.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Indian Standard Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Indian Standard Time is based on the longitude of ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0°"
+        },
+        {
+          "key": "B",
+          "text": "90° E"
+        },
+        {
+          "key": "C",
+          "text": "82½° E"
+        },
+        {
+          "key": "D",
+          "text": "60° E"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "This line passes near Prayagraj (Allahabad) in Uttar Pradesh and is used for the whole country.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Lines of longitude are also called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "equators"
+        },
+        {
+          "key": "B",
+          "text": "tropics"
+        },
+        {
+          "key": "C",
+          "text": "meridians"
+        },
+        {
+          "key": "D",
+          "text": "parallels"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lines of latitude are called parallels, and lines of longitude are called meridians.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Globes and maps",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A globe shows the shape of the Earth better than a flat map does.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A globe is a model of the Earth, so it avoids the stretching that happens when a round Earth is drawn flat.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "True or False: Lines of latitude meet at the North and South Poles.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lines of latitude are parallel and never meet. It is the lines of longitude that meet at the poles.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A map is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a list of towns and cities in a state"
+        },
+        {
+          "key": "B",
+          "text": "a type of globe that can be flattened"
+        },
+        {
+          "key": "C",
+          "text": "a photograph of the sky taken at night"
+        },
+        {
+          "key": "D",
+          "text": "a representation or drawing of an area"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A map can show a small area like a village or a large area like the whole world.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "On a map the scale shows that a 2.5 cm ruler stands for 500 km on the ground. What does this tell us?",
+      "options": [
+        {
+          "key": "A",
+          "text": "how distances on the map relate to real distances"
+        },
+        {
+          "key": "B",
+          "text": "which way is north on the ground"
+        },
+        {
+          "key": "C",
+          "text": "how tall the mountains in the area are"
+        },
+        {
+          "key": "D",
+          "text": "what the weather is like in the area"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The scale is the relation between map distance and ground distance.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The four main directions (north, south, east, west) are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "cardinal directions"
+        },
+        {
+          "key": "B",
+          "text": "the symbols of a map and its legend"
+        },
+        {
+          "key": "C",
+          "text": "landmarks such as hills and rivers"
+        },
+        {
+          "key": "D",
+          "text": "latitudes drawn across a globe"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The text calls them cardinal directions, or cardinal points.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do maps use symbols?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To hide the real places on the map."
+        },
+        {
+          "key": "B",
+          "text": "To make the map colourful and attractive only."
+        },
+        {
+          "key": "C",
+          "text": "To replace the scale of the map."
+        },
+        {
+          "key": "D",
+          "text": "To show many details in the limited space of a map."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Symbols represent railway stations, schools, rivers, forests and more in a small space.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which three components of a map are mentioned as helping us read it?",
+      "options": [
+        {
+          "key": "A",
+          "text": "colours, sizes and fonts"
+        },
+        {
+          "key": "B",
+          "text": "name, age and place"
+        },
+        {
+          "key": "C",
+          "text": "rivers, lakes and seas"
+        },
+        {
+          "key": "D",
+          "text": "scale, symbols and directions"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The book discusses the map's components including scale, symbols and directions.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who wrote that the globe of the Earth is spherical (about 500 CE)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Varahamihira"
+        },
+        {
+          "key": "B",
+          "text": "Kālidāsa"
+        },
+        {
+          "key": "C",
+          "text": "Āryabhaṭa"
+        },
+        {
+          "key": "D",
+          "text": "Patanjali"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The chapter begins with a quotation from Āryabhaṭa about 500 CE.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch01-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A map can show a small area such as a village or a very large area such as the whole world.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A map can show any area, small or large.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch01-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Symbols on a map need a key or legend to be understood.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A legend or key explains what each symbol stands for.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

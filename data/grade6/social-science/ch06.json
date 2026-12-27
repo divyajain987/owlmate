@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 6,
+    "chapter_title": "The Beginnings of Indian Civilisation",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch06-mcq-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan civilisation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Harappan civilisation grew up in the valley of the river ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Indus"
+        },
+        {
+          "key": "B",
+          "text": "Narmada"
+        },
+        {
+          "key": "C",
+          "text": "Brahmaputra"
+        },
+        {
+          "key": "D",
+          "text": "Ganga"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It is also called the Indus Valley Civilisation.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these was a city of the Harappan civilisation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ujjain"
+        },
+        {
+          "key": "B",
+          "text": "Pataliputra"
+        },
+        {
+          "key": "C",
+          "text": "Mohenjo-daro"
+        },
+        {
+          "key": "D",
+          "text": "Hastinapur"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Harappa and Mohenjo-daro were two of the biggest Harappan cities.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Harappan cities were famous for their ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a lack of houses for the common people"
+        },
+        {
+          "key": "B",
+          "text": "palaces built entirely of wood"
+        },
+        {
+          "key": "C",
+          "text": "winding, unplanned lanes and no drains"
+        },
+        {
+          "key": "D",
+          "text": "well-planned streets and drains"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Many houses had bathrooms linked to covered drains along the streets.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan sites",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which Harappan site in Gujarat is known for its dockyard?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lothal"
+        },
+        {
+          "key": "B",
+          "text": "Rakhigarhi"
+        },
+        {
+          "key": "C",
+          "text": "Kalibangan"
+        },
+        {
+          "key": "D",
+          "text": "Harappa"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lothal had a large structure thought to be a dockyard for ships.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan sites",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Great Bath was found at ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kalibangan"
+        },
+        {
+          "key": "B",
+          "text": "Dholavira"
+        },
+        {
+          "key": "C",
+          "text": "Mohenjo-daro"
+        },
+        {
+          "key": "D",
+          "text": "Lothal"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Great Bath is a large, brick-lined pool that may have been used for special ceremonies.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan crafts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Harappans made small stone objects with animal pictures and signs on them. These are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bells"
+        },
+        {
+          "key": "B",
+          "text": "seals"
+        },
+        {
+          "key": "C",
+          "text": "coins"
+        },
+        {
+          "key": "D",
+          "text": "scrolls"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Seals were probably used to mark goods in trade.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-tf-001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan script",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The Harappan script has been fully read and understood.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nobody has yet been able to decipher it, so we learn about the Harappans mostly from what they left behind.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-tf-002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan trade",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Harappan people traded with faraway lands such as Mesopotamia.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Archaeologists found Harappan seals and beads in Mesopotamia.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Indus–Sarasvatī civilisation existed from about ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1000 to 500 CE"
+        },
+        {
+          "key": "B",
+          "text": "2600 to 1900 BCE"
+        },
+        {
+          "key": "C",
+          "text": "600 to 100 BCE"
+        },
+        {
+          "key": "D",
+          "text": "100 BCE to 100 CE"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "This is shown on the timeline in the chapter.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In which region did a civilisation begin about 6,000 years ago, according to the book?",
+      "options": [
+        {
+          "key": "A",
+          "text": "North America, near the great lakes"
+        },
+        {
+          "key": "B",
+          "text": "Australia, near the eastern coast"
+        },
+        {
+          "key": "C",
+          "text": "Mesopotamia (modern Iraq and Syria)"
+        },
+        {
+          "key": "D",
+          "text": "Antarctica, near the South Pole"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Egypt's civilisation followed a few centuries later.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which Indian site is mentioned for a stone gamesboard of the Indus civilisation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kolkata"
+        },
+        {
+          "key": "B",
+          "text": "Delhi"
+        },
+        {
+          "key": "C",
+          "text": "Mumbai"
+        },
+        {
+          "key": "D",
+          "text": "Dholavira"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A gamesboard engraved on a stone, about 25 cm long, was found at Dholavira.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "One reason for the decline of the Indus–Sarasvatī cities was ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the spread of a new language"
+        },
+        {
+          "key": "B",
+          "text": "too much rainfall that caused floods"
+        },
+        {
+          "key": "C",
+          "text": "climate change causing reduced rainfall"
+        },
+        {
+          "key": "D",
+          "text": "the discovery of coal in the region"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The book mentions a climatic change that caused a drier phase.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'tributary' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a canal that is used by ships"
+        },
+        {
+          "key": "B",
+          "text": "a river that joins a larger river"
+        },
+        {
+          "key": "C",
+          "text": "a very big lake in the mountains"
+        },
+        {
+          "key": "D",
+          "text": "a mountain peak covered with snow"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "For instance, the Yamuna is a tributary of the Ganga.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'elite' here refers to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the higher layers of society such as rulers and officials"
+        },
+        {
+          "key": "B",
+          "text": "farmers and workers of the villages"
+        },
+        {
+          "key": "C",
+          "text": "foreign traders who visited the cities"
+        },
+        {
+          "key": "D",
+          "text": "the poorest people of the cities"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The book's glossary defines it this way.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch06-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The story of Indian civilisation in this chapter begins in the northwest of the subcontinent.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The text says the northwest region is where the story begins.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}
