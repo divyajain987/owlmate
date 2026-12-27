@@ -551,6 +551,30 @@ MIGRATIONS = [
     );
     CREATE INDEX reward_claims_student ON reward_claims(student_id, status);
     """,
+    # v17: notices for parents (a child asked for a treat). The table is rebuilt to allow the new recipient and kind.
+    """
+    ALTER TABLE notices RENAME TO notices_old;
+    DROP INDEX notices_inbox;
+    CREATE TABLE notices (
+        id         INTEGER PRIMARY KEY,
+        recipient  TEXT NOT NULL CHECK (recipient IN ('admin', 'child', 'parent')),
+        student_id INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        parent_id  INTEGER REFERENCES parents(id) ON DELETE CASCADE,
+        kind       TEXT NOT NULL CHECK (kind IN ('report_received', 'report_sent', 'report_decided', 'treat_asked')),
+        report_id  INTEGER REFERENCES question_feedback(id) ON DELETE CASCADE,
+        claim_id   INTEGER,
+        title      TEXT NOT NULL,
+        body       TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        read_at    TEXT,
+        emailed_at TEXT
+    );
+    INSERT INTO notices (id, recipient, student_id, kind, report_id, title, body, created_at, read_at, emailed_at)
+        SELECT id, recipient, student_id, kind, report_id, title, body, created_at, read_at, emailed_at FROM notices_old;
+    DROP TABLE notices_old;
+    CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
+    CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
+    """,
 ]
 
 

@@ -249,3 +249,58 @@ def test_a_report_the_owner_accepts_earns_two_stars(client, admin):
 def test_a_report_the_owner_rejects_earns_nothing(client, admin):
     report_and_decide(client, admin, "g6-ss-ch01-mcq-002", "rejected")
     assert client.get("/api/rewards").json()["balance"] == 0
+
+
+# ---- telling the parent ---------------------------------------------------------------------------
+
+def test_a_childs_treat_request_notifies_the_parent_in_the_bell_and_by_email(parent, client, settings, mailer):
+    t = parent.post("/api/parent/rewards/treats", json={"title": "Ice cream trip", "cost": 50}).json()
+    child_id = parent.get("/api/parent/children").json()[0]["id"]
+    give_stars(settings, child_id, 70)
+    mailer.sent.clear()
+    claim = client.post(f"/api/rewards/treats/{t['id']}/ask").json()
+    [n] = parent.get("/api/notices").json()
+    assert n["kind"] == "treat_asked" and "Aarav would like" in n["title"] and "Ice cream trip" in n["body"] and "70 stars" in n["body"]
+    [(to, subject, body)] = mailer.sent
+    assert to == "priya@example.com" and "Ice cream trip" in subject and "/parent/rewards/" in body
+    assert client.get("/api/notices").json() == []  # the child isn't shown the parent's notice
+
+    # deciding closes the notice
+    parent.post(f"/api/parent/rewards/claims/{claim['id']}", json={"decision": "given"})
+    assert parent.get("/api/notices").json() == []
+
+
+def test_cancelling_a_request_takes_the_parents_notice_away(parent, client, settings):
+    t = parent.post("/api/parent/rewards/treats", json={"title": "Extra story", "cost": 10}).json()
+    give_stars(settings, parent.get("/api/parent/children").json()[0]["id"], 30)
+    c = client.post(f"/api/rewards/treats/{t['id']}/ask").json()
+    assert len(parent.get("/api/notices").json()) == 1
+    client.delete(f"/api/rewards/claims/{c['id']}")
+    assert parent.get("/api/notices").json() == []
+
+
+def test_a_failing_mailbox_never_blocks_the_childs_request(parent, client, settings, mailer):
+    t = parent.post("/api/parent/rewards/treats", json={"title": "Film night", "cost": 5}).json()
+    give_stars(settings, parent.get("/api/parent/children").json()[0]["id"], 30)
+    mailer.sent.clear()
+    mailer.fail = True
+    assert client.post(f"/api/rewards/treats/{t['id']}/ask").status_code == 201
+    assert len(parent.get("/api/notices").json()) == 1 and mailer.sent == []
+
+
+def test_another_family_does_not_see_the_notice(app, mailer, parent, client, settings):
+    t = parent.post("/api/parent/rewards/treats", json={"title": "Ice cream", "cost": 5}).json()
+    give_stars(settings, parent.get("/api/parent/children").json()[0]["id"], 30)
+    client.post(f"/api/rewards/treats/{t['id']}/ask")
+    other = TestClient(app)
+    sign_up(other, mailer, email="other@example.com")
+    assert other.get("/api/notices").json() == []
+
+
+def test_a_parent_who_turned_email_reminders_off_gets_only_the_bell(parent, client, settings, mailer):
+    assert parent.patch("/api/parent/notifications", json={"phone": "", "notify_email": False, "notify_whatsapp": False}).status_code == 200
+    t = parent.post("/api/parent/rewards/treats", json={"title": "Film night", "cost": 5}).json()
+    give_stars(settings, parent.get("/api/parent/children").json()[0]["id"], 30)
+    mailer.sent.clear()
+    client.post(f"/api/rewards/treats/{t['id']}/ask")
+    assert len(parent.get("/api/notices").json()) == 1 and mailer.sent == []

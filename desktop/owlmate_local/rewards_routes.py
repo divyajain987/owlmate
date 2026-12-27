@@ -32,7 +32,7 @@ class DecideIn(BaseModel):
 
 def register(
     app: FastAPI, *, settings: Any, current_child: Callable[..., sqlite3.Row], current_parent: Callable[..., sqlite3.Row],
-    child_of: Callable[..., sqlite3.Row], today: Callable[[], date],
+    child_of: Callable[..., sqlite3.Row], today: Callable[[], date], notify_parent: Callable[..., None],
 ) -> None:
     def treat_view(r: sqlite3.Row, available: int | None = None, pending: set[int] | None = None) -> dict[str, Any]:
         out = {"id": r["id"], "title": r["title"], "cost": r["cost"], "active": bool(r["active"]), "student_id": r["student_id"]}
@@ -83,6 +83,11 @@ def register(
             cur = conn.execute(
                 "INSERT INTO reward_claims (student_id, item_id, title, cost, status, created_at) VALUES (?, ?, ?, ?, 'requested', ?)",
                 (student["id"], item_id, item["title"], item["cost"], db.now()))
+            stars = rewards.totals(conn, student["id"])["balance"]
+            notify_parent(
+                conn, student["parent_id"], "treat_asked", f"{student['first_name']} would like “{item['title']}”",
+                f"{student['first_name']} asked for “{item['title']}” ({item['cost']} stars) and has {stars} stars. "
+                "Open Rewards to give it, or say not today. The stars stay held until you decide.", claim_id=cur.lastrowid)
             return claim_view(conn.execute("SELECT * FROM reward_claims WHERE id = ?", (cur.lastrowid,)).fetchone())
 
     @app.delete("/api/rewards/claims/{claim_id}", status_code=204)
@@ -93,6 +98,7 @@ def register(
                 (db.now(), claim_id, student["id"])).rowcount
             if not n:
                 raise HTTPException(404, "No such request")
+            conn.execute("UPDATE notices SET read_at = COALESCE(read_at, ?) WHERE claim_id = ? AND kind = 'treat_asked'", (db.now(), claim_id))
 
     # ---- the parent -------------------------------------------------------------------------------
 
@@ -173,4 +179,5 @@ def register(
                 rewards.add_event(conn, c["student_id"], "spent", -c["cost"], str(claim_id), today().isoformat(), now)
             conn.execute("UPDATE reward_claims SET status = ?, note = ?, decided_at = ? WHERE id = ?",
                          (body.decision, body.note.strip() or None, now, claim_id))
+            conn.execute("UPDATE notices SET read_at = COALESCE(read_at, ?) WHERE claim_id = ? AND kind = 'treat_asked'", (now, claim_id))
             return claim_view(conn.execute("SELECT * FROM reward_claims WHERE id = ?", (claim_id,)).fetchone())

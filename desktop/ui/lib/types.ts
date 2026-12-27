@@ -225,7 +225,7 @@ export interface ReportContext {
 
 export interface NoticeItem {
   id: number;
-  kind: "report_received" | "report_sent" | "report_decided";
+  kind: "report_received" | "report_sent" | "report_decided" | "treat_asked";
   title: string;
   body: string;
   report_id: number | null;

@@ -210,7 +210,8 @@ question, so there is nothing to gain from guessing or clicking through:
 
 A parent adds treats on their **Rewards** page (for one child or all), sees what each child has, and presses **Given**
 once they have given the treat; only then are the stars spent. A child's request holds those stars until the parent
-decides. The star amounts are constants at the top of `owlmate_local/rewards.py`.
+decides. When a child asks, the parent gets a message in their bell and an email (unless they turned email reminders off).
+The star amounts are constants at the top of `owlmate_local/rewards.py`.
 
 ## Accounts: the owner, parents and children
 

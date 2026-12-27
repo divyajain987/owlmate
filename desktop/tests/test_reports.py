@@ -118,7 +118,8 @@ def test_notices_stay_private(rich, app, client, parent, admin, anon, mailer):
     assert meera.post(f"/api/notices/{theirs['id']}/read").status_code == 404
     [owners] = admin.get("/api/notices").json()
     assert client.post(f"/api/notices/{owners['id']}/read").status_code == 404
-    assert parent.get("/api/notices").status_code == 403 and anon.get("/api/notices").status_code == 401
+    assert parent.get("/api/notices").json() == [] and anon.get("/api/notices").status_code == 401  # a parent has their own notices
+    assert parent.post(f"/api/notices/{owners['id']}/read").status_code == 404
 
 
 def test_the_owner_gets_an_email_with_the_details(rich, client, admin, mailer, settings):

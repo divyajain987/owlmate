@@ -31,10 +31,10 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
   const box = useRef<HTMLDivElement>(null);
 
   const load = useCallback(async () => {
-    // exam reminders are for parents and children; notices (a report was sent or decided) for children and the owner
+    // exam reminders are for parents and children; notices (a report was sent or decided, a treat was asked for) for everyone
     const [next, news] = await Promise.all([
       role === "admin" ? Promise.resolve([] as AlertItem[]) : api.get<AlertItem[]>("/alerts").catch(() => [] as AlertItem[]),
-      role === "parent" ? Promise.resolve([] as NoticeItem[]) : api.get<NoticeItem[]>("/notices").catch(() => [] as NoticeItem[]),
+      api.get<NoticeItem[]>("/notices").catch(() => [] as NoticeItem[]),
     ]);
     setItems(next);
     setNotices(news);
@@ -71,7 +71,7 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
   async function doneAll() {
     await Promise.all([
       role === "admin" ? undefined : api.post("/alerts/read-all").catch(() => undefined),
-      role === "parent" ? undefined : api.post("/notices/read-all").catch(() => undefined),
+      api.post("/notices/read-all").catch(() => undefined),
     ]);
     load();
   }
@@ -121,6 +121,11 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
                   <p className="mt-0.5 whitespace-pre-line text-slate-700">{a.body}</p>
                   <div className="mt-2 flex flex-wrap gap-1.5">
                     <Button variant="secondary" className="!px-2.5 !py-1 text-xs" onClick={() => doneNotice(a.id)}>Got it</Button>
+                    {role === "parent" && a.kind === "treat_asked" && (
+                      <Link href="/parent/rewards/" onClick={() => { doneNotice(a.id); setOpen(false); }} className="inline-flex items-center rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-indigo-700">
+                        Open Rewards
+                      </Link>
+                    )}
                     {role === "admin" && a.kind === "report_received" && (
                       <Link href="/admin/reports/" onClick={() => { doneNotice(a.id); setOpen(false); }} className="inline-flex items-center rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-indigo-700">
                         Look at it

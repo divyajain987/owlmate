@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import logging
 import os
 import random
 import re
@@ -1166,6 +1167,21 @@ def create_app(
             "INSERT INTO notices (recipient, student_id, kind, report_id, title, body, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
             (recipient, student_id, kind, report_id, title, body, db.now()))
         return int(cur.lastrowid)
+
+    def notify_parent(conn: sqlite3.Connection, parent_id: int, kind: str, title: str, body: str, claim_id: int | None = None) -> None:
+        """A message for a parent in their bell, and by email when they have email reminders on and mail is set up.
+        A failing mailbox never blocks what the child did."""
+        conn.execute(
+            "INSERT INTO notices (recipient, parent_id, kind, claim_id, title, body, created_at) VALUES ('parent', ?, ?, ?, ?, ?, ?)",
+            (parent_id, kind, claim_id, title, body, db.now()))
+        p = conn.execute("SELECT email, notify_email FROM parents WHERE id = ?", (parent_id,)).fetchone()
+        if p is not None and p["notify_email"] and mail.configured:
+            try:
+                mail.send(p["email"], title, f"{body}\n\nOpen Rewards: {settings.public_url}/parent/rewards/\n\n— OwlMate")
+            except MailError:
+                logging.getLogger("owlmate").warning("couldn't email a parent about a treat request")
+
+    app.state.notify_parent = notify_parent
 
     def context_lines(ctx: dict[str, Any], text: str) -> list[str]:
         s, q, p = ctx["student"], ctx["question"], ctx["practice"]
@@ -2423,7 +2439,9 @@ def create_app(
             return "recipient = 'admin'", None
         if role == "child":
             return "recipient = 'child' AND student_id = ?", row["id"]
-        raise HTTPException(403, "Notices are for students and the app owner.")
+        if role == "parent":
+            return "recipient = 'parent' AND parent_id = ?", row["id"]
+        raise HTTPException(403, "Notices are for students, parents and the app owner.")
 
     @app.get("/api/notices")
     def list_notices(request: Request) -> list[dict[str, Any]]:
@@ -3005,7 +3023,7 @@ def create_app(
     from . import rewards_routes
 
     rewards_routes.register(app, settings=settings, current_child=current_child, current_parent=current_parent,
-                            child_of=child_of, today=today)
+                            child_of=child_of, today=today, notify_parent=notify_parent)
 
     # ---- the owner's "Add to knowledge base" ---------------------------------------------------
     from . import knowledge_routes
