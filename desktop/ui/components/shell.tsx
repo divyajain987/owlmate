@@ -34,7 +34,7 @@ const ADMIN_NAV: NavItem[] = [
 const PARENT_NAV: NavItem[] = [
   { href: "/parent/", label: "My family" },
   { href: "/parent/rewards/", label: "Rewards" },
-  { href: "/parent/papers/", label: "Papers", soon: true },
+  { href: "/parent/papers/", label: "Papers" },
   { href: "/parent/study-plans/", label: "Study plan" },
   { href: "/parent/content-library/", label: "Content library" },
   { href: "/parent/answer-sheets/", label: "Answer sheets", soon: true },

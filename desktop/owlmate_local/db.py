@@ -575,6 +575,23 @@ MIGRATIONS = [
     CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
     CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
     """,
+    # v18: practice papers a parent made (the generator keeps the question ids so a paper can be downloaded again
+    # and so later papers for the same child avoid repeating its questions).
+    """
+    CREATE TABLE papers (
+        id          INTEGER PRIMARY KEY,
+        parent_id   INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        title       TEXT NOT NULL,
+        subject     TEXT NOT NULL,
+        head        TEXT NOT NULL,
+        layout      TEXT NOT NULL,
+        warnings    TEXT NOT NULL DEFAULT '[]',
+        total_marks REAL NOT NULL,
+        created_at  TEXT NOT NULL
+    );
+    CREATE INDEX papers_student ON papers(student_id, id);
+    """,
 ]
 
 

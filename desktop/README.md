@@ -213,6 +213,22 @@ once they have given the treat; only then are the stars spent. A child's request
 decides. When a child asks, the parent gets a message in their bell and an email (unless they turned email reminders off).
 The star amounts are constants at the top of `owlmate_local/rewards.py`.
 
+## Papers (PDF)
+
+A parent's **Papers** page makes a practice paper from the question bank for one child (so it follows their grade and
+board). Choose the subject and chapters, how many **objective**, **short answer** and **long answer** questions, the marks
+for each, and the mix of easy, medium and hard (40:40:20 by default). The page shows the paper, and you download it as a
+PDF, with or without the **answer key and marking scheme**. Questions are picked so that:
+
+- nothing repeats inside a paper, and the chosen chapters are spread evenly;
+- a later paper for the same child avoids questions from their earlier papers (it reuses some, and says so, only when
+  there are not enough new ones);
+- if there are too few questions of a kind, the page tells you how many it could find.
+
+Hindi and Sanskrit print correctly (the PDF library shapes Devanagari). The text font is a system font: Arial Unicode
+on a Mac. On another computer set `OWLMATE_PDF_FONT` in `config.env` to a `.ttf` file that covers your languages. New
+packages: `pip install -r requirements.txt` (adds `fpdf2` and `uharfbuzz`). Word (.docx) output is not built yet.
+
 ## Accounts: the owner, parents and children
 
 There are three kinds of login, and they are kept apart:

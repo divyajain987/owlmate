@@ -55,7 +55,7 @@ is a deploy decision, not a rewrite.
 | Phase | Weeks | Goal | Progress |
 |---|---|---|---|
 | [1](#phase-1-foundation-question-bank-and-mcq-practice) | 1–3 | Question bank and MCQ practice | ✅ on the Mac; all six subjects drafted, awaiting your review |
-| [2](#phase-2-more-content-progress-dashboard-and-paper-generator) | 4–6 | More content, progress dashboard, paper generator, parent view | 🟡 charts, mastery and parent view done; paper generator and two question types ⬜ |
+| [2](#phase-2-more-content-progress-dashboard-and-paper-generator) | 4–6 | More content, progress dashboard, paper generator, parent view | 🟡 charts, mastery and parent view done; paper generator (PDF) built, Word and two question types ⬜ |
 | [3](#phase-3-ai-layer) | 7–10 | AI grading, weakness diagnosis, study plan, textbook RAG | 🟡 cloud service exists, unmeasured |
 | [4](#phase-4-multimodal-ingest-and-growing-question-bank) | 11–14 | Upload and OCR ingest, AI question generation, admin review | 🟡 built; not yet run on a real paper |
 | [5](#phase-5-feedback-loop) | 15–18 | Feedback loop and self-improving question bank | ⬜ |
@@ -119,6 +119,7 @@ tried in a browser.
 | 47 | When a parent withdraws their consent, what they uploaded cannot be removed. Say so in the consent wording | ✅ | The wording now says withdrawing does not undo anything: what was added, and any questions made from it, stay in the library and question bank, and the parent can no longer remove them. The wording version is now `2026-12-27.1`, so every parent is asked to agree again before adding more. After withdrawing, a parent's "Remove" is refused; the owner can still remove items |
 | 48 | Written questions worth 3 marks or more are long answers | ✅ | See row 44 |
 | 49 | Notify the parent when a child asks for a treat | ✅ | A message in the parent's bell (with an Open Rewards button) and an email, sent when the child asks. The email is skipped if the parent turned email reminders off or mail isn't set up, and a failing mailbox never blocks the child. The notice clears when the parent decides or the child cancels. WhatsApp isn't used for this. Schema v17 |
+| 50 | Build the paper (PDF) generator from Phase 2 | ✅ | Parent's **Papers** page: choose the child, subject, chapters, how many objective, short and long questions with marks each, and the easy/medium/hard mix; preview the paper; download it as a PDF, or with the answer key and marking scheme. Papers are saved so they can be opened or downloaded again. Needs two new packages (`fpdf2`, `uharfbuzz`; run `pip install -r requirements.txt`) and a system font (Arial Unicode on a Mac; `OWLMATE_PDF_FONT` to use another). Schema v18. **Not built:** Word output, owner-made papers, matching a school's exact layout beyond the heading and instructions you type |
 
 ### The question bank request
 
@@ -188,7 +189,7 @@ paper can be generated for chosen chapters and downloaded.
 | Mastery scores in the cloud DB | 🟡 | Cloud | `mastery_scores` table and a `/mastery` route exist |
 | Weak-topic list | ✅ | Local | Sub-topics under 60% |
 | Charts: score by chapter, score over time, topic mastery heat map, 4-week activity | ✅ | Local | Student and parent views, from the data already stored |
-| Paper generator (Word/PDF) | ⬜ | | The paper-builder code isn't ported. A "Soon" screen for parents exists |
+| Paper generator (Word/PDF) | 🟡 | Local | **PDF built** (row 50): a parent picks a child, subject, chapters, sections (objective, short, long: how many and marks each) and an easy/medium/hard mix; questions are picked without repeats, spread over chapters and avoiding the child's earlier papers; the PDF has a heading, instructions, ruled answer lines and an optional answer key with marking points. Hindi and Sanskrit print correctly. **Word (.docx) ⬜**, and "matches your school's exact format" is only approximated by the editable heading and instructions |
 | Parent account linking and view | ✅ | Local | Parent adds several children and sees each one's progress, rounds and weak topics (read only). Notifications and a parent dashboard with charts ⬜ |
 
 ## Phase 3: AI layer
@@ -274,6 +275,7 @@ AI-written questions never reach students until a person approves them.
 | Parents adding to the content library: consent, owner approval, camera and paper uploads | ✅ |
 | Practice over several topics with difficulty, count and random order | ✅ |
 | Rewards: stars, streaks, badges, levels and parent-set treats | ✅ |
+| Paper generator: practice papers as PDF with an answer key | ✅ |
 | Emoji marks and mistake reports, with the owner's reports page | ✅ |
 | Progress and mastery by subject | ✅ |
 | AWS deploy and teardown scripts, with skills | 🟡 (never run on real AWS) |
@@ -282,7 +284,7 @@ AI-written questions never reach students until a person approves them.
 
 - **Biggest gap now:** depth. Every subject has chapters and all are approved after a spot check, but each chapter has about 16 to 23 questions, not hundreds. The Maths questions
   from school papers (794) are outside git and mostly written-answer, so only 107 are playable.
-- **Next up:** more questions per chapter (7) and fixing the answer-length pattern (42), then the paper generator and the written-answer grader (Phases 2 and 3). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
+- **Next up:** more questions per chapter (7) and fixing the answer-length pattern (42), then Word output for papers and the written-answer grader (Phases 2 and 3). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
 - **Content found wrong while testing:** a drafted Maths question uses "HCF" (highest common factor), which the Grade 6 book never uses; it says "common factors". Questions drafted from memory need checking against the books, and the new student reports are the way for you and Aarav to catch more.
 - **Reminders were built with defaults you can change:** email first (WhatsApp built, off until set up),
   reminders only while the app runs, and snooze links that use `OWLMATE_PUBLIC_URL` (this Mac only, unless

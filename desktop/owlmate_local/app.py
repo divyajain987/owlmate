@@ -3025,6 +3025,12 @@ def create_app(
     rewards_routes.register(app, settings=settings, current_child=current_child, current_parent=current_parent,
                             child_of=child_of, today=today, notify_parent=notify_parent)
 
+    # ---- the paper generator ---------------------------------------------------------------------
+    from . import papers_routes
+
+    papers_routes.register(app, settings=settings, state=state, current_parent=current_parent, child_of=child_of,
+                           approved_ids=approved_ids)
+
     # ---- the owner's "Add to knowledge base" ---------------------------------------------------
     from . import knowledge_routes
 

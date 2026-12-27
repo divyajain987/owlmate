@@ -556,3 +556,21 @@ export interface ParentRewards {
   treats: RewardTreat[];
   requests: RewardClaim[];
 }
+
+// ---- the paper generator ------------------------------------------------------------------------
+
+export interface PaperBank {
+  student: { id: number; first_name: string; grade: number; board: string; board_name: string; school: string };
+  subjects: { subject: string; name: string; chapters: { key: string; chapter_no: number; title: string; counts: Record<QGroup, number>; total: number }[] }[];
+}
+export interface PaperQuestion {
+  id: string; number: number; type: string; stem: string; options: { key: string; text: string }[]; marks: number;
+  difficulty: string; chapter_no: number; sub_topic: string; answer: string; rubric: { point: string; marks: number }[]; explanation: string;
+}
+export interface Paper {
+  id: number; title: string; subject: string; subject_name: string; grade: number; board_name: string; school: string | null;
+  exam_name: string | null; duration: string | null; total_marks: number; question_count: number; warnings: string[];
+  created_at: string; for: string | null; student_id: number;
+  sections: { name: string; group: QGroup; title: string; marks: number; questions: PaperQuestion[] }[];
+}
+export interface PaperRow { id: number; title: string; subject_name: string; total_marks: number; created_at: string; for: string; questions: number }
