@@ -146,7 +146,7 @@ function WithdrawButton({ onDone, onError }: { onDone: () => void; onError: (m: 
   }
   return asking ? (
     <Alert tone="warning" className="mt-4">
-      <p>Withdraw your consent? You won&apos;t be able to add anything more until you agree again. Things already added stay with the app owner, who can remove them.</p>
+      <p>Withdraw your consent? You won&apos;t be able to add anything more until you agree again. Things you already added, and any questions made from them, stay in OwlMate&apos;s library and question bank, and you can&apos;t remove them afterwards.</p>
       <div className="mt-2 flex gap-2">
         <Button variant="danger" onClick={go} loading={busy}>Yes, withdraw</Button>
         <Button variant="secondary" onClick={() => setAsking(false)} disabled={busy}>Keep adding</Button>

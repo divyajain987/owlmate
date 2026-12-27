@@ -281,3 +281,15 @@ def test_upgrading_from_v11_keeps_the_library(tmp_path):
     assert tuple(row) == ("Old book", "upload", None, None, None)
     assert conn.execute("PRAGMA foreign_key_check").fetchall() == []
     conn.close()
+
+
+def test_what_a_parent_added_cannot_be_removed_after_they_withdraw(shared, admin):
+    wording = " ".join(shared.get("/api/parent/library/access").json()["consent"]["paragraphs"])
+    assert "no longer remove" in wording and "stay in OwlMate" in wording
+    mine = upload(shared, make_pdf("A worksheet about fractions with enough text to be kept"), "w.pdf", kind="worksheet").json()
+    other = upload(shared, make_pdf("Another worksheet about decimals with enough text to be kept"), "x.pdf", kind="worksheet").json()
+    assert shared.delete(f"/api/parent/library/uploads/{other['id']}").status_code == 204  # fine while the consent stands
+    assert shared.delete("/api/parent/library/access").status_code in (200, 204)  # withdraw
+    r = shared.delete(f"/api/parent/library/uploads/{mine['id']}")
+    assert r.status_code == 409 and "can no longer be removed" in r.json()["detail"]
+    assert any(x["id"] == mine["id"] for x in admin.get("/api/admin/library").json())  # still in the library

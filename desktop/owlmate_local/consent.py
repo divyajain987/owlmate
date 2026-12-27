@@ -7,7 +7,7 @@ agreed to the old wording is asked again before they can share anything more.
 
 from __future__ import annotations
 
-VERSION = "2026-12-26.1"
+VERSION = "2026-12-27.1"
 
 TITLE = "Add to OwlMate's content library"
 
@@ -23,8 +23,8 @@ PARAGRAPHS = [
     "service (Anthropic's Claude) so they can be read. Nothing is sent unless the app owner makes that choice, "
     "and the questions it finds are checked by the app owner before any child sees them.",
     "Adding to the library is optional. You can withdraw your consent at any time, and that stops any new "
-    "uploads. Things "
-    "already turned into questions may stay in the question bank unless the app owner removes them.",
+    "uploads. Withdrawing does not undo anything: what you have already added, and any questions made from it, "
+    "stay in OwlMate's library and question bank, and you can no longer remove them once you have withdrawn.",
 ]
 
 CHECKS = [

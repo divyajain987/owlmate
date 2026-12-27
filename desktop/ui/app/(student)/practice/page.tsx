@@ -19,8 +19,8 @@ const LEVELS: { value: DifficultyChoice; label: string; help: string }[] = [
 const QTYPES: { value: QtypeChoice; label: string; help: string }[] = [
   { value: "all", label: "All", help: "Every kind of question" },
   { value: "objective", label: "Objective (multiple choice)", help: "Pick the right option, or true or false" },
-  { value: "short", label: "Short answer", help: "Write a line or two, then check" },
-  { value: "long", label: "Long answer", help: "Write a full answer, then check" },
+  { value: "short", label: "Short answer", help: "Written questions worth 1 or 2 marks: write, then check" },
+  { value: "long", label: "Long answer", help: "Written questions worth 3 marks or more: write a full answer, then check" },
 ];
 const GROUPS: QGroup[] = ["objective", "short", "long"];
 const LEVEL_KEYS: Difficulty[] = ["easy", "medium", "hard"];

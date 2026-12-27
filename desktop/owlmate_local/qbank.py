@@ -23,20 +23,23 @@ OBJECTIVE_TYPES = frozenset({"mcq", "true_false"})
 WRITTEN_TYPES = frozenset({"short", "long", "fill_blank"})
 PRACTICE_TYPES = OBJECTIVE_TYPES | WRITTEN_TYPES
 
-# What a student picks to practise: objective (multiple choice and true/false), short answer (short
-# answers and fill in the blank), long answer, or all of them.
-QTYPE_GROUPS = {
-    "objective": OBJECTIVE_TYPES,
-    "short": frozenset({"short", "fill_blank"}),
-    "long": frozenset({"long"}),
-}
+# What a student picks to practise: objective (multiple choice and true/false), short answer, long answer,
+# or all of them. A written question is a long answer when it is a long question or is worth 3 marks or more;
+# otherwise (short answers and fill in the blank worth 1 or 2 marks) it is a short answer.
+QTYPE_GROUPS = ("objective", "short", "long")
 QTYPE_CHOICES = ("all", *QTYPE_GROUPS)
+LONG_ANSWER_MARKS = 3
 DEFAULT_BOARD = "CBSE"
 BOARDS = ("CBSE", "ICSE", "STATE", "OTHER")
 
 
 def question_group(q: dict[str, Any]) -> str:
-    return next((g for g, types in QTYPE_GROUPS.items() if q["type"] in types), "objective")
+    """objective, short or long: what the student picks in Practice."""
+    if q["type"] in OBJECTIVE_TYPES:
+        return "objective"
+    if q["type"] == "long" or (q.get("marks") or 0) >= LONG_ANSWER_MARKS:
+        return "long"
+    return "short"
 
 # A drafted question (for example written by AI) stays hidden from students until a parent approves it.
 PENDING_REVIEW = "pending_review"
@@ -86,10 +89,10 @@ class Chapter:
         """What students can practise: playable types, and drafts only once approved. With a board, only
         that board's questions (a question with no board is CBSE); with a type group, only that group."""
         withheld = getattr(approved, "withheld", frozenset())
-        types = PRACTICE_TYPES if qtype == "all" else QTYPE_GROUPS[qtype]
         return [
             q for q in self.questions
-            if q["type"] in types and (not is_draft(q) or q["id"] in approved) and q["id"] not in withheld
+            if q["type"] in PRACTICE_TYPES and (qtype == "all" or question_group(q) == qtype)
+            and (not is_draft(q) or q["id"] in approved) and q["id"] not in withheld
             and (board is None or q.get("board", DEFAULT_BOARD) == board)
         ]
 

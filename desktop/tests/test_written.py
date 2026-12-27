@@ -44,6 +44,7 @@ def data_dir(tmp_path):
         make_q("mcq", "mcq", 2, difficulty="hard", board="ICSE"),  # an ICSE question
         make_q("short", "short", 1, marks=2, marking_rubric=[{"point": "Names the river", "marks": 1}, {"point": "Says where it flows", "marks": 1}]),
         make_q("fill", "fill_blank", 1),
+        make_q("short", "short", 2, marks=3),  # a short question worth 3 marks counts as a long answer
         make_q("long", "long", 1, difficulty="hard", marks=5),
     ]
     (d / "grade6" / "social-science" / "ch01.json").write_text(json.dumps({"meta": {"total_questions": len(qs)}, "questions": qs}))
@@ -60,22 +61,34 @@ def kinds(round_):
 
 def test_the_chapter_list_counts_each_kind_at_each_level(client):
     [ch] = client.get("/api/chapters").json()
-    assert ch["practice_count"] == 4  # the ICSE question is for another board
-    assert ch["counts"]["easy"] == {"objective": 1, "short": 2, "long": 0}
+    assert ch["practice_count"] == 5  # the ICSE question is for another board
+    assert ch["counts"]["easy"] == {"objective": 1, "short": 2, "long": 1}  # the 3-mark short question is long
     assert ch["counts"]["hard"] == {"objective": 0, "short": 0, "long": 1}
 
 
 def test_a_student_picks_the_kind_of_question(client):
     assert kinds(start(client, qtype="objective").json()) == ["mcq"]
     assert kinds(start(client, qtype="short").json()) == ["fill_blank", "short"]
-    assert kinds(start(client, qtype="long").json()) == ["long"]
-    assert kinds(start(client).json()) == ["fill_blank", "long", "mcq", "short"]  # all is the default
+    assert kinds(start(client, qtype="long").json()) == ["long", "short"]  # a short question worth 3 marks is long
+    assert kinds(start(client).json()) == ["fill_blank", "long", "mcq", "short", "short"]  # all is the default
     assert kinds(start(client, qtype="all", difficulty="hard").json()) == ["long"]
 
 
+def test_a_written_question_worth_three_marks_or_more_is_a_long_answer():
+    from owlmate_local.qbank import question_group
+
+    assert question_group({"type": "short", "marks": 2}) == "short"
+    assert question_group({"type": "short", "marks": 2.5}) == "short"
+    assert question_group({"type": "short", "marks": 3}) == "long"
+    assert question_group({"type": "fill_blank", "marks": 4}) == "long"
+    assert question_group({"type": "fill_blank", "marks": 1}) == "short"
+    assert question_group({"type": "long", "marks": 1}) == "long"
+    assert question_group({"type": "mcq", "marks": 5}) == "objective"  # only written questions move
+
+
 def test_nothing_of_that_kind_says_so(client):
-    r = start(client, qtype="long", difficulty="easy")
-    assert r.status_code == 409 and "no easy long answer questions" in r.json()["detail"]
+    r = start(client, qtype="objective", difficulty="hard")  # the only hard objective question is ICSE
+    assert r.status_code == 409 and "no hard objective questions" in r.json()["detail"]
 
 
 def test_only_questions_of_the_students_own_board_are_offered(app, parent, client):
@@ -132,7 +145,7 @@ def test_a_multiple_choice_question_is_not_a_written_one(client):
 
 
 def test_a_parent_sees_the_written_answer(parent, client):
-    r = start(client, qtype="long").json()
+    r = start(client, qtype="long", difficulty="hard").json()  # the long question, worth 5
     url = f"/api/rounds/{r['round_id']}"
     qid = r["questions"][0]["id"]
     client.post(f"{url}/written", json={"question_id": qid, "text": "A long answer."})
@@ -225,4 +238,4 @@ def test_an_approved_question_is_practised_by_every_student_of_that_board(auto, 
         c = TestClient(app)
         c.post("/api/session/child", json={"username": name, "password": CHILD_PASSWORD})
         [ch] = c.get("/api/chapters").json()
-        assert ch["practice_count"] == 4 + 2  # the four already there for a CBSE student, plus the two approved
+        assert ch["practice_count"] == 5 + 2  # the five already there for a CBSE student, plus the two approved

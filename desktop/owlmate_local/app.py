@@ -2910,6 +2910,10 @@ def create_app(
             r = conn.execute("SELECT * FROM content_sources WHERE id = ? AND parent_id = ?", (source_id, parent["id"])).fetchone()
             if r is None:
                 raise HTTPException(404, "No such item")
+            access = conn.execute("SELECT status FROM library_access WHERE parent_id = ?", (parent["id"],)).fetchone()
+            if access is not None and access["status"] == "withdrawn":
+                # what the parent agreed to: withdrawing consent does not take back what was already added
+                raise HTTPException(409, "You withdrew your consent, so what you added can no longer be removed.")
             conn.execute("DELETE FROM content_sources WHERE id = ?", (source_id,))
         path = stored_path(r)
         if path is not None:

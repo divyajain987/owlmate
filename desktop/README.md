@@ -183,7 +183,7 @@ Practice, not only the uploader's child. Books and notes still need the button.
 
 **Practice by board and kind.** Every question has a board (CBSE when none is written) and a student only gets the
 questions of their own board. In Practice a student picks the subject, topics, difficulty (Any by default) and kind:
-Objective (multiple choice and true/false), Short answer (short answers and fill in the blank), Long answer, or All.
+Objective (multiple choice and true/false), Short answer (written questions worth 1 or 2 marks), Long answer (long questions, and every written question worth 3 marks or more) or All.
 For short and long answers the student writes, sees the model answer and the marking points, and marks themself in
 halves; the app does not mark written answers itself (that is Phase 3).
 
