@@ -125,7 +125,8 @@ def test_results_and_progress_include_written_answers(client):
     url = f"/api/rounds/{r['round_id']}"
     qs = {q["type"]: q for q in r["questions"]}
     client.post(f"{url}/written", json={"question_id": qs["short"]["id"], "text": "My short answer"})
-    client.post(f"{url}/written/mark", json={"question_id": qs["short"]["id"], "awarded": 2})
+    marked = client.post(f"{url}/written/mark", json={"question_id": qs["short"]["id"], "awarded": 2}).json()
+    assert marked["rewards"]["points"] == 0  # no stars for one answer: stars come from test scores
     client.post(f"{url}/written", json={"question_id": qs["fill_blank"]["id"], "text": ""})  # "I don't know" is allowed
     client.post(f"{url}/written/mark", json={"question_id": qs["fill_blank"]["id"], "awarded": 0})
     res = client.post(f"{url}/finish").json()

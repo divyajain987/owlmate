@@ -193,6 +193,25 @@ goes live without you, and why the answers it worked out itself are flagged.
 The camera needs a secure page: `http://127.0.0.1` and `localhost` count, a plain `http://192.168...`
 address does not. In that case the buttons use the phone's or computer's own camera app instead.
 
+## Rewards
+
+Students earn **stars**, and a parent sets **treats** to spend them on. Nothing is paid for answering a single
+question, so there is nothing to gain from guessing or clicking through:
+
+- **Tests:** a finished test of 5 or more questions earns 1 star for 85% or more, 2 stars for 95% or more, and 3 stars for
+  100%. Unanswered questions count as not right. A round that only retries earlier mistakes earns no stars. Test stars
+  stop at 12 a day.
+- **Streaks:** practising on days in a row earns 3 days +5, 7 days +10, 14 days +20, 30 days +40 stars.
+- **Badges:** each new badge (10 of them) earns 5 stars.
+- **Helping fix questions:** each report about a wrong or out-of-syllabus question that the app owner accepts earns 2 stars
+  (the student is told in their bell).
+- **Levels** (Egg, Owlet, Fledgling, Night owl, Wise owl, Great horned owl) follow all the stars ever earned, so spending
+  stars on a treat never lowers a level.
+
+A parent adds treats on their **Rewards** page (for one child or all), sees what each child has, and presses **Given**
+once they have given the treat; only then are the stars spent. A child's request holds those stars until the parent
+decides. The star amounts are constants at the top of `owlmate_local/rewards.py`.
+
 ## Accounts: the owner, parents and children
 
 There are three kinds of login, and they are kept apart:

@@ -312,13 +312,14 @@ export interface AnswerResult {
   is_correct: boolean;
   correct_answer: string;
   explanation: string;
+  rewards?: RewardEarned;
 }
 
 export interface MarkingPoint { point: string; marks: number }
 
 /** What a student sees after writing an answer: the model answer and the marking points. */
 export interface WrittenReveal { model_answer: string; marking_rubric: MarkingPoint[]; explanation: string; marks: number }
-export interface WrittenMarked extends WrittenReveal { is_correct: boolean; awarded: number }
+export interface WrittenMarked extends WrittenReveal { is_correct: boolean; awarded: number; rewards?: RewardEarned }
 
 export interface ResultItem extends Question {
   my_marks: Mark[]; // the student's emoji marks (marks, from Question, is the points it is worth)
@@ -525,4 +526,33 @@ export interface LinkInfo extends ReminderState {
   subject_name: string | null;
   children: string[];
   expired: boolean;
+}
+
+// ---- rewards ------------------------------------------------------------------------------------
+
+export interface RewardBadge { id: string; name: string; emoji: string; text: string; earned_at: string | null }
+export interface RewardTreat { id: number; title: string; cost: number; active: boolean; student_id: number | null; for?: string | null; can_afford?: boolean; asked?: boolean }
+export interface RewardClaim {
+  id: number; title: string; cost: number; status: "requested" | "given" | "declined" | "cancelled";
+  note: string | null; created_at: string; decided_at: string | null; student_id: number; child?: string;
+}
+export interface RewardLevel { number: number; name: string; emoji: string; from: number; next_name: string | null; next_at: number | null; percent: number }
+export interface RewardStreak { current: number; best: number; practised_today: boolean; start: string }
+export interface RewardSummary {
+  balance: number; available: number; lifetime: number; reserved: number;
+  level: RewardLevel; streak: RewardStreak; today: { stars: number; cap: number };
+  badges: RewardBadge[];
+  recent: { kind: string; label: string; points: number; day: string; detail: string | null }[];
+  how: { tiers: { percent: number; stars: number }[]; min_questions: number; cap: number; streaks: { days: number; bonus: number }[]; badge: number; report: number };
+  treats: RewardTreat[]; claims: RewardClaim[];
+}
+/** What one answer or a finished round just earned. */
+export interface RewardEarned {
+  points: number; stars?: number; percent?: number; counted?: boolean; why?: "retry" | "short" | "cap" | null;
+  badges: { id: string; name: string; emoji: string; text: string }[]; streak_bonus?: number;
+}
+export interface ParentRewards {
+  children: { id: number; first_name: string; available: number; balance: number; level: RewardLevel; streak: RewardStreak }[];
+  treats: RewardTreat[];
+  requests: RewardClaim[];
 }

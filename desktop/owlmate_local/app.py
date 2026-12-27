@@ -20,7 +20,7 @@ from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import academic, consent, db, reminders
+from . import academic, consent, db, reminders, rewards
 from . import students as st
 from .ai import AiClient, ClaudeClient
 from .config import Settings
@@ -834,10 +834,13 @@ def create_app(
                 )
             except sqlite3.IntegrityError as exc:
                 raise HTTPException(409, "That question was already answered in this round") from exc
+            reward = rewards.on_answer(conn, student, q, is_correct=is_correct, round_id=round_id, written=False,
+                                       today=today(), now=db.now())
         return {
             "is_correct": is_correct,
             "correct_answer": q["correct_answer"],
             "explanation": q["explanation"],
+            "rewards": reward,
         }
 
     def written_question(conn: sqlite3.Connection, round_id: int, student: sqlite3.Row, qid: str) -> tuple[sqlite3.Row, dict[str, Any]]:
@@ -893,16 +896,21 @@ def create_app(
                          (awarded, db.now(), round_id, q["id"]))
             conn.execute("INSERT INTO answers (round_id, question_id, chosen, is_correct, answered_at) VALUES (?, ?, ?, ?, ?)",
                          (round_id, q["id"], "W", int(is_correct), db.now()))
-        return {"is_correct": is_correct, "awarded": awarded, "marks": w["max_marks"], **reveal_of(q)}
+            reward = rewards.on_answer(conn, student, q, is_correct=is_correct, round_id=round_id, written=True,
+                                       today=today(), now=db.now())
+        return {"is_correct": is_correct, "awarded": awarded, "marks": w["max_marks"], "rewards": reward, **reveal_of(q)}
 
     @app.post("/api/rounds/{round_id}/finish")
     def finish(round_id: int, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
             row = get_round(conn, round_id, student)
+            reward = None
             if not row["finished_at"]:
                 conn.execute("UPDATE rounds SET finished_at = ? WHERE id = ?", (db.now(), round_id))
                 row = get_round(conn, round_id, student)
-            return round_results(conn, row)
+                reward = rewards.on_finish(conn, student, round_id, today=today(), now=db.now(),
+                                           chapters_live=reward_checks(student, approved_ids(conn)))
+            return {**round_results(conn, row), "rewards": reward}
 
     @app.get("/api/rounds/{round_id}")
     def results(round_id: int, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
@@ -914,6 +922,27 @@ def create_app(
                     item["correct_answer"] = None
                     item["explanation"] = None
         return r
+
+    def reward_checks(student: sqlite3.Row, approved: Any) -> dict[str, Any]:
+        """What the badges that need the question bank look at: subjects tried, and a topic fully right."""
+        def subjects_answered(conn: sqlite3.Connection, sid: int) -> set[str]:
+            rows = conn.execute("SELECT DISTINCT a.question_id FROM answers a JOIN rounds r ON r.id = a.round_id WHERE r.student_id = ?", (sid,))
+            return {s for s in (question_subject(r["question_id"]) for r in rows) if s}
+
+        def has_mastered_topic(conn: sqlite3.Connection, sid: int) -> bool:
+            latest: dict[str, bool] = {}
+            for a in conn.execute("SELECT a.question_id, a.is_correct FROM answers a JOIN rounds r ON r.id = a.round_id"
+                                  " WHERE r.student_id = ? ORDER BY a.answered_at, a.rowid", (sid,)):
+                latest[a["question_id"]] = bool(a["is_correct"])
+            for ch in bank().chapters.values():
+                if ch.grade != student["grade"]:
+                    continue
+                live = ch.live_questions(approved, student["board"])
+                if len(live) >= rewards.MASTER_MIN_QUESTIONS and all(latest.get(q["id"]) for q in live):
+                    return True
+            return False
+
+        return {"subjects_answered": subjects_answered, "has_mastered_topic": has_mastered_topic}
 
     def question_subject(qid: str) -> str | None:
         q = bank().questions.get(qid)
@@ -2364,8 +2393,12 @@ def create_app(
                 said = ("The app owner accepted your report" if body.decision == "accepted" else "The app owner looked at your report")
                 detail = ("They agreed, and " + action[0].lower() + action[1:] if body.decision == "accepted"
                           else "They decided the question is fine as it is.")
+                stars = 0
+                if body.decision == "accepted" and t["student_id"] is not None:
+                    stars = rewards.on_report_accepted(conn, t["student_id"], t["id"], today=today(), now=db.now())
                 make_notice(conn, "child", "report_decided", t["id"], said,
-                            f"About “{stem}”: {detail}" + (f" Their note: {note}" if note else "") + " Thank you for helping.",
+                            f"About “{stem}”: {detail}" + (f" Their note: {note}" if note else "")
+                            + (f" You earned {stars} stars." if stars else "") + " Thank you for helping.",
                             student_id=t["student_id"])
             return report_view(conn, conn.execute("SELECT * FROM question_feedback WHERE id = ?", (report_id,)).fetchone())
 
@@ -2967,6 +3000,12 @@ def create_app(
             log_access(conn, parent_id, {"approve": "approved", "deny": "denied", "revoke": "revoked"}[body.action],
                        version=row["consent_version"], admin_id=admin["id"], note=note)
         return {"parent_id": parent_id, "status": new_status}
+
+    # ---- rewards ---------------------------------------------------------------------------------
+    from . import rewards_routes
+
+    rewards_routes.register(app, settings=settings, current_child=current_child, current_parent=current_parent,
+                            child_of=child_of, today=today)
 
     # ---- the owner's "Add to knowledge base" ---------------------------------------------------
     from . import knowledge_routes

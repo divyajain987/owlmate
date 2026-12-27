@@ -94,7 +94,7 @@ tried in a browser.
 | 22 | Reminders to parent and child before an exam, and when the student hasn't prepared or practised enough | 🟡 | Email ✅: 7, 3, 1 days and the day before, plus "needs practice" messages (rules in the README). WhatsApp via Twilio is written and tested with a stand-in but **not tried on a real account**. The child gets in-app reminders only: children have no email or phone |
 | 23 | The same alerts shown inside the app when a parent or child logs in | ✅ | A bell beside the person's name on every page, with a count of waiting reminders. The list opens by itself once after logging in. A parent can snooze or turn off an exam's reminders from it |
 | 24 | From the email or WhatsApp message: snooze, or turn off, until the event has passed | 🟡 | Works: snooze 1, 3 or 7 days or turn off, from the email, the WhatsApp message or the app. The link only opens from a phone if the phone can reach this Mac (README, Reminders). Reminders go out only while the app is running |
-| 25 | A rewards system for students | ⬜ | Needs a design conversation first |
+| 25 | A rewards system for students | ✅ | **Stars:** a finished test of 5 or more questions earns 1 star for 85% or more, 2 for 95% or more, 3 for 100% (unanswered count as wrong; a retry-only round earns nothing; test stars stop at 12 a day, which I added and you can change). **Bonuses:** streak 3 days +5, 7 days +10, 14 days +20, 30 days +40; each new badge +5; each report the owner accepts +2. Also 10 badges, 6 owl levels, and treats a parent sets and gives (a child asks, the stars are held, the parent presses Given). Rewards page for the student and for the parent. **Not built:** a parent isn't told by email or in the bell when a child asks for a treat |
 | 26 | Upload a syllabus with each exam, so reminders say what is practised, what is left and what went badly | ✅ | Paste text or upload a text file or a text PDF; chapters are matched without AI and the parent confirms; lines that match nothing are shown. Reminders and a "How prepared are they?" view (parent) and "How ready am I?" (student) list each chapter as not started, needs work (under 60% right), still to finish, or done. A photo or scanned syllabus ⬜ (needs OCR) |
 | 27 | Content Library: use the computer's camera to take pictures, as well as uploading files | ✅ | A "Use the camera" button on every upload form (owner and parent), taking one picture per page; several pictures become the pages of one paper. Tried in a browser with a stand-in camera (this computer's real camera was not tried). Where a browser can't open the camera, the phone's or computer's own camera app is used instead. Pictures are stored as "needs OCR" until request 31 |
 | 28 | Owner picks the grade and subject for what is uploaded | ✅ | Grade and subject pickers on every upload; a parent must choose both |
@@ -117,6 +117,7 @@ tried in a browser.
 | 45 | Practise written answers (short answer, fill in the blank, long answer) | ✅ | The student writes an answer, sees the model answer and marking points, then gives themself marks in halves. Half the marks or more counts as right in progress and Retry wrong; parents see the written answer and the marks. The app doesn't mark written answers itself: AI marking is Phase 3 |
 | 46 | Every question uploaded by the owner, or by a parent who agreed, is filed in the shared question bank by grade, board, subject, chapter, type and difficulty, and is available to all students | 🟡 | A new question paper or worksheet with a grade and subject is read by Claude by itself a minute after upload (`OWLMATE_AUTO_READ`), for the owner and for a parent who agreed to AI reading. The questions wait on the owner's Knowledge base page and, once approved, every student of that board sees them (not only the uploader's child). The board comes from the owner's choice, or from the parent's children when they all follow one board. **Needs the Claude key and has not been run on a real paper.** Books and notes still need the "Add to knowledge base" button |
 | 47 | When a parent withdraws their consent, what they uploaded cannot be removed. Say so in the consent wording | ✅ | The wording now says withdrawing does not undo anything: what was added, and any questions made from it, stay in the library and question bank, and the parent can no longer remove them. The wording version is now `2026-12-27.1`, so every parent is asked to agree again before adding more. After withdrawing, a parent's "Remove" is refused; the owner can still remove items |
+| 48 | Written questions worth 3 marks or more are long answers | ✅ | See row 44 |
 
 ### The question bank request
 
@@ -248,7 +249,7 @@ AI-written questions never reach students until a person approves them.
 |---|---|---|---|
 | More grades | 🟡 | Local | Groundwork done: each student sees only their grade. No Grade 7 content |
 | Open-source basics | 🟡 | Repo | MIT licence, CC BY-SA data licence and CONTRIBUTING exist |
-| Notifications | 🟡 | Local | Exam reminders by email and in the app work; WhatsApp is written but untried; no other kinds yet |
+| Notifications | 🟡 | Local | Exam reminders by email and in the app work; WhatsApp is written but untried; a child's treat request is not notified to the parent yet |
 | School admin and class analytics | ⬜ | | |
 | Payments | ⬜ | | |
 
@@ -271,6 +272,7 @@ AI-written questions never reach students until a person approves them.
 | Exam syllabus with a chapter-by-chapter preparation view | ✅ |
 | Parents adding to the content library: consent, owner approval, camera and paper uploads | ✅ |
 | Practice over several topics with difficulty, count and random order | ✅ |
+| Rewards: stars, streaks, badges, levels and parent-set treats | ✅ |
 | Emoji marks and mistake reports, with the owner's reports page | ✅ |
 | Progress and mastery by subject | ✅ |
 | AWS deploy and teardown scripts, with skills | 🟡 (never run on real AWS) |
@@ -279,10 +281,9 @@ AI-written questions never reach students until a person approves them.
 
 - **Biggest gap now:** depth. Every subject has chapters and all are approved after a spot check, but each chapter has about 16 to 23 questions, not hundreds. The Maths questions
   from school papers (794) are outside git and mostly written-answer, so only 107 are playable.
-- **Next up:** rewards (25), then more questions per chapter (7) and fixing the answer-length pattern (42), then the paper generator and the written-answer grader (Phases 2 and 3). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
+- **Next up:** more questions per chapter (7) and fixing the answer-length pattern (42), then the paper generator and the written-answer grader (Phases 2 and 3). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
 - **Content found wrong while testing:** a drafted Maths question uses "HCF" (highest common factor), which the Grade 6 book never uses; it says "common factors". Questions drafted from memory need checking against the books, and the new student reports are the way for you and Aarav to catch more.
 - **Reminders were built with defaults you can change:** email first (WhatsApp built, off until set up),
   reminders only while the app runs, and snooze links that use `OWLMATE_PUBLIC_URL` (this Mac only, unless
   you set it up for your Wi-Fi). Say if you want a different choice.
-- **Rewards** need a design first: what earns them (days practised, answers, improvement), what they
-  are (badges, points, streaks, a parent-set treat), and how to avoid rewarding quick guessing.
+- **Rewards** were built with test-score stars, streak and badge bonuses, stars for accepted reports, levels and parent-set treats (row 25). The daily cap of 12 test stars and the 5-question minimum for a test are my additions to stop test-spamming; say if you want them changed. A parent isn't told by email when a child asks for a treat.

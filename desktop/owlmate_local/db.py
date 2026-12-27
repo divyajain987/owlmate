@@ -510,6 +510,47 @@ MIGRATIONS = [
     );
     ALTER TABLE ingest_jobs ADD COLUMN board TEXT;
     """,
+    # v16: rewards. Stars are a ledger of events (a test earns them, a spent treat is a negative one); badges are earned once;
+    # a parent sets treats (for one child or all of theirs) and a child asks for one, the parent gives it.
+    """
+    CREATE TABLE reward_events (
+        id         INTEGER PRIMARY KEY,
+        student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        kind       TEXT NOT NULL CHECK (kind IN ('practice', 'test', 'spent', 'streak', 'badge', 'report')),
+        points     INTEGER NOT NULL,
+        ref        TEXT NOT NULL DEFAULT '',
+        day        TEXT NOT NULL,
+        created_at TEXT NOT NULL
+    );
+    CREATE INDEX reward_events_student ON reward_events(student_id, day);
+    CREATE TABLE reward_badges (
+        student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        badge_id   TEXT NOT NULL,
+        earned_at  TEXT NOT NULL,
+        PRIMARY KEY (student_id, badge_id)
+    );
+    CREATE TABLE reward_items (
+        id         INTEGER PRIMARY KEY,
+        parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        student_id INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        title      TEXT NOT NULL,
+        cost       INTEGER NOT NULL CHECK (cost >= 1),
+        active     INTEGER NOT NULL DEFAULT 1,
+        created_at TEXT NOT NULL
+    );
+    CREATE TABLE reward_claims (
+        id         INTEGER PRIMARY KEY,
+        student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        item_id    INTEGER REFERENCES reward_items(id) ON DELETE SET NULL,
+        title      TEXT NOT NULL,
+        cost       INTEGER NOT NULL,
+        status     TEXT NOT NULL CHECK (status IN ('requested', 'given', 'declined', 'cancelled')),
+        note       TEXT,
+        created_at TEXT NOT NULL,
+        decided_at TEXT
+    );
+    CREATE INDEX reward_claims_student ON reward_claims(student_id, status);
+    """,
 ]
 
 

@@ -8,6 +8,9 @@ import type { AnswerResult, Mark, ResultItem, RoundResults, WrittenMarked, Writt
 import { optionText } from "@/lib/format";
 import { Alert, Badge, Button, Card, Loading, ProgressBar } from "@/components/ui";
 import { QuestionMarks } from "@/components/question-marks";
+import { EarnedChip, earnedMessage } from "@/components/rewards-view";
+import { setFlash } from "@/lib/flash";
+import type { RewardEarned } from "@/lib/types";
 
 export default function PlayPage() {
   const roundId = Number(useSearchParams().get("round"));
@@ -23,12 +26,15 @@ export default function PlayPage() {
   const [text, setText] = useState("");                       // a written answer in progress
   const [reveal, setReveal] = useState<WrittenReveal | null>(null);
   const [awarded, setAwarded] = useState<number | null>(null);
+  const [earned, setEarned] = useState<RewardEarned | null>(null);   // stars from the answer just given
   const [marks, setMarks] = useState<Record<string, Mark[]>>({});
   const nextRef = useRef<HTMLButtonElement>(null);
 
   const finish = useCallback(async () => {
     try {
-      await api.post(`/rounds/${roundId}/finish`);
+      const done = await api.post<{ rewards: RewardEarned | null }>(`/rounds/${roundId}/finish`);
+      const msg = earnedMessage(done.rewards);
+      if (msg) setFlash(msg);
       router.replace(`/results/?round=${roundId}`);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Couldn't finish.");
@@ -58,7 +64,9 @@ export default function PlayPage() {
     setChosen(key);
     setError("");
     try {
-      setResult(await api.post<AnswerResult>(`/rounds/${roundId}/answers`, { question_id: q.id, chosen: key }));
+      const got = await api.post<AnswerResult>(`/rounds/${roundId}/answers`, { question_id: q.id, chosen: key });
+      setResult(got);
+      setEarned(got.rewards ?? null);
     } catch (e) {
       setChosen(null);
       setError(e instanceof Error ? e.message : "Couldn't save that answer.");
@@ -87,6 +95,7 @@ export default function PlayPage() {
     try {
       const r = await api.post<WrittenMarked>(`/rounds/${roundId}/written/mark`, { question_id: q.id, awarded: value });
       setAwarded(r.awarded);
+      setEarned(r.rewards ?? null);
       setResult({ is_correct: r.is_correct, correct_answer: r.model_answer, explanation: r.explanation });
     } catch (e) {
       setError(e instanceof Error ? e.message : "Couldn't save your marks.");
@@ -103,6 +112,7 @@ export default function PlayPage() {
     setText("");
     setReveal(null);
     setAwarded(null);
+    setEarned(null);
   }, [index, todo.length, finish]);
 
   // After an answer, put the cursor on "Next" so Enter moves on.
@@ -247,6 +257,7 @@ export default function PlayPage() {
               </p>
               {!isWritten || result.explanation.length > 0 ? <p className="mt-1">{result.explanation}</p> : null}
             </Alert>
+            <EarnedChip r={earned} />
             <Button ref={nextRef} onClick={next} className="mt-4">{last ? "See my results" : "Next question"}</Button>
           </div>
         )}
