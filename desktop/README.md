@@ -213,21 +213,30 @@ once they have given the treat; only then are the stars spent. A child's request
 decides. When a child asks, the parent gets a message in their bell and an email (unless they turned email reminders off).
 The star amounts are constants at the top of `owlmate_local/rewards.py`.
 
-## Papers (PDF)
+## Practice Test Generator (in Study plan)
 
-A parent's **Papers** page makes a practice paper from the question bank for one child (so it follows their grade and
-board). Choose the subject and chapters, how many **objective**, **short answer** and **long answer** questions, the marks
-for each, and the mix of easy, medium and hard (40:40:20 by default). The page shows the paper, and you download it as a
-PDF, with or without the **answer key and marking scheme**. Questions are picked so that:
+On a parent's **Study plan** page, the **Practice Test Generator** tab makes a practice test from the question bank for one
+child (so it follows their grade and board), shows it, and downloads it as a PDF, with or without the **answer key and
+marking scheme**.
 
-- nothing repeats inside a paper, and the chosen chapters are spread evenly;
-- a later paper for the same child avoids questions from their earlier papers (it reuses some, and says so, only when
-  there are not enough new ones);
-- if there are too few questions of a kind, the page tells you how many it could find.
+1. **What should it cover?** Tick chapters, or choose an **exam from the academic calendar** that has a syllabus attached
+   (its chapters are ticked), or **upload or paste a syllabus** there (a text file, or a PDF with real text). The chapters it
+   names are ticked and you can change them.
+2. **How should it be set out?** Choose the sections yourself (how many **objective**, **short answer** and **long answer**
+   questions, and the marks each; a written question worth 3 marks or more counts as long), or **upload an old paper** and
+   copy its pattern. A paper with text is read on this computer. A scan or photo needs Claude (and the API key): the page asks
+   you to tick that the pages may be sent to Anthropic; they are not kept. The total marks and the split are filled into the
+   table, and you can change them. If the questions found are worth different marks, the page says the test misses the old
+   paper's total.
+3. Set the mix of easy, medium and hard (40:40:20 by default), add a heading and instructions if you like, and make the test.
 
-Hindi and Sanskrit print correctly (the PDF library shapes Devanagari). The text font is a system font: Arial Unicode
-on a Mac. On another computer set `OWLMATE_PDF_FONT` in `config.env` to a `.ttf` file that covers your languages. New
-packages: `pip install -r requirements.txt` (adds `fpdf2` and `uharfbuzz`). Word (.docx) output is not built yet.
+Questions are picked so that nothing repeats inside a test, the chosen chapters are spread evenly, and a later test for the
+same child avoids questions from their earlier tests (reusing some, and saying so, only when there are not enough new ones).
+If there are too few questions of a kind, the page says how many it could find.
+
+Hindi and Sanskrit print correctly (the PDF library shapes Devanagari). The text font is a system font: Arial Unicode on a
+Mac. On another computer set `OWLMATE_PDF_FONT` in `config.env` to a `.ttf` file that covers your languages. New packages:
+`pip install -r requirements.txt` (adds `fpdf2` and `uharfbuzz`). Word (.docx) output is not built yet.
 
 ## Accounts: the owner, parents and children
 

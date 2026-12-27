@@ -3029,7 +3029,7 @@ def create_app(
     from . import papers_routes
 
     papers_routes.register(app, settings=settings, state=state, current_parent=current_parent, child_of=child_of,
-                           approved_ids=approved_ids)
+                           approved_ids=approved_ids, ai_client=ai or ClaudeClient(settings.ai))
 
     # ---- the owner's "Add to knowledge base" ---------------------------------------------------
     from . import knowledge_routes

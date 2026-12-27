@@ -9,10 +9,14 @@ import re
 import sqlite3
 from typing import Any, Callable
 
-from fastapi import Depends, FastAPI, HTTPException, Response
+import tempfile
+from pathlib import Path
+
+from fastapi import Depends, FastAPI, File, Form, HTTPException, Response, UploadFile
 from pydantic import BaseModel, Field
 
-from . import db, paper_pdf, papers
+from . import db, knowledge, paper_pdf, paper_template, papers
+from .ai import AiClient, AiError
 from .qbank import BOARDS, QTYPE_GROUPS, SUBJECT_NAMES, QuestionBank
 
 BOARD_NAMES = {"CBSE": "CBSE", "ICSE": "ICSE", "STATE": "State board", "OTHER": "Other board"}
@@ -30,6 +34,7 @@ class PaperIn(BaseModel):
     chapter_keys: list[str] = Field(min_length=1, max_length=60)
     sections: list[SectionIn] = Field(min_length=1, max_length=3)
     mix: dict[str, int] = Field(default_factory=lambda: dict(papers.DEFAULT_MIX))
+    target_marks: float | None = Field(default=None, ge=1, le=1000)  # the marks the test should come to (from a template)
     title: str = Field(default="", max_length=120)
     school: str = Field(default="", max_length=120)
     exam_name: str = Field(default="", max_length=100)
@@ -39,7 +44,7 @@ class PaperIn(BaseModel):
 
 def register(
     app: FastAPI, *, settings: Any, state: dict[str, QuestionBank], current_parent: Callable[..., sqlite3.Row],
-    child_of: Callable[..., sqlite3.Row], approved_ids: Callable[[sqlite3.Connection], Any],
+    child_of: Callable[..., sqlite3.Row], approved_ids: Callable[[sqlite3.Connection], Any], ai_client: AiClient,
 ) -> None:
     def bank() -> QuestionBank:
         return state["bank"]
@@ -115,7 +120,7 @@ def register(
             if not layout or not any(sec["ids"] for sec in layout):
                 raise HTTPException(409, "No questions of those kinds were found in those chapters. Choose more chapters or other kinds.")
             subject_name = SUBJECT_NAMES[body.subject]
-            title = body.title.strip() or f"{subject_name} practice paper"
+            title = body.title.strip() or f"{subject_name} practice test"
             instructions = [i.strip() for i in body.instructions if i.strip()] or [
                 "Answer all the questions.", "Write neatly. Marks are shown against each question.",
                 "For multiple choice questions, write the letter of the correct option."]
@@ -127,12 +132,82 @@ def register(
                 "chapters": [{"chapter_no": c.chapter_no, "title": c.title} for c in chapters],
             }
             paper = papers.assemble(bank(), layout, head)
+            if body.target_marks and abs(paper["total_marks"] - body.target_marks) > 0.01:
+                warnings.append(f"Your template has {body.target_marks:g} marks but this test comes to {paper['total_marks']:g}: the questions "
+                                "found are worth different marks from the template's. Change the marks each, or the counts, and make it again.")
             cur = conn.execute(
                 "INSERT INTO papers (parent_id, student_id, title, subject, head, layout, warnings, total_marks, created_at)"
                 " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (parent["id"], child["id"], title, body.subject, json.dumps(head), json.dumps(layout), json.dumps(warnings),
                  paper["total_marks"], db.now()))
             return view(conn, conn.execute("SELECT * FROM papers WHERE id = ?", (cur.lastrowid,)).fetchone())
+
+    MAX_TEMPLATE = 20 * 1024 * 1024
+
+    @app.post("/api/parent/papers/template")
+    async def read_template(
+        file: UploadFile = File(...), use_ai: str = Form(""), parent: sqlite3.Row = Depends(current_parent),
+    ) -> dict[str, Any]:
+        """Learn the shape of an old paper (its total marks and how many questions of each kind) so a new test can
+        follow it. A paper with real text is read here on this computer; a scan or photo is sent to Claude only if
+        the parent said yes (use_ai). Nothing is saved."""
+        data = await file.read(MAX_TEMPLATE + 1)
+        if len(data) > MAX_TEMPLATE:
+            raise HTTPException(413, "That file is too big (the limit is 20 MB).")
+        if data.startswith(b"%PDF-"):
+            ext = "pdf"
+        elif data[:8] == b"\x89PNG\r\n\x1a\n":
+            ext = "png"
+        elif data[:3] == b"\xff\xd8\xff":
+            ext = "jpg"
+        elif b"\x00" not in data[:8192]:
+            ext = "txt"
+        else:
+            raise HTTPException(422, "That doesn't look like a PDF, a picture or a text file.")
+        text = ""
+        if ext == "txt":
+            text = data.decode("utf-8-sig", errors="replace")
+        elif ext == "pdf":
+            from io import BytesIO
+
+            from pypdf import PdfReader
+            from pypdf.errors import PyPdfError
+
+            try:
+                reader = PdfReader(BytesIO(data))
+                if reader.is_encrypted and not reader.decrypt(""):
+                    raise HTTPException(422, "That PDF is locked, so it can't be read.")
+                text = "\n".join((p.extract_text() or "") for p in reader.pages[:40])
+            except HTTPException:
+                raise
+            except (PyPdfError, ValueError, OSError, KeyError, RecursionError):
+                raise HTTPException(422, "That PDF couldn't be read.") from None
+        found = paper_template.analyse_text(text) if len(text.strip()) >= 40 else None
+        if found:
+            return found
+        if not use_ai:
+            raise HTTPException(422, {
+                "code": "needs_ai",
+                "message": ("The questions couldn't be told apart from the text: this looks like a scan or photo, or the layout isn't a "
+                            "usual one. Tick the box to let Claude read the pages (they are sent to Anthropic and not kept), or "
+                            "choose the sections yourself."),
+            })
+        if not ai_client.configured:
+            raise HTTPException(409, {"code": "ai_not_configured", "message": "Reading a scan needs the Claude API key, which isn't set up yet. "
+                                      "Choose the sections yourself, or ask the app owner to add the key."})
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / f"template.{ext}"
+            path.write_bytes(data)
+            try:
+                blocks, _ = knowledge.build_blocks([{"path": path, "ext": ext, "title": "Template paper"}], None, None, settings.ai.max_pages)
+                raw, _usage = knowledge.extract(ai_client, blocks, mode="extract", grade=6, subject_name="the subject", chapters=[])
+            except AiError as exc:
+                raise HTTPException(502, str(exc)) from exc
+        profile, questions = knowledge.clean_result(raw, set())
+        result = paper_template.from_ai(profile, questions)
+        if result is None:
+            raise HTTPException(422, "No questions could be found in that file. Choose the sections yourself.")
+        return result
 
     @app.get("/api/parent/papers")
     def list_papers(parent: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:

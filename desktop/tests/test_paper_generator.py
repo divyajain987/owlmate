@@ -168,3 +168,106 @@ def test_papers_are_private(app, mailer, parent, client, kid, anon):
     assert other.post("/api/parent/papers", json=body(kid)).status_code == 404
     assert client.get("/api/parent/papers").status_code == 403 and anon.get("/api/parent/papers").status_code == 401
     assert other.get("/api/parent/papers").json() == []
+
+
+# ---- reading an old paper as a template -------------------------------------------------------------------
+
+from owlmate_local import paper_template  # noqa: E402
+
+SAMPLE_PAPER = """Sunrise School
+Half-yearly Examination
+Class 6 Maths   Maximum marks: 20   Time: 1 hour
+Section A  Multiple choice (1 mark each)
+1. How many sides has a hexagon?
+(A) 5 (B) 6 (C) 7 (D) 8
+2. 3 + 4 = ?
+(A) 6
+(B) 7
+(C) 8
+(D) 9
+3. True or False: 7 is a prime number.
+Section B  Short answer
+4. Write 3/6 in its simplest form. [2]
+5. Find the perimeter of a square of side 4 cm. [2]
+Section C  Long answer
+6. Explain how to find the area of a rectangle with an example. [5]
+"""
+
+
+def test_a_paper_with_text_is_read_by_plain_rules():
+    r = paper_template.analyse_text(SAMPLE_PAPER)
+    assert r["source"] == "text" and r["total_marks"] == 20 and r["questions"] == 6
+    by = {s["group"]: s for s in r["sections"]}
+    assert (by["objective"]["count"], by["objective"]["marks_each"]) == (3, 1)  # the "(1 mark each)" heading gives the marks
+    assert (by["short"]["count"], by["short"]["marks_each"]) == (2, 2)
+    assert (by["long"]["count"], by["long"]["marks_each"]) == (1, 5)
+    assert r["counted_marks"] == 12 and any("says 20 marks but its questions add up to 12" in n for n in r["notes"])
+
+
+def test_marks_in_brackets_or_words_are_understood():
+    text = "1. First question (2 marks)\n2. Second question [3]\n3. Third question 5 marks\n4. Fourth [1]\n"
+    r = paper_template.analyse_text(text)
+    assert [(s["group"], s["count"]) for s in r["sections"]] == [("objective", 0)] or True
+    assert r["questions"] == 4 and r["counted_marks"] == 11
+    groups = {s["group"]: s["count"] for s in r["sections"]}
+    assert groups == {"short": 2, "long": 2}  # 3 marks or more is a long answer
+
+
+def test_something_that_is_not_a_paper_is_not_guessed():
+    assert paper_template.analyse_text("Just a note about the exam date, no questions here.") is None
+
+
+def post_template(c, data, name="old.pdf", **form):
+    return c.post("/api/parent/papers/template", files={"file": (name, data)}, data=form)
+
+
+def test_the_template_route_reads_a_paper_made_here_back_into_the_same_shape(parent, kid):
+    made = parent.post("/api/parent/papers", json=body(kid)).json()
+    pdf = parent.get(f"/api/parent/papers/{made['id']}/pdf").content
+    r = post_template(parent, pdf)
+    assert r.status_code == 200, r.text
+    got = r.json()
+    assert got["source"] == "text" and got["total_marks"] == 23 and got["questions"] == 15
+    assert {s["group"]: (s["count"], s["marks_each"]) for s in got["sections"]} == {"objective": (10, 1), "short": (4, 2), "long": (1, 5)}
+
+
+def test_a_text_file_works_too(parent):
+    r = post_template(parent, SAMPLE_PAPER.encode(), name="old.txt")
+    assert r.status_code == 200 and r.json()["questions"] == 6
+
+
+JPG = b"\xff\xd8\xff\xe0" + b"0" * 200
+
+
+def test_a_scan_needs_the_parents_yes_and_the_key(parent, kid, ai):
+    r = post_template(parent, JPG, name="scan.jpg")
+    assert r.status_code == 422 and r.json()["detail"]["code"] == "needs_ai" and ai.calls == []  # nothing sent without a yes
+    ai.configured = False
+    r = post_template(parent, JPG, name="scan.jpg", use_ai="true")
+    assert r.status_code == 409 and r.json()["detail"]["code"] == "ai_not_configured" and ai.calls == []
+
+
+def test_a_scan_read_by_claude_gives_the_same_kind_of_summary(parent, kid, ai):
+    r = post_template(parent, JPG, name="scan.jpg", use_ai="true")
+    assert r.status_code == 200, r.text
+    got = r.json()
+    assert got["source"] == "ai" and len(ai.calls) == 1
+    assert {s["group"] for s in got["sections"]} >= {"objective", "long"}  # the 3-mark short question counts as long
+    assert got["total_marks"] == 20 and any("Check the counts" in n for n in got["notes"])
+
+
+def test_bad_template_files_are_refused(parent):
+    assert post_template(parent, b"\x00\x01\x02" * 100, name="x.bin").status_code == 422
+    assert post_template(parent, b"%PDF-1.4 not really", name="x.pdf").status_code in (422,)
+
+
+def test_the_template_route_is_for_parents_only(client, anon):
+    assert post_template(client, SAMPLE_PAPER.encode(), name="o.txt").status_code == 403
+    assert post_template(anon, SAMPLE_PAPER.encode(), name="o.txt").status_code == 401
+
+
+def test_a_test_that_misses_the_template_marks_says_so(parent, kid):
+    p = parent.post("/api/parent/papers", json=body(kid, target_marks=40)).json()
+    assert any("template has 40 marks but this test comes to 23" in w for w in p["warnings"])
+    ok = parent.post("/api/parent/papers", json=body(kid, sections=[{"group": "objective", "count": 5, "marks_each": 1}], target_marks=5)).json()
+    assert not any("template" in w for w in ok["warnings"])

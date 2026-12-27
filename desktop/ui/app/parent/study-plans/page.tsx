@@ -10,6 +10,7 @@ import type {
 } from "@/lib/types";
 import { EventCard, KIND, MonthCalendar, UpcomingList, eventsOn } from "@/components/calendar";
 import { PreparationToggle } from "@/components/preparation";
+import { PracticeTestGenerator } from "@/components/practice-tests";
 import { Alert, Badge, Button, Card, Loading, PageHeader, SectionTitle } from "@/components/ui";
 
 const input =
@@ -24,6 +25,9 @@ export default function StudyPlanParentPage() {
   const [editing, setEditing] = useState<CalendarEvent | "new" | null>(null);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
+  const [tab, setTab] = useState<"calendar" | "tests">("calendar");
+  useEffect(() => { if (window.location.hash === "#tests") setTab("tests"); }, []);
+  function pickTab(t: "calendar" | "tests") { setTab(t); window.history.replaceState(null, "", t === "tests" ? "#tests" : window.location.pathname); }
 
   const reload = useCallback(async () => {
     try {
@@ -49,10 +53,20 @@ export default function StudyPlanParentPage() {
   return (
     <>
       <PageHeader
-        title="Study plan: academic calendar"
-        description="Add exams and holidays for the year. Your children see this calendar, and you and they are reminded before each exam."
+        title="Study plan"
+        description="The academic calendar, with exams and holidays, and practice tests made from the question bank."
       />
-      {children.length === 0 ? (
+      <div role="tablist" aria-label="Study plan" className="mb-5 flex gap-2 border-b border-slate-200">
+        {([["calendar", "Academic calendar"], ["tests", "Practice Test Generator"]] as const).map(([id, label]) => (
+          <button key={id} role="tab" aria-selected={tab === id} onClick={() => pickTab(id)}
+            className={clsx("-mb-px border-b-2 px-3 py-2 text-sm font-semibold", tab === id ? "border-indigo-600 text-indigo-700" : "border-transparent text-slate-600 hover:text-slate-900")}>
+            {label}
+          </button>
+        ))}
+      </div>
+      {tab === "tests" ? (
+        <PracticeTestGenerator children={children} />
+      ) : children.length === 0 ? (
         <Alert tone="info">Add a child first (My family), then you can build their calendar here.</Alert>
       ) : (
         <>
