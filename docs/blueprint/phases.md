@@ -2,7 +2,7 @@
 
 The single plan for OwlMate: what it is, the rules every phase follows, the six phases, and the
 status of every feature. It merges the original architecture blueprint (six phases, cloud-first)
-with the local-first decision made since. **Last updated: 2026-12-25.**
+with the local-first decision made since. **Last updated: 2026-12-27.**
 
 OwlMate is CBSE Grade 6 exam practice for one student at home, designed to grow to other grades,
 subjects and families.
@@ -54,10 +54,10 @@ is a deploy decision, not a rewrite.
 
 | Phase | Weeks | Goal | Progress |
 |---|---|---|---|
-| [1](#phase-1-foundation-question-bank-and-mcq-practice) | 1–3 | Question bank and MCQ practice | ✅ on the Mac; one chapter of content |
-| [2](#phase-2-more-content-progress-dashboard-and-paper-generator) | 4–6 | More content, progress dashboard, paper generator, parent view | 🟡 progress page only |
+| [1](#phase-1-foundation-question-bank-and-mcq-practice) | 1–3 | Question bank and MCQ practice | ✅ on the Mac; all six subjects drafted, awaiting your review |
+| [2](#phase-2-more-content-progress-dashboard-and-paper-generator) | 4–6 | More content, progress dashboard, paper generator, parent view | 🟡 charts, mastery and parent view done; paper generator and two question types ⬜ |
 | [3](#phase-3-ai-layer) | 7–10 | AI grading, weakness diagnosis, study plan, textbook RAG | 🟡 cloud service exists, unmeasured |
-| [4](#phase-4-multimodal-ingest-and-growing-question-bank) | 11–14 | Upload and OCR ingest, AI question generation, admin review | ⬜ |
+| [4](#phase-4-multimodal-ingest-and-growing-question-bank) | 11–14 | Upload and OCR ingest, AI question generation, admin review | 🟡 built; not yet run on a real paper |
 | [5](#phase-5-feedback-loop) | 15–18 | Feedback loop and self-improving question bank | ⬜ |
 | [6](#phase-6-multi-grade-open-source-schools) | Month 5+ | More grades, open source, schools, payments | ⬜ |
 | [Extras](#extras) | | "Maa" oral-exam bot, handwritten answer-sheet marking | ⬜ |
@@ -110,6 +110,12 @@ tried in a browser.
 | 38 | The student is notified in the app: that the report was sent, and what the owner decided | ✅ | In the bell beside their name, with the owner's note |
 | 39 | When adding to the Content Library, allow several files at a time, and a zip file | ✅ | Choose as many files as you like: each is added as its own item (tick "pages of one paper" to keep them together). A zip is opened safely: every PDF, picture or text file in it becomes its own item, and anything left out (wrong type, password-protected, already added, over the size limit) is listed with the reason. Up to 200 files per zip. Same for the owner and for approved parents |
 | 40 | For each uploaded content, a button "Add to knowledge base" that starts the flow | ✅ | On every item of the owner's Content library (not links). It asks for the grade and subject if missing, an optional page range for a PDF, and a tick to confirm the pages are sent to Anthropic's Claude; then shows progress, how many questions were found, and the tokens used. Pictures of one paper taken in parts are read together. A parent's file can only be sent if that parent agreed to AI reading in the current wording (the consent now has a third box, so parents are asked again) |
+| 41 | Read the school Maths papers the user scanned (4 PDFs, 6 more files and 5 zips of phone photos) into the Grade 6 Maths question bank | 🟡 | Done by reading every page myself (the same job the "Add to knowledge base" button will do with an API key): **794 questions from 38 papers** (cyclic tests, term exams, worksheets, 2021 to 2026). 107 are multiple choice (playable now); 687 are short-answer or fill-in questions kept with a model answer and marking points, for sample papers and AI grading later. All are drafts waiting for the owner's approval. They are kept outside git in `desktop/var/knowledge` (they come from school papers). Topics the book chapters don't cover (decimals, ratio, algebra, mensuration and others) are in a new chapter 11, "More Grade 6 topics (from school papers)". Skipped: drawing and construction questions and questions that depend on a picture I couldn't read. Every answer was worked out again and checked by a script, not copied from the handwritten marks |
+| 42 | Add chapters for all subjects, from the real books | 🟡 | English now follows *Poorvi* (15 lessons in 15 new chapters). Science and Social Science each gained 8 to 15 questions per chapter from the books' text; chapter titles match the books. Written from the books' text; the answer key still needs a person's review. The answer-length pattern was fixed on 27 December by lengthening short wrong options in 262 questions: the right answer is now the longest option in 28% of all multiple-choice questions (it was 38%; chance is about 25%). Hindi (39%) and Social Science (37%) are still a little high |
+| 43 | Put the 794 Maths questions from the school papers into the question bank in git, without the scanned papers | ✅ | Merged into `data/grade6/maths` (chapters 1 to 10, and a new chapter 11 for topics the book doesn't cover): Maths now has 874 questions. The scans, PDFs and photos stay out of git |
+| 44 | Practice by board, subject, difficulty and kind of question: Objective (multiple choice), Short answer, Long answer, or All | ✅ | The student picks subject, topics, difficulty (Any is the default) and kind (All is the default); each button shows how many questions it would give. Every question carries a board (CBSE when none is written, ICSE, State, Other) and a student only gets questions of their own board. "Medium" in your request was read as the board |
+| 45 | Practise written answers (short answer, fill in the blank, long answer) | ✅ | The student writes an answer, sees the model answer and marking points, then gives themself marks in halves. Half the marks or more counts as right in progress and Retry wrong; parents see the written answer and the marks. The app doesn't mark written answers itself: AI marking is Phase 3 |
+| 46 | Every question uploaded by the owner, or by a parent who agreed, is filed in the shared question bank by grade, board, subject, chapter, type and difficulty, and is available to all students | 🟡 | A new question paper or worksheet with a grade and subject is read by Claude by itself a minute after upload (`OWLMATE_AUTO_READ`), for the owner and for a parent who agreed to AI reading. The questions wait on the owner's Knowledge base page and, once approved, every student of that board sees them (not only the uploader's child). The board comes from the owner's choice, or from the parent's children when they all follow one board. **Needs the Claude key and has not been run on a real paper.** Books and notes still need the "Add to knowledge base" button |
 
 ### The question bank request
 
@@ -120,10 +126,10 @@ tried in a browser.
 | Skill map: skills, difficulty guide, common wrong ideas, target counts | 🟡 | **Maths done: 69 skills, 3,035 target questions**, checked by the app. Other five subjects ⬜ |
 | Questions tagged to skills and wrong options tagged with the mistake behind them | 🟡 | Format and checks built and tested; no question uses them yet |
 | Maths questions made by program (answers right by construction) | ⬜ | |
-| Questions written from book text for the other subjects | ⬜ | Needs a Claude API key you enter yourself |
+| Questions written from book text for the other subjects | 🟡 | Done by hand in this session for Science, Social Science and English from the books' own text (about 500 new questions). Doing it automatically needs a Claude API key you enter yourself |
 | Automatic checks (duplicates, independent solver, reading level) | ⬜ | |
 | Sampled owner review with an error-rate bar | ⬜ | Replaces approving in bulk |
-| English, Hindi and Sanskrit questions re-done from the real lessons | 🟡 | Hindi (13 lessons of *Malhar*) and Sanskrit (16 lessons of *Deepakam*) are done, about 16 questions each. English ⬜: its 64 drafted questions are still grammar topics. All new questions await the owner's review |
+| English, Hindi and Sanskrit questions re-done from the real lessons | ✅ | Hindi (13 lessons of *Malhar*), Sanskrit (16 lessons of *Deepakam*) and English (15 lessons of *Poorvi*, chapters 9 to 23) are done, about 9 to 16 questions per lesson. The grammar chapters remain as extra practice. All were approved after the owner's spot check on 27 December |
 | Richer answer logging (time taken, hints, option chosen) | ⬜ | Needed to tune difficulty from real answers |
 
 ## Phase 1: Foundation (question bank and MCQ practice)
@@ -134,13 +140,13 @@ and sees their progress. The parent sees each child's progress. The owner makes 
 
 **Done when:** it runs on the Mac and a parent can register, confirm their email and add a child; the
 child can log in, finish a chapter round, see results, retry wrong answers, and see the round on
-the progress page; and the parent can see it too. *Met, with one chapter of content.*
+the progress page; and the parent can see it too. *Met.*
 
 | Feature | Status | Where | Notes |
 |---|---|---|---|
 | Repo structure | ✅ | Both | Split into 6 service repos plus this one, instead of one monorepo |
 | Question schema and validator | ✅ | Both | `python -m owlmate_local check` validates every file and the answer keys |
-| Question bank in JSON | 🟡 | Local | Social Science Ch 8 is hand-written (13 questions); 472 more were drafted by AI and approved in bulk on the owner's Mac, **not yet checked against the books** |
+| Question bank in JSON | 🟡 | Local | **1,418 questions in 104 chapters in git** (Maths 80, Science 240, Social Science 253, English 255, Hindi 273, Sanskrit 317), plus **794 Maths questions** from school papers kept outside git. Science, Social Science, English, Hindi and Sanskrit chapters were checked against the books' text; Maths chapters 1–10 were drafted from memory. **All were marked reviewed and approved (`curated`) on 27 December** after the owner's spot check, including the 794 Maths questions outside git |
 | Parent registration | ✅ | Local | First and last name, email, password |
 | Email confirmation | ✅ | Local | 6-digit code, 15 minutes, 5 tries; confirmed on real Gmail |
 | Parent login, log out, forgot password | ✅ | Local | Email and password; lockout after 5 wrong tries. Google login ⬜ |
@@ -172,9 +178,9 @@ paper can be generated for chosen chapters and downloaded.
 
 | Feature | Status | Where | Notes |
 |---|---|---|---|
-| More chapters, all subjects | 🟡 | Local | **472 drafted questions in 59 chapters** (Maths 10, Science 12, Social Science 13 more, English 8, Hindi 8, Sanskrit 8), approved in bulk and live. Hindi and Sanskrit have since been redone from the books' lessons (947 questions in 89 chapters in all, all awaiting review); English still doesn't follow the book. See `data/grade6/DRAFTS.md` |
+| More chapters, all subjects | 🟡 | Local | Every subject now has chapters for the Grade 6 book: Maths 10, Science 12, Social Science 14, Hindi 13 and Sanskrit 16 lessons, and English 15 lessons of *Poorvi* (chapters 9 to 23, after the 8 grammar chapters). Science and Social Science got 8 to 15 new questions each from the books' own text. Still to do: more depth per chapter (about 16 to 23 questions now, against a goal of hundreds), and the owner's review |
 | Sanskrit papers | 🟡 | Local | The 16 lessons of the book are drafted as questions (chapters 1 to 16), and the earlier eight basics chapters moved to 17 to 24. Real school papers ⬜ |
-| `fill_blank` and `match` question types | ⬜ | Local | Deterministic grading, no AI |
+| `fill_blank` and `match` question types | 🟡 | Local | `fill_blank` is practised as a short answer: the student writes, sees the model answer and marks themself (no automatic marking yet). `match` ⬜ |
 | Mastery scores | 🟡 | Local | "Mastered" = latest answer was right. Not yet a 0–100% score per sub-topic |
 | Mastery scores in the cloud DB | 🟡 | Cloud | `mastery_scores` table and a `/mastery` route exist |
 | Weak-topic list | ✅ | Local | Sub-topics under 60% |
@@ -199,7 +205,7 @@ paper can be generated for chosen chapters and downloaded.
 | Feature | Status | Where | Notes |
 |---|---|---|---|
 | Evaluation and generation service | 🟡 | Cloud | `/v1/evaluate` and `/v1/generate` exist. Never measured against golden sets |
-| Written-answer practice with AI grading | ⬜ | Local | 6 written questions are loaded and counted, not offered. A "Soon" screen exists |
+| Written-answer practice with AI grading | 🟡 | Local | Practice with self-marking is built (request 45), and 687 Maths written questions are in it. AI marking against the marking points, and the golden sets to measure it, are ⬜ |
 | Golden sets (teacher-marked answers) | ⬜ | Local | Only the planned format is written down (`desktop/evals/golden/README.md`) |
 | Eval script and agreement bar | ⬜ | Local | |
 | Weakness diagnosis: rule part | ✅ | Local | |
@@ -213,13 +219,13 @@ paper can be generated for chosen chapters and downloaded.
 | Feature | Status | Where | Notes |
 |---|---|---|---|
 | PDF upload | ✅ | Local | In the owner's content library; text is extracted from digital PDFs |
-| Camera capture and OCR for scanned pages and photos | ⬜ | | Scanned files are stored and marked "needs OCR" |
+| Camera capture and OCR for scanned pages and photos | 🟡 | Local | The camera works on every upload form (request 27). Reading scanned pages and photos is done by Claude in **Add to knowledge base** (needs an API key; not yet run on a real paper); there is no separate OCR step |
 | QR scan | ⬜ | | |
 | Topic weightage settings | ⬜ | | |
 | AI question generation | 🟡 | Cloud | `/v1/generate` and an admin route exist; no quality filter |
 | Owner review of drafted questions | ✅ | Local | The app owner approves or rejects each question, a whole chapter, or everything at once ("mark all as reviewed"); bulk approvals are flagged as not read and can be re-read later. An approval is tied to the exact question text. Parents can't see or approve drafts. No in-app editing yet |
 | App owner (admin) role | ✅ | Local | Separate login, created only at the terminal (`create-admin`); locks after 20 idle minutes; refused by every parent and child page, and the other way round |
-| Content library | ✅ | Local | The owner uploads books, question papers, worksheets and notes (PDF, PNG, JPG or text, up to 60 MB, type checked from the file itself) and saves links. Kept on this computer, not in git. PDF text is extracted. Turning sources into questions ⬜ |
+| Content library | ✅ | Local | The owner uploads books, question papers, worksheets and notes (PDF, PNG, JPG or text, up to 60 MB, type checked from the file itself) and saves links. Kept on this computer, not in git. PDF text is extracted. Turning sources into questions: the **Add to knowledge base** button (requests 31, 32, 40), untried on a real paper |
 | Question states (pending, reviewed, live, featured, under review, retired) | 🟡 | Local | `pending_review` then approved or rejected is built; featured, under review and retired are not |
 
 AI-written questions never reach students until a person approves them.
@@ -270,9 +276,9 @@ AI-written questions never reach students until a person approves them.
 
 ## Open points
 
-- **Biggest Phase 1 gap:** only one chapter of content exists. More chapters, including Sanskrit,
-  would make the biggest practical difference.
-- **Next up:** rewards (25), then the question bank (7). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
+- **Biggest gap now:** depth. Every subject has chapters and all are approved after a spot check, but each chapter has about 16 to 23 questions, not hundreds. The Maths questions
+  from school papers (794) are outside git and mostly written-answer, so only 107 are playable.
+- **Next up:** rewards (25), then more questions per chapter (7) and fixing the answer-length pattern (42), then the paper generator and the written-answer grader (Phases 2 and 3). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
 - **Content found wrong while testing:** a drafted Maths question uses "HCF" (highest common factor), which the Grade 6 book never uses; it says "common factors". Questions drafted from memory need checking against the books, and the new student reports are the way for you and Aarav to catch more.
 - **Reminders were built with defaults you can change:** email first (WhatsApp built, off until set up),
   reminders only while the app runs, and snooze links that use `OWLMATE_PUBLIC_URL` (this Mac only, unless

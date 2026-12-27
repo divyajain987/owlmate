@@ -42,7 +42,7 @@ export function KnowledgeButton({ item, onChanged }: { item: Source; onChanged: 
     try {
       await api.post(`/admin/library/${item.id}/ingest`, {
         grade: item.grade ?? num("grade"), subject: item.subject ?? (String(f.get("subject") || "") || undefined),
-        mode: String(f.get("mode") || "") || undefined, page_from: num("page_from"), page_to: num("page_to"), send_to_ai: confirm,
+        mode: String(f.get("mode") || "") || undefined, board: String(f.get("board") || "") || undefined, page_from: num("page_from"), page_to: num("page_to"), send_to_ai: confirm,
       });
       setOpen(false);
       setConfirm(false);
@@ -104,6 +104,9 @@ export function KnowledgeButton({ item, onChanged }: { item: Source; onChanged: 
           <SelectField name="mode" label="What should it do?" placeholder="Choose automatically" error={fields.mode}
             options={[["extract", "Copy out the questions that are in it"], ["material", "Write new practice questions from it"]]}
             hint="Papers and worksheets are copied out; books and notes get new questions." />
+          <SelectField name="board" label="Board" placeholder="CBSE (default)" error={fields.board}
+            options={[["CBSE", "CBSE"], ["ICSE", "ICSE"], ["STATE", "State board"], ["OTHER", "Other"]]}
+            hint="The questions are filed under this board, so only students of that board practise them." />
           {isPdf && !together && (
             <div className="grid gap-x-4 sm:grid-cols-2">
               <TextField name="page_from" label="From page" type="number" min={1} optional error={fields.page_from} />

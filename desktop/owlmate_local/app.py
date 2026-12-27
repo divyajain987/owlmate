@@ -27,7 +27,8 @@ from .config import Settings
 from .grading import NotGradable, grade
 from .mailer import MailError, Mailer, SmtpMailer
 from .qbank import (
-    PENDING_REVIEW, PRACTICE_TYPES, SUBJECT_NAMES, Approved, QuestionBank, chapter_key, is_draft, load_bank,
+    PENDING_REVIEW, PRACTICE_TYPES, QTYPE_GROUPS, SUBJECT_NAMES, WRITTEN_TYPES, Approved, QuestionBank, chapter_key,
+    is_draft, load_bank, question_group,
     public_question,
 )
 from .topics import MAX_TEXT_CHARS, match_topics
@@ -45,6 +46,8 @@ class NewRound(BaseModel):
     kind: Literal["chapter", "retry_wrong"] = "chapter"
     from_round_id: int | None = None  # required for retry_wrong
     difficulty: Literal["any", "easy", "medium", "hard"] = "any"
+    # objective = multiple choice and true/false; short = short answer and fill in the blank; long = long answer
+    qtype: Literal["all", "objective", "short", "long"] = "all"
     count: int | None = Field(default=None, ge=1, le=100)  # how many questions; None = every one
 
 
@@ -110,6 +113,16 @@ class NotifyPrefsIn(BaseModel):
 class AnswerIn(BaseModel):
     question_id: str
     chosen: str = Field(min_length=1, max_length=1)
+
+
+class WrittenIn(BaseModel):
+    question_id: str
+    text: str = Field(default="", max_length=4000)  # may be empty: "I don't know" is allowed
+
+
+class WrittenMarkIn(BaseModel):
+    question_id: str
+    awarded: float = Field(ge=0, le=100)  # the marks the student gives themself, after seeing the model answer
 
 
 class ParentLogin(BaseModel):
@@ -358,12 +371,17 @@ def create_app(
             a["question_id"]: a
             for a in conn.execute("SELECT * FROM answers WHERE round_id = ?", (row["id"],))
         }
+        written = {
+            w["question_id"]: w
+            for w in conn.execute("SELECT * FROM written_answers WHERE round_id = ?", (row["id"],))
+        }
         items = []
         for qid in json.loads(row["question_ids"]):
             q = bank().questions.get(qid)
             if q is None:  # removed from the bank since this round was played
                 continue
             a = answers.get(qid)
+            w = written.get(qid)
             items.append(
                 {
                     **public_question(q),
@@ -371,6 +389,9 @@ def create_app(
                     "is_correct": bool(a["is_correct"]) if a else None,
                     "correct_answer": q["correct_answer"],
                     "explanation": q["explanation"],
+                    "marking_rubric": q.get("marking_rubric") or [] if q["type"] in WRITTEN_TYPES else None,
+                    "written": ({"text": w["answer_text"], "awarded": w["awarded"], "marks": w["max_marks"]}
+                                if w is not None and a is not None else None),
                 }
             )
         marks: dict[str, list[str]] = defaultdict(list)
@@ -388,7 +409,8 @@ def create_app(
         if scope:  # a round over several chapters: one label for all of them
             chapter_info: dict[str, Any] = {
                 "key": "custom", "title": scope["label"], "subject": scope["subject"],
-                "chapters": scope["chapters"], "difficulty": scope["difficulty"], "count": scope.get("count"),
+                "chapters": scope["chapters"], "difficulty": scope["difficulty"], "qtype": scope.get("qtype", "all"),
+                "count": scope.get("count"),
             }
         else:
             chapter_info = ch.summary(approved_ids(conn)) if ch else {"key": row["chapter_key"], "title": row["chapter_key"]}
@@ -698,10 +720,16 @@ def create_app(
         for ch in bank().chapters.values():
             if ch.grade != student["grade"]:
                 continue
-            live = ch.live_questions(approved)
+            live = ch.live_questions(approved, student["board"])  # only questions for this student's board
             out.append({
                 **ch.summary(approved),
+                "practice_count": len(live),
                 "by_difficulty": {d: sum(1 for q in live if q["difficulty"] == d) for d in DIFFICULTIES},
+                # how many of each kind at each level: the practice page adds these up for the chosen topics
+                "counts": {
+                    d: {g: sum(1 for q in live if q["difficulty"] == d and question_group(q) == g) for g in QTYPE_GROUPS}
+                    for d in DIFFICULTIES
+                },
             })
         return [c for c in out if c["practice_count"] > 0]  # nothing to practise yet (e.g. all drafts): hidden
 
@@ -734,13 +762,13 @@ def create_app(
                 if len({c.subject for c in picked}) > 1:
                     raise HTTPException(422, "Pick topics from one subject at a time")
                 picked.sort(key=lambda c: c.chapter_no)
-                pool = [q for c in picked for q in c.live_questions(approved)]
+                pool = [q for c in picked for q in c.live_questions(approved, student["board"], body.qtype)]
                 if body.difficulty != "any":
                     pool = [q for q in pool if q["difficulty"] == body.difficulty]
                 if not pool:
-                    raise HTTPException(409, (
-                        "These topics have no MCQ or true/false questions yet" if body.difficulty == "any"
-                        else f"These topics have no {body.difficulty} questions yet. Try another level or Any."))
+                    kind_word = {"all": "", "objective": " objective", "short": " short answer", "long": " long answer"}[body.qtype]
+                    level_word = "" if body.difficulty == "any" else f" {body.difficulty}"
+                    raise HTTPException(409, f"These topics have no{level_word}{kind_word} questions yet. Try another level or type.")
                 everything = body.count is None or body.count >= len(pool)
                 if body.count is not None and body.count < len(pool):
                     # a random sample, so repeat rounds don't always start with the same questions
@@ -750,14 +778,15 @@ def create_app(
                     random.shuffle(pool)  # "Any" shows the questions in random order
                 qids = [q["id"] for q in pool]
                 chapter_key_ = picked[0].key
-                single_full = len(picked) == 1 and body.difficulty == "any" and everything
+                single_full = len(picked) == 1 and body.difficulty == "any" and body.qtype == "all" and everything
                 kind = "chapter" if single_full else "custom"
                 if kind == "custom":
                     subject_name = SUBJECT_NAMES.get(picked[0].subject, picked[0].subject)
                     names = ", ".join(c.title for c in picked) if len(picked) <= 2 else f"{len(picked)} topics"
-                    label = f"{subject_name}: {names}" + ("" if body.difficulty == "any" else f" · {body.difficulty}")
+                    label = (f"{subject_name}: {names}" + ("" if body.difficulty == "any" else f" · {body.difficulty}")
+                             + ("" if body.qtype == "all" else f" · {body.qtype} answer" if body.qtype != "objective" else " · objective"))
                     scope = {"subject": picked[0].subject, "chapters": [c.key for c in picked],
-                             "difficulty": body.difficulty, "count": body.count, "label": label}
+                             "difficulty": body.difficulty, "qtype": body.qtype, "count": body.count, "label": label}
 
             cur = conn.execute(
                 "INSERT INTO rounds (chapter_key, kind, parent_round_id, question_ids, started_at,"
@@ -769,7 +798,8 @@ def create_app(
             ch = bank().chapter(chapter_key_)
             chapter_info = (
                 {"key": "custom", "title": scope["label"], "subject": scope["subject"],
-                 "chapters": scope["chapters"], "difficulty": scope["difficulty"], "count": scope.get("count")}
+                 "chapters": scope["chapters"], "difficulty": scope["difficulty"], "qtype": scope.get("qtype", "all"),
+                 "count": scope.get("count")}
                 if scope else (ch.summary(approved) if ch else None)
             )
         return {
@@ -809,6 +839,61 @@ def create_app(
             "correct_answer": q["correct_answer"],
             "explanation": q["explanation"],
         }
+
+    def written_question(conn: sqlite3.Connection, round_id: int, student: sqlite3.Row, qid: str) -> tuple[sqlite3.Row, dict[str, Any]]:
+        row = get_round(conn, round_id, student)
+        if row["finished_at"]:
+            raise HTTPException(409, "This round is already finished")
+        if qid not in json.loads(row["question_ids"]):
+            raise HTTPException(404, "That question isn't in this round")
+        q = bank().questions.get(qid)
+        if q is None:
+            raise HTTPException(404, "That question is no longer in the question bank")
+        if q["type"] not in WRITTEN_TYPES:
+            raise HTTPException(422, "That is a multiple-choice question: pick an option instead")
+        return row, q
+
+    def reveal_of(q: dict[str, Any]) -> dict[str, Any]:
+        return {"model_answer": q["correct_answer"], "marking_rubric": q.get("marking_rubric") or [],
+                "explanation": q["explanation"], "marks": q["marks"]}
+
+    @app.post("/api/rounds/{round_id}/written")
+    def written_answer(round_id: int, body: WrittenIn, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
+        """Step 1 of a written question: the student's own answer is kept, then the model answer and the
+        marking points are shown so they can mark themself (step 2)."""
+        with db.session(settings.db_path) as conn:
+            _, q = written_question(conn, round_id, student, body.question_id)
+            existing = conn.execute("SELECT * FROM written_answers WHERE round_id = ? AND question_id = ?",
+                                    (round_id, q["id"])).fetchone()
+            if existing is None:
+                conn.execute(
+                    "INSERT INTO written_answers (round_id, question_id, answer_text, max_marks, submitted_at)"
+                    " VALUES (?, ?, ?, ?, ?)", (round_id, q["id"], body.text.strip(), float(q["marks"]), db.now()))
+            elif existing["awarded"] is not None:
+                raise HTTPException(409, "That question was already answered in this round")
+        return reveal_of(q)
+
+    @app.post("/api/rounds/{round_id}/written/mark")
+    def written_mark(round_id: int, body: WrittenMarkIn, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
+        """Step 2: the student gives themself marks, in halves, up to what the question is worth. Half marks
+        or more counts as right for progress."""
+        with db.session(settings.db_path) as conn:
+            _, q = written_question(conn, round_id, student, body.question_id)
+            w = conn.execute("SELECT * FROM written_answers WHERE round_id = ? AND question_id = ?",
+                             (round_id, q["id"])).fetchone()
+            if w is None:
+                raise HTTPException(409, "Write your answer first, then mark it")
+            if w["awarded"] is not None:
+                raise HTTPException(409, "That question was already marked")
+            awarded = round(body.awarded * 2) / 2
+            if awarded > w["max_marks"]:
+                raise HTTPException(422, f"This question is worth {w['max_marks']:g} marks")
+            is_correct = awarded >= w["max_marks"] / 2
+            conn.execute("UPDATE written_answers SET awarded = ?, marked_at = ? WHERE round_id = ? AND question_id = ?",
+                         (awarded, db.now(), round_id, q["id"]))
+            conn.execute("INSERT INTO answers (round_id, question_id, chosen, is_correct, answered_at) VALUES (?, ?, ?, ?, ?)",
+                         (round_id, q["id"], "W", int(is_correct), db.now()))
+        return {"is_correct": is_correct, "awarded": awarded, "marks": w["max_marks"], **reveal_of(q)}
 
     @app.post("/api/rounds/{round_id}/finish")
     def finish(round_id: int, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
@@ -1926,6 +2011,7 @@ def create_app(
             "id": q["id"], "type": q["type"], "stem": q["stem"], "options": q.get("options", []),
             "correct_answer": q["correct_answer"], "explanation": q["explanation"],
             "sub_topic": q["sub_topic"], "difficulty": q["difficulty"],
+            "marking_rubric": q.get("marking_rubric") or [], "board": q.get("board", "CBSE"),
             "status": decided.get(q["id"], "pending"),
             "changed_since_approved": q["id"] in stale,
         }
@@ -2445,7 +2531,9 @@ def create_app(
                  paper["school"], paper["total_marks"], paper["has_answer_key"], paper["via"],
                  paper["capture_batch"], paper["page_no"]),
             )
-            return conn.execute("SELECT * FROM content_sources WHERE id = ?", (cur.lastrowid,)).fetchone()
+            row = conn.execute("SELECT * FROM content_sources WHERE id = ?", (cur.lastrowid,)).fetchone()
+        getattr(app.state, "kick_auto", lambda: None)()  # a paper may now be ready to read (see knowledge_routes)
+        return row
 
     @app.post("/api/admin/library/files", status_code=201)
     def library_upload(

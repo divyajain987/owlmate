@@ -174,6 +174,19 @@ questions instead. Pictures of one paper photographed in parts are read together
 4. **Measure.** Mark a few papers by hand and run `python -m owlmate_local eval-extract` after any change to the model or
    the prompt; see `evals/golden/README.md`.
 
+**Without pressing the button.** A new question paper or worksheet that has a grade and a subject is read by itself a
+minute after it is added (`OWLMATE_AUTO_READ=0` in `config.env` switches this off, `OWLMATE_AUTO_READ_DELAY` changes the
+minute). It happens for your uploads and for a parent who agreed to AI reading, and never for a parent who withdrew. The
+board is the one you choose in the form, or the board of that parent's children in that grade when they all follow one.
+Its questions wait on **Knowledge base** like any other. Once you approve them, every student of that board gets them in
+Practice, not only the uploader's child. Books and notes still need the button.
+
+**Practice by board and kind.** Every question has a board (CBSE when none is written) and a student only gets the
+questions of their own board. In Practice a student picks the subject, topics, difficulty (Any by default) and kind:
+Objective (multiple choice and true/false), Short answer (short answers and fill in the blank), Long answer, or All.
+For short and long answers the student writes, sees the model answer and the marking points, and marks themself in
+halves; the app does not mark written answers itself (that is Phase 3).
+
 The AI can misread print, make up an answer when the paper has none, or pick the wrong chapter. That is why nothing
 goes live without you, and why the answers it worked out itself are flagged.
 

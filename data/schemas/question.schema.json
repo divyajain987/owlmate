@@ -4,7 +4,20 @@
   "title": "OwlMate Question",
   "description": "Schema for a single question in the OwlMate question bank",
   "type": "object",
-  "required": ["id", "grade", "subject", "chapter_no", "sub_topic", "type", "difficulty", "bloom_level", "stem", "correct_answer", "explanation", "marks"],
+  "required": [
+    "id",
+    "grade",
+    "subject",
+    "chapter_no",
+    "sub_topic",
+    "type",
+    "difficulty",
+    "bloom_level",
+    "stem",
+    "correct_answer",
+    "explanation",
+    "marks"
+  ],
   "additionalProperties": false,
   "properties": {
     "id": {
@@ -20,7 +33,14 @@
     },
     "subject": {
       "type": "string",
-      "enum": ["social-science", "science", "maths", "english", "hindi", "sanskrit"],
+      "enum": [
+        "social-science",
+        "science",
+        "maths",
+        "english",
+        "hindi",
+        "sanskrit"
+      ],
       "description": "Subject slug"
     },
     "chapter_no": {
@@ -38,17 +58,37 @@
     },
     "type": {
       "type": "string",
-      "enum": ["mcq", "short", "long", "true_false", "fill_blank", "match", "diagram", "source_based"],
+      "enum": [
+        "mcq",
+        "short",
+        "long",
+        "true_false",
+        "fill_blank",
+        "match",
+        "diagram",
+        "source_based"
+      ],
       "description": "Question type"
     },
     "difficulty": {
       "type": "string",
-      "enum": ["easy", "medium", "hard"],
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
       "description": "Difficulty level: easy = recall/direct, medium = application, hard = analysis/evaluation"
     },
     "bloom_level": {
       "type": "string",
-      "enum": ["remember", "understand", "apply", "analyse", "evaluate", "create"],
+      "enum": [
+        "remember",
+        "understand",
+        "apply",
+        "analyse",
+        "evaluate",
+        "create"
+      ],
       "description": "Bloom's taxonomy cognitive level"
     },
     "stem": {
@@ -61,10 +101,20 @@
       "description": "Answer options for MCQ / match / true_false questions",
       "items": {
         "type": "object",
-        "required": ["key", "text"],
+        "required": [
+          "key",
+          "text"
+        ],
         "properties": {
-          "key": { "type": "string", "maxLength": 1, "description": "Option label: A, B, C, D" },
-          "text": { "type": "string", "description": "Option text" },
+          "key": {
+            "type": "string",
+            "maxLength": 1,
+            "description": "Option label: A, B, C, D"
+          },
+          "text": {
+            "type": "string",
+            "description": "Option text"
+          },
           "misconception": {
             "type": "string",
             "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
@@ -78,8 +128,15 @@
     "correct_answer": {
       "description": "For MCQ/true_false: option key (e.g. 'A'). For short/long: model answer text. For fill_blank: the missing word/phrase.",
       "oneOf": [
-        { "type": "string" },
-        { "type": "array", "items": { "type": "string" } }
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       ]
     },
     "marking_rubric": {
@@ -87,10 +144,19 @@
       "description": "For short/long answers: list of marking points, each worth stated marks",
       "items": {
         "type": "object",
-        "required": ["point", "marks"],
+        "required": [
+          "point",
+          "marks"
+        ],
         "properties": {
-          "point": { "type": "string", "description": "What the student must include" },
-          "marks": { "type": "number", "minimum": 0.5 }
+          "point": {
+            "type": "string",
+            "description": "What the student must include"
+          },
+          "marks": {
+            "type": "number",
+            "minimum": 0.5
+          }
         }
       }
     },
@@ -107,7 +173,12 @@
     },
     "source": {
       "type": "string",
-      "enum": ["curated", "pending_review", "ai_reviewed", "featured"],
+      "enum": [
+        "curated",
+        "pending_review",
+        "ai_reviewed",
+        "featured"
+      ],
       "default": "curated",
       "description": "Question origin and review status. 'curated' = manually written, highest trust. 'pending_review' = drafted (e.g. by AI) and hidden from students until a parent approves it in the app."
     },
@@ -132,7 +203,9 @@
     },
     "tags": {
       "type": "array",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "description": "Optional free-form tags for filtering, e.g. ['map', 'diagram', 'important']"
     },
     "created_at": {
@@ -143,15 +216,34 @@
     "contributor": {
       "type": "string",
       "description": "GitHub username of contributor. Leave blank if added by maintainer."
+    },
+    "board": {
+      "type": "string",
+      "enum": [
+        "CBSE",
+        "ICSE",
+        "STATE",
+        "OTHER"
+      ],
+      "description": "The board whose syllabus the question follows. Left out means CBSE."
     }
   },
   "if": {
-    "properties": { "type": { "const": "mcq" } }
+    "properties": {
+      "type": {
+        "const": "mcq"
+      }
+    }
   },
   "then": {
-    "required": ["options"],
+    "required": [
+      "options"
+    ],
     "properties": {
-      "correct_answer": { "type": "string", "maxLength": 1 }
+      "correct_answer": {
+        "type": "string",
+        "maxLength": 1
+      }
     }
   }
 }

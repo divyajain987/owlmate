@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from .qbank import PRACTICE_TYPES
+from .qbank import OBJECTIVE_TYPES
 
 
 class NotGradable(ValueError):
@@ -12,8 +12,8 @@ class NotGradable(ValueError):
 
 
 def grade(question: dict[str, Any], chosen: str) -> bool:
-    if question["type"] not in PRACTICE_TYPES:
-        raise NotGradable(f"{question['type']} questions are not graded yet")
+    if question["type"] not in OBJECTIVE_TYPES:
+        raise NotGradable("Written answers are marked by the student after seeing the model answer")
     keys = {o["key"] for o in question.get("options", [])}
     choice = chosen.strip().upper()
     if choice not in keys:

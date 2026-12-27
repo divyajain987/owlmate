@@ -20,7 +20,7 @@ def q(seq, type_="mcq", answer="A", sub_topic="Topic One", **extra):
         if type_ == "true_false"
         else [{"key": k, "text": f"Option {k}"} for k in "ABCD"]
     )
-    code = {"mcq": "mcq", "true_false": "tf", "short": "short"}[type_]
+    code = {"mcq": "mcq", "true_false": "tf", "short": "short", "diagram": "diagram"}[type_]
     item = {
         "id": f"g6-ss-ch01-{code}-{seq:03d}",
         "grade": 6,
@@ -36,7 +36,7 @@ def q(seq, type_="mcq", answer="A", sub_topic="Topic One", **extra):
         "explanation": f"Because answer {answer} is right.",
         "marks": 1,
     }
-    if type_ != "short":
+    if type_ in ("mcq", "true_false"):
         item["options"] = options
     item.update(extra)
     return item
@@ -53,7 +53,8 @@ def data_dir(tmp_path: Path) -> Path:
         q(2, answer="C", sub_topic="Topic One"),
         q(3, answer="B", sub_topic="Topic Two"),
         q(1, type_="true_false", answer="B", sub_topic="Topic Two"),
-        q(1, type_="short", answer="A model answer for the short question."),
+        # a type students cannot practise yet (written answers are covered by tests/test_written.py)
+        q(1, type_="diagram", answer="A model answer for the diagram question."),
     ]
     # A chapter made only of drafted questions: hidden from students until a parent approves them.
     drafts = [

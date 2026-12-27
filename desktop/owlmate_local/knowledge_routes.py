@@ -20,7 +20,7 @@ from pydantic import BaseModel, Field
 from . import consent, db, knowledge
 from .ai import AiClient, AiError
 from .config import Settings
-from .qbank import SUBJECT_NAMES, QuestionBank, chapter_key, load_bank
+from .qbank import BOARDS, DEFAULT_BOARD, SUBJECT_NAMES, QuestionBank, chapter_key, load_bank
 
 log = logging.getLogger("owlmate.knowledge")
 ACTIVE = ("queued", "running")
@@ -29,6 +29,7 @@ ACTIVE = ("queued", "running")
 class IngestIn(BaseModel):
     grade: int | None = Field(default=None, ge=1, le=12)
     subject: str | None = Field(default=None, max_length=30)
+    board: str | None = Field(default=None, max_length=10)  # CBSE, ICSE, STATE or OTHER; left out means CBSE
     mode: str | None = Field(default=None, max_length=10)
     page_from: int | None = Field(default=None, ge=1, le=5000)
     page_to: int | None = Field(default=None, ge=1, le=5000)
@@ -88,13 +89,14 @@ def register(
         return {
             "id": j["id"], "source_id": j["source_id"], "source_ids": json.loads(j["source_ids"]), "mode": j["mode"],
             "status": j["status"], "step": j["step"], "grade": j["grade"], "subject": j["subject"],
+            "board": j["board"] or DEFAULT_BOARD,
             "pages_sent": j["pages_sent"], "model": j["model"], "prompt_version": j["prompt_version"],
             "input_tokens": j["input_tokens"], "output_tokens": j["output_tokens"], "found": j["found"],
             "error": j["error"], "profile": json.loads(j["profile"]) if j["profile"] else None,
             "created_at": j["created_at"], "finished_at": j["finished_at"], "counts": counts(conn, j["id"]),
         }
 
-    def candidate_view(c: sqlite3.Row, grade: int, subject: str) -> dict[str, Any]:
+    def candidate_view(c: sqlite3.Row, grade: int, subject: str, board: str | None = None) -> dict[str, Any]:
         item = {
             "id": c["id"], "job_id": c["job_id"], "source_id": c["source_id"], "status": c["status"], "number": c["number"],
             "page": c["page"], "qtype": c["qtype"], "stem": c["stem"], "options": json.loads(c["options"] or "[]"),
@@ -107,7 +109,7 @@ def register(
         ch = bank().chapters.get(chapter_key(grade, subject, c["chapter_no"])) if c["chapter_no"] else None
         q, problem = knowledge.candidate_to_question(
             item, grade=grade, subject=subject, chapter_title=ch.title if ch else f"Chapter {c['chapter_no']}",
-            source_id=c["source_id"], validator=validator)
+            source_id=c["source_id"], validator=validator, board=board or DEFAULT_BOARD)
         item["problem"] = problem if q is None else None
         return item
 
@@ -158,6 +160,9 @@ def register(
                 fields["grade"] = "Choose the grade."
             if subject not in SUBJECT_NAMES:
                 fields["subject"] = "Choose the subject."
+            board = (body.board or DEFAULT_BOARD).upper()
+            if board not in BOARDS:
+                fields["board"] = "Choose CBSE, ICSE, State board or Other."
             mode = body.mode or ("extract" if src["kind"] in ("question_paper", "worksheet") else "material")
             if mode not in ("extract", "material"):
                 fields["mode"] = "Choose what to do."
@@ -180,9 +185,9 @@ def register(
             parent_gate(conn, group)
             conn.execute(f"UPDATE content_sources SET grade = COALESCE(grade, ?), subject = COALESCE(subject, ?) WHERE id IN ({marks})", (grade, subject, *ids))
             cur = conn.execute(
-                "INSERT INTO ingest_jobs (source_id, source_ids, admin_id, mode, status, step, grade, subject, page_from, page_to,"
-                " model, prompt_version, created_at) VALUES (?, ?, ?, ?, 'queued', 'Waiting to start', ?, ?, ?, ?, ?, ?, ?)",
-                (source_id, json.dumps(ids), admin["id"], mode, grade, subject, body.page_from, body.page_to, ai_client.model,
+                "INSERT INTO ingest_jobs (source_id, source_ids, admin_id, mode, status, step, grade, subject, board, page_from, page_to,"
+                " model, prompt_version, created_at) VALUES (?, ?, ?, ?, 'queued', 'Waiting to start', ?, ?, ?, ?, ?, ?, ?, ?)",
+                (source_id, json.dumps(ids), admin["id"], mode, grade, subject, board, body.page_from, body.page_to, ai_client.model,
                  knowledge.EXTRACT_VERSION if mode == "extract" else knowledge.MATERIAL_VERSION, db.now()))
             job_id = cur.lastrowid
         t = threading.Thread(target=run_job, args=(job_id,), daemon=True)
@@ -220,7 +225,8 @@ def register(
                 step(job_id, f"Reading {pages} page{'s' if pages != 1 else ''} with Claude. This can take a minute or two", pages_sent=pages)
                 chapters = chapters_of(job["grade"], job["subject"])
                 raw, usage = knowledge.extract(ai_client, blocks, mode=job["mode"], grade=job["grade"],
-                                               subject_name=SUBJECT_NAMES[job["subject"]], chapters=chapters)
+                                               subject_name=SUBJECT_NAMES[job["subject"]], chapters=chapters,
+                                               board=job["board"] or DEFAULT_BOARD)
                 step(job_id, "Sorting what was found")
                 profile, found = knowledge.clean_result(raw, {no for no, _ in chapters})
                 with db.session(settings.db_path) as conn:
@@ -243,6 +249,78 @@ def register(
                 log.error("reading job %s failed:\n%s", job_id, traceback.format_exc())
                 fail(job_id, "Something went wrong while reading. Try again, and if it keeps happening, check the app's terminal.")
 
+    # ---- reading uploads automatically ------------------------------------------------------------
+    # A question paper or worksheet added by the owner, or by a parent who agreed to it, is read without the
+    # button: the questions are filed by grade, board, subject, chapter, type and difficulty and wait on the
+    # owner's Knowledge base page. Only after the owner approves them do they reach every student.
+
+    def board_for(conn: sqlite3.Connection, src: sqlite3.Row) -> str:
+        """The board of the parent's children in that grade, when it is one board; otherwise CBSE."""
+        if src["parent_id"] and src["grade"]:
+            boards = {r["board"] for r in conn.execute(
+                "SELECT board FROM students WHERE parent_id = ? AND grade = ?", (src["parent_id"], src["grade"]))}
+            if len(boards) == 1 and next(iter(boards)) in BOARDS:
+                return next(iter(boards))
+        return DEFAULT_BOARD
+
+    def auto_sweep() -> int:
+        """Start a reading job for each new paper that is ready. Returns how many were started."""
+        if not (settings.ai.auto_read and ai_client.configured):
+            return 0
+        started: list[int] = []
+        with db.session(settings.db_path) as conn:
+            covered: set[int] = set()
+            for j in conn.execute("SELECT source_ids FROM ingest_jobs").fetchall():
+                covered |= set(json.loads(j["source_ids"]))
+            rows = conn.execute(
+                "SELECT * FROM content_sources WHERE kind IN ('question_paper', 'worksheet') AND stored_as IS NOT NULL"
+                " AND grade IS NOT NULL AND subject IS NOT NULL ORDER BY id").fetchall()
+            now = db.now()
+            seen: set[int] = set()
+            for src in rows:
+                if src["id"] in covered or src["id"] in seen:
+                    continue
+                group = [src]
+                if src["capture_batch"]:
+                    group = conn.execute(
+                        "SELECT * FROM content_sources WHERE capture_batch = ? AND COALESCE(parent_id, 0) = COALESCE(?, 0)"
+                        " ORDER BY page_no, id", (src["capture_batch"], src["parent_id"])).fetchall()
+                ids = [r["id"] for r in group]
+                seen |= set(ids)
+                if any(i in covered for i in ids):
+                    continue
+                # wait until the newest page is old enough: more pages of the same paper may still be arriving
+                if db.seconds_between(max(r["created_at"] for r in group), now) < settings.ai.auto_read_delay:
+                    continue
+                try:
+                    parent_gate(conn, group)  # a parent's file only if they agreed to AI reading and still allow it
+                except HTTPException:
+                    continue
+                cur = conn.execute(
+                    "INSERT INTO ingest_jobs (source_id, source_ids, admin_id, mode, status, step, grade, subject, board,"
+                    " model, prompt_version, created_at) VALUES (?, ?, NULL, 'extract', 'queued', 'Waiting to start', ?, ?, ?, ?, ?, ?)",
+                    (src["id"], json.dumps(ids), src["grade"], src["subject"], board_for(conn, src), ai_client.model,
+                     knowledge.EXTRACT_VERSION, now))
+                started.append(cur.lastrowid)
+        for job_id in started:
+            t = threading.Thread(target=run_job, args=(job_id,), daemon=True)
+            threads.append(t)
+            t.start()
+        return len(started)
+
+    def kick_auto() -> None:
+        """Called after an upload: look again once the delay has passed (and once at startup, for what was
+        added while the app was off)."""
+        if not (settings.ai.auto_read and ai_client.configured):
+            return
+        timer = threading.Timer(max(settings.ai.auto_read_delay, 0) + 1, auto_sweep)
+        timer.daemon = True
+        timer.start()
+
+    app.state.auto_sweep = auto_sweep
+    app.state.kick_auto = kick_auto
+    kick_auto()
+
     app.state.wait_for_jobs = lambda: [t.join(timeout=30) for t in list(threads)]
 
     @app.get("/api/admin/library/{source_id}/ingest")
@@ -263,7 +341,7 @@ def register(
                 where += " AND c.source_id = ?"
                 args.append(source_id)
             rows = conn.execute(
-                f"SELECT c.*, j.grade AS j_grade, j.subject AS j_subject FROM kb_candidates c JOIN ingest_jobs j ON j.id = c.job_id"
+                f"SELECT c.*, j.grade AS j_grade, j.subject AS j_subject, j.board AS j_board FROM kb_candidates c JOIN ingest_jobs j ON j.id = c.job_id"
                 f" WHERE {where} ORDER BY c.job_id DESC, c.id", args).fetchall()
             groups: dict[int, dict[str, Any]] = {}
             for r in rows:
@@ -277,7 +355,7 @@ def register(
                         "chapters": [{"no": no, "title": t} for no, t in sorted(chapters_of(job["grade"], job["subject"]))],
                         "candidates": [],
                     }
-                g["candidates"].append(candidate_view(r, r["j_grade"], r["j_subject"]))
+                g["candidates"].append(candidate_view(r, r["j_grade"], r["j_subject"], r["j_board"]))
             return list(groups.values())
 
     def get_candidate(conn: sqlite3.Connection, cid: int) -> tuple[sqlite3.Row, sqlite3.Row]:
@@ -332,7 +410,7 @@ def register(
             if sets:
                 names = ", ".join(f"{k} = ?" for k in sets)
                 conn.execute(f"UPDATE kb_candidates SET {names}, edited = 1 WHERE id = ?", (*sets.values(), cid))
-            return candidate_view(conn.execute("SELECT * FROM kb_candidates WHERE id = ?", (cid,)).fetchone(), job["grade"], job["subject"])
+            return candidate_view(conn.execute("SELECT * FROM kb_candidates WHERE id = ?", (cid,)).fetchone(), job["grade"], job["subject"], job["board"])
 
     def kb_path(q: dict[str, Any]) -> Path:
         return settings.kb_dir / f"grade{q['grade']}" / q["subject"] / f"ch{q['chapter_no']:02d}.json"
@@ -356,10 +434,11 @@ def register(
 
     def promote(conn: sqlite3.Connection, c: sqlite3.Row, job: sqlite3.Row, admin_id: int) -> str | None:
         """Approve one candidate into the bank. Returns the problem, or None when it went in."""
-        item = candidate_view(c, job["grade"], job["subject"])
+        item = candidate_view(c, job["grade"], job["subject"], job["board"])
         ch = bank().chapters.get(chapter_key(job["grade"], job["subject"], c["chapter_no"])) if c["chapter_no"] else None
         q, problem = knowledge.candidate_to_question(
-            item, grade=job["grade"], subject=job["subject"], chapter_title=ch.title if ch else f"Chapter {c['chapter_no']}",
+            item, grade=job["grade"], subject=job["subject"], board=job["board"] or DEFAULT_BOARD,
+            chapter_title=ch.title if ch else f"Chapter {c['chapter_no']}",
             source_id=c["source_id"], validator=validator)
         if q is None:
             return problem
@@ -378,7 +457,7 @@ def register(
             if problem:
                 raise HTTPException(422, {"message": problem, "fields": {}})
             reload()
-            return candidate_view(conn.execute("SELECT * FROM kb_candidates WHERE id = ?", (cid,)).fetchone(), job["grade"], job["subject"])
+            return candidate_view(conn.execute("SELECT * FROM kb_candidates WHERE id = ?", (cid,)).fetchone(), job["grade"], job["subject"], job["board"])
 
     @app.post("/api/admin/kb/candidates/{cid}/reject")
     def kb_reject(cid: int, admin: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
@@ -387,7 +466,7 @@ def register(
             if c["status"] != "pending":
                 raise HTTPException(409, "Only a question that is waiting can be rejected.")
             conn.execute("UPDATE kb_candidates SET status = 'rejected', decided_at = ?, decided_by = ? WHERE id = ?", (db.now(), admin["id"], cid))
-            return candidate_view(conn.execute("SELECT * FROM kb_candidates WHERE id = ?", (cid,)).fetchone(), job["grade"], job["subject"])
+            return candidate_view(conn.execute("SELECT * FROM kb_candidates WHERE id = ?", (cid,)).fetchone(), job["grade"], job["subject"], job["board"])
 
     @app.post("/api/admin/kb/candidates/{cid}/reopen")
     def kb_reopen(cid: int, _: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:
@@ -402,7 +481,7 @@ def register(
                     write_questions(kb_path(q), None, remove_id=q["id"])
                     reload()
             conn.execute("UPDATE kb_candidates SET status = 'pending', question_id = NULL, decided_at = NULL, decided_by = NULL WHERE id = ?", (cid,))
-            return candidate_view(conn.execute("SELECT * FROM kb_candidates WHERE id = ?", (cid,)).fetchone(), job["grade"], job["subject"])
+            return candidate_view(conn.execute("SELECT * FROM kb_candidates WHERE id = ?", (cid,)).fetchone(), job["grade"], job["subject"], job["board"])
 
     @app.post("/api/admin/kb/jobs/{job_id}/approve-ready")
     def kb_approve_ready(job_id: int, admin: sqlite3.Row = Depends(current_admin)) -> dict[str, Any]:

@@ -494,7 +494,33 @@ MIGRATIONS = [
     );
     CREATE INDEX kb_candidates_job ON kb_candidates(job_id, status);
     """,
+    # v15: written answers. The student writes an answer, sees the model answer and marking points, and
+    # marks themself; the mark is also recorded as a right or wrong answer so progress keeps working.
+    # The board an upload was meant for is kept with the reading job.
+    """
+    CREATE TABLE written_answers (
+        round_id     INTEGER NOT NULL REFERENCES rounds(id),
+        question_id  TEXT NOT NULL,
+        answer_text  TEXT NOT NULL,
+        max_marks    REAL NOT NULL,
+        awarded      REAL,
+        submitted_at TEXT NOT NULL,
+        marked_at    TEXT,
+        PRIMARY KEY (round_id, question_id)
+    );
+    ALTER TABLE ingest_jobs ADD COLUMN board TEXT;
+    """,
 ]
+
+
+def seconds_between(earlier: str, later: str) -> float:
+    """How many seconds from one stored timestamp to another (a very large number if either is unreadable)."""
+    from datetime import datetime
+
+    try:
+        return (datetime.fromisoformat(later) - datetime.fromisoformat(earlier)).total_seconds()
+    except ValueError:
+        return 1e12
 
 
 def now() -> str:

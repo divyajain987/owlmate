@@ -194,7 +194,12 @@ export interface Chapter {
   practice_count: number;
   later_count: number;
   by_difficulty?: Record<Difficulty, number>; // only from /chapters
+  counts?: Record<Difficulty, Record<QGroup, number>>; // only from /chapters: how many of each kind at each level
 }
+
+/** objective = multiple choice and true/false; short = short answer (and fill in the blank); long = long answer */
+export type QGroup = "objective" | "short" | "long";
+export type QtypeChoice = "all" | QGroup;
 
 export type Difficulty = "easy" | "medium" | "hard";
 export type DifficultyChoice = "any" | Difficulty;
@@ -309,19 +314,27 @@ export interface AnswerResult {
   explanation: string;
 }
 
+export interface MarkingPoint { point: string; marks: number }
+
+/** What a student sees after writing an answer: the model answer and the marking points. */
+export interface WrittenReveal { model_answer: string; marking_rubric: MarkingPoint[]; explanation: string; marks: number }
+export interface WrittenMarked extends WrittenReveal { is_correct: boolean; awarded: number }
+
 export interface ResultItem extends Question {
   my_marks: Mark[]; // the student's emoji marks (marks, from Question, is the points it is worth)
   chosen: string | null;
   is_correct: boolean | null;
-  correct_answer: string;
+  correct_answer: string; // for a written question, the model answer
   explanation: string;
+  marking_rubric?: MarkingPoint[] | null;
+  written?: { text: string; awarded: number | null; marks: number } | null;
 }
 
 export interface RoundResults {
   round_id: number;
   chapter: Partial<Chapter> & {
     key: string; title: string;
-    chapters?: string[]; difficulty?: DifficultyChoice; count?: number | null; // a round over several topics
+    chapters?: string[]; difficulty?: DifficultyChoice; qtype?: QtypeChoice; count?: number | null; // a round over several topics
   };
   kind: RoundKind;
   started_at: string;

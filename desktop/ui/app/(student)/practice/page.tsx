@@ -7,7 +7,7 @@ import { FileUp } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 import { pct } from "@/lib/format";
-import type { Chapter, DifficultyChoice, Progress, RoundStart, TopicMatch } from "@/lib/types";
+import type { Chapter, Difficulty, DifficultyChoice, Progress, QGroup, QtypeChoice, RoundStart, TopicMatch } from "@/lib/types";
 import { Alert, Badge, Button, Card, EmptyState, Loading, PageHeader, ProgressBar, SectionTitle } from "@/components/ui";
 
 const LEVELS: { value: DifficultyChoice; label: string; help: string }[] = [
@@ -16,7 +16,22 @@ const LEVELS: { value: DifficultyChoice; label: string; help: string }[] = [
   { value: "medium", label: "Medium", help: "Use what you know" },
   { value: "hard", label: "Hard", help: "Think it through" },
 ];
+const QTYPES: { value: QtypeChoice; label: string; help: string }[] = [
+  { value: "all", label: "All", help: "Every kind of question" },
+  { value: "objective", label: "Objective (multiple choice)", help: "Pick the right option, or true or false" },
+  { value: "short", label: "Short answer", help: "Write a line or two, then check" },
+  { value: "long", label: "Long answer", help: "Write a full answer, then check" },
+];
+const GROUPS: QGroup[] = ["objective", "short", "long"];
+const LEVEL_KEYS: Difficulty[] = ["easy", "medium", "hard"];
 const COUNTS = [5, 10, 20, 30, 50];
+
+/** How many questions of this level and kind a topic has. */
+function countOf(c: Chapter, level: DifficultyChoice, qtype: QtypeChoice): number {
+  const levels = level === "any" ? LEVEL_KEYS : [level];
+  const groups = qtype === "all" ? GROUPS : [qtype];
+  return levels.reduce((n, d) => n + groups.reduce((m, g) => m + (c.counts?.[d]?.[g] ?? 0), 0), 0);
+}
 
 export default function PracticePage() {
   const { me } = useAuth();
@@ -25,6 +40,7 @@ export default function PracticePage() {
   const [subject, setSubject] = useState<string | null>(null);
   const [picked, setPicked] = useState<Set<string>>(new Set());
   const [level, setLevel] = useState<DifficultyChoice>("any");
+  const [qtype, setQtype] = useState<QtypeChoice>("all");
   const [count, setCount] = useState<number | "all">(10);
   const [starting, setStarting] = useState(false);
   const [error, setError] = useState("");
@@ -52,13 +68,14 @@ export default function PracticePage() {
   const current = subjects.find((s) => s.subject === subject) ?? null;
 
   const chosen = (current?.chapters ?? []).filter((c) => picked.has(c.key));
-  const available = chosen.reduce((n, c) => n + (level === "any" ? c.practice_count : c.by_difficulty?.[level] ?? 0), 0);
+  const available = chosen.reduce((n, c) => n + countOf(c, level, qtype), 0);
   const willAsk = count === "all" ? available : Math.min(count, available);
 
   function pickSubject(s: string | null) {
     setSubject(s);
     setPicked(new Set());
     setLevel("any");
+    setQtype("all");
     setError("");
   }
   function toggle(key: string) {
@@ -76,6 +93,7 @@ export default function PracticePage() {
       const round = await api.post<RoundStart>("/rounds", {
         chapter_keys: chosen.map((c) => c.key),
         difficulty: level,
+        qtype,
         count: count === "all" ? null : count,
       });
       router.push(`/practice/play/?round=${round.round_id}`);
@@ -134,7 +152,7 @@ export default function PracticePage() {
 
   // ---- step 2: the topics --------------------------------------------------------------------
   const allPicked = current.chapters.every((c) => picked.has(c.key));
-  const levelCount = (c: Chapter) => (level === "any" ? c.practice_count : c.by_difficulty?.[level] ?? 0);
+  const levelCount = (c: Chapter) => countOf(c, level, qtype);
 
   return (
     <>
@@ -183,7 +201,7 @@ export default function PracticePage() {
                   <span className="block text-xs font-medium uppercase tracking-wide text-slate-500">Chapter {c.chapter_no}</span>
                   <span className="block font-semibold text-slate-900">{c.title}</span>
                   <span className="mt-1 flex flex-wrap items-center gap-2 text-xs text-slate-600">
-                    <span>{n} {level === "any" ? "" : `${level} `}question{n === 1 ? "" : "s"}</span>
+                    <span>{n} {level === "any" ? "" : `${level} `}{qtype === "all" ? "" : `${qtype} `}question{n === 1 ? "" : "s"}</span>
                     {p?.rounds ? <Badge tone="emerald">Best {pct(p.best_percent)}</Badge> : null}
                   </span>
                 </span>
@@ -212,6 +230,31 @@ export default function PracticePage() {
         ))}
       </div>
 
+      <SectionTitle hint="Objective questions are marked for you. For short and long answers you write, then check the model answer and mark yourself">
+        What kind of questions?
+      </SectionTitle>
+      <div role="radiogroup" aria-label="Kind of question" className="flex flex-wrap gap-2">
+        {QTYPES.map((t) => {
+          const n = chosen.reduce((sum, c) => sum + countOf(c, level, t.value), 0);
+          return (
+            <button
+              key={t.value}
+              role="radio"
+              aria-checked={qtype === t.value}
+              onClick={() => setQtype(t.value)}
+              title={t.help}
+              className={clsx(
+                "rounded-lg border-2 px-4 py-2 text-sm font-semibold transition-colors",
+                qtype === t.value ? "border-indigo-600 bg-indigo-600 text-white" : "border-slate-200 bg-white text-slate-800 hover:border-slate-300",
+                chosen.length > 0 && n === 0 && qtype !== t.value && "opacity-50",
+              )}
+            >
+              {t.label}{chosen.length > 0 && <span className="ml-1 font-normal opacity-80">({n})</span>}
+            </button>
+          );
+        })}
+      </div>
+
       <SectionTitle>How many questions?</SectionTitle>
       <div role="radiogroup" aria-label="Number of questions" className="flex flex-wrap gap-2">
         {([...COUNTS, "all"] as (number | "all")[]).map((c) => (
@@ -235,7 +278,7 @@ export default function PracticePage() {
           {chosen.length === 0
             ? "Pick at least one topic to start."
             : available === 0
-              ? `These topics have no ${level} questions yet. Try another level.`
+              ? `These topics have no ${level === "any" ? "" : `${level} `}${qtype === "all" ? "" : `${qtype} answer `}questions yet. Try another level or kind.`
               : `${willAsk} question${willAsk === 1 ? "" : "s"} from ${chosen.length} topic${chosen.length === 1 ? "" : "s"}${level === "any" ? ", in random order" : `, ${level} only`}.`}
         </p>
         <Button onClick={start} loading={starting} disabled={chosen.length === 0 || available === 0}>Start practice</Button>

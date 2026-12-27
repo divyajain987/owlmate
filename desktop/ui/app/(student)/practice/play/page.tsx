@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import clsx from "clsx";
 import { api } from "@/lib/api";
-import type { AnswerResult, Mark, ResultItem, RoundResults } from "@/lib/types";
+import type { AnswerResult, Mark, ResultItem, RoundResults, WrittenMarked, WrittenReveal } from "@/lib/types";
 import { optionText } from "@/lib/format";
 import { Alert, Badge, Button, Card, Loading, ProgressBar } from "@/components/ui";
 import { QuestionMarks } from "@/components/question-marks";
@@ -20,6 +20,9 @@ export default function PlayPage() {
   const [result, setResult] = useState<AnswerResult | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [text, setText] = useState("");                       // a written answer in progress
+  const [reveal, setReveal] = useState<WrittenReveal | null>(null);
+  const [awarded, setAwarded] = useState<number | null>(null);
   const [marks, setMarks] = useState<Record<string, Mark[]>>({});
   const nextRef = useRef<HTMLButtonElement>(null);
 
@@ -64,11 +67,42 @@ export default function PlayPage() {
     }
   }, [q, result, busy, roundId]);
 
+  async function checkWritten() {
+    if (!q || busy) return;
+    setBusy(true);
+    setError("");
+    try {
+      setReveal(await api.post<WrittenReveal>(`/rounds/${roundId}/written`, { question_id: q.id, text }));
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Couldn't save that answer.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function markWritten(value: number) {
+    if (!q || busy) return;
+    setBusy(true);
+    setError("");
+    try {
+      const r = await api.post<WrittenMarked>(`/rounds/${roundId}/written/mark`, { question_id: q.id, awarded: value });
+      setAwarded(r.awarded);
+      setResult({ is_correct: r.is_correct, correct_answer: r.model_answer, explanation: r.explanation });
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Couldn't save your marks.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
   const next = useCallback(() => {
     if (index === todo.length - 1) { finish(); return; }
     setIndex((i) => i + 1);
     setChosen(null);
     setResult(null);
+    setText("");
+    setReveal(null);
+    setAwarded(null);
   }, [index, todo.length, finish]);
 
   // After an answer, put the cursor on "Next" so Enter moves on.
@@ -97,6 +131,9 @@ export default function PlayPage() {
 
   const done = round.answered + index;
   const isTrueFalse = q.type === "true_false";
+  const isWritten = q.type === "short" || q.type === "long" || q.type === "fill_blank";
+  const step = q.marks <= 5 ? 0.5 : 1;
+  const markChoices = Array.from({ length: Math.floor(q.marks / step) + 1 }, (_, n) => n * step);
   const last = index === todo.length - 1;
 
   return (
@@ -119,7 +156,58 @@ export default function PlayPage() {
           </p>
         )}
 
-        <div className="mt-5 grid gap-2" role="group" aria-label="Answer choices">
+        {isWritten && (
+          <div className="mt-5">
+            <label htmlFor="written" className="text-sm font-medium text-slate-800">
+              Write your answer ({q.marks} mark{q.marks === 1 ? "" : "s"})
+            </label>
+            <textarea
+              id="written"
+              value={text}
+              onChange={(e) => setText(e.target.value)}
+              disabled={!!reveal}
+              rows={q.type === "long" ? 8 : 3}
+              maxLength={4000}
+              className="mt-2 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 disabled:bg-slate-50"
+              placeholder="Write it as you would in the exam. You can leave it empty if you don't know."
+            />
+            {!reveal && <Button onClick={checkWritten} loading={busy} className="mt-3">Check my answer</Button>}
+            {reveal && (
+              <div className="mt-4 rounded-lg border border-indigo-200 bg-indigo-50/60 p-4 text-sm" aria-live="polite">
+                <p className="font-semibold text-slate-900">Model answer</p>
+                <p className="mt-1 whitespace-pre-wrap text-slate-800">{reveal.model_answer}</p>
+                {reveal.marking_rubric.length > 0 && (
+                  <>
+                    <p className="mt-3 font-semibold text-slate-900">Marking points</p>
+                    <ul className="mt-1 list-disc pl-5 text-slate-800">
+                      {reveal.marking_rubric.map((p) => <li key={p.point}>{p.point} ({p.marks} mark{p.marks === 1 ? "" : "s"})</li>)}
+                    </ul>
+                  </>
+                )}
+                {!result && (
+                  <div className="mt-4">
+                    <p className="font-semibold text-slate-900">How many marks would you give yourself?</p>
+                    <div role="group" aria-label="Your marks" className="mt-2 flex flex-wrap gap-2">
+                      {markChoices.map((m) => (
+                        <button
+                          key={m}
+                          onClick={() => markWritten(m)}
+                          disabled={busy}
+                          className="rounded-lg border-2 border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-800 hover:border-indigo-500 hover:bg-indigo-50 disabled:opacity-50"
+                        >
+                          {m}
+                        </button>
+                      ))}
+                    </div>
+                    <p className="mt-2 text-xs text-slate-600">Be honest: this is for you. Half the marks or more counts as right in your progress.</p>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+
+        <div className={clsx("mt-5 grid gap-2", isWritten && "hidden")} role="group" aria-label="Answer choices">
           {q.options.map((o) => {
             const isRight = result && o.key === result.correct_answer;
             const isWrong = result && o.key === chosen && !result.is_correct;
@@ -153,9 +241,11 @@ export default function PlayPage() {
           <div className="mt-5" aria-live="polite">
             <Alert tone={result.is_correct ? "success" : "error"}>
               <p className="font-semibold">
-                {result.is_correct ? "Correct!" : `Not quite. The answer is ${optionText(q.options, result.correct_answer)}`}
+                {isWritten
+                  ? `You gave yourself ${awarded ?? 0} of ${q.marks}. ${result.is_correct ? "Well done!" : "Read the model answer once more, then try again later."}`
+                  : result.is_correct ? "Correct!" : `Not quite. The answer is ${optionText(q.options, result.correct_answer)}`}
               </p>
-              <p className="mt-1">{result.explanation}</p>
+              {!isWritten || result.explanation.length > 0 ? <p className="mt-1">{result.explanation}</p> : null}
             </Alert>
             <Button ref={nextRef} onClick={next} className="mt-4">{last ? "See my results" : "Next question"}</Button>
           </div>
@@ -171,7 +261,7 @@ export default function PlayPage() {
       </Card>
 
       <p className="mt-3 text-xs text-slate-500">
-        Tip: press {q.options.map((o) => o.key).join(", ")} to answer, and Enter for the next question.
+        {isWritten ? "Tip: write your answer, check it, then mark yourself." : `Tip: press ${q.options.map((o) => o.key).join(", ")} to answer, and Enter for the next question.`}
       </p>
     </div>
   );

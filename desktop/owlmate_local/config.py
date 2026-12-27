@@ -87,6 +87,10 @@ class AiSettings:
     api_key: str = field(default="", repr=False)
     model: str = "claude-sonnet-5-6"
     max_pages: int = 40  # most pages sent in one go, so one click can't cost a lot
+    # Read uploaded papers and worksheets without waiting for the button (owner uploads, and parents who agreed
+    # to it). The questions still wait for the owner's approval. Off in tests; on from config.env unless switched off.
+    auto_read: bool = False
+    auto_read_delay: int = 60  # seconds to wait after an upload, so every page of one paper has arrived
 
     @property
     def configured(self) -> bool:
@@ -98,10 +102,16 @@ class AiSettings:
             pages = int(v.get("OWLMATE_AI_MAX_PAGES") or 40)
         except ValueError:
             pages = 40
+        try:
+            delay = int(v.get("OWLMATE_AUTO_READ_DELAY") or 60)
+        except ValueError:
+            delay = 60
         return cls(
             api_key=v.get("OWLMATE_ANTHROPIC_KEY", "").strip(),
             model=(v.get("OWLMATE_ANTHROPIC_MODEL") or "claude-sonnet-5-6").strip(),
             max_pages=min(max(pages, 1), 100),
+            auto_read=(v.get("OWLMATE_AUTO_READ") or "1").strip().lower() not in ("0", "no", "off", "false"),
+            auto_read_delay=min(max(delay, 0), 3600),
         )
 
 

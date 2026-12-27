@@ -42,11 +42,28 @@ export function ResultsView({
                   <div className="min-w-0 flex-1">
                     <Badge tone="indigo">{i.sub_topic}</Badge>
                     <p className="mt-2 font-medium text-slate-900">{i.stem}</p>
-                    <p className="mt-2 text-sm text-slate-700">
-                      {whose} answer: {skipped ? <em>skipped</em> : <strong>{optionText(i.options, i.chosen!)}</strong>}
-                    </p>
-                    {!i.is_correct && (
-                      <p className="mt-1 text-sm text-slate-700">Correct answer: <strong>{optionText(i.options, i.correct_answer)}</strong></p>
+                    {i.options.length === 0 ? (
+                      <div className="mt-2 text-sm text-slate-700">
+                        <p>
+                          {whose} answer: {skipped ? <em>skipped</em> : i.written?.text ? <span className="whitespace-pre-wrap">{i.written.text}</span> : <em>left empty</em>}
+                        </p>
+                        {!skipped && i.written && <p className="mt-1">Marks: <strong>{i.written.awarded ?? 0} of {i.written.marks}</strong> (self-marked)</p>}
+                        <p className="mt-1">Model answer: <span className="whitespace-pre-wrap font-medium text-slate-900">{i.correct_answer}</span></p>
+                        {i.marking_rubric && i.marking_rubric.length > 0 && (
+                          <ul className="mt-1 list-disc pl-5 text-slate-600">
+                            {i.marking_rubric.map((p) => <li key={p.point}>{p.point} ({p.marks})</li>)}
+                          </ul>
+                        )}
+                      </div>
+                    ) : (
+                      <>
+                        <p className="mt-2 text-sm text-slate-700">
+                          {whose} answer: {skipped ? <em>skipped</em> : <strong>{optionText(i.options, i.chosen!)}</strong>}
+                        </p>
+                        {!i.is_correct && (
+                          <p className="mt-1 text-sm text-slate-700">Correct answer: <strong>{optionText(i.options, i.correct_answer)}</strong></p>
+                        )}
+                      </>
                     )}
                     <p className="mt-2 text-sm text-slate-500">{i.explanation}</p>
                     {markable ? (

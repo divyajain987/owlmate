@@ -17,7 +17,26 @@ from typing import Any
 from jsonschema import Draft7Validator
 
 # Question types the app can grade without AI (principle: deterministic grading first).
-PRACTICE_TYPES = frozenset({"mcq", "true_false"})
+OBJECTIVE_TYPES = frozenset({"mcq", "true_false"})
+# Written answers are not marked by the app: the student writes, then sees the model answer and the
+# marking points and marks themself (AI marking comes in Phase 3).
+WRITTEN_TYPES = frozenset({"short", "long", "fill_blank"})
+PRACTICE_TYPES = OBJECTIVE_TYPES | WRITTEN_TYPES
+
+# What a student picks to practise: objective (multiple choice and true/false), short answer (short
+# answers and fill in the blank), long answer, or all of them.
+QTYPE_GROUPS = {
+    "objective": OBJECTIVE_TYPES,
+    "short": frozenset({"short", "fill_blank"}),
+    "long": frozenset({"long"}),
+}
+QTYPE_CHOICES = ("all", *QTYPE_GROUPS)
+DEFAULT_BOARD = "CBSE"
+BOARDS = ("CBSE", "ICSE", "STATE", "OTHER")
+
+
+def question_group(q: dict[str, Any]) -> str:
+    return next((g for g, types in QTYPE_GROUPS.items() if q["type"] in types), "objective")
 
 # A drafted question (for example written by AI) stays hidden from students until a parent approves it.
 PENDING_REVIEW = "pending_review"
@@ -61,12 +80,17 @@ class Chapter:
     source_file: str
     questions: list[dict[str, Any]] = field(default_factory=list)
 
-    def live_questions(self, approved: AbstractSet[str] = frozenset()) -> list[dict[str, Any]]:
-        """What students can practise: playable types, and drafts only once approved."""
+    def live_questions(
+        self, approved: AbstractSet[str] = frozenset(), board: str | None = None, qtype: str = "all"
+    ) -> list[dict[str, Any]]:
+        """What students can practise: playable types, and drafts only once approved. With a board, only
+        that board's questions (a question with no board is CBSE); with a type group, only that group."""
         withheld = getattr(approved, "withheld", frozenset())
+        types = PRACTICE_TYPES if qtype == "all" else QTYPE_GROUPS[qtype]
         return [
             q for q in self.questions
-            if q["type"] in PRACTICE_TYPES and (not is_draft(q) or q["id"] in approved) and q["id"] not in withheld
+            if q["type"] in types and (not is_draft(q) or q["id"] in approved) and q["id"] not in withheld
+            and (board is None or q.get("board", DEFAULT_BOARD) == board)
         ]
 
     def awaiting_review(self, approved: AbstractSet[str] = frozenset()) -> list[dict[str, Any]]:
@@ -140,7 +164,12 @@ def public_question(q: dict[str, Any]) -> dict[str, Any]:
 
 def _check_practice_question(q: dict[str, Any]) -> str | None:
     """Rules the schema can't express that grading relies on."""
-    if q["type"] not in PRACTICE_TYPES:
+    if q["type"] in WRITTEN_TYPES:
+        answer = q.get("correct_answer")
+        if not isinstance(answer, str) or not answer.strip():
+            return "needs a model answer in correct_answer"
+        return None
+    if q["type"] not in OBJECTIVE_TYPES:
         return None
     options = q.get("options") or []
     keys = [o["key"] for o in options]
@@ -316,9 +345,10 @@ def load_bank(data_dir: Path, schema_path: Path, extra_dir: Path | None = None) 
                     source_file=rel,
                 )
                 chapters[key] = ch
+            hashes[q["id"]] = content_hash(q)  # before the board default below, so old approvals still match
+            q.setdefault("board", DEFAULT_BOARD)
             ch.questions.append(q)
             questions[q["id"]] = q
-            hashes[q["id"]] = content_hash(q)
 
         declared = meta.get("total_questions")
         if isinstance(declared, int) and declared != len(doc["questions"]):
