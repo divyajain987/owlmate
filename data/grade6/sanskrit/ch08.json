@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "'हरितानि पर्णानि' का अर्थ है हरे पत्ते। हरितः यानी हरे रंग का।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "पाठ में कौए और कोयल का रंग कृष्ण यानी काला बताया गया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "'रक्तवर्णः' लाल रंग है। पाठ में जपापुष्प (गुड़हल) और शुक की चोंच का रंग रक्त बताया गया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "पाठ में शुकों के पंखों के रंग बताते हुए नीले, पीले और लाल रंग गिनाए गए हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "'हंसः श्वेतः' यानी हंस सफ़ेद होता है। बगुला और खरगोश भी श्वेत हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "पीतवर्ण का अर्थ पीला रंग है। पाठ में पीले रंग के गुलाब का उल्लेख है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "C",
       "explanation": "'अत्र वृक्षस्य उपरि शुकः अस्ति' का अर्थ है, यहाँ वृक्ष के ऊपर तोता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "D",
       "explanation": "मेधा कहती है कि कौआ भी है, जिसका वर्ण कृष्ण है। कोयल का वर्ण भी कृष्ण है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "B",
       "explanation": "शिक्षक कहते हैं 'हंसः श्वेतः'। बक और शश भी श्वेत वर्ण के बताए गए हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "C",
       "explanation": "मनीषा कहती है कि शुकस्य चञ्चुः (तोते की चोंच) और पाटलपुष्प भी रक्तवर्ण के होते हैं। जपापुष्प भी लाल होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "D",
       "explanation": "मञ्जुला कहती है 'इन्द्रधनुः तु बहुवर्णमयं खलु, तत्र सप्त वर्णाः भवन्ति।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "बच्चे ऊँचे स्वर में कहते हैं 'परमेश्वरः'। शिक्षक कहते हैं, 'सः एव महान् चित्रकारः' (वही महान चित्रकार है)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "पाठ के आरंभ में बताया गया है कि यह उद्यान राष्ट्रपति भवन के परिसर में है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "A",
       "explanation": "मेधा कहती है कि 'पिकस्य अपि वर्णः कृष्णः'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "B",
       "explanation": "'श्वेतः' का अर्थ सफ़ेद है। इसलिए 'हंसः श्वेतः' का अर्थ है 'हंस सफ़ेद है'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "इन्द्रधनुष में सात वर्ण होते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

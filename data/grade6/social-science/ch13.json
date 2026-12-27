@@ -4,11 +4,11 @@
     "subject": "social-science",
     "chapter_no": 13,
     "chapter_title": "The Value of Work",
-    "textbook": "Exploring Society: India and Beyond (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "People who work in jobs or businesses earn a wage or income.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "Care work at home is real and valuable work, though usually no wages are paid for it.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "A farmer, a cleaner, a teacher and a doctor all do useful work and deserve respect.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "A baker needs the farmer's wheat, and the farmer needs the baker's bread.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "A skill is something you learn to do well, through practice.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "Every child has a right to learn, play and be protected from harm.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "Every honest job, big or small, helps society.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,272 @@
       "correct_answer": "B",
       "explanation": "Care work at home, farming for the family and helping a neighbour are also work.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Work",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Activities that earn money are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "social activities"
+        },
+        {
+          "key": "B",
+          "text": "natural activities"
+        },
+        {
+          "key": "C",
+          "text": "non-economic activities"
+        },
+        {
+          "key": "D",
+          "text": "economic activities"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Activities that create monetary value are economic activities.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Work",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a non-economic activity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "running a shop in the market"
+        },
+        {
+          "key": "B",
+          "text": "selling vegetables in the market"
+        },
+        {
+          "key": "C",
+          "text": "helping a neighbour out of kindness"
+        },
+        {
+          "key": "D",
+          "text": "working in a factory for a salary"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Non-economic activities contribute to social welfare and personal wellbeing.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Work",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When a farmer is paid in mangoes instead of money for a job, it is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a loan"
+        },
+        {
+          "key": "B",
+          "text": "payment in kind"
+        },
+        {
+          "key": "C",
+          "text": "a fine"
+        },
+        {
+          "key": "D",
+          "text": "a gift tax"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The mangoes he receives as part of his work are payment in kind.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Work",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The value added by Rajesh the carpenter's skill, time and effort when making a chair is its ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the age of the chair after it is made"
+        },
+        {
+          "key": "B",
+          "text": "monetary value of the work"
+        },
+        {
+          "key": "C",
+          "text": "the colour of the chair after painting"
+        },
+        {
+          "key": "D",
+          "text": "the weight of the chair after it is made"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "He buys wood for ₹600 and sells the finished chair for more.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Work",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'Monetary value' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "value that is only felt as kindness"
+        },
+        {
+          "key": "B",
+          "text": "the value of a gift that is not sold"
+        },
+        {
+          "key": "C",
+          "text": "value that can be measured in money"
+        },
+        {
+          "key": "D",
+          "text": "value that can never be counted"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The book defines it in the glossary.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch13-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Work",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why are non-economic activities still important?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They replace the need for jobs."
+        },
+        {
+          "key": "B",
+          "text": "They are meant only for children."
+        },
+        {
+          "key": "C",
+          "text": "They contribute to social welfare and improve our quality of life."
+        },
+        {
+          "key": "D",
+          "text": "They are a way of making money."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The chapter's summary says they enhance the overall quality of life.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch13-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Work",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A pilot in the Indian Air Force is doing economic work.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "She is employed and paid for her work.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch13-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Work",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Every kind of work gets paid in money.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Some work is paid in kind, and some is non-economic, such as helping others without payment.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

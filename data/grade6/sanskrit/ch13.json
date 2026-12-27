@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "पाठ में कहा है 'सुन्दरवचनानि एव सुभाषितानि भवन्ति'। ये हमें उत्तम कार्य की प्रेरणा देते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "C",
       "explanation": "श्लोक में कहा है 'जलम् अन्नं सुभाषितम्'। मूर्ख लोग पत्थर के टुकड़ों को रत्न कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "'मूढैः पाषाणखण्डेषु रत्नसंज्ञा विधीयते' का अर्थ है कि मूर्ख लोग पत्थर के टुकड़ों को रत्न कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "उदार स्वभाव वाले लोगों के लिए सम्पूर्ण पृथ्वी एक परिवार के समान है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -165,7 +165,7 @@
       "options": [
         {
           "key": "A",
-          "text": "बहुत विद्वान"
+          "text": "बहुत विद्वान और ज्ञानी लोग"
         },
         {
           "key": "B",
@@ -173,17 +173,17 @@
         },
         {
           "key": "C",
-          "text": "बहुत वीर"
+          "text": "बहुत वीर और साहसी लोग"
         },
         {
           "key": "D",
-          "text": "बहुत धनी"
+          "text": "बहुत धनी और संपन्न लोग"
         }
       ],
       "correct_answer": "B",
       "explanation": "'यह मेरा है, यह पराया है' ऐसा विचार लघुचेतस (संकीर्ण मन वाले) लोगों का होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "आगे श्लोक कहता है कि कार्य केवल मनोरथों (इच्छाओं) से नहीं, उद्यम (परिश्रम) से सिद्ध होते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "B",
       "explanation": "'न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः' — सोते हुए सिंह के मुख में हिरन अपने आप नहीं आते।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "D",
       "explanation": "श्लोक में कहा है 'चत्वारि तस्य वर्धन्ते आयुर्विद्या यशो बलम्'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "B",
       "explanation": "श्लोक के अनुसार 'षडेते यत्र वर्तन्ते तत्र देवः सहायकृत्' — ये छह गुण जहाँ हों, वहाँ ईश्वर सहायक होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "A",
       "explanation": "उद्यम, साहस, धैर्य, बुद्धि, शक्ति और पराक्रम — ये छह (षट्) गुण हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "D",
       "explanation": "विद्या से विनय, विनय से पात्रता, पात्रता से धन, धन से धर्म और धर्म से सुख मिलता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -420,7 +420,7 @@
       "correct_answer": "B",
       "explanation": "तीन रत्न जल, अन्न और सुभाषित हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -447,7 +447,7 @@
       "correct_answer": "B",
       "explanation": "कार्य उद्यम (परिश्रम) से सिद्ध होते हैं, केवल मनोरथों से नहीं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -474,7 +474,7 @@
       "correct_answer": "A",
       "explanation": "श्लोक का भावार्थ यही है कि जो वृद्धों की सेवा और सम्मान करता है, उसके ये चार गुण बढ़ते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -501,7 +501,7 @@
       "correct_answer": "B",
       "explanation": "श्लोक का क्रम है: पात्रता से धन, धन से धर्म और धर्म से सुख।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

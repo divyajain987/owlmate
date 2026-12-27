@@ -25,7 +25,7 @@
       "options": [
         {
           "key": "A",
-          "text": "क्या"
+          "text": "क्या (वस्तु के बारे में)"
         },
         {
           "key": "B",
@@ -33,17 +33,17 @@
         },
         {
           "key": "C",
-          "text": "कहाँ"
+          "text": "कहाँ (स्थान के बारे में)"
         },
         {
           "key": "D",
-          "text": "कब"
+          "text": "कब (समय के बारे में)"
         }
       ],
       "correct_answer": "B",
       "explanation": "'कः बालकः?' यानी कौन-सा बालक? 'कः' पुल्लिङ्ग में 'कौन' के लिए आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "'किम् पठसि?' यानी क्या पढ़ते हो?",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "'त्वं कुत्र गच्छसि?' यानी तुम कहाँ जाते हो?",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "'सः कदा आगच्छति?' यानी वह कब आता है?",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "'रामः लक्ष्मणः च' यानी राम और लक्ष्मण।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "'अहं न गच्छामि' यानी मैं नहीं जाता।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "'अपि' का अर्थ भी है। अव्यय शब्दों का रूप कभी नहीं बदलता।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'कथम्' का अर्थ 'कैसे' है। 'कहाँ' के लिए 'कुत्र' आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 17,
+    "chapter_title": "Spices that Heal Us",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 15,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch17-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who wrote the letter in the lesson 'Spices that Heal Us'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a teacher writing to her whole class"
+        },
+        {
+          "key": "B",
+          "text": "a farmer writing to his own son"
+        },
+        {
+          "key": "C",
+          "text": "Daadi (grandmother), to Vikram and Vaibhavi"
+        },
+        {
+          "key": "D",
+          "text": "a doctor writing to a patient"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The letter begins 'Dear Vikram and Vaibhavi' and is signed 'Daadi'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is 'haldi' called in English?",
+      "options": [
+        {
+          "key": "A",
+          "text": "cumin"
+        },
+        {
+          "key": "B",
+          "text": "ginger"
+        },
+        {
+          "key": "C",
+          "text": "turmeric"
+        },
+        {
+          "key": "D",
+          "text": "clove"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Haldi is turmeric.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is 'methi' called in English?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fenugreek"
+        },
+        {
+          "key": "B",
+          "text": "pepper"
+        },
+        {
+          "key": "C",
+          "text": "cardamom"
+        },
+        {
+          "key": "D",
+          "text": "fennel"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Methi is fenugreek.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What can heeng (asafoetida) water on a baby's tummy help with?",
+      "options": [
+        {
+          "key": "A",
+          "text": "gas in the tummy"
+        },
+        {
+          "key": "B",
+          "text": "sleeplessness"
+        },
+        {
+          "key": "C",
+          "text": "a cut on the knee"
+        },
+        {
+          "key": "D",
+          "text": "a headache"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The letter says heeng water gives relief from gas in the tummy.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which spice, soaked overnight in water, may help to cure sleeplessness?",
+      "options": [
+        {
+          "key": "A",
+          "text": "jeera (cumin) seeds"
+        },
+        {
+          "key": "B",
+          "text": "ginger, taken early in the morning"
+        },
+        {
+          "key": "C",
+          "text": "cloves, kept under the tongue"
+        },
+        {
+          "key": "D",
+          "text": "turmeric, mixed with warm milk"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Jeera seeds soaked in water overnight can improve digestion and help cure sleeplessness.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which two spices help with toothache until we can see a dentist?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ginger and pepper"
+        },
+        {
+          "key": "B",
+          "text": "cinnamon and clove"
+        },
+        {
+          "key": "C",
+          "text": "turmeric and jeera"
+        },
+        {
+          "key": "D",
+          "text": "fennel and ajwain"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dalchini (cinnamon) and laung (clove) give relief from toothache.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which spice is NOT mentioned as useful for body pain in Daadi's letter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fennel seeds"
+        },
+        {
+          "key": "B",
+          "text": "black pepper"
+        },
+        {
+          "key": "C",
+          "text": "turmeric"
+        },
+        {
+          "key": "D",
+          "text": "ginger"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Fennel and carom seeds are mentioned for digestion. Turmeric, ginger and black pepper relieve pain.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "For how many years has ginger been used in cooking, according to the letter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "about 400 years"
+        },
+        {
+          "key": "B",
+          "text": "more than 4000 years"
+        },
+        {
+          "key": "C",
+          "text": "about 14 years"
+        },
+        {
+          "key": "D",
+          "text": "about 40 years"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Daadi writes that ginger has been used in cooking for more than 4000 years.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which modal verb expresses a past habit, as in 'I used to put heeng water on your tummy'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "used to"
+        },
+        {
+          "key": "B",
+          "text": "can"
+        },
+        {
+          "key": "C",
+          "text": "may"
+        },
+        {
+          "key": "D",
+          "text": "must"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'Used to' tells us about something done regularly in the past.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which modal verb shows compulsion, as in 'You must consult an elder'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "must"
+        },
+        {
+          "key": "B",
+          "text": "may"
+        },
+        {
+          "key": "C",
+          "text": "should"
+        },
+        {
+          "key": "D",
+          "text": "can"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "'Must' expresses that something has to be done.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-111",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In 'It can help control cough and cold', the word 'can' shows ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a past habit"
+        },
+        {
+          "key": "B",
+          "text": "ability"
+        },
+        {
+          "key": "C",
+          "text": "necessity"
+        },
+        {
+          "key": "D",
+          "text": "compulsion"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Can' shows ability, or what something is able to do.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-mcq-112",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "What is Daadi's final advice to the children before using spices?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Give them to friends without telling."
+        },
+        {
+          "key": "B",
+          "text": "Never use spices."
+        },
+        {
+          "key": "C",
+          "text": "Use them in large quantities."
+        },
+        {
+          "key": "D",
+          "text": "Consult an elder before using them."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "She says to go to the kitchen, identify the spices, and consult an elder before use.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Fennel seeds and ajwain are served at the end of a meal to help digestion.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The letter says saunf and ajwain are served because they help in the digestion of food.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The word 'spice' only refers to the seeds of a plant.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The lesson defines a spice as any seed, fruit, root, bark, leaf or other part of a plant used for taste and colour.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch17-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 17,
+      "chapter_title": "Spices that Heal Us",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Cardamom helps with digestion and respiratory troubles.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The letter says elaichi helps with digestion and respiratory troubles and cures bad breath.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

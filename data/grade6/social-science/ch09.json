@@ -4,11 +4,11 @@
     "subject": "social-science",
     "chapter_no": 9,
     "chapter_title": "Family and Community",
-    "textbook": "Exploring Society: India and Beyond (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 17,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "In a nuclear family, only the parents and children live together.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "A joint family has several generations under one roof.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "A community shares a place and often also customs, festivals and concerns.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "Cooperation means working together for something that helps everyone.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "Festivals bring people together and pass traditions on to the next generation.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "D",
       "explanation": "People migrate for work, study, safety or other reasons.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "B",
       "explanation": "Families come in many sizes and kinds.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,307 @@
       "correct_answer": "A",
       "explanation": "Caring and respectful families help every member feel safe and happy.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Family",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The family is described as ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a new institution made only in cities"
+        },
+        {
+          "key": "B",
+          "text": "a type of school for young children"
+        },
+        {
+          "key": "C",
+          "text": "the fundamental and most ancient unit of any society"
+        },
+        {
+          "key": "D",
+          "text": "a unit of the government of a State"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The summary says the family is the foundation of human society.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Family",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Why does English have few terms for family relationships compared with many Indian languages?",
+      "options": [
+        {
+          "key": "A",
+          "text": "English words are much older than Indian words."
+        },
+        {
+          "key": "B",
+          "text": "Indian families are smaller than English ones."
+        },
+        {
+          "key": "C",
+          "text": "Many Indian languages have separate words for different relatives."
+        },
+        {
+          "key": "D",
+          "text": "English speakers do not have families."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "For example, cousins are only called 'brothers' and 'sisters' in English.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Family",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does Grandmother do for the children, according to the chapter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "teaches the children maths only"
+        },
+        {
+          "key": "B",
+          "text": "runs a shop in the colony"
+        },
+        {
+          "key": "C",
+          "text": "tells stories with humour and wisdom and helps prepare food"
+        },
+        {
+          "key": "D",
+          "text": "drives them to the school bus stop"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Grandfather helps with homework and takes the child to the school bus stop.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Community",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A group of connected people around a family may be called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "government"
+        },
+        {
+          "key": "B",
+          "text": "committee only"
+        },
+        {
+          "key": "C",
+          "text": "community"
+        },
+        {
+          "key": "D",
+          "text": "tribe only"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Families are connected with other families and the people around them.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Community",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the book say about 'community'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It means only the people of one village."
+        },
+        {
+          "key": "B",
+          "text": "It means only the relatives of one family."
+        },
+        {
+          "key": "C",
+          "text": "It is a flexible concept with many kinds."
+        },
+        {
+          "key": "D",
+          "text": "It means only the people of a big city."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The book says it can be defined in several ways.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Community",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Rules in a housing colony may cover which of the following?",
+      "options": [
+        {
+          "key": "A",
+          "text": "only the schooling of the children"
+        },
+        {
+          "key": "B",
+          "text": "waste management, cleanliness and taking care of pets"
+        },
+        {
+          "key": "C",
+          "text": "only marriages in the families"
+        },
+        {
+          "key": "D",
+          "text": "only sports played in the colony"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Communities set rules for common areas and shared life.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch09-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Community",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why are communities called interdependent?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They never help each other at all."
+        },
+        {
+          "key": "B",
+          "text": "Members and groups depend on each other for their needs."
+        },
+        {
+          "key": "C",
+          "text": "They have no rules to follow."
+        },
+        {
+          "key": "D",
+          "text": "They live very far apart from each other."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The summary says ultimately communities are interdependent.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch09-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Family",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Grandfather in the chapter helped neighbours repair a house damaged in a storm by collecting money.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "He collected some money from the whole neighbourhood to help with repairs.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch09-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 9,
+      "chapter_title": "Family and Community",
+      "sub_topic": "Family",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A mother in the chapter advised saving some money for unexpected needs.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "She said we should always try to save some money for the future.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

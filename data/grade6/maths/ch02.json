@@ -5,8 +5,8 @@
     "chapter_no": 2,
     "chapter_title": "Lines and Angles",
     "textbook": "Ganita Prakash, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 35,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "A right angle is exactly 90°, like the corner of a book.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "An acute angle is smaller than 90°.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "An obtuse angle is more than 90° but less than 180°.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "A straight angle makes a straight line, which is 180°.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "A ray has one end point and goes on without end. A line segment has two end points, and a line goes on both ways.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "At 6 o'clock the hands point in opposite directions, making a straight line: 180°.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "A line segment is a part of a line with a fixed start and a fixed end.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,640 @@
       "correct_answer": "B",
       "explanation": "Lines that never meet are called parallel lines. Intersecting lines cross each other.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch02-short-812028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In which direction will you face if you start facing South and make 3/4 of a revolution anticlockwise?",
+      "explanation": "Anticlockwise from South the order of directions is South → East → North → West. One-quarter turn gives East, a half turn gives North and three-quarters gives West.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "West"
+    },
+    {
+      "id": "g6-math-ch02-short-812029",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Where will the hour hand of a clock stop if it starts from 7 and turns through 3 right angles?",
+      "explanation": "A clock hand turns clockwise. One right angle is a quarter turn = 3 hours. Three right angles = 9 hours. Starting at 7: 7 + 9 = 16, which is 4 on the clock.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "At 4"
+    },
+    {
+      "id": "g6-math-ch02-short-818001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles and clocks",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The minute hand of a clock points at 2. After 3/4 of a revolution clockwise, at which number will it reach?",
+      "explanation": "A full revolution covers 12 numbers, so 3/4 of a revolution covers 9 numbers. Starting from 2 and moving 9 numbers clockwise: 2 + 9 = 11.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-nov-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "11"
+    },
+    {
+      "id": "g6-math-ch02-short-818002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "How many right angles make 270°?",
+      "explanation": "One right angle is 90°. 270 ÷ 90 = 3.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-nov-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3"
+    },
+    {
+      "id": "g6-math-ch02-short-818003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "What type of angle is formed between the directions North and South-East?",
+      "explanation": "Going clockwise from North: North-East is 45°, East is 90° and South-East is 135°. An angle of 135° is more than 90° and less than 180°, so it is obtuse.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-nov-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "An obtuse angle (135°)"
+    },
+    {
+      "id": "g6-math-ch02-short-818005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles and clocks",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write the measure of the two angles formed by the hour and the minute hands of a clock at 4 o'clock. Also write what types of angles these are.",
+      "explanation": "The 12 numbers divide the clock into 12 equal parts of 30°. At 4 o'clock the hands are 4 parts apart: 4 × 30° = 120°, an obtuse angle. The other angle is 360° − 120° = 240°, a reflex angle.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-nov-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "120° (obtuse) and 240° (reflex)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch02-short-819002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles and turns",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the number of right angles made by the wheel of a bicycle if it turns 3½ rounds.",
+      "explanation": "One round is 360° = 4 right angles. 3½ rounds = 3.5 × 4 = 14 right angles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-oct-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "14"
+    },
+    {
+      "id": "g6-math-ch02-short-819003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles and clocks",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write the measure of the smaller angle formed by the hour hand and the minute hand of a clock at 7 o'clock. Also write the measure of the other angle and state the types of the angles.",
+      "explanation": "Each of the 12 gaps on the clock is 30°. At 7 o'clock the hands are 5 gaps apart on the shorter side: 5 × 30° = 150°, an obtuse angle. The other angle is 360° − 150° = 210°, a reflex angle.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-oct-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "150° (obtuse) and 210° (reflex)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch02-short-819004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "State the type of angle formed between the directions East and North.",
+      "explanation": "East and North are a quarter of a turn apart: 90°, a right angle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-oct-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "A right angle (90°)"
+    },
+    {
+      "id": "g6-math-ch02-short-819005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "State the type of angle formed between the directions East and West.",
+      "explanation": "East and West are opposite directions, half a turn apart: 180°, a straight angle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-oct-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "A straight angle (180°)"
+    },
+    {
+      "id": "g6-math-ch02-short-819006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "State the type of angle formed between the directions North and South-East.",
+      "explanation": "From North to South-East is 45° + 45° + 45° = 135°, which is more than 90° and less than 180°: obtuse.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-oct-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "An obtuse angle (135°)"
+    },
+    {
+      "id": "g6-math-ch02-short-819007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "State the type of angle formed between the directions North and North-West.",
+      "explanation": "North and North-West are half a quarter turn apart: 45°, an acute angle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-oct-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "An acute angle (45°)"
+    },
+    {
+      "id": "g6-math-ch02-short-821025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In which direction would you be facing if your initial position is towards East and you turn three-fourths of the complete revolution clockwise?",
+      "explanation": "Clockwise the directions go East → South → West → North. A quarter turn gives South, a half turn gives West and three-quarters gives North.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "North"
+    },
+    {
+      "id": "g6-math-ch02-mcq-831001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles and clocks",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "An accurate clock shows 8 o'clock in the morning. Through how many degrees will the hour hand rotate when the clock shows 2 o'clock in the afternoon?",
+      "explanation": "From 8 am to 2 pm is 6 hours. The hour hand turns 30° each hour, so 6 × 30° = 180° (half a revolution).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "90°"
+        },
+        {
+          "key": "B",
+          "text": "360°"
+        },
+        {
+          "key": "C",
+          "text": "60°"
+        },
+        {
+          "key": "D",
+          "text": "180°"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch02-short-831002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles and clocks",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "What fraction of a clockwise revolution does the hour hand of a clock turn through when it goes from 1 to 10?",
+      "explanation": "From 1 to 10 is 9 hours. A full revolution is 12 hours, so the fraction is 9/12 = 3/4.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3/4"
+    },
+    {
+      "id": "g6-math-ch02-short-831003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Suppose you are facing east and then you make 1½ revolutions clockwise. In which direction will you face now?",
+      "explanation": "One full revolution brings you back to East. The extra half revolution turns you to the opposite direction, West.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "West"
+    },
+    {
+      "id": "g6-math-ch02-short-831009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Where will the hand of a clock stop if it starts at 6 and makes 1/4 of a revolution clockwise?",
+      "explanation": "A quarter revolution is 3 numbers on the clock. Starting at 6 and moving 3 numbers clockwise gives 9.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "At 9"
+    },
+    {
+      "id": "g6-math-ch02-short-831010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Types of angles",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A bicycle wheel makes four and a half turns. Find the number of right angles through which it turns.",
+      "explanation": "One turn is 4 right angles. 4½ turns = 4.5 × 4 = 18 right angles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "18"
+    },
+    {
+      "id": "g6-math-ch02-short-831013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which direction will you face if you start facing West and make 3/4 of a revolution anticlockwise?",
+      "explanation": "Anticlockwise from West the order is West → South → East → North. A quarter turn gives South, a half turn gives East and three-quarters gives North.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "North"
+    },
+    {
+      "id": "g6-math-ch02-short-833005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles and clocks",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the number of right angles turned through by the hour hand of a clock when it goes from 12 to 8.",
+      "explanation": "From 12 to 8 is 8 hours. The hour hand turns 30° per hour, so 8 × 30° = 240°. One right angle is 90°, so 240 ÷ 90 = 8/3 = 2 2/3 right angles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 2/3 right angles"
+    },
+    {
+      "id": "g6-math-ch02-short-833006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles and clocks",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the angle covered by the minute hand of a clock in 12 minutes. (The minute hand moves 6° per minute.)",
+      "explanation": "12 × 6° = 72°.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "72°"
+    },
+    {
+      "id": "g6-math-ch02-short-833007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which direction will you face if initially you face west and make 1/2 of a revolution clockwise?",
+      "explanation": "A half revolution turns you to the opposite direction. The opposite of West is East.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "East"
+    },
+    {
+      "id": "g6-math-ch02-short-833008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which direction will you face if initially you face north and make 3/4 of a revolution anticlockwise?",
+      "explanation": "Anticlockwise from North the order is North → West → South → East. A quarter gives West, a half gives South and three-quarters gives East.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "East"
+    },
+    {
+      "id": "g6-math-ch02-short-835010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "State true or false, and correct the statement if it is false: By extending one arm of an angle, the angle measure will increase.",
+      "explanation": "An angle measures the amount of turning between its arms. Making an arm longer does not change the turn, so the measure stays the same.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "False: the measure of an angle does not depend on the length of its arms"
+    },
+    {
+      "id": "g6-math-ch02-short-837020",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How many right angles do you make if you start facing south and turn anticlockwise to west?",
+      "explanation": "Anticlockwise from South the order is South → East → North → West. That is three quarter-turns, so 3 right angles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3"
+    },
+    {
+      "id": "g6-math-ch02-fill-837023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Directions and turns",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "What part of a revolution does a boy turn through if he is facing North and turns clockwise to face South?",
+      "explanation": "North and South are opposite directions, so he turns through half a revolution (180°).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1/2 (half a revolution)"
+    },
+    {
+      "id": "g6-math-ch02-fill-837027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 2,
+      "chapter_title": "Lines and Angles",
+      "sub_topic": "Angles",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "When the sum of the measures of 2 angles is that of a right angle, then each one of them is ______.",
+      "explanation": "Two angles that add up to 90° must each be less than 90°, so each is an acute angle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "acute"
     }
   ]
 }

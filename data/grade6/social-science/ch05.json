@@ -4,11 +4,11 @@
     "subject": "social-science",
     "chapter_no": 5,
     "chapter_title": "India, That is Bharat",
-    "textbook": "Exploring Society: India and Beyond (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 19,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "The Indus is called Sindhu in Sanskrit. The Greeks and Persians pronounced 'Sindhu' as 'Indus' and 'Hindu', which became India and Hindustan.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "The Constitution of India uses both names: India and Bharat.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "The Rigveda is a collection of hymns and is the oldest of the four Vedas.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "The four Vedas are the Rigveda, Samaveda, Yajurveda and Atharvaveda.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "Epics are long stories about heroes and their deeds. These two are known across India and beyond.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -204,21 +204,21 @@
         },
         {
           "key": "B",
-          "text": "a British Viceroy"
+          "text": "a British Viceroy who ruled over India"
         },
         {
           "key": "C",
-          "text": "the Mauryan emperor Ashoka"
+          "text": "the Mauryan emperor Ashoka of Magadha"
         },
         {
           "key": "D",
-          "text": "the Mughal emperor Akbar"
+          "text": "the Mughal emperor Akbar of Delhi"
         }
       ],
       "correct_answer": "A",
       "explanation": "Ancient texts speak of Bharatavarsha, the land of the Bharatas.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "Different people at different times called the land by different names.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,377 @@
       "correct_answer": "B",
       "explanation": "Article 1 says 'India, that is Bharat', so the Constitution uses both names.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does 'Bhāratavarṣha' mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the land of the Himalayas"
+        },
+        {
+          "key": "B",
+          "text": "the place of the Sindhu"
+        },
+        {
+          "key": "C",
+          "text": "the island of the jamun"
+        },
+        {
+          "key": "D",
+          "text": "the country of the Bharatas"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "'Bharata' first appears in the Ṛig Veda for one of the main Vedic groups of people.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does 'Jambudvīpa' mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the land of the five rivers"
+        },
+        {
+          "key": "B",
+          "text": "the river of the Bharatas"
+        },
+        {
+          "key": "C",
+          "text": "the country of the snowy mountains"
+        },
+        {
+          "key": "D",
+          "text": "the island of the fruit of the jamun tree"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The jamun tree is common in India. It is also called 'Malabar plum tree'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Which is India's most ancient text?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Viṣhṇu Purāṇa"
+        },
+        {
+          "key": "B",
+          "text": "the Ṛig Veda"
+        },
+        {
+          "key": "C",
+          "text": "the Manusmriti"
+        },
+        {
+          "key": "D",
+          "text": "the Mahābhārata"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The text says it is several thousand years old.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "According to the Viṣhṇu Purāṇa, Bhārata is the country that lies ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "west of the ocean and east of the desert"
+        },
+        {
+          "key": "B",
+          "text": "east of the desert and north of the river"
+        },
+        {
+          "key": "C",
+          "text": "between two big rivers of the north"
+        },
+        {
+          "key": "D",
+          "text": "north of the ocean and south of the snowy mountains"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "This describes the whole subcontinent.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who were the first foreigners to mention India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Greeks"
+        },
+        {
+          "key": "B",
+          "text": "the Persians"
+        },
+        {
+          "key": "C",
+          "text": "the Chinese"
+        },
+        {
+          "key": "D",
+          "text": "the Romans"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "They were the ancient inhabitants of Iran.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "How did the name 'Hindu' come about?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Persians pronounced the river name 'Sindhu' as 'Hindu'."
+        },
+        {
+          "key": "B",
+          "text": "It was the name of a tribe in China."
+        },
+        {
+          "key": "C",
+          "text": "It came from a Greek word that means mountain."
+        },
+        {
+          "key": "D",
+          "text": "It was the name of an ancient king."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The names Hindu, Indoi and eventually India come from the Sindhu or Indus River.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The name 'Hindustān' appeared in a Persian inscription how long ago?",
+      "options": [
+        {
+          "key": "A",
+          "text": "about 18,000 years ago"
+        },
+        {
+          "key": "B",
+          "text": "about 18 years ago"
+        },
+        {
+          "key": "C",
+          "text": "about 1,800 years ago"
+        },
+        {
+          "key": "D",
+          "text": "about 180 years ago"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The text says it was first used in a Persian inscription some 1,800 years ago.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-108",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which Indian emperor can be dated to about 250 BCE?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Akbar"
+        },
+        {
+          "key": "B",
+          "text": "Aśhoka"
+        },
+        {
+          "key": "C",
+          "text": "Chandragupta Maurya"
+        },
+        {
+          "key": "D",
+          "text": "Harsha"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The text uses Aśhoka's time to date the use of the name.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-mcq-109",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The river Sindhu is also called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yamuna"
+        },
+        {
+          "key": "B",
+          "text": "Brahmaputra"
+        },
+        {
+          "key": "C",
+          "text": "Indus"
+        },
+        {
+          "key": "D",
+          "text": "Ganga"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It was earlier called Sindhu.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: India has had many names in history, given both by its own people and by outsiders.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Bhāratavarṣha, Jambudvīpa, Hindustan and India are examples.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch05-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 5,
+      "chapter_title": "India, That is Bharat",
+      "sub_topic": "India",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: 'Bharat' remains in use as the name of India even today.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The text says the name Bhārata remains in use today.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

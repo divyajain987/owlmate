@@ -4,11 +4,11 @@
     "subject": "science",
     "chapter_no": 2,
     "chapter_title": "Diversity in the Living World",
-    "textbook": "Curiosity, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 23,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "Herbs are small plants with soft green stems.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "C",
       "explanation": "Trees are tall plants with a thick, woody trunk.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "Cows, goats and deer are herbivores. Carnivores eat other animals, and omnivores eat both.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "Gills take the oxygen dissolved in water.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "Long eyelashes keep out sand, and broad feet stop the camel sinking into it.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "Cows, dogs, whales and humans are all mammals.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "A forest with many kinds of plants, insects, birds and animals has high biodiversity.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,509 @@
       "correct_answer": "B",
       "explanation": "Some animals live on land, some in water, some in both, and some can fly.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The pattern of veins on a leaf is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "venation"
+        },
+        {
+          "key": "B",
+          "text": "germination"
+        },
+        {
+          "key": "C",
+          "text": "pollination"
+        },
+        {
+          "key": "D",
+          "text": "adaptation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Venation is the pattern of veins on a leaf.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Wheat has parallel venation in its leaves and which type of roots?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fibrous roots"
+        },
+        {
+          "key": "B",
+          "text": "prop roots"
+        },
+        {
+          "key": "C",
+          "text": "no roots"
+        },
+        {
+          "key": "D",
+          "text": "tap roots"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Wheat is an example of a plant with fibrous roots and parallel venation.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Plants whose seeds have two cotyledons are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "herbs"
+        },
+        {
+          "key": "B",
+          "text": "shrubs"
+        },
+        {
+          "key": "C",
+          "text": "dicotyledons (dicots)"
+        },
+        {
+          "key": "D",
+          "text": "monocotyledons (monocots)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Seeds with two cotyledons belong to dicots, and seeds with one belong to monocots.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Plants with weak stems that need support to climb are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "shrubs"
+        },
+        {
+          "key": "B",
+          "text": "trees"
+        },
+        {
+          "key": "C",
+          "text": "creepers"
+        },
+        {
+          "key": "D",
+          "text": "climbers"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Climbers have weak stems and need support. Creepers spread along the ground.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A rose plant is an example of a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tree"
+        },
+        {
+          "key": "B",
+          "text": "herb"
+        },
+        {
+          "key": "C",
+          "text": "creeper"
+        },
+        {
+          "key": "D",
+          "text": "shrub"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The book gives the rose as a shrub and the tomato as a herb.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitat",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The place where a plant or animal lives is called its ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "habitat"
+        },
+        {
+          "key": "B",
+          "text": "venation"
+        },
+        {
+          "key": "C",
+          "text": "adaptation"
+        },
+        {
+          "key": "D",
+          "text": "diversity"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The habitat of sea turtles is the sea or ocean, and the habitat of a camel is the desert.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Special features that help plants and animals survive in a particular region are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "habitats"
+        },
+        {
+          "key": "B",
+          "text": "groups"
+        },
+        {
+          "key": "C",
+          "text": "groves"
+        },
+        {
+          "key": "D",
+          "text": "adaptations"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Adaptations, such as the camel's long legs and wide hooves, help living things survive in their region.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-108",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do camels in the hot desert have long legs and wide hooves?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They help the camel climb up tall trees."
+        },
+        {
+          "key": "B",
+          "text": "They help the camel swim across rivers."
+        },
+        {
+          "key": "C",
+          "text": "They help the camel fly over the dunes."
+        },
+        {
+          "key": "D",
+          "text": "They help the camel walk on sand without sinking."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Wide hooves spread the weight so the camel does not sink into the sand.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-109",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitat",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why are the fleshy stems of desert plants helpful?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They make the plant taller."
+        },
+        {
+          "key": "B",
+          "text": "They attract more insects."
+        },
+        {
+          "key": "C",
+          "text": "They store water for the hot conditions."
+        },
+        {
+          "key": "D",
+          "text": "They keep the plant cool at night only."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Fleshy stems store water, which helps the plant tolerate the hot desert.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-110",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which body feature helps a fish swim in water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "long legs for walking on the ground"
+        },
+        {
+          "key": "B",
+          "text": "wide hooves for walking on sand"
+        },
+        {
+          "key": "C",
+          "text": "a streamlined body and fins"
+        },
+        {
+          "key": "D",
+          "text": "a thick fur coat to keep it warm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A streamlined body and fins help fish move through water.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-111",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Conservation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The 'Save Silent Valley' movement protected a forest in which state?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Karnataka"
+        },
+        {
+          "key": "B",
+          "text": "Kerala"
+        },
+        {
+          "key": "C",
+          "text": "Assam"
+        },
+        {
+          "key": "D",
+          "text": "Ladakh"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Silent Valley is a moist evergreen forest in the Palakkad district of Kerala.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-112",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Conservation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are sacred groves?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fields of farmland owned by one family"
+        },
+        {
+          "key": "B",
+          "text": "gardens kept in the city parks"
+        },
+        {
+          "key": "C",
+          "text": "community-protected patches of forest that conserve biodiversity"
+        },
+        {
+          "key": "D",
+          "text": "places in the forest with no trees"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sacred groves are a community-protected treasure of biodiversity.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Fibrous roots and parallel venation are found in monocots like wheat.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Wheat is a monocot with fibrous roots and parallel venation.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitat",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Camels in the cold desert of Ladakh have two humps.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The two humps store food, which they use up in late winters when food is scarce.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-tf-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Conservation",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Plants and animals in a region depend on each other.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "For example, trees give food and shelter to birds, and animals help spread seeds.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

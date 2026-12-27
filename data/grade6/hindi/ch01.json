@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "यह कविता सोहनलाल द्विवेदी ने लिखी है। उनकी लेखनी का सबसे प्रिय विषय 'देशभक्ति' था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "कविता में हिमालय, नदियों, झरनों और महापुरुषों का वर्णन करके भारत के प्रति प्रेम और गर्व दिखाया गया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -95,11 +95,11 @@
       "options": [
         {
           "key": "A",
-          "text": "तीन गाँवों का समूह"
+          "text": "तीन गाँवों का एक छोटा-सा समूह"
         },
         {
           "key": "B",
-          "text": "तीन पर्वतों की चोटी"
+          "text": "तीन पर्वतों की ऊँची-ऊँची चोटियाँ"
         },
         {
           "key": "C",
@@ -107,13 +107,13 @@
         },
         {
           "key": "D",
-          "text": "तीन रंगों का झंडा"
+          "text": "तीन रंगों वाला राष्ट्रीय झंडा"
         }
       ],
       "correct_answer": "C",
       "explanation": "त्रिवेणी का अर्थ है तीन नदियों का संगम, जैसे गंगा, यमुना और सरस्वती का मिलन।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "यहाँ 'सिंधु' का अर्थ समुद्र है। यह एक नदी का नाम भी है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "मलय पर्वत से चलने वाली सुगंधित और ठंडी वायु को 'मलय पवन' कहते हैं। कविता में वह तन-मन सँवारती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "'श्रीकृष्ण ने सुनाई, वंशी पुनीत गीता' पंक्ति में बताया गया है कि गीता श्रीकृष्ण ने सुनाई।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "B",
       "explanation": "रघुपति श्रीरामचंद्र का एक नाम है। वे राजा दशरथ के पुत्र थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "D",
       "explanation": "'गौतम ने जन्म लेकर जिसका सुयश बढ़ाया' के बाद ये पंक्तियाँ गौतम बुद्ध के बारे में हैं, जिन्होंने दया का रास्ता दिखाया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "A",
       "explanation": "'पग' का अर्थ कदम है। दो बार आने पर 'पग पग' का अर्थ 'हर कदम पर' होता है, जैसे घर-घर, देश-देश।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "B",
       "explanation": "एक ही शब्द के दो बार आने से 'हर' का भाव आता है: घर-घर यानी हर घर में।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "B",
       "explanation": "जन्मभूमि, कर्मभूमि और युद्धभूमि में 'भूमि' जुड़ा है। 'जन्मदिन' में 'दिन' जुड़ा है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "मातृभूमि का अर्थ है माता के समान भूमि। 'मातृ' का अर्थ माता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -463,7 +463,7 @@
       "correct_answer": "C",
       "explanation": "'दया' का अर्थ करुणा है और 'दिया' का अर्थ दिया हुआ। केवल एक मात्रा के अंतर से अर्थ बदल गया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -490,7 +490,7 @@
       "correct_answer": "A",
       "explanation": "कवि-परिचय के अनुसार उन्हें भारत के गौरव का गान करना बहुत प्रिय था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -517,7 +517,7 @@
       "correct_answer": "A",
       "explanation": "हिमालय भारत की उत्तरी सीमा पर फैला पर्वतों का सिलसिला है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -544,7 +544,7 @@
       "correct_answer": "B",
       "explanation": "सीता राजा जनक की पुत्री थीं, इसीलिए उन्हें जानकी भी कहते हैं। दशरथ श्रीराम के पिता थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -571,7 +571,7 @@
       "correct_answer": "A",
       "explanation": "कवि कभी-कभी कविता की लय बढ़ाने के लिए शब्दों को थोड़ा बदल देते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

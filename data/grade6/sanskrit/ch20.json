@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "पठ् धातु का अर्थ पढ़ना है। 'बालकः पठति' यानी बालक पढ़ता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "गम् धातु का रूप 'गच्छति' है, जिसका अर्थ जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "खाद् धातु का अर्थ खाना है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "दृश् धातु का रूप 'पश्यति' है, जिसका अर्थ देखता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "'-आमि' अन्त वाला रूप 'अहम्' के साथ आता है। 'पठामि' यानी मैं पढ़ता हूँ।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "'-असि' अन्त वाला रूप 'त्वम्' के साथ आता है। 'पठसि' यानी तुम पढ़ते हो।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "लिख् धातु का अर्थ लिखना है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'पिबति' का अर्थ 'पीता है' है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

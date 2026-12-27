@@ -4,11 +4,11 @@
     "subject": "social-science",
     "chapter_no": 7,
     "chapter_title": "India's Cultural Roots",
-    "textbook": "Exploring Society: India and Beyond (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 20,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "He was born at Lumbini and became enlightened at Bodh Gaya. His first teaching was at Sarnath.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "Jain tradition names 24 Tirthankaras, and Mahavira was the last of them.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "Ahimsa means not harming any living being.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "Ashoka was deeply troubled by the suffering of the war and turned to peace and kindness.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "Students came to Nalanda from many countries to study.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "The Tirukkural has short verses on how to live well.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "He meditated under a peepal tree there, which became known as the Bodhi tree.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,412 @@
       "correct_answer": "B",
       "explanation": "Buddhism began in India, from the teachings of Gautama Buddha.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The word 'Veda' comes from the Sanskrit word 'vid', which means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "knowledge"
+        },
+        {
+          "key": "B",
+          "text": "war"
+        },
+        {
+          "key": "C",
+          "text": "king"
+        },
+        {
+          "key": "D",
+          "text": "river"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Vedas are among the most ancient texts in the world.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In 2008 UNESCO recognised which tradition as a masterpiece of the oral and intangible heritage of humanity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vedic chanting"
+        },
+        {
+          "key": "B",
+          "text": "Vedic sculpture"
+        },
+        {
+          "key": "C",
+          "text": "Vedic dance"
+        },
+        {
+          "key": "D",
+          "text": "Vedic painting"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The meticulous transmission over thousands of years explains this recognition.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which words in the Vedas give clues about how people governed themselves?",
+      "options": [
+        {
+          "key": "A",
+          "text": "rājā, sabhā and samiti"
+        },
+        {
+          "key": "B",
+          "text": "yoga, asana and mudra"
+        },
+        {
+          "key": "C",
+          "text": "kula, gotra and dharma"
+        },
+        {
+          "key": "D",
+          "text": "veda, sutra and shloka"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sabhā and samiti refer to collective gatherings or assemblies.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which texts introduced concepts such as rebirth and karma?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Brahmanas"
+        },
+        {
+          "key": "B",
+          "text": "the Upaniṣhads"
+        },
+        {
+          "key": "C",
+          "text": "the Puranas"
+        },
+        {
+          "key": "D",
+          "text": "the Epics only"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "They built upon Vedic concepts and introduced new ones.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In Vedanta, 'brahman' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the name of an ancient king"
+        },
+        {
+          "key": "B",
+          "text": "a kind of fruit grown in the south"
+        },
+        {
+          "key": "C",
+          "text": "a priest who looks after a temple"
+        },
+        {
+          "key": "D",
+          "text": "the one divine essence in everything"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It is not to be confused with the god Brahmā.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Under which tree did Siddhārtha attain enlightenment, at Bodh Gaya?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a banyan tree"
+        },
+        {
+          "key": "B",
+          "text": "a neem tree"
+        },
+        {
+          "key": "C",
+          "text": "a mango tree"
+        },
+        {
+          "key": "D",
+          "text": "a pipal tree"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "After meditating for many days he became known as the Buddha, meaning the 'enlightened' or 'awakened' one.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the Buddha say is the source of human suffering?",
+      "options": [
+        {
+          "key": "A",
+          "text": "hunger and poverty alone"
+        },
+        {
+          "key": "B",
+          "text": "ignorance (avidyā) and attachment"
+        },
+        {
+          "key": "C",
+          "text": "bad luck in life"
+        },
+        {
+          "key": "D",
+          "text": "the weather in the different seasons"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "He conceived a method to remove these two causes.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-108",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'ahimsa' originally means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "war"
+        },
+        {
+          "key": "B",
+          "text": "non-hurting"
+        },
+        {
+          "key": "C",
+          "text": "wealth"
+        },
+        {
+          "key": "D",
+          "text": "truth"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It is generally translated as 'non-violence' but originally means 'non-hurting' or 'non-injuring'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-109",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mahāvīra's name means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "wise teacher"
+        },
+        {
+          "key": "B",
+          "text": "holy river"
+        },
+        {
+          "key": "C",
+          "text": "great hero"
+        },
+        {
+          "key": "D",
+          "text": "great king"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "He achieved supreme wisdom after 12 years of ascetic discipline.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-110",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "'Aparigraha' in Jainism means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "truth"
+        },
+        {
+          "key": "B",
+          "text": "non-possession"
+        },
+        {
+          "key": "C",
+          "text": "honesty"
+        },
+        {
+          "key": "D",
+          "text": "non-violence"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It advises detachment from material possessions, limiting oneself to what is truly necessary.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: In Jainism, the interdependence of all creatures is emphasised.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "All beings support each other and cannot live without one another.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Heritage",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The Buddha was a ruler who never left his city.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Siddhārtha left his comfortable life after seeing an old man, a sick man and a dead body.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

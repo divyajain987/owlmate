@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "यह कविता बाल साहित्यकार गोपालकृष्ण कौल ने लिखी है। उन्होंने बच्चों के लिए प्रकृति और देश-प्रेम पर बहुत कविताएँ लिखीं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "'वह पावस का प्रथम दिवस' का अर्थ है वर्षा ऋतु का पहला दिन।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "वसुंधरा, धरती और पृथ्वी एक ही अर्थ वाले शब्द हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "अंबर आकाश का दूसरा नाम है। कवि ने उसे नीली आँखों जैसा बताया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "'जलधर' जल और धर से बना है, यानी जल को धारण करने वाला। बादल और समुद्र दोनों जलधर कहलाते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -204,21 +204,21 @@
         },
         {
           "key": "B",
-          "text": "पटाखे का चलना"
+          "text": "पटाखे का ज़ोर से चल जाना"
         },
         {
           "key": "C",
-          "text": "किसी चीज़ का टूट जाना"
+          "text": "किसी चीज़ का बीच से टूट जाना"
         },
         {
           "key": "D",
-          "text": "आपस में झगड़ा होना"
+          "text": "आपस में किसी बात पर झगड़ा होना"
         }
       ],
       "correct_answer": "A",
       "explanation": "यहाँ 'फूटना' का अर्थ है बीज में से अंकुर का बाहर निकल आना।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "B",
       "explanation": "इस वाक्य में 'फूट' का मतलब लोगों के बीच दरार या झगड़ा पैदा करना है। 'फूट' शब्द अलग वाक्य में अलग अर्थ देता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "B",
       "explanation": "बादलों की गर्जना को कवि ने नगाड़ों की आवाज़ जैसा बताया है, जो धरती की तरुणाई को जगा रही है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -309,21 +309,21 @@
         },
         {
           "key": "B",
-          "text": "धरती की"
+          "text": "धरती की प्यास बुझाने वाली नदी की"
         },
         {
           "key": "C",
-          "text": "हरी दूब की"
+          "text": "हरी-हरी दूब पर पड़ी ओस की"
         },
         {
           "key": "D",
-          "text": "बिजली की"
+          "text": "आसमान में चमकती बिजली की"
         }
       ],
       "correct_answer": "A",
       "explanation": "सूखी धरती के लिए पहली बूँद अमृत के समान जीवन देने वाली है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "C",
       "explanation": "कवि ने धरती पर उगी हरी दूब को धरती की रोमावली (रोमों की पंक्ति) जैसा बताया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "A",
       "explanation": "कविता में बादलों को उड़ते हुए सागर जैसा बताया गया है। इससे कविता सुंदर और आनंददायक बनती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "B",
       "explanation": "बादल मानो करुणा से भरकर आँसू बहाते हैं और धरती की पुरानी प्यास बुझाते हैं। ये आँसू वर्षा की बूँदें हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "कवि-परिचय में लिखा है कि उन्होंने बच्चों के लिए देश-प्रेम, प्रकृति और जीव-जंतुओं से जुड़ी बहुत-सी कविताएँ लिखीं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "A",
       "explanation": "कविता 'वह पावस का प्रथम दिवस' से शुरू होती है, यानी वर्षा ऋतु के पहले दिन से।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "B",
       "explanation": "जलधर का अर्थ जल धारण करने वाला है। बादल और समुद्र दोनों के लिए इसका प्रयोग होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "A",
       "explanation": "पहली बूँद के गिरते ही अंकुर फूटा और हरी दूब मुस्कुराई, यानी धरती में नया जीवन आ गया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

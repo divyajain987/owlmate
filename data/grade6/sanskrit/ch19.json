@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "अहम् का अर्थ 'मैं' है। यह उत्तम पुरुष एकवचन है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "त्वम् का अर्थ 'तुम' है। यह मध्यम पुरुष एकवचन है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "'सः' पुल्लिंग में 'वह' के लिए आता है, जैसे 'सः बालकः' यानी वह बालक।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "'सा' स्त्रीलिंग में 'वह' के लिए आता है, जैसे 'सा बालिका' यानी वह बालिका।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -165,7 +165,7 @@
       "options": [
         {
           "key": "A",
-          "text": "तुम"
+          "text": "तुम (एक व्यक्ति के लिए)"
         },
         {
           "key": "B",
@@ -173,17 +173,17 @@
         },
         {
           "key": "C",
-          "text": "मैं"
+          "text": "मैं (केवल एक व्यक्ति)"
         },
         {
           "key": "D",
-          "text": "वे"
+          "text": "वे (बहुत से दूसरे लोग)"
         }
       ],
       "correct_answer": "B",
       "explanation": "वयम् उत्तम पुरुष बहुवचन है, यानी 'हम सब'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "यूयम् मध्यम पुरुष बहुवचन है, यानी 'तुम सब'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "बोलने वाला अपने लिए 'अहम्' (मैं) कहता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'वयम्' का अर्थ 'हम' है। 'मैं' के लिए 'अहम्' आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

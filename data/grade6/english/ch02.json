@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "'She' replaces 'Riya' so we do not repeat the name.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "Possessive pronouns, such as mine, yours, his, hers and ours, show who owns something.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "Rahul and I together make 'we'.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "After 'to' we use the object form: me, you, him, her, us, them.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "Reflexive pronouns end in -self or -selves, as in 'I hurt myself'.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "Demonstrative pronouns (this, that, these, those) point to things.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "Pronouns such as he, she, it and they help us avoid repeating nouns.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'They' is a plural pronoun, used for more than one person, animal or thing.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

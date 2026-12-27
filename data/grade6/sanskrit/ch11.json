@@ -29,21 +29,21 @@
         },
         {
           "key": "B",
-          "text": "पत्र-लेखन"
+          "text": "पत्र-लेखन की विधा, यानी चिट्ठियाँ"
         },
         {
           "key": "C",
-          "text": "कहानियाँ"
+          "text": "कहानियों की विधा, यानी कथाएँ"
         },
         {
           "key": "D",
-          "text": "नाटक"
+          "text": "नाटकों की विधा, यानी रूपक"
         }
       ],
       "correct_answer": "A",
       "explanation": "पाठ के आरंभ में कहा गया है कि संस्कृत साहित्य में प्रहेलिकाओं का विशिष्ट स्थान है। वे बुद्धि और तर्क-शक्ति को बढ़ाती हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "प्रहेलिकाओं के उत्तर में पहला उत्तर है 'तक्रम्'। शब्दार्थ में तक्रम् का अर्थ मथितम् यानी छाछ दिया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -95,15 +95,15 @@
       "options": [
         {
           "key": "A",
-          "text": "विष्णु का"
+          "text": "भगवान विष्णु का, जो पालनकर्ता हैं"
         },
         {
           "key": "B",
-          "text": "ब्रह्मा का"
+          "text": "ब्रह्मा का, जो सृष्टि के रचयिता हैं"
         },
         {
           "key": "C",
-          "text": "सूर्य का"
+          "text": "सूर्य का, जो आकाश में चमकते हैं"
         },
         {
           "key": "D",
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "'जयन्तः कस्य वै सुतः' के उत्तर में 'शक्रस्य' आता है। शक्र इन्द्र का नाम है, और जयन्त इन्द्र का पुत्र है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "नयनम् शब्द न से शुरू और न पर समाप्त होता है तथा बीच में 'य' आता है। यह आँख सबके पास होती है, इसलिए पहेली में 'तव अपि, मम अपि' कहा गया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "प्रहेलिकाओं के उत्तरों में तीसरा उत्तर 'अनानसः' दिया गया है। पहेली में कहा है कि फल के आगे वृक्ष और वृक्ष के आगे फल है, इसके अनुसार पूरा शब्द अकारादि और सकारान्त है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "काश्यां किमिच्छति नरः का उत्तर 'मृत्युम्' दिया है। (काशी में मृत्यु को मोक्ष से जोड़ा जाता है।)",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "D",
       "explanation": "'भूपानां को रणे हितः' का उत्तर 'जयः' है, अर्थात् युद्ध में राजाओं को विजय हितकर है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "B",
       "explanation": "कुम्हार (कुलाल) के घर में आधा भाग 'कुम्भ' है और हस्तिनापुर में आधा 'कर्ण'। दोनों मिलकर लंका में कुम्भकर्ण बनते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "D",
       "explanation": "शब्द-सारणी में सुतः का अर्थ 'पुत्रः' दिया है। इसी से 'सुता' (पुत्री) भी बनता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "B",
       "explanation": "शब्दार्थ में कुलालस्य का अर्थ कुम्भकारस्य यानी कुम्हार का दिया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "D",
       "explanation": "अवधेयांश में लिखा है 'कर्णस्य गुरुः परशुरामः'। अर्जुन के गुरु द्रोण और श्रीराम के गुरु वसिष्ठ बताए गए हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "B",
       "explanation": "सूची में 'रघुवंशस्य रचयिता कालिदासः' लिखा है। भास का नाटक कर्णभारम् है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "'चन्द्रगुप्तस्य गुरुः चाणक्यः' और 'चाणक्यस्य शिष्यः चन्द्रगुप्तः'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "हितोपदेश के रचयिता नारायणपण्डित हैं। पञ्चतन्त्र के रचयिता विष्णुशर्मा हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "'सीतायाः पतिः श्रीरामः' तथा 'श्रीरामस्य पत्नी सीता'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "A",
       "explanation": "पाठ की भूमिका के अनुसार प्रहेलिकाएँ बच्चों से बड़ों तक मानसिक आनंद देती हैं और तार्किक शक्ति बढ़ाती हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

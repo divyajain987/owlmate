@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 21,
+    "chapter_title": "Hamara Bharat: Incredible India!",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 6,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch21-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 21,
+      "chapter_title": "Hamara Bharat: Incredible India!",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What has Bharat been known as worldwide, according to the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a land of just one language and one faith"
+        },
+        {
+          "key": "B",
+          "text": "a land of deserts only and no rivers"
+        },
+        {
+          "key": "C",
+          "text": "a land of machines and tall buildings"
+        },
+        {
+          "key": "D",
+          "text": "a land of wise and heroic individuals"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The passage says Bharat is known worldwide as a land of wise and heroic individuals.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch21-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 21,
+      "chapter_title": "Hamara Bharat: Incredible India!",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What has attracted many travellers to Bharat since ancient times?",
+      "options": [
+        {
+          "key": "A",
+          "text": "its snow-free winters and its sunny beaches"
+        },
+        {
+          "key": "B",
+          "text": "its large airports and its fast trains"
+        },
+        {
+          "key": "C",
+          "text": "its tall buildings and its big cities"
+        },
+        {
+          "key": "D",
+          "text": "its rich and diverse culture"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The passage says its rich and diverse culture has attracted numerous travellers.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch21-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 21,
+      "chapter_title": "Hamara Bharat: Incredible India!",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does 'live in unison' show, according to the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "only one food"
+        },
+        {
+          "key": "B",
+          "text": "unity in diversity"
+        },
+        {
+          "key": "C",
+          "text": "only one religion"
+        },
+        {
+          "key": "D",
+          "text": "only one festival"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "People live together in unison, presenting to the world unity in diversity.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch21-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 21,
+      "chapter_title": "Hamara Bharat: Incredible India!",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which geographical features does the passage mention?",
+      "options": [
+        {
+          "key": "A",
+          "text": "deserts and glaciers and nothing else"
+        },
+        {
+          "key": "B",
+          "text": "oceans and small islands only"
+        },
+        {
+          "key": "C",
+          "text": "rivers, lakes and high mountains"
+        },
+        {
+          "key": "D",
+          "text": "volcanoes, caves and coral reefs"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It says Bharat is a land rich with rivers, lakes and high mountains.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch21-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 21,
+      "chapter_title": "Hamara Bharat: Incredible India!",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "What advice does the passage give to the people of Bharat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Leave the country to find a better life."
+        },
+        {
+          "key": "B",
+          "text": "Keep working hard so that the country prospers."
+        },
+        {
+          "key": "C",
+          "text": "Stop all travelling to other places."
+        },
+        {
+          "key": "D",
+          "text": "Keep the forests closed to all people."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It says as inhabitants we need to continue working hard and make sure that Bharat prospers.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch21-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 21,
+      "chapter_title": "Hamara Bharat: Incredible India!",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The passage says Bharat has green forests with many plants and animals.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Its green forests are home to many plants, insects, birds and animals.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

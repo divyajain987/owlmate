@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 10,
+    "chapter_title": "The Raven and the Fox",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch10-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Characters",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who is the clever animal in the poem 'The Raven and the Fox'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Fox, Reynard"
+        },
+        {
+          "key": "B",
+          "text": "a frog"
+        },
+        {
+          "key": "C",
+          "text": "the King of the woods"
+        },
+        {
+          "key": "D",
+          "text": "the Raven"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Reynard the Fox tricks the Raven with flattery.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What was Mr Raven holding in his beak?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a small stone"
+        },
+        {
+          "key": "B",
+          "text": "a branch"
+        },
+        {
+          "key": "C",
+          "text": "a feather"
+        },
+        {
+          "key": "D",
+          "text": "a morsel of food"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Raven held a morsel, which is a small piece of food, that the Fox wanted.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What did the Fox ask the Raven to do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "fly away"
+        },
+        {
+          "key": "B",
+          "text": "share the food"
+        },
+        {
+          "key": "C",
+          "text": "sing"
+        },
+        {
+          "key": "D",
+          "text": "dance"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Fox said that if the Raven would only sing, the birds of the woods would call him King.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did the morsel fall down?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Fox jumped up and pulled it away."
+        },
+        {
+          "key": "B",
+          "text": "A strong wind blew it off the branch."
+        },
+        {
+          "key": "C",
+          "text": "The branch of the tree suddenly broke."
+        },
+        {
+          "key": "D",
+          "text": "The Raven opened his beak to sing."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Forgetting that his voice was just a croak, the Raven opened his beak, and the food dropped.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What lesson does the Fox state at the end of the poem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do not trust sweet words that flatter you."
+        },
+        {
+          "key": "B",
+          "text": "Foxes are always friendly to every bird."
+        },
+        {
+          "key": "C",
+          "text": "Always share your food with others in the woods."
+        },
+        {
+          "key": "D",
+          "text": "Birds should never sing in front of a fox."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Fox says to ignore sweet words that make you glow, and that pride is unwise.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "In the poem, 'perched' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "flew very high"
+        },
+        {
+          "key": "B",
+          "text": "looked around"
+        },
+        {
+          "key": "C",
+          "text": "sang loudly"
+        },
+        {
+          "key": "D",
+          "text": "sat on a branch"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "To perch is to sit, usually on a branch, as the Raven did on a limb.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'morsel' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a large animal living in the woods"
+        },
+        {
+          "key": "B",
+          "text": "a kind of tree with big branches"
+        },
+        {
+          "key": "C",
+          "text": "a small piece of food"
+        },
+        {
+          "key": "D",
+          "text": "a type of bird that sings sweetly"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A morsel is a small piece of food.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'pride' in the poem means feeling that you are ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "angry with others"
+        },
+        {
+          "key": "B",
+          "text": "better than others"
+        },
+        {
+          "key": "C",
+          "text": "afraid of others"
+        },
+        {
+          "key": "D",
+          "text": "tired of others"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Here pride means a feeling of being better than others.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'Great big beak' repeats the /b/ sound at the start of words. This is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "a stanza"
+        },
+        {
+          "key": "B",
+          "text": "simile"
+        },
+        {
+          "key": "C",
+          "text": "rhyme"
+        },
+        {
+          "key": "D",
+          "text": "alliteration"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Repeating a consonant sound at the beginning of nearby words is alliteration.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which pair of words rhymes in the first stanza of the poem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "him and seek"
+        },
+        {
+          "key": "B",
+          "text": "limb and beak"
+        },
+        {
+          "key": "C",
+          "text": "limb and him"
+        },
+        {
+          "key": "D",
+          "text": "Raven and Fox"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "'Limb' and 'him' end with the same sound. 'Beak' rhymes with 'seek'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-111",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why does the Fox call the Raven 'Sir' and say 'Such feathers!'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "to flatter him so that he will sing"
+        },
+        {
+          "key": "B",
+          "text": "because he really respects him"
+        },
+        {
+          "key": "C",
+          "text": "to ask for his feathers"
+        },
+        {
+          "key": "D",
+          "text": "because he is afraid of him"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Fox only wants the food, so he flatters the Raven to make him open his beak.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-mcq-112",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why does the Raven forget that his voice is just a croak?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is very hungry and wants to eat quickly."
+        },
+        {
+          "key": "B",
+          "text": "He wants to scare the Fox away from the tree."
+        },
+        {
+          "key": "C",
+          "text": "He is carried away by foolish pride."
+        },
+        {
+          "key": "D",
+          "text": "He has never heard his own voice before."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The poem says he opened his beak 'in his foolish pride', so the praise made him forget.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The Raven was sitting on a limb of a tree.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The poem begins with Mr Raven perched upon a limb.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The Raven has a sweet singing voice.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The poem says his voice was just a croak.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Poetry",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The poem was written by Jean de La Fontaine.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The poem is credited to Jean de La Fontaine.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch10-tf-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 10,
+      "chapter_title": "The Raven and the Fox",
+      "sub_topic": "Theme",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The Fox was honest in praising the Raven.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Fox praised the Raven only to trick him into dropping the food.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

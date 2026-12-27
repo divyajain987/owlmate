@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "शब्दार्थ-सारणी में सरोवर का अर्थ जलाशय यानी तालाब दिया गया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "'गजयूथम्' का अर्थ है हाथियों का झुंड। गज हाथी का दूसरा नाम है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "शशक यानी खरगोश। पाठ में खरगोश तालाब के किनारे बिलों में रहते थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "'शश' (खरगोश) का चिह्न जिसमें हो, वह शशाङ्क यानी चन्द्रमा। पाठ में इसका अर्थ चन्द्रः दिया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "पाठ में लिखा है कि हाथियों के चलने से बिलों में रहने वाले बहुत खरगोश घायल हो जाते थे और कुछ मर भी जाते थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "शशकराज बोला 'अहमेव उपायं चिन्तयामि। अधुना वयं सर्वे स्वगृहं गच्छामः।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "D",
       "explanation": "उसने कहा कि यह सरोवर चन्द्रमा का स्थान है और खरगोश उसकी प्रजा हैं, इसीलिए शशाङ्क नाम प्रसिद्ध है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -270,7 +270,7 @@
       "options": [
         {
           "key": "A",
-          "text": "खरगोशों का राजा"
+          "text": "खरगोशों के राजा शशकराज का मुख"
         },
         {
           "key": "B",
@@ -278,17 +278,17 @@
         },
         {
           "key": "C",
-          "text": "सूर्य की किरणें"
+          "text": "सूर्य की तेज़ किरणें और धूप"
         },
         {
           "key": "D",
-          "text": "एक बड़ी मछली"
+          "text": "तालाब की एक बहुत बड़ी मछली"
         }
       ],
       "correct_answer": "B",
       "explanation": "गजराज ने जल में चन्द्रमा का प्रतिबिम्ब देखा। 'प्रतिबिम्बम्' का अर्थ परछाईं या अक्स है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "D",
       "explanation": "गजराज चकित और भयभीत हुआ। वह चन्द्रमा को नमन करके अपने गजयूथ के साथ कहीं और चला गया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "D",
       "explanation": "कथा सिखाती है कि शरीर के बल से अधिक बुद्धि का बल महत्त्वपूर्ण है। छोटे खरगोश ने बुद्धि से बड़े हाथी को हरा दिया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "D",
       "explanation": "अवधेयांश में लिखा है: 'पठति इति क्रियापदस्य मूलं पठ् इति धातुः अस्ति।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "अवधेयांश में दिया है: निवसन्ति = नि + वस्। इसका अर्थ है 'रहते हैं'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "शब्द-सारणी में भीताः का अर्थ भययुक्ताः (डरे हुए) दिया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "'चिन्तामग्नः' का अर्थ चिन्ता में डूबा हुआ यानी चिंतित है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "B",
       "explanation": "पाठ के अनुसार गजयूथ फिर कभी उस सरोवर के पास नहीं आया और खरगोश सुख से रहने लगे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "A",
       "explanation": "पाठ की भूमिका में यही कहा है: 'शरीरबलात् बुद्धिबलस्य महत्त्वं कथम् अधिकम्'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

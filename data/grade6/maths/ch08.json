@@ -5,8 +5,8 @@
     "chapter_no": 8,
     "chapter_title": "Playing with Constructions",
     "textbook": "Ganita Prakash, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "The radius joins the centre to the circle. The diameter passes through the centre and is twice the radius.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "Diameter = 2 × radius = 2 × 5 = 10 cm.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "A compass keeps a fixed distance between its point and its pencil, so it draws a circle.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "Bisector means it divides into two equal halves, and perpendicular means it meets at 90°.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "A square has four equal sides and four right angles.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "Equi means equal, and lateral means side. All three sides, and all three angles, are equal.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "A chord joins two points on a circle. The longest one passes through the centre, and that is the diameter.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,250 @@
       "correct_answer": "B",
       "explanation": "The diagonals of a rectangle are always equal. You can check it by measuring them.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch08-fill-820004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A line segment whose ends touch the boundary of a circle is called a ______.",
+      "explanation": "A chord joins two points on the circle. A chord through the centre is a diameter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-geometry-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "chord"
+    },
+    {
+      "id": "g6-math-ch08-fill-820005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A line segment whose ends touch the boundary of a circle and which passes through the centre is called a ______.",
+      "explanation": "A chord that passes through the centre is the diameter, the longest chord of a circle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-geometry-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "diameter"
+    },
+    {
+      "id": "g6-math-ch08-fill-820006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A part of the boundary of a circle is called an ______.",
+      "explanation": "An arc is any part of the circumference of a circle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-geometry-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "arc"
+    },
+    {
+      "id": "g6-math-ch08-fill-820007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A line that passes through a circle and meets it at 2 points is called a ______.",
+      "explanation": "A line that cuts a circle at two points is a secant. (A chord is the part of the secant inside the circle.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-geometry-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "secant"
+    },
+    {
+      "id": "g6-math-ch08-short-820008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "A figure is made of two radii and the part of the boundary (arc) enclosed by them. What is this region called?",
+      "explanation": "Two radii and the arc between them enclose a sector of the circle, like a slice of a pizza.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-geometry-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "A sector"
+    },
+    {
+      "id": "g6-math-ch08-short-820009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the circumference of a circle of radius 2 cm. (Take π = 3.14.)",
+      "explanation": "Circumference = 2 × π × r = 2 × 3.14 × 2 = 12.56 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheet-3-geometry-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "12.56 cm"
+    },
+    {
+      "id": "g6-math-ch08-short-834012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Three friends see their teacher on the other side of a circular park. Rajiv goes in a straight line to reach his teacher. Vishakh follows the major arc along the track and Justin follows the minor arc. Who travels the least distance?",
+      "explanation": "The straight line is the shortest path between two points, so Rajiv travels the least distance.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Rajiv"
+    },
+    {
+      "id": "g6-math-ch08-short-834017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The diameter of a circle is 6 cm. Find its radius and circumference. (Take π = 3.14.)",
+      "explanation": "Radius = 6 ÷ 2 = 3 cm. Circumference = 2 × π × r = 2 × 3.14 × 3 = 18.84 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Radius 3 cm; circumference 18.84 cm"
+    },
+    {
+      "id": "g6-math-ch08-fill-835006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A triangle is inscribed inside a circle (its vertices lie on the circle). The sides of the triangle are ______ of the circle.",
+      "explanation": "A line segment joining two points on a circle is a chord. Each side of the triangle joins two points of the circle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "chords"
+    },
+    {
+      "id": "g6-math-ch08-fill-835007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The area enclosed between an arc and a chord of a circle is called a ______ of the circle.",
+      "explanation": "The region between a chord and an arc is a segment. (A region between two radii and an arc is a sector.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "segment"
+    },
+    {
+      "id": "g6-math-ch08-short-837014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 8,
+      "chapter_title": "Playing with Constructions",
+      "sub_topic": "Circles",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The diameter of a circle is 20 cm. Find its circumference. (Take π = 3.14.)",
+      "explanation": "Circumference = π × diameter = 3.14 × 20 = 62.8 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "62.8 cm"
     }
   ]
 }

@@ -4,11 +4,11 @@
     "subject": "social-science",
     "chapter_no": 12,
     "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
-    "textbook": "Exploring Society: India and Beyond (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -29,21 +29,21 @@
         },
         {
           "key": "B",
-          "text": "Gram Panchayat"
+          "text": "a Gram Panchayat headed by a Sarpanch"
         },
         {
           "key": "C",
-          "text": "Zila Parishad"
+          "text": "a Zila Parishad of the district"
         },
         {
           "key": "D",
-          "text": "Gram Sabha"
+          "text": "a Gram Sabha of the village"
         }
       ],
       "correct_answer": "A",
       "explanation": "Large cities such as Mumbai, Chennai and Surat have Municipal Corporations.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "The Mayor is elected from among the councillors.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "Smaller towns have a Municipal Council, and big cities have a Municipal Corporation.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "Every ward elects one councillor to speak for its people.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "City governments look after waste, water supply, roads, street lights and public health.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "Each ward has about the same number of people and elects one councillor.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "Every adult in the ward who is on the voters' list can vote.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,280 @@
       "correct_answer": "B",
       "explanation": "A Municipal Corporation looks after a city. Villages are looked after by Gram Panchayats.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Local government structures in cities and towns are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "urban local bodies"
+        },
+        {
+          "key": "B",
+          "text": "Zila Parishads"
+        },
+        {
+          "key": "C",
+          "text": "Gram Sabhas"
+        },
+        {
+          "key": "D",
+          "text": "Panchayat Samitis"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "They help citizens come together to decide what is best for them.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Cities and towns are divided into smaller units called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "districts"
+        },
+        {
+          "key": "B",
+          "text": "blocks"
+        },
+        {
+          "key": "C",
+          "text": "villages"
+        },
+        {
+          "key": "D",
+          "text": "wards"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Ward committees facilitate activities like health camps and campaigns against single-use plastics.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which cities have a Municipal Corporation as the highest body?",
+      "options": [
+        {
+          "key": "A",
+          "text": "cities with a population above 10 lakhs"
+        },
+        {
+          "key": "B",
+          "text": "every village with a Gram Panchayat"
+        },
+        {
+          "key": "C",
+          "text": "all towns, however small they are"
+        },
+        {
+          "key": "D",
+          "text": "only the capital cities of the States"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It is also called a Mahanagar Nigam.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the highest body in a town with 1 to 10 lakh people?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a Municipal Corporation for big cities"
+        },
+        {
+          "key": "B",
+          "text": "a Zila Parishad of the district"
+        },
+        {
+          "key": "C",
+          "text": "a Municipal Council (Nagar Palika)"
+        },
+        {
+          "key": "D",
+          "text": "a Gram Panchayat of the village"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cities above 10 lakh have a Municipal Corporation.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Which is the oldest municipal institution in India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Mumbai Municipal Corporation, in the west"
+        },
+        {
+          "key": "B",
+          "text": "the Delhi Municipal Corporation, in the north"
+        },
+        {
+          "key": "C",
+          "text": "the Kolkata Municipal Corporation, in the east"
+        },
+        {
+          "key": "D",
+          "text": "the Madras Corporation (now Greater Chennai Corporation), established in 1688"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It was established on 29 September 1688.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In which way are village and city governance similar?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Members are elected and everyone's voice matters."
+        },
+        {
+          "key": "B",
+          "text": "The city has no elections at all."
+        },
+        {
+          "key": "C",
+          "text": "The village has no rules to follow."
+        },
+        {
+          "key": "D",
+          "text": "Both of them keep an army."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The characters in the dialogue say the idea is the same.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the pyramid of Indian governance, the base represents ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the State level, with the Governor"
+        },
+        {
+          "key": "B",
+          "text": "the national level, with the Parliament"
+        },
+        {
+          "key": "C",
+          "text": "the foreign level, with other countries"
+        },
+        {
+          "key": "D",
+          "text": "the local level, closest to the people"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The top of the pyramid is the national level.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch12-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Participatory democracy means citizens take part in decisions, not only in voting.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The chapter describes it as a broader concept of democracy.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

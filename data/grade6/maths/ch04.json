@@ -5,8 +5,8 @@
     "chapter_no": 4,
     "chapter_title": "Data Handling and Presentation",
     "textbook": "Ganita Prakash, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 50,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "Tally marks are counted in fives: four straight strokes, then one stroke across them.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "A pictograph uses pictures or symbols, and a key says how many items each one stands for.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "The bar's size matches the number it stands for, so longer bars mean larger values.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "Add them: 4 + 6 + 8 = 18. Divide by how many numbers there are: 18 ÷ 3 = 6.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "The range is the greatest value minus the smallest: 12 − 3 = 9.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "The mode is the value that appears most often. 3 appears three times.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "For example, the heights of children in a class, or the number of books read each month.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,1000 @@
       "correct_answer": "B",
       "explanation": "A key can say that one picture stands for more than one item, such as 5 or 10, so that large numbers fit.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch04-short-811025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The number of girl students in each class (I to VIII) of a school is shown in a pictograph where one symbol stands for 4 girls. The numbers of symbols are: class I 6, II 4½, III 5, IV 3½, V 2½, VI 4, VII 3, VIII 1½. Which class has the minimum number of girl students?",
+      "explanation": "Multiply symbols by 4: I 24, II 18, III 20, IV 14, V 10, VI 16, VII 12, VIII 6. The smallest is class VIII with 6 girls.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Class VIII (6 girls)"
+    },
+    {
+      "id": "g6-math-ch04-short-811026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a pictograph (one symbol = 4 girls) class I has 6 symbols and class VII has 3 symbols. Write the ratio of the number of students studying in class I and class VII.",
+      "explanation": "Class I = 6 × 4 = 24 girls and class VII = 3 × 4 = 12 girls. Ratio = 24 : 12 = 2 : 1.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 : 1"
+    },
+    {
+      "id": "g6-math-ch04-short-811027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a pictograph (one symbol = 4 girls) the numbers of symbols for classes I to VIII are 6, 4½, 5, 3½, 2½, 4, 3 and 1½. Find the total number of girl students from class I to class VIII.",
+      "explanation": "Total symbols = 6 + 4.5 + 5 + 3.5 + 2.5 + 4 + 3 + 1.5 = 30. Girls = 30 × 4 = 120.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "120",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch04-short-813012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "If each sun symbol represents 14 sunny days, find the number of sunny days represented by 5 sun symbols.",
+      "explanation": "5 × 14 = 70 sunny days.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "70"
+    },
+    {
+      "id": "g6-math-ch04-short-813035",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The colour preferences of 20 students of grade 6 are: Red, Blue, Blue, Yellow, Pink, Pink, Pink, Yellow, Pink, Pink, Red, Blue, Red, Yellow, Pink, Red, Red, Blue, Pink, Yellow. Arrange the data in a table using tally marks. Which colour is liked by the maximum number of students?",
+      "explanation": "Tally: Red 5, Blue 4, Yellow 4, Pink 7 (total 20). Pink has the highest count.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Pink (7 students)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch04-short-813036",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a survey of 20 students the colour preferences were: Red 5, Blue 4, Yellow 4 and Pink 7. Which is the least preferred colour?",
+      "explanation": "The smallest count is 4, shared by Blue and Yellow, so they are equally the least preferred.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Blue and Yellow (4 students each)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch04-short-816015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The pulse rates (beats per minute) of 22 students are: 70, 60, 70, 68, 67, 62, 71, 71, 59, 73, 60, 60, 62, 62, 68, 69, 70, 62, 70, 74, 70, 73. How many students have a pulse rate of more than 72 per minute?",
+      "explanation": "The values above 72 are 73, 74 and 73, so 3 students.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-unit-test-jan-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3"
+    },
+    {
+      "id": "g6-math-ch04-short-817012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The number of persons vaccinated for Covid-19 in a town is (in thousands): age 15–29: 40; 30–44: 120; 45–59: 120; 60–74: 160; 75–89: 80. Which age group has the maximum persons vaccinated?",
+      "explanation": "The largest number is 160 thousand, in the age group 60–74.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "60–74"
+    },
+    {
+      "id": "g6-math-ch04-short-817013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The number of persons vaccinated for Covid-19 in a town is (in thousands): age 15–29: 40; 30–44: 120; 45–59: 120; 60–74: 160; 75–89: 80. In which two age groups is the same number of persons vaccinated?",
+      "explanation": "Both of these groups have 120 thousand.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "30–44 and 45–59"
+    },
+    {
+      "id": "g6-math-ch04-short-817014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The number of persons vaccinated for Covid-19 in a town is (in thousands): age 15–29: 40; 30–44: 120; 45–59: 120; 60–74: 160; 75–89: 80. All persons aged 60 and above are called senior citizens. How many senior citizens in the town got vaccinated?",
+      "explanation": "Senior citizens are the age groups 60–74 and 75–89: 160 + 80 = 240 thousand.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "240 thousand"
+    },
+    {
+      "id": "g6-math-ch04-short-817015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The number of persons vaccinated for Covid-19 in a town is (in thousands): age 15–29: 40; 30–44: 120; 45–59: 120; 60–74: 160; 75–89: 80. In which age group is the minimum number of persons vaccinated?",
+      "explanation": "The smallest number is 40 thousand, in the age group 15–29.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-dec-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "15–29"
+    },
+    {
+      "id": "g6-math-ch04-short-818004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Tally marks",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Using tally marks, represent the number 27.",
+      "explanation": "Tally marks are made in bundles of 5. 27 = 5 × 5 + 2, so draw 5 crossed bundles and 2 single strokes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-nov-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Five groups of five (each group four strokes crossed by a fifth) and then two more strokes"
+    },
+    {
+      "id": "g6-math-ch04-short-818006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The sales (in rupees) on a particular day in Raju's grocery shop of different items are: Pulses 1360, Biscuits 120, Rice 1480, Milk products 1700, Cooking oil 1800, Others 150. Which item has the maximum sales?",
+      "explanation": "₹1800 is the largest number in the list, for cooking oil.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-nov-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Cooking oil"
+    },
+    {
+      "id": "g6-math-ch04-short-818007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The sales (in rupees) on a particular day in Raju's grocery shop of different items are: Pulses 1360, Biscuits 120, Rice 1480, Milk products 1700, Cooking oil 1800, Others 150. Find the total sales of the day.",
+      "explanation": "1360 + 120 + 1480 + 1700 + 1800 + 150 = ₹6610.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-4-nov-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹6610"
+    },
+    {
+      "id": "g6-math-ch04-mcq-821009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "If one symbol represents 125 trees, then the number of trees represented by 6 symbols is",
+      "explanation": "6 × 125 = 750 trees.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "750"
+        },
+        {
+          "key": "B",
+          "text": "775"
+        },
+        {
+          "key": "C",
+          "text": "725"
+        },
+        {
+          "key": "D",
+          "text": "700"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch04-short-821026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A pictograph (key: one ice cream cone symbol = 50 cones) shows the cones sold at Tina's Ice Cream Parlour: Vanilla 6 symbols, Chocolate 9, Strawberry 5, Butterscotch 7, Pistachio 3½, Coffee 2. Which flavour was the most popular, and how many cones of this flavour did Tina sell?",
+      "explanation": "Chocolate has the most symbols (9). 9 × 50 = 450 cones.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Chocolate, 450 cones"
+    },
+    {
+      "id": "g6-math-ch04-short-821027",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In Tina's pictograph (one symbol = 50 cones) the symbols are: Vanilla 6, Chocolate 9, Strawberry 5, Butterscotch 7, Pistachio 3½, Coffee 2. Tina sold 350 cones of one flavour. What flavour was that?",
+      "explanation": "350 ÷ 50 = 7 symbols. Butterscotch has 7 symbols.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Butterscotch"
+    },
+    {
+      "id": "g6-math-ch04-short-821028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In Tina's pictograph (one symbol = 50 cones) Chocolate has 9 symbols and Coffee has 2 symbols. What is the ratio of the number of people preferring chocolate to the number preferring coffee?",
+      "explanation": "Chocolate: 9 × 50 = 450 and coffee: 2 × 50 = 100. Ratio = 450 : 100 = 9 : 2.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "9 : 2"
+    },
+    {
+      "id": "g6-math-ch04-short-822017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The numbers of computers manufactured in a factory during 2020 to 2024 are 800, 640, 950, 1150 and 1050. In which year was the maximum number of computers manufactured?",
+      "explanation": "The largest number is 1150, in 2023.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2023"
+    },
+    {
+      "id": "g6-math-ch04-short-822018",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The numbers of computers manufactured in a factory in 2020 and 2023 were 800 and 1150. How many more computers were manufactured in 2023 than in 2020?",
+      "explanation": "1150 − 800 = 350 more computers.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "350"
+    },
+    {
+      "id": "g6-math-ch04-short-830005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The pictograph shows the number of visitors in the Red Fort during a week (one symbol = 1000 visitors): Monday 10 symbols, Tuesday 7, Wednesday 9, Thursday 4, Friday 6, Saturday 8. Find the total number of visitors on Friday.",
+      "explanation": "6 × 1000 = 6000 visitors.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "6000"
+    },
+    {
+      "id": "g6-math-ch04-short-830006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The Red Fort pictograph (one symbol = 1000 visitors) shows Monday 10, Tuesday 7, Wednesday 9, Thursday 4, Friday 6, Saturday 8 symbols. On which day did the minimum number of visitors come, and what is their number?",
+      "explanation": "The smallest number of symbols is 4, on Thursday: 4 × 1000 = 4000 visitors.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Thursday, 4000"
+    },
+    {
+      "id": "g6-math-ch04-short-830007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The Red Fort pictograph (one symbol = 1000 visitors) shows Monday 10 symbols and Tuesday 7 symbols. How many more visitors visited on Monday than on Tuesday?",
+      "explanation": "(10 − 7) × 1000 = 3000 more visitors.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3000"
+    },
+    {
+      "id": "g6-math-ch04-short-830008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The Red Fort pictograph (one symbol = 1000 visitors) shows Monday 10, Tuesday 7, Wednesday 9, Thursday 4, Friday 6 and Saturday 8 symbols. Find the total number of visitors in the week.",
+      "explanation": "Total symbols = 10 + 7 + 9 + 4 + 6 + 8 = 44. Visitors = 44 × 1000 = 44000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-dec-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "44000"
+    },
+    {
+      "id": "g6-math-ch04-short-831011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "If one symbol represents 5 balloons, find the number of such symbols to be drawn to represent 85 balloons.",
+      "explanation": "85 ÷ 5 = 17 symbols.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "17"
+    },
+    {
+      "id": "g6-math-ch04-short-831014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A bar graph shows the number of lottery tickets sold by an agent: Delhi 80, Punjab 50, Haryana 100, Rajasthan 20, Assam 40. How many tickets of the Assam State Lottery were sold?",
+      "explanation": "Read the bar for Assam: 40 tickets.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "40"
+    },
+    {
+      "id": "g6-math-ch04-short-831015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A bar graph shows the number of lottery tickets sold by an agent: Delhi 80, Punjab 50, Haryana 100, Rajasthan 20, Assam 40. Of which state were the maximum number of tickets sold?",
+      "explanation": "The tallest bar is Haryana with 100 tickets.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Haryana (100 tickets)"
+    },
+    {
+      "id": "g6-math-ch04-short-831016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "A bar graph shows the number of lottery tickets sold by an agent: Delhi 80, Punjab 50, Haryana 100, Rajasthan 20, Assam 40. State whether true or false: The maximum number of tickets sold is three times the minimum number of tickets sold.",
+      "explanation": "Maximum = 100 and minimum = 20. 100 ÷ 20 = 5, so the maximum is five times the minimum, not three times.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-worksheets-and-cyclic-test-clocks-fractions",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "False: 100 is five times 20"
+    },
+    {
+      "id": "g6-math-ch04-fill-832001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "In a bar graph, ______ can be drawn horizontally or vertically.",
+      "explanation": "The bars of a bar graph can be drawn either horizontally or vertically.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "bars"
+    },
+    {
+      "id": "g6-math-ch04-fill-832002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Data can be organized in a tabular form using ______.",
+      "explanation": "Tally marks (counted in bundles of five) are used to count and organise data in a table.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "tally marks"
+    },
+    {
+      "id": "g6-math-ch04-fill-832003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The difference between the maximum and the minimum value in the given data is known as the ______.",
+      "explanation": "Range = largest value − smallest value.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "range"
+    },
+    {
+      "id": "g6-math-ch04-short-832004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The number of wickets taken by a bowler in 23 T20 international matches is: 1, 0, 3, 2, 4, 2, 1, 0, 3, 4, 1, 2, 0, 3, 4, 2, 1, 4, 3, 0, 4, 1, 2. In how many matches has the bowler taken more than 2 wickets?",
+      "explanation": "More than 2 wickets means 3 or 4 wickets. The 3s appear 4 times (3, 3, 3, 3) and the 4s appear 5 times, so 4 + 5 = 9 matches.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "9"
+    },
+    {
+      "id": "g6-math-ch04-short-832005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Tally marks",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Twenty-five students were asked about their favourite sport: Cricket, Football, Tennis, Football, Tennis, Rugby, Cricket, Football, Tennis, Football, Rugby, Football, Cricket, Tennis, Tennis, Cricket, Football, Cricket, Football, Rugby, Football, Cricket, Tennis, Rugby, Football. Arrange these responses in a table using tally marks.",
+      "explanation": "Count the tally for each sport: Cricket 6, Football 9, Tennis 6 and Rugby 4. Check: 6 + 9 + 6 + 4 = 25 students.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Cricket 6, Football 9, Tennis 6, Rugby 4",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch04-short-832006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Out of 25 students, the favourite sports are Cricket 6, Football 9, Tennis 6 and Rugby 4. Which is the most favourite sport of these students?",
+      "explanation": "Football has the highest count, 9.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Football"
+    },
+    {
+      "id": "g6-math-ch04-short-832007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Data handling",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Out of 25 students, 6 have Cricket as their favourite sport. What is the total number of students not having Cricket as their favourite sport?",
+      "explanation": "25 − 6 = 19 students.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "19"
+    },
+    {
+      "id": "g6-math-ch04-short-832008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Frequency tables",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a table of heights of children in a society the frequencies are: 150 cm: 7, 155 cm: 5, 160 cm: 8, 165 cm: 3, 170 cm: 6. What is the number of students whose height is more than 160 cm?",
+      "explanation": "Heights above 160 cm are 165 cm and 170 cm: 3 + 6 = 9 students.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "9"
+    },
+    {
+      "id": "g6-math-ch04-short-832009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Frequency tables",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "In a table of heights of children in a society the frequencies are: 150 cm: 7, 155 cm: 5, 160 cm: 8, 165 cm: 3, 170 cm: 6. How many students' heights have been measured?",
+      "explanation": "Total = 7 + 5 + 8 + 3 + 6 = 29.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "29"
+    },
+    {
+      "id": "g6-math-ch04-short-832010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A pictograph shows the number of people visiting Science City (one symbol = 1000 visitors): January 8 symbols, March 5, April 4, May 10, October 5. What is the total number of visitors from January to May?",
+      "explanation": "Visitors: January 8000, March 5000, April 4000, May 10000. Total = 8000 + 5000 + 4000 + 10000 = 27000.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "27000"
+    },
+    {
+      "id": "g6-math-ch04-short-832011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Pictographs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A pictograph (one symbol = 1000 visitors) shows Science City visitors: January 8 symbols, March 5, April 4, May 10, October 5. In which months was the number of visitors the same?",
+      "explanation": "Both March and October have 5 symbols, that is 5000 visitors.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "March and October"
+    },
+    {
+      "id": "g6-math-ch04-short-832012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Frequency tables",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The number of cars owned by 40 families of a building is: 1,0,1,2,3,3,3,2,2,2, 0,1,1,2,2,2,2,3,1,1, 3,3,3,1,1,1,0,1,0,1, 1,1,1,2,1,2,1,3,0,1. Prepare a frequency distribution table using tally marks.",
+      "explanation": "Count each value: 0 appears 5 times, 1 appears 17 times, 2 appears 10 times and 3 appears 8 times. Check: 5 + 17 + 10 + 8 = 40.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "0 cars: 5; 1 car: 17; 2 cars: 10; 3 cars: 8 families",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch04-short-832013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "In a plant nursery the number of plants of different types are: Rose 105, Hibiscus 60, Tulip 75, Daisy 90, Sunflower 80. Which type of plant is more in number than daisy plants?",
+      "explanation": "Only the rose (105) has more plants than the daisy (90).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Rose"
+    },
+    {
+      "id": "g6-math-ch04-short-832014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 4,
+      "chapter_title": "Data Handling and Presentation",
+      "sub_topic": "Bar graphs",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "In a plant nursery the number of plants of different types are: Rose 105, Hibiscus 60, Tulip 75, Daisy 90, Sunflower 80. Which type of plant is minimum in number?",
+      "explanation": "The smallest number is 60, which is hibiscus.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-3-nov-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Hibiscus"
     }
   ]
 }

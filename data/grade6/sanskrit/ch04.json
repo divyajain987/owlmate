@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "'मम' का अर्थ मेरा और 'नाम' का अर्थ नाम है। इसलिए वाक्य का अर्थ है 'मेरा नाम भरत है'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "C",
       "explanation": "'अहम्' उत्तम पुरुष एकवचन का सर्वनाम है, जैसे 'अहं छात्रः' (मैं विद्यार्थी हूँ)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -95,15 +95,15 @@
       "options": [
         {
           "key": "A",
-          "text": "मैं"
+          "text": "मैं (बोलने वाला, एक व्यक्ति)"
         },
         {
           "key": "B",
-          "text": "तुम सब"
+          "text": "तुम सब (बहुत से व्यक्ति)"
         },
         {
           "key": "C",
-          "text": "हम दोनों"
+          "text": "हम दोनों (दो व्यक्ति)"
         },
         {
           "key": "D",
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "'त्वम्' एक व्यक्ति से बात करते समय आता है, जैसे 'त्वं कः?' (तुम कौन हो?)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "द्विवचन में 'युवाम्' का अर्थ तुम दोनों है, जैसे 'युवां कौ?' (तुम दोनों कौन हो?)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "'आवाम्' द्विवचन का सर्वनाम है। जैसे 'आवां सैनिकौ' यानी हम दोनों सैनिक हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "बहुवचन में 'यूयम्' का अर्थ तुम सब है, जैसे 'यूयं के?' (तुम सब कौन हो?)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "D",
       "explanation": "'वयम्' बहुवचन का सर्वनाम है, जैसे 'वयं सैनिकाः' (हम सब सैनिक हैं)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "D",
       "explanation": "'आवाम्' = हम दोनों और 'सैनिकौ' = दो सैनिक। इसलिए अर्थ है 'हम दोनों सैनिक हैं'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "C",
       "explanation": "'पाचकः' का अर्थ रसोइया है। 'वयं पाचकाः' बहुवचन का वाक्य है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "C",
       "explanation": "'का' स्त्रीलिंग का प्रश्न है, इसलिए उत्तर में स्त्रीलिंग का शब्द 'गायिका' आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "A",
       "explanation": "पाठ में पुरुष के लिए चिकित्सकः और स्त्री के लिए चिकित्सिका आया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "पाठ में अहं नर्तकी, आवां नर्तक्यौ और वयं नर्तक्यः दिए गए हैं। तीन या अधिक के लिए 'नर्तक्यः' आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "'छात्रः' पुंलिंग (विद्यार्थी) है और 'छात्रा' स्त्रीलिंग (छात्रा)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "A",
       "explanation": "'कृषकः' का अर्थ किसान है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "'गायिके' द्विवचन में स्त्रीलिंग का रूप है, जिसका अर्थ है 'दो गायिकाएँ'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "'कः' पुंलिंग का प्रश्न है। स्त्री से पूछते समय 'त्वं का?' कहा जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

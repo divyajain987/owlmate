@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 19,
+    "chapter_title": "The Winner",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 9,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch19-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What game do the children play in 'The Winner'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "cricket with a bat only"
+        },
+        {
+          "key": "B",
+          "text": "marbles"
+        },
+        {
+          "key": "C",
+          "text": "hide and seek"
+        },
+        {
+          "key": "D",
+          "text": "ball"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The poem says, 'Evenings, we play ball next to the creek.'",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch19-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Where do the children play?",
+      "options": [
+        {
+          "key": "A",
+          "text": "in a big school hall near the library"
+        },
+        {
+          "key": "B",
+          "text": "in the neighbour's field near a creek"
+        },
+        {
+          "key": "C",
+          "text": "on a busy road in the town"
+        },
+        {
+          "key": "D",
+          "text": "on a sandy beach by the sea"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "They play next to the creek in the neighbour's field.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch19-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why can the speaker not catch their breath?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They run so fast."
+        },
+        {
+          "key": "B",
+          "text": "They are afraid."
+        },
+        {
+          "key": "C",
+          "text": "They are cold."
+        },
+        {
+          "key": "D",
+          "text": "They are crying."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The poem says they run so fast they can't even catch their breath.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch19-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "What does 'Night wins!' mean in the poem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The creek dries up."
+        },
+        {
+          "key": "B",
+          "text": "The children win the game."
+        },
+        {
+          "key": "C",
+          "text": "Darkness ends the game."
+        },
+        {
+          "key": "D",
+          "text": "A team called Night wins."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It is dark and the trees creep close, so the game must end. Night wins, not the players.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch19-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What aches in the cold grass?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the children's heads from the cold wind"
+        },
+        {
+          "key": "B",
+          "text": "the children's hands from the ball"
+        },
+        {
+          "key": "C",
+          "text": "the children's ears from the noise"
+        },
+        {
+          "key": "D",
+          "text": "the children's feet"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The poem says, 'cold grass aches our feet'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch19-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why is the poem called 'The Winner' even though no team wins?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The ball wins because it is the last one in play."
+        },
+        {
+          "key": "B",
+          "text": "The creek wins because it is the first to stop."
+        },
+        {
+          "key": "C",
+          "text": "The poet wins a race against the others."
+        },
+        {
+          "key": "D",
+          "text": "Night ends the game, so night is the winner."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The poet calls night the winner because it stops the game when it becomes dark.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch19-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who wrote the poem 'The Winner'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jean de La Fontaine"
+        },
+        {
+          "key": "B",
+          "text": "Sudha Murty"
+        },
+        {
+          "key": "C",
+          "text": "Georgia Heard"
+        },
+        {
+          "key": "D",
+          "text": "Jill Wolf"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The poem is credited to Georgia Heard.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch19-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The children stop playing because it is dark.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Evening turns from blue dark to black and the game is over.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch19-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 19,
+      "chapter_title": "The Winner",
+      "sub_topic": "Poetry",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The poem describes children playing in the morning.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It is about evenings, when 'blue dark turns to black'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

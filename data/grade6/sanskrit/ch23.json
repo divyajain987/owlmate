@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "बालक (लड़का) पुल्लिङ्ग है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "लता (बेल) स्त्रीलिङ्ग है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "फलम् (फल) नपुंसकलिङ्ग है। संस्कृत में तीन लिङ्ग होते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -134,21 +134,21 @@
         },
         {
           "key": "B",
-          "text": "चार"
+          "text": "चार (एक, दो, तीन, चार)"
         },
         {
           "key": "C",
-          "text": "पाँच"
+          "text": "पाँच (एक से लेकर पाँच तक)"
         },
         {
           "key": "D",
-          "text": "दो"
+          "text": "दो (एकवचन और बहुवचन)"
         }
       ],
       "correct_answer": "A",
       "explanation": "हिंदी में दो वचन होते हैं, पर संस्कृत में द्विवचन भी है, इसलिए तीन वचन होते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -165,11 +165,11 @@
       "options": [
         {
           "key": "A",
-          "text": "जब बहुत सों की बात हो"
+          "text": "जब बहुत सारे व्यक्तियों की बात हो"
         },
         {
           "key": "B",
-          "text": "कभी नहीं"
+          "text": "कभी भी नहीं, इसका प्रयोग नहीं होता"
         },
         {
           "key": "C",
@@ -177,13 +177,13 @@
         },
         {
           "key": "D",
-          "text": "जब एक की बात हो"
+          "text": "जब केवल एक व्यक्ति की बात हो"
         }
       ],
       "correct_answer": "C",
       "explanation": "एक के लिए एकवचन, दो के लिए द्विवचन और दो से अधिक के लिए बहुवचन आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "बालकौ यानी दो बालक, यह द्विवचन है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "B",
       "explanation": "'लता' स्त्रीलिङ्ग शब्द है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "A",
       "explanation": "पुल्लिङ्ग, स्त्रीलिङ्ग और नपुंसकलिङ्ग।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

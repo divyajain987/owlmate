@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "पाठ के आरंभ में कहा गया है: 'वर्णाः द्विविधाः भवन्ति — स्वराः व्यञ्जनानि च।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "ए, ऐ, ओ, औ सन्ध्यक्षर स्वर हैं। क और म व्यञ्जन हैं और श ऊष्म वर्ण है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "दो निश्चित स्वरों के सन्धि से जो नए स्वर बनते हैं, वे सन्ध्यक्षर हैं: ए, ऐ, ओ, औ।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "पाठ में दिखाया गया है कि अ + इ = ए और अ + उ = ओ।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "पाठ के अनुसार अ + ओ = औ और अ + ए = ऐ होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -200,7 +200,7 @@
       "options": [
         {
           "key": "A",
-          "text": "जो केवल व्यञ्जन के बाद आते हैं"
+          "text": "जो केवल व्यञ्जन के ठीक बाद आते हैं"
         },
         {
           "key": "B",
@@ -212,13 +212,13 @@
         },
         {
           "key": "D",
-          "text": "जो नाक से बोले जाते हैं"
+          "text": "जो नाक की सहायता से बोले जाते हैं"
         }
       ],
       "correct_answer": "B",
       "explanation": "अ, आ, इ, ई, उ, ऊ, ऋ, ॠ, ऌ समानाक्षर स्वर हैं। इनमें ह्रस्व और दीर्घ दोनों रूप होते हैं। ऌ का दीर्घ नहीं होता।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "C",
       "explanation": "स्पर्श व्यञ्जन पाँच वर्गों में बँटे हैं। क-वर्ग में क, ख, ग, घ, ङ आते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "D",
       "explanation": "त-वर्ग: त, थ, द, ध, न। ण ट-वर्ग का, ञ च-वर्ग का और म प-वर्ग का अंतिम वर्ण है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "A",
       "explanation": "अन्तःस्थ वर्ण य, र, ल, व हैं। ये स्वर-वर्णों के स्थान पर आते हैं, इसलिए इन्हें अर्ध-स्वर भी कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "D",
       "explanation": "'ऊष्मा' का अर्थ गरमी है। इन वर्णों के उच्चारण में मुख से गरम हवा निकलती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -375,11 +375,11 @@
       "options": [
         {
           "key": "A",
-          "text": "अन्तःस्थ और ऊष्म वर्ण"
+          "text": "अन्तःस्थ (य, र, ल, व) और ऊष्म वर्ण"
         },
         {
           "key": "B",
-          "text": "ह्रस्व और दीर्घ स्वर"
+          "text": "ह्रस्व और दीर्घ स्वर, दोनों प्रकार के"
         },
         {
           "key": "C",
@@ -393,7 +393,7 @@
       "correct_answer": "D",
       "explanation": "अं में अ के साथ बिंदु (अनुस्वार) और अः में अ के साथ दो बिंदु (विसर्ग) हैं। इनके उच्चारण में अ पहले आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "B",
       "explanation": "सु का 'उ' जब अन्तःस्थ 'व्' में बदल जाता है, तो व् + आ = वा बन जाता है। इसलिए सु + आगतम् = स्वागतम्।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "'स्वराणाम् उच्चारणं स्वतन्त्ररूपेण भवति' — स्वरों को बोलने के लिए किसी और वर्ण की सहायता नहीं चाहिए।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "पाठ की टिप्पणी के अनुसार 'ऌ' वर्ण के दीर्घ रूप नहीं होते।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "ए, ऐ, ओ, औ केवल दीर्घ होते हैं। पाठ में लिखा है 'सन्ध्यक्षराणां ह्रस्वाः न सन्ति'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "व्यञ्जनों के उच्चारण में किसी स्वर की सहायता ज़रूरी होती है। इसलिए वर्णमाला में उनके साथ 'अ' जोड़ा जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

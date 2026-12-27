@@ -4,11 +4,11 @@
     "subject": "social-science",
     "chapter_no": 11,
     "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
-    "textbook": "Exploring Society: India and Beyond (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 18,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "The Gram Panchayat looks after the needs of a village.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "C",
       "explanation": "The Sarpanch is elected by the people of the village.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "The Gram Sabha meets to discuss the village's needs and to check the work of the Gram Panchayat.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -134,21 +134,21 @@
         },
         {
           "key": "B",
-          "text": "Municipal Council"
+          "text": "Municipal Council (a town body)"
         },
         {
           "key": "C",
-          "text": "Lok Sabha"
+          "text": "Lok Sabha (the national body)"
         },
         {
           "key": "D",
-          "text": "Rajya Sabha"
+          "text": "Rajya Sabha (the national body)"
         }
       ],
       "correct_answer": "A",
       "explanation": "Village, block and district are the three levels of rural local government.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "Panchayats look after village roads, water, sanitation, street lights and similar local needs.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "D",
       "explanation": "Panchayat elections are held every five years.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "This rule was brought in by the 73rd Amendment to the Constitution, so that women help to take decisions.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,342 @@
       "correct_answer": "B",
       "explanation": "Villages have Gram Panchayats. Cities have municipal corporations.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The local government of a village is called the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Panchayat"
+        },
+        {
+          "key": "B",
+          "text": "High Court"
+        },
+        {
+          "key": "C",
+          "text": "Parliament"
+        },
+        {
+          "key": "D",
+          "text": "Municipal Corporation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A Panchayat is a village council. The system is also known as Panchayati Raj.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who elects the members of the Gram Panchayat directly?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Prime Minister"
+        },
+        {
+          "key": "B",
+          "text": "the Gram Sabha"
+        },
+        {
+          "key": "C",
+          "text": "the Governor"
+        },
+        {
+          "key": "D",
+          "text": "the district court"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Gram Sabha is a group of adults of the village enrolled as voters.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the head of a Gram Panchayat called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Collector, the head of a district"
+        },
+        {
+          "key": "B",
+          "text": "Mayor, the head of a city"
+        },
+        {
+          "key": "C",
+          "text": "Patwari, the keeper of land records"
+        },
+        {
+          "key": "D",
+          "text": "Sarpanch (or Pradhan)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Each Gram Panchayat elects a head called the Sarpanch or Pradhan.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does a Patwari do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "leads the army of the village"
+        },
+        {
+          "key": "B",
+          "text": "teaches the children of the village"
+        },
+        {
+          "key": "C",
+          "text": "maintains the villagers' land records"
+        },
+        {
+          "key": "D",
+          "text": "collects taxes in the big cities"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A Patwari assists many Gram Panchayats.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which body at the block level links the Gram Panchayat and the Zila Parishad?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the High Court"
+        },
+        {
+          "key": "B",
+          "text": "the Nagar Palika"
+        },
+        {
+          "key": "C",
+          "text": "the Panchayat Samiti"
+        },
+        {
+          "key": "D",
+          "text": "the Gram Sabha"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Zila Parishad works at the district level.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who can join the Bal Panchayat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "only officials of the government"
+        },
+        {
+          "key": "B",
+          "text": "only the teachers of the school"
+        },
+        {
+          "key": "C",
+          "text": "only the elders of the village"
+        },
+        {
+          "key": "D",
+          "text": "children aged 8 to 14"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Members learn about democracy and social responsibility and encourage parents to send children to school.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Panchayati Raj is called a form of self-government because ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "villagers manage their own local affairs through elected members"
+        },
+        {
+          "key": "B",
+          "text": "nobody in the village makes any rules"
+        },
+        {
+          "key": "C",
+          "text": "the army runs the village for them"
+        },
+        {
+          "key": "D",
+          "text": "one officer rules the village alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Panchayat system lets villagers take part in the management of their village.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-mcq-108",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Who wrote the ancient text on governance called the Arthaśhāstra, about 2,300 years ago?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kālidāsa, the famous poet"
+        },
+        {
+          "key": "B",
+          "text": "Āryabhaṭa, the astronomer"
+        },
+        {
+          "key": "C",
+          "text": "Patanjali, the author of the Yoga Sutras"
+        },
+        {
+          "key": "D",
+          "text": "Kauṭilya (Chāṇakya)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It describes how a state should be structured and run, and the duties of the ruler.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: More and more women have become Sarpanchs in recent years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The chapter gives examples of exemplary Sarpanchs.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch11-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 11,
+      "chapter_title": "Grassroots Democracy: Local Government in Rural Areas",
+      "sub_topic": "Panchayat",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The Gram Sabha is a group of adults who are enrolled voters of a village.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It elects the Gram Panchayat members.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

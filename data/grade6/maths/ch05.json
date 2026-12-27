@@ -5,8 +5,8 @@
     "chapter_no": 5,
     "chapter_title": "Prime Time",
     "textbook": "Ganita Prakash, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 115,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "13 can only be divided by 1 and 13. 9 = 3×3, 15 = 3×5 and 21 = 3×7.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "2 has exactly two factors, 1 and 2. Every other even number can be divided by 2 as well, so it has more factors.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "A prime has exactly two factors. 1 has only one factor, itself, so it is neither prime nor composite.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "A number is divisible by 3 if its digits add up to a multiple of 3. 1 + 2 + 3 = 6, so 123 is.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "30 = 2 × 3 × 5, and 2, 3 and 5 are all prime. In the others, 15, 10 and 6 are not prime.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 18: 1, 2, 3, 6, 9, 18. The highest they share is 6.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "That is the definition of a prime number. For example 7 has only the factors 1 and 7.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,3154 @@
       "correct_answer": "B",
       "explanation": "9 is odd but it equals 3 × 3, so it is not prime. Also 15 and 21.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch05-mcq-802001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "HCF of 3 × 5 × 5 × 7 and 3 × 5 × 7 × 7 is",
+      "explanation": "The common prime factors are 3, 5 and 7 (each once), so the HCF = 3 × 5 × 7 = 105.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "15"
+        },
+        {
+          "key": "B",
+          "text": "105"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "735"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch05-mcq-802002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "To make 981★5 divisible by 11, ★ should be replaced by",
+      "explanation": "A number is divisible by 11 if the sum of digits at odd places and the sum at even places (counting from the right) differ by 0 or a multiple of 11. Odd places: 5 + 1 + 9 = 15. Even places: ★ + 8. The difference 15 − (★ + 8) = 7 − ★ is 0 when ★ = 7. Check: 98175 = 11 × 8925.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "7"
+        },
+        {
+          "key": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch05-mcq-802003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The HCF of two co-prime numbers is always ______.",
+      "explanation": "Co-prime numbers have no common factor other than 1, so their HCF is 1.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "0"
+        },
+        {
+          "key": "C",
+          "text": "their product"
+        },
+        {
+          "key": "D",
+          "text": "not defined"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch05-mcq-802004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The LCM of two numbers is 90. Which of the following cannot be their HCF?",
+      "explanation": "The HCF of two numbers always divides their LCM. 10, 9 and 5 all divide 90, but 11 does not.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "11"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch05-short-802005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Distributive property",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "XYZ Stationery shop purchased 125 bundles of A4 size papers at ₹109 each. Find the total amount paid by the shop. (Use the distributive property.)",
+      "explanation": "125 × 109 = 125 × (100 + 9) = 12500 + 1125 = ₹13625.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "₹13625",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-802008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Abhinav had a carton containing 115 soaps. He wanted to pack all these soaps in three different bags such that each bag contained an odd prime number of soaps. Write two possible ways in which he can do so.",
+      "explanation": "Three odd primes must add up to 115. 3 + 5 + 107 = 115, and 5 + 7 + 103 = 115, and 3, 5, 7, 103 and 107 are all prime. (7 + 11 + 97 also works.)",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 3 + 5 + 107 and 5 + 7 + 103",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-802009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Factors and multiples",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Without actual division, show that 15 is a factor of 1515.",
+      "explanation": "1515 = 1500 + 15 = 15 × 100 + 15 × 1 = 15 × 101, so 15 is a factor. (Or: 1515 ends in 5, so it is divisible by 5, and its digit sum 12 is divisible by 3.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1515 = 15 × 101"
+    },
+    {
+      "id": "g6-math-ch05-short-802010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Factors and multiples",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"If two numbers are divisible by a number n then their difference is also divisible by n.\" Give one example to support this statement.",
+      "explanation": "Pick any number n and two multiples of it. 45 = 9 × 5 and 27 = 9 × 3, so 45 − 27 = 9 × (5 − 3) = 18 = 9 × 2.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 45 and 27 are both divisible by 9, and 45 − 27 = 18 is also divisible by 9"
+    },
+    {
+      "id": "g6-math-ch05-short-802011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factorisation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write the prime factorisation of 84 and 90. Also find their HCF.",
+      "explanation": "84 = 2² × 3 × 7 and 90 = 2 × 3² × 5. The common prime factors are one 2 and one 3, so HCF = 2 × 3 = 6.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "84 = 2 × 2 × 3 × 7; 90 = 2 × 3 × 3 × 5; HCF = 6",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-802012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "During the live telecast of a cricket match, one advertisement is played every 15 minutes while the other is played every 25 minutes on two different channels. If these advertisements were played together at 1 pm, at what time will they be played together again next?",
+      "explanation": "They coincide after the LCM of 15 and 25 = 75 minutes. 1 pm + 75 minutes = 2:15 pm.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2:15 pm",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-mcq-802013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "At a festive event, people bought lucky-draw tickets. Red tickets: 19587, 84636, 60156, 25812. The first prize went to the person with a red ticket whose number has 3 as a factor but not 9 as a factor. Which is the ticket number?",
+      "explanation": "A number is divisible by 3 if its digit sum is, and by 9 if the digit sum is divisible by 9. 19587 has digit sum 30 (divisible by 3, not 9). 84636 has 27, 60156 has 18 and 25812 has 18, all divisible by 9.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "19587"
+        },
+        {
+          "key": "B",
+          "text": "60156"
+        },
+        {
+          "key": "C",
+          "text": "25812"
+        },
+        {
+          "key": "D",
+          "text": "84636"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch05-mcq-802014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Yellow tickets in a lucky draw are 12415, 33886, 69586 and 15885. The second prize went to a person with a yellow ticket whose number is divisible by 45. Which is the ticket number?",
+      "explanation": "Divisible by 45 means divisible by 5 and by 9. Only 12415 and 15885 end in 5. 12415 has digit sum 13 (not divisible by 9); 15885 has digit sum 27, so 15885 works (15885 = 45 × 353).",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "15885"
+        },
+        {
+          "key": "B",
+          "text": "69586"
+        },
+        {
+          "key": "C",
+          "text": "12415"
+        },
+        {
+          "key": "D",
+          "text": "33886"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch05-mcq-802015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Samir's lucky-draw ticket is a yellow ticket whose number is a multiple of 11. The yellow tickets are 12415, 33886, 69586 and 15885. Which is Samir's ticket?",
+      "explanation": "Test for 11: find (sum of digits at odd places) − (sum at even places). For 69586: (6 + 5 + 6) − (9 + 8) = 0, so it is divisible by 11 (69586 = 11 × 6326). The other tickets give differences 7 (12415), 6 (33886) and 1 (15885), which are not multiples of 11.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "12415"
+        },
+        {
+          "key": "B",
+          "text": "69586"
+        },
+        {
+          "key": "C",
+          "text": "33886"
+        },
+        {
+          "key": "D",
+          "text": "15885"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch05-mcq-803004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The numbers 16 and 45 are co-prime. What is their HCF?",
+      "explanation": "Co-prime numbers have only 1 as a common factor, so the HCF is 1. (720 is their LCM.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "2"
+        },
+        {
+          "key": "D",
+          "text": "720"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch05-mcq-803005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "To make the number 198★54 divisible by 9, ★ must be replaced by",
+      "explanation": "The digit sum 1 + 9 + 8 + 5 + 4 = 27 is already a multiple of 9, so ★ must keep it so: ★ = 0 (or 9). Only 0 is among the options.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch05-short-803015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Write a number which is divisible by 25 but not by 20.",
+      "explanation": "25 is divisible by 25 but not by 20 (25 ÷ 20 leaves 5). 75 and 175 also work.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 25 (or 75, 175)"
+    },
+    {
+      "id": "g6-math-ch05-short-803016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Without actual division, show that 21021 is divisible by 21.",
+      "explanation": "21021 = 21000 + 21 = 21 × 1000 + 21 × 1 = 21 × 1001, so it is divisible by 21.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "21021 = 21 × 1001"
+    },
+    {
+      "id": "g6-math-ch05-short-803020",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Replace * by the smallest digit so that 5141*6 is divisible by 8.",
+      "explanation": "A number is divisible by 8 if its last three digits are. The last three digits are 1*6: 106, 116 and 126 are not divisible by 8, but 136 = 8 × 17 is. So * = 3.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3"
+    },
+    {
+      "id": "g6-math-ch05-short-803021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Replace * by the smallest digit so that 754581* is divisible by 6.",
+      "explanation": "Divisible by 6 means divisible by 2 and 3. The digit sum so far is 7 + 5 + 4 + 5 + 8 + 1 = 30, already a multiple of 3, so * must make the number even and keep the sum a multiple of 3: * = 0 works, and it is the smallest.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "0"
+    },
+    {
+      "id": "g6-math-ch05-short-803029",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Three boxes contain 10, 20 and 15 toy trucks respectively. If the toy store owner wants to stock an equal number of toy trucks from each box by buying complete boxes, what is the minimum number of toy trucks of each kind he should buy?",
+      "explanation": "He needs a common multiple of 10, 20 and 15, and the least is wanted: LCM of 10, 20 and 15 = 60.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "60",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-803037",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF word problems",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A school wants to form groups of students for an inter-school competition. There are 48 students in class VIII, 60 students in class IX and 36 students in class X. The groups are to be formed so that there are an equal number of students from each class in every group and no student is left out. (a) How many students will there be in each group? (b) How many groups will be formed by students of class X? (c) What is the total number of groups that can be formed?",
+      "explanation": "(a) The largest group size that divides 48, 60 and 36 is their HCF = 12. (b) Class X: 36 ÷ 12 = 3 groups. (c) Total students = 48 + 60 + 36 = 144, so 144 ÷ 12 = 12 groups.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 12 (b) 3 (c) 12",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-810002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Replace * by the smallest digit to make 78*394 divisible by 3.",
+      "explanation": "A number is divisible by 3 if its digit sum is. 7 + 8 + 3 + 9 + 4 = 31, so 31 + * must be a multiple of 3. The smallest digit that works is * = 2 (31 + 2 = 33).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2"
+    },
+    {
+      "id": "g6-math-ch05-short-810007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "The HCF and the LCM of two numbers are 15 and 450 respectively. If one number is 75, what is the other number?",
+      "explanation": "Product of the two numbers = HCF × LCM = 15 × 450 = 6750. Other number = 6750 ÷ 75 = 90.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "90",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-810012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Find the smallest number having 4 different prime factors.",
+      "explanation": "Take the four smallest primes: 2 × 3 × 5 × 7 = 210.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "210",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-810013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Without actual division, show that 13 is a factor of 130013.",
+      "explanation": "130013 = 130000 + 13 = 13 × 10000 + 13 × 1 = 13 × 10001, so 13 is a factor.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "130013 = 13 × 10001"
+    },
+    {
+      "id": "g6-math-ch05-short-810024",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the prime factorization method, find the HCF of 36, 80 and 120.",
+      "explanation": "36 = 2 × 2 × 3 × 3, 80 = 2 × 2 × 2 × 2 × 5, 120 = 2 × 2 × 2 × 3 × 5. The common factors are 2 × 2, so HCF = 4.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-810025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the prime factorization method, find the LCM of 56, 84 and 108.",
+      "explanation": "56 = 2³ × 7, 84 = 2² × 3 × 7, 108 = 2² × 3³. LCM takes the highest power of each prime: 2³ × 3³ × 7 = 8 × 27 × 7 = 1512.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1512",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-810026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Using the divisibility test, check whether the number 903892 is divisible by 44. Explain the divisibility rules of the numbers involved in the question.",
+      "explanation": "44 = 4 × 11, and 4 and 11 are co-prime, so a number divisible by both is divisible by 44. Rule for 4: the last two digits form a number divisible by 4; 92 = 4 × 23 ✓. Rule for 11: the difference between the sums of digits at odd and even places is 0 or a multiple of 11; (2 + 8 + 0) − (9 + 3 + 9) = −11 ✓. So 903892 is divisible by 44.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, 903892 = 44 × 20543",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-811004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "The HCF of numbers 'a' and 'b' is 5. If the simplest form of the fraction a/b is 8/19, then find the values of a and b.",
+      "explanation": "Since a/b = 8/19 is in simplest form, a = 8k and b = 19k where k is the HCF = 5. So a = 8 × 5 = 40 and b = 19 × 5 = 95.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "a = 40, b = 95"
+    },
+    {
+      "id": "g6-math-ch05-short-811005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Express 84 as the sum of twin primes.",
+      "explanation": "Twin primes differ by 2. Two numbers around 42 are 41 and 43, both prime, and 41 + 43 = 84.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "41 + 43"
+    },
+    {
+      "id": "g6-math-ch05-short-811006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The product of 2 numbers is 2160 and their HCF is 12. Find their LCM.",
+      "explanation": "Product of two numbers = HCF × LCM. So LCM = 2160 ÷ 12 = 180.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "180",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-811007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In the number 46*8782, replace * by the smallest digit and the largest digit to make it divisible by 3.",
+      "explanation": "The digit sum without * is 4 + 6 + 8 + 7 + 8 + 2 = 35, so 35 + * must be a multiple of 3. The digits that work are 1, 4 and 7. The smallest is 1 and the largest is 7.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Smallest 1, largest 7",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-811029",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the LCM of 112, 140 and 168 using the prime factorization method.",
+      "explanation": "112 = 2⁴ × 7, 140 = 2² × 5 × 7, 168 = 2³ × 3 × 7. Take the highest power of each prime: 2⁴ × 3 × 5 × 7 = 16 × 105 = 1680.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1680",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-mcq-812001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The LCM of 2 numbers is 30. Which of the following cannot be their HCF?",
+      "explanation": "The HCF of two numbers always divides their LCM. 1, 2 and 5 divide 30, but 4 does not (30 ÷ 4 leaves a remainder).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch05-short-812010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The HCF of 2 numbers is 12 and their LCM is 36. If one of the numbers is 9, find the other number.",
+      "explanation": "Product of the numbers = HCF × LCM = 12 × 36 = 432. Other number = 432 ÷ 9 = 48.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "48"
+    },
+    {
+      "id": "g6-math-ch05-short-812032",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM word problems",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A school is organizing a sports event. There are 84 boys, 108 girls and 132 teachers participating. The coordinator wants to organize them into equal groups for various activities. (a) What is the largest group size that works for boys, girls and teachers alike? (b) How many such equal groups will be formed in all? (c) If the boys take a break every 12 minutes, the girls every 18 minutes and the teachers every 24 minutes, after how many minutes will they all take a break together?",
+      "explanation": "(a) HCF of 84, 108 and 132 = 12. (b) Boys 84 ÷ 12 = 7 groups, girls 108 ÷ 12 = 9 groups and teachers 132 ÷ 12 = 11 groups: 7 + 9 + 11 = 27 groups. (c) They break together after the LCM of 12, 18 and 24 = 72 minutes.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 12 (b) 27 groups (7 + 9 + 11) (c) 72 minutes",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-812044",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the divisibility rule, check whether 25155 is divisible by 45.",
+      "explanation": "45 = 5 × 9, and 5 and 9 are co-prime. 25155 ends in 5, so it is divisible by 5. Its digit sum 2 + 5 + 1 + 5 + 5 = 18 is divisible by 9, so it is divisible by 9. Hence it is divisible by 45.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, 25155 = 45 × 559",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-813014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factorisation",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Express 640 as the product of its prime factors.",
+      "explanation": "640 = 64 × 10 = 2⁶ × 2 × 5 = 2⁷ × 5, that is seven 2s and one 5.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 5"
+    },
+    {
+      "id": "g6-math-ch05-short-813022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The HCF and LCM of two numbers are 14 and 490. If one of the numbers is 70, find the other number.",
+      "explanation": "Product of the numbers = 14 × 490 = 6860. Other number = 6860 ÷ 70 = 98.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "98",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-813023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the divisibility rules, determine if 25110 is divisible by 45.",
+      "explanation": "45 = 5 × 9 with 5 and 9 co-prime. 25110 ends in 0, so it is divisible by 5. Its digit sum 2 + 5 + 1 + 1 + 0 = 9 is divisible by 9, so it is divisible by 9. Hence it is divisible by 45.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, 25110 = 45 × 558",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-813031",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the LCM of 70, 144 and 168 using the prime factorization method.",
+      "explanation": "70 = 2 × 5 × 7, 144 = 2⁴ × 3², 168 = 2³ × 3 × 7. Highest powers: 2⁴ × 3² × 5 × 7 = 16 × 9 × 35 = 5040.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "5040",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-813038",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Two tankers contain 850 litres and 680 litres of kerosene oil respectively. Find the maximum capacity of a container which can measure the kerosene oil of both the tankers when used an exact number of times. (Write necessary statements.)",
+      "explanation": "The container must divide both amounts exactly and be as big as possible, so its capacity is the HCF of 850 and 680. 850 = 680 × 1 + 170 and 680 = 170 × 4, so HCF = 170 litres.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "170 litres",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-mcq-821001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of the following is a prime number?",
+      "explanation": "91 = 7 × 13, 39 = 3 × 13 and 49 = 7 × 7 are composite. 23 has only the factors 1 and 23.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "23"
+        },
+        {
+          "key": "B",
+          "text": "39"
+        },
+        {
+          "key": "C",
+          "text": "91"
+        },
+        {
+          "key": "D",
+          "text": "49"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch05-short-821021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The LCM and HCF of 2 numbers are 576 and 8 respectively. If one number is 64, find the other number.",
+      "explanation": "Product of the numbers = 576 × 8 = 4608. Other number = 4608 ÷ 64 = 72.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "72"
+    },
+    {
+      "id": "g6-math-ch05-short-821023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Determine whether the number 2064 is divisible by 12.",
+      "explanation": "12 = 3 × 4 with 3 and 4 co-prime. The digit sum 2 + 0 + 6 + 4 = 12 is divisible by 3, and the last two digits 64 are divisible by 4. So it is divisible by 12.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, 2064 = 12 × 172"
+    },
+    {
+      "id": "g6-math-ch05-short-821034",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the L.C.M of 48, 60 and 108 using the prime factorization method.",
+      "explanation": "48 = 2⁴ × 3, 60 = 2² × 3 × 5, 108 = 2² × 3³. Highest powers: 2⁴ × 3³ × 5 = 16 × 27 × 5 = 2160.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2160",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-821035",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A merchant has 80 litres of oil of one kind, 100 litres of another kind and 120 litres of a third kind. He wants to sell the oil by filling the 3 kinds of oil in tins of equal capacity. What should be the greatest capacity of such a tin?",
+      "explanation": "The tin capacity must divide 80, 100 and 120 exactly, so the greatest is their HCF. 80 = 2⁴ × 5, 100 = 2² × 5², 120 = 2³ × 3 × 5. HCF = 2² × 5 = 20 litres.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "20 litres",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-822003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "If 19, x, 29, 31, y, 41, 43 is a list of prime numbers in ascending order, find the value of x + y.",
+      "explanation": "The primes between 19 and 29 are 23, so x = 23. The primes between 31 and 41 are 37, so y = 37. Then x + y = 60.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "60"
+    },
+    {
+      "id": "g6-math-ch05-short-833009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factors",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which of the following numbers has four different prime factors: 24, 120, 210, 100?",
+      "explanation": "24 = 2³ × 3 (2 primes), 120 = 2³ × 3 × 5 (3 primes), 210 = 2 × 3 × 5 × 7 (4 primes), 100 = 2² × 5² (2 primes).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "210"
+    },
+    {
+      "id": "g6-math-ch05-short-833013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using the divisibility rule, check whether 5688 is divisible by 18 or not.",
+      "explanation": "18 = 2 × 9. 5688 ends in 8, so it is even. The digit sum 5 + 6 + 8 + 8 = 27 is divisible by 9. So it is divisible by 18.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, 5688 = 18 × 316",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-mcq-833026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factorisation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which of the following factorizations is called prime factorisation?",
+      "explanation": "In a prime factorisation every factor is a prime number. 124 = 2 × 2 × 31 has only primes. The others contain 6 or 21, which are composite.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "42 = 2 × 21"
+        },
+        {
+          "key": "B",
+          "text": "180 = 2 × 5 × 3 × 6"
+        },
+        {
+          "key": "C",
+          "text": "54 = 6 × 3 × 3"
+        },
+        {
+          "key": "D",
+          "text": "124 = 2 × 2 × 31"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch05-short-833038",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF word problems",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "In a school library there are 780 books of English and 364 books of Science. The librarian wants to store these books in shelves such that each shelf has books of the same subject and equal number of books. Determine the number of books in each shelf. How many shelves will be used for each subject?",
+      "explanation": "The number per shelf must divide both 780 and 364, and we want the largest: HCF(780, 364) = 52. English shelves = 780 ÷ 52 = 15 and Science shelves = 364 ÷ 52 = 7.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "52 books in each shelf; 15 shelves for English and 7 for Science",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-834006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "The prime factorisations of two numbers are 2 × 2 × 3 × 5 × 11 and 2 × 3 × 5 × 5 × 7. Find their LCM and HCF.",
+      "explanation": "The numbers are 660 and 1050. HCF takes the common primes: 2 × 3 × 5 = 30. LCM takes the highest power of every prime: 2² × 3 × 5² × 7 × 11 = 4 × 3 × 25 × 77 = 23100.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "LCM = 23100; HCF = 30",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-834007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factorisation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write the prime factorisation of the greatest 3-digit number ending with zero.",
+      "explanation": "The greatest 3-digit number ending in zero is 990. 990 = 99 × 10 = (3 × 3 × 11) × (2 × 5) = 2 × 3 × 3 × 5 × 11.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "990 = 2 × 3 × 3 × 5 × 11"
+    },
+    {
+      "id": "g6-math-ch05-short-834015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The HCF of two numbers is 12 and their LCM is 144. If one of the numbers is 36, find the other.",
+      "explanation": "Product of the numbers = 12 × 144 = 1728. Other number = 1728 ÷ 36 = 48.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "48",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-834016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Using each of the digits 1, 2, 3, 4 only once, determine the smallest 4-digit number that is divisible by both 4 and 8.",
+      "explanation": "A number divisible by 8 is automatically divisible by 4. For 8, the last three digits must be divisible by 8. Trying the smallest arrangements in order: 1234, 1243, 1324, 1342, 1423 do not work, but 1432 does (432 = 8 × 54).",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1432",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-mcq-834023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "If the number 5851*48 is divisible by 22, then the digit replacing the symbol * is",
+      "explanation": "22 = 2 × 11. The number ends in 8, so it is even. For 11, the sums of digits at odd places (5 + 5 + * + 8 = 18 + *) and at even places (8 + 1 + 4 = 13) must differ by 0 or a multiple of 11: 5 + * = 11 gives * = 6. Check: 5851648 = 22 × 265984.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "6"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch05-mcq-834025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factorisation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of the following is the prime factorization of 140?",
+      "explanation": "140 = 2 × 70 = 2 × 2 × 35 = 2 × 2 × 5 × 7.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 × 2 × 7"
+        },
+        {
+          "key": "B",
+          "text": "2 × 2 × 5 × 7 × 3"
+        },
+        {
+          "key": "C",
+          "text": "2 × 2 × 5 × 7"
+        },
+        {
+          "key": "D",
+          "text": "2 × 2 × 5"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch05-short-834026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Write a number divisible by 2 but not by 6.",
+      "explanation": "A number divisible by 2 but not by 6 is even but not divisible by 3. 4 is even and 4 ÷ 3 leaves a remainder.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 4 (or 8, 10, 14)"
+    },
+    {
+      "id": "g6-math-ch05-short-834031",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Express 83 as the sum of 3 odd primes.",
+      "explanation": "Three odd primes must add to 83. 23 + 17 + 43 = 83 and 23, 17 and 43 are all prime. (Other ways exist.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 23 + 17 + 43"
+    },
+    {
+      "id": "g6-math-ch05-short-834032",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "List all the prime numbers between 15 and 50. Also find their sum.",
+      "explanation": "The primes between 15 and 50 are 17, 19, 23, 29, 31, 37, 41, 43, 47. Sum = 17 + 19 + 23 + 29 + 31 + 37 + 41 + 43 + 47 = 287.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "17, 19, 23, 29, 31, 37, 41, 43, 47; sum 287"
+    },
+    {
+      "id": "g6-math-ch05-short-835001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime and composite numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A is the largest one-digit number, B is the smallest prime number, C is the smallest composite number, D is neither prime nor composite, E is the smallest odd prime number, F is the number whose only factors besides 1 are 2 and 3. Find A, B, C, D, E and F.",
+      "explanation": "A = 9 (largest digit). B = 2 (the only even prime and the smallest prime). C = 4 (smallest composite). D = 1 (neither prime nor composite). E = 3 (smallest odd prime). F = 6 (factors 1, 2, 3, 6).",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "A = 9, B = 2, C = 4, D = 1, E = 3, F = 6",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-835011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Factors and multiples",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "State true or false: The first multiple of every number is the number itself.",
+      "explanation": "The multiples of a number n are n × 1, n × 2, …, and the first one is n × 1 = n.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "True"
+    },
+    {
+      "id": "g6-math-ch05-short-835012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "State true or false: If a number is divisible by 9, it is also divisible by 3.",
+      "explanation": "9 = 3 × 3, so any multiple of 9 is also a multiple of 3.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "True"
+    },
+    {
+      "id": "g6-math-ch05-short-835020",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Find the HCF and LCM of 84, 120 and 138 using the prime factorization method.",
+      "explanation": "84 = 2² × 3 × 7, 120 = 2³ × 3 × 5, 138 = 2 × 3 × 23. HCF = common primes at their lowest powers = 2 × 3 = 6. LCM = highest powers of all primes = 2³ × 3 × 5 × 7 × 23 = 19320.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "HCF = 6; LCM = 19320",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-835041",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Show that 15 is a factor of 150015 by expressing it as a product of 2 numbers where one number is 15.",
+      "explanation": "150015 = 150000 + 15 = 15 × 10000 + 15 × 1 = 15 × 10001.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "150015 = 15 × 10001",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-835042",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factors",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the sum of all prime factors of 1056.",
+      "explanation": "1056 = 2 × 2 × 2 × 2 × 2 × 3 × 11. The different prime factors are 2, 3 and 11, and 2 + 3 + 11 = 16.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "16 (the prime factors are 2, 3 and 11)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-835049",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Three tankers contain 144 litres, 180 litres and 192 litres of diesel respectively. Find the maximum capacity of a container that can measure the diesel of the three containers an exact number of times.",
+      "explanation": "The capacity is the HCF of 144, 180 and 192. 144 = 2⁴ × 3², 180 = 2² × 3² × 5, 192 = 2⁶ × 3. HCF = 2² × 3 = 12 litres.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "12 litres",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-836015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Sarah received a donation of ₹25,155. Using only the divisibility rules, determine whether it is divisible by 45 without performing the actual division.",
+      "explanation": "45 = 5 × 9 with 5 and 9 co-prime. 25155 ends in 5, so it is divisible by 5. The digit sum 2 + 5 + 1 + 5 + 5 = 18 is divisible by 9, so it is divisible by 9. Hence it is divisible by 45.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, it is divisible by 45",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-836016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Find the LCM and HCF of 144, 168 and 224 by the prime factorization method.",
+      "explanation": "144 = 2⁴ × 3², 168 = 2³ × 3 × 7, 224 = 2⁵ × 7. HCF = 2³ = 8. LCM = 2⁵ × 3² × 7 = 32 × 9 × 7 = 2016.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "HCF = 8; LCM = 2016",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-836017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Express 37 as the sum of 2 or more prime numbers.",
+      "explanation": "5 + 13 + 19 = 37 and all three are prime. (Another way: 2 + 5 + 7 + 23.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 5 + 13 + 19"
+    },
+    {
+      "id": "g6-math-ch05-short-836018",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Express 120 as the sum of twin primes.",
+      "explanation": "Twin primes differ by 2. 59 and 61 are both prime and 59 + 61 = 120.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "59 + 61"
+    },
+    {
+      "id": "g6-math-ch05-short-836019",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Express 42 as the sum of 2 odd prime numbers.",
+      "explanation": "5 + 37 = 42 and both are odd primes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 5 + 37 (or 11 + 31, 13 + 29, 19 + 23)"
+    },
+    {
+      "id": "g6-math-ch05-short-836020",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Write all numbers less than 90 which are common multiples of 5 and 6.",
+      "explanation": "LCM(5, 6) = 30. The common multiples below 90 are 30 and 60.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "30 and 60"
+    },
+    {
+      "id": "g6-math-ch05-short-836021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The LCM of 2 co-prime numbers is 221. If one number is 17, find the other number.",
+      "explanation": "For co-prime numbers LCM = product, so the other number = 221 ÷ 17 = 13.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "13"
+    },
+    {
+      "id": "g6-math-ch05-short-836022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Factors",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The product of 2 numbers is 48 and their sum is 19. Find the numbers.",
+      "explanation": "Look for a pair of factors of 48 that add to 19: 1 + 48, 2 + 24, 3 + 16 = 19. So the numbers are 3 and 16.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "16 and 3"
+    },
+    {
+      "id": "g6-math-ch05-short-836023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Factors",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In how many ways can you arrange 28 stamps to display them in rows with the same number of stamps in each row?",
+      "explanation": "The number of ways equals the number of factors of 28: 1, 2, 4, 7, 14 and 28, that is 6 ways (1 × 28, 2 × 14, 4 × 7, 7 × 4, 14 × 2, 28 × 1).",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "6 ways",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-836024",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Anil has 48 Indian stamps and 120 International stamps. He wants to display them in identical groups of Indian and International stamps, with no stamps left over. What is the greatest number of groups he can display them in?",
+      "explanation": "The number of groups must divide both 48 and 120, and we want the greatest: HCF(48, 120) = 24.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "24",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-836025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a bakery, oven A bakes a batch in 15 minutes, oven B in 20 minutes and oven C in 25 minutes. How often will all 3 ovens finish baking simultaneously?",
+      "explanation": "They finish together after the LCM of 15, 20 and 25 minutes. LCM = 300 minutes = 5 hours.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "After every 300 minutes (5 hours)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-836026",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Using your understanding of divisibility rules, determine if 7 is a factor of the palindrome number 12421. Explain your reasoning.",
+      "explanation": "Divide: 7 × 1774 = 12418 and 12421 − 12418 = 3, so there is a remainder. Hence 7 is not a factor of 12421.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "No: 12421 = 7 × 1774 + 3, so there is a remainder of 3",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-836028",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Write a pair of prime numbers whose difference is 30.",
+      "explanation": "31 and 61 are both prime and 61 − 31 = 30.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "31 and 61"
+    },
+    {
+      "id": "g6-math-ch05-short-836029",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Write a pair of prime numbers whose product is 22.",
+      "explanation": "22 = 2 × 11 and both 2 and 11 are prime.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 and 11"
+    },
+    {
+      "id": "g6-math-ch05-short-836030",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Charity event tickets have unique 4-digit numbers. Each number must be divisible by 6 and cannot have any digit repeating. Determine the smallest 4-digit ticket number that meets these criteria.",
+      "explanation": "Divisible by 6 means even and with a digit sum divisible by 3. Start from 1000: 1002, 1008, 1014 and 1020 repeat a digit; 1023 is odd; 1024 has digit sum 7. 1026 has distinct digits, is even and has digit sum 9. So the smallest is 1026.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-2-jul-2025-part-2-and-worksheets-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1026",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Mr. Gupta set a 4-digit locker password that is divisible by 11. He remembers only that the first digit is 7 and the last digit is 2. Help him by listing all possible passwords.",
+      "explanation": "The number is 7ab2. The number is 7ab2. For divisibility by 11, the digits at odd places (7 + b) and at even places (a + 2) must differ by 0 or 11, so 5 + b − a is 0 or 11. That means b − a = −5 or b − a = 6. The pairs (a, b) are (5, 0), (6, 1), (7, 2), (8, 3), (9, 4) and (0, 6), (1, 7), (2, 8), (3, 9), giving the 9 passwords listed.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "7062, 7172, 7282, 7392, 7502, 7612, 7722, 7832, 7942",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Sagar found the number 11011. Using the test for 11, check without dividing whether 11 is a factor of 11011.",
+      "explanation": "Digits at odd places (from the left): 1 + 0 + 1 = 2. Digits at even places: 1 + 1 = 2. The difference is 0, so 11011 is divisible by 11. Indeed 11 × 1001 = 11011.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, 11011 = 11 × 1001",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factorisation",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Show the prime factorization of the smallest 4-digit number as a product of its prime factors.",
+      "explanation": "The smallest 4-digit number is 1000 = 10 × 10 × 10 = (2 × 5) × (2 × 5) × (2 × 5) = 2³ × 5³.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "1000 = 2 × 2 × 2 × 5 × 5 × 5",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A merchant has 240 litres of olive oil, 90 litres of mustard oil and 270 litres of coconut oil. He wants to sell the oil by filling the 3 kinds of oil in tins of equal capacity. Find the greatest capacity of such a tin.",
+      "explanation": "The capacity must divide all three amounts, so it is their HCF. 240 = 2⁴ × 3 × 5, 90 = 2 × 3² × 5, 270 = 2 × 3³ × 5. HCF = 2 × 3 × 5 = 30 litres.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "30 litres",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Serena sets a 6-digit hotel locker password that is divisible by 4. She forgets the last digit; the first 5 digits were 52177. What is the maximum number of trials required to open the locker? List the possible passwords.",
+      "explanation": "A number is divisible by 4 if its last two digits are. The last two digits are 7x: 72 and 76 are divisible by 4. So x = 2 or 6, giving 521772 and 521776, and at most 2 trials.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2 trials: 521772 and 521776",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF word problems",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A wholesaler has 120 kg of inferior quality rice, 180 kg of superior quality rice and 240 kg of rice for exports. He wants to sell the rice in sacks of equal capacity. What should be the greatest capacity of such a sack?",
+      "explanation": "The greatest capacity is the HCF of 120, 180 and 240 = 60 kg.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "60 kg",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Is it possible for 2 numbers to have 25 as their HCF and 600 as their LCM? Explain your answer.",
+      "explanation": "The HCF of two numbers always divides their LCM. 600 ÷ 25 = 24, so it is possible. Example: 75 = 3 × 5² and 200 = 2³ × 5²: HCF = 25 and LCM = 2³ × 3 × 5² = 600.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes. The HCF must divide the LCM, and 600 = 25 × 24. For example 75 and 200 have HCF 25 and LCM 600"
+    },
+    {
+      "id": "g6-math-ch05-short-837009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Replace the * in the number 71*8965 with the smallest digit possible so that the number so formed is divisible by 11.",
+      "explanation": "Add the digits at odd places: 7 + * + 9 + 5 = 21 + *. Digits at even places: 1 + 8 + 6 = 15. The difference 6 + * must be 0 or 11, so * = 5. Check: 7158965 = 11 × 650815.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "5",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "47, x, 59, 61, 67, 71, 73, y is a list of prime numbers in ascending order. Find the value of x + y.",
+      "explanation": "The prime between 47 and 59 is 53, so x = 53. After 73 the next prime is 79, so y = 79. Then x + y = 132.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "132",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The product of the LCM and HCF of two numbers is 4125. If one of the numbers is 125, find the other number.",
+      "explanation": "LCM × HCF = product of the two numbers = 4125. The other number = 4125 ÷ 125 = 33.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "33",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Coprime numbers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Express 78 as the sum of two co-prime numbers.",
+      "explanation": "Co-prime numbers have HCF 1. 35 + 43 = 78 and HCF(35, 43) = 1. (1 + 77 also works.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 35 + 43"
+    },
+    {
+      "id": "g6-math-ch05-short-837013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Replace * in 37*24 by the smallest digit so that it becomes divisible by 18.",
+      "explanation": "18 = 2 × 9. The number ends in 4, so it is even. The digit sum 3 + 7 + * + 2 + 4 = 16 + * must be a multiple of 9, so * = 2 (the sum becomes 18).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "2"
+    },
+    {
+      "id": "g6-math-ch05-short-837015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The HCF and LCM of 2 numbers are 16 and 96 respectively. If one number is 32, find the other number.",
+      "explanation": "Product = 16 × 96 = 1536. Other number = 1536 ÷ 32 = 48.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "48",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Using a divisibility test, check whether 126 is divisible by 6.",
+      "explanation": "126 is even (ends in 6), so it is divisible by 2. Its digit sum 1 + 2 + 6 = 9 is divisible by 3. A number divisible by both 2 and 3 is divisible by 6.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, 126 = 6 × 21",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-837018",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF and LCM",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Find the HCF and LCM of 42, 90 and 72 using the prime factorization method.",
+      "explanation": "42 = 2 × 3 × 7, 90 = 2 × 3² × 5, 72 = 2³ × 3². HCF = 2 × 3 = 6. LCM = 2³ × 3² × 5 × 7 = 2520.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "sp-cyclic-tests-2-aug-2021-2023-2024-and-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "HCF = 6; LCM = 2520",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 3
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-838001",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime factorisation",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Write the greatest 3-digit number and express it in terms of its prime factors.",
+      "explanation": "The greatest 3-digit number is 999. 999 ÷ 3 = 333, 333 ÷ 3 = 111, 111 ÷ 3 = 37, and 37 is prime. So 999 = 3 × 3 × 3 × 37.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "999 = 3 × 3 × 3 × 37",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-838002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM word problems",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Three bells ring at intervals of 3, 5 and 7 seconds respectively. If they ring together now, how many times will they ring together in the next 7 minutes?",
+      "explanation": "They ring together after every LCM(3, 5, 7) = 105 seconds. 7 minutes = 420 seconds, and 420 ÷ 105 = 4. So they ring together 4 times in the next 7 minutes (at 105, 210, 315 and 420 seconds).",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4 times",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-short-838003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Using the divisibility rules, determine whether 9020814 is divisible by 22.",
+      "explanation": "22 = 2 × 11. The number ends in 4, so it is even and divisible by 2. For 11: digits at odd places 9 + 2 + 8 + 4 = 23 and at even places 0 + 0 + 1 = 1. The difference is 22, a multiple of 11. So it is divisible by 11, and therefore by 22.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Yes, 9020814 = 22 × 410037",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch05-fill-838004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Perfect numbers",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "A number is said to be a ______ number if it is equal to the sum of all its factors which are less than the given number.",
+      "explanation": "For example 6 has factors 1, 2, 3 (less than 6) and 1 + 2 + 3 = 6, so 6 is a perfect number.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "perfect"
+    },
+    {
+      "id": "g6-math-ch05-fill-838005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The number next to 3778 which is exactly divisible by 9 is ______.",
+      "explanation": "The digit sum of 3778 is 25. The next multiple of 9 is 27 (digit sum), which needs 2 more: 3778 + 2 = 3780. Check: 3 + 7 + 8 + 0 = 18, divisible by 9.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "3780"
+    },
+    {
+      "id": "g6-math-ch05-fill-838006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "HCF",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "The HCF of 274, 411 and 685 is ______.",
+      "explanation": "274 = 2 × 137, 411 = 3 × 137 and 685 = 5 × 137. The common factor is 137, and 2, 3 and 5 have no common factor, so the HCF is 137.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "137"
+    },
+    {
+      "id": "g6-math-ch05-fill-838007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Prime numbers",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Name two odd prime numbers whose sum is 40.",
+      "explanation": "3 + 37 = 40 and both are odd primes. (11 + 29 and 17 + 23 also work.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example 3 and 37 (or 11 and 29, 17 and 23)"
+    },
+    {
+      "id": "g6-math-ch05-fill-838008",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "LCM",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The LCM of 2, 4, 8, 16 and 32 is ______.",
+      "explanation": "Each number divides the next one, so the LCM is the largest, 32.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "32"
+    },
+    {
+      "id": "g6-math-ch05-fill-838009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 5,
+      "chapter_title": "Prime Time",
+      "sub_topic": "Divisibility tests",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The least value of * that makes the number 9274*5 divisible by 9 is ______.",
+      "explanation": "The digit sum is 9 + 2 + 7 + 4 + 5 = 27 already, a multiple of 9, so * = 0 is the least value. (* = 9 also works.)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "0"
     }
   ]
 }

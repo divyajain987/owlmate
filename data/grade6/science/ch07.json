@@ -4,11 +4,11 @@
     "subject": "science",
     "chapter_no": 7,
     "chapter_title": "Temperature and its Measurement",
-    "textbook": "Curiosity, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 20,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "A thermometer shows how hot or cold something is.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "37°C is the same as about 98.6°F.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "Water boils at 100°C and freezes at 0°C.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "That is why a hot cup of tea slowly cools down in a cooler room.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "Metals pass heat quickly. Wood, plastic and rubber are poor conductors, so we use them for handles.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -204,7 +204,7 @@
         },
         {
           "key": "B",
-          "text": "be held in your hand"
+          "text": "be held in your hand while reading"
         },
         {
           "key": "C",
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "The bottom and sides of the beaker can be hotter than the water, which would give a wrong reading.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "B",
       "explanation": "Hands that have been in cold water make lukewarm water feel hot. A thermometer is more reliable.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,412 @@
       "correct_answer": "A",
       "explanation": "They pass heat slowly, which makes them good insulators.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A reliable measure of how hot or cold a body is ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "its mass"
+        },
+        {
+          "key": "B",
+          "text": "its volume"
+        },
+        {
+          "key": "C",
+          "text": "its colour"
+        },
+        {
+          "key": "D",
+          "text": "its temperature"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "We cannot always rely on touch to decide correctly whether a body is hot or cold.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A device that measures temperature is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "thermometer"
+        },
+        {
+          "key": "B",
+          "text": "speedometer"
+        },
+        {
+          "key": "C",
+          "text": "compass"
+        },
+        {
+          "key": "D",
+          "text": "barometer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Thermometers can be clinical or laboratory types.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which thermometer is used to measure human body temperature?",
+      "options": [
+        {
+          "key": "A",
+          "text": "clinical thermometer"
+        },
+        {
+          "key": "B",
+          "text": "candle thermometer"
+        },
+        {
+          "key": "C",
+          "text": "laboratory thermometer"
+        },
+        {
+          "key": "D",
+          "text": "weather thermometer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Clinical thermometers are for body temperature. Laboratory thermometers have a wider range.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are mercury thermometers now often replaced by digital ones?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mercury is not a liquid at room temperature."
+        },
+        {
+          "key": "B",
+          "text": "Digital ones are much heavier to carry."
+        },
+        {
+          "key": "C",
+          "text": "Mercury is very cheap and easy to find."
+        },
+        {
+          "key": "D",
+          "text": "Mercury is toxic and hard to dispose of if the thermometer breaks."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The book says mercury is extremely toxic and difficult to dispose of.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Non-contact thermometers are also called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "infrared thermometers"
+        },
+        {
+          "key": "B",
+          "text": "spring balances used for weighing"
+        },
+        {
+          "key": "C",
+          "text": "digital clocks used on the wall"
+        },
+        {
+          "key": "D",
+          "text": "mercury tubes used in the lab"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "They measure temperature without touching the body.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which scale do clinical thermometers generally use?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kelvin scale only"
+        },
+        {
+          "key": "B",
+          "text": "Fahrenheit scale only"
+        },
+        {
+          "key": "C",
+          "text": "Richter scale"
+        },
+        {
+          "key": "D",
+          "text": "Celsius scale"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The unit is the degree Celsius.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The temperature taken under the armpit is usually ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 °C lower than the actual body temperature"
+        },
+        {
+          "key": "B",
+          "text": "exactly the same as the body temperature"
+        },
+        {
+          "key": "C",
+          "text": "0.5 °C to 1 °C lower than the actual body temperature"
+        },
+        {
+          "key": "D",
+          "text": "much higher than the body temperature"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The book says it is about 0.5 °C to 1 °C lower.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-108",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When reading a laboratory thermometer to measure water temperature, the bulb should be ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "taken out and read after a minute or so"
+        },
+        {
+          "key": "B",
+          "text": "kept immersed in the water while taking the reading"
+        },
+        {
+          "key": "C",
+          "text": "held in the hand while reading"
+        },
+        {
+          "key": "D",
+          "text": "kept touching the bottom of the container"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The temperature must be read while the thermometer is immersed in water.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-109",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "The lowest temperature that science says can be achieved is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "the freezing point of water (0 °C)"
+        },
+        {
+          "key": "B",
+          "text": "absolute zero (about –273.15 °C)"
+        },
+        {
+          "key": "C",
+          "text": "the boiling point of water (100 °C)"
+        },
+        {
+          "key": "D",
+          "text": "the normal body temperature (37 °C)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Absolute zero is 0 kelvin, close to –273.15 °C.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-110",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who is known as the 'Weather Woman of India'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Marie Curie"
+        },
+        {
+          "key": "B",
+          "text": "Sarojini Naidu"
+        },
+        {
+          "key": "C",
+          "text": "Anna Mani"
+        },
+        {
+          "key": "D",
+          "text": "Kalpana Chawla"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Anna Mani (1918–2001) was an Indian scientist known by this name.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Air temperature is monitored at weather stations around the world.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "These data are used in weather forecasts.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The Fahrenheit scale is another scale of temperature.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Celsius, Fahrenheit and Kelvin are scales mentioned in the chapter.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

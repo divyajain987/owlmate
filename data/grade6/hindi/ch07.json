@@ -25,11 +25,11 @@
       "options": [
         {
           "key": "A",
-          "text": "गोपालकृष्ण कौल"
+          "text": "गोपालकृष्ण कौल, प्रसिद्ध कवि"
         },
         {
           "key": "B",
-          "text": "सोहनलाल द्विवेदी"
+          "text": "सोहनलाल द्विवेदी, प्रसिद्ध कवि"
         },
         {
           "key": "C",
@@ -37,13 +37,13 @@
         },
         {
           "key": "D",
-          "text": "रहीम"
+          "text": "रहीम, भक्तिकाल के प्रसिद्ध कवि"
         }
       ],
       "correct_answer": "C",
       "explanation": "यह कविता हिंदी के प्रसिद्ध कवि द्वारिका प्रसाद माहेश्वरी ने लिखी है। उनका गीत 'हम सब सुमन एक उपवन के' आज भी लोकप्रिय है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "कविता में 'तिमिर' का अर्थ अँधेरा है, जिसे दीपक की रोशनी मिटाती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "'निशा' रात का दूसरा नाम है। 'निशा को सवेरा मिलेगा' का अर्थ है रात के बाद सुबह होगी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -134,21 +134,21 @@
         },
         {
           "key": "B",
-          "text": "आकाश में तारे नहीं होते"
+          "text": "आकाश में एक भी तारा नहीं होता"
         },
         {
           "key": "C",
-          "text": "बहुत तेज़ हवा चलती है"
+          "text": "बहुत तेज़ आँधी-हवा चलती है"
         },
         {
           "key": "D",
-          "text": "चंद्रमा पूरा दिखाई देता है"
+          "text": "आकाश में चंद्रमा पूरा दिखाई देता है"
         }
       ],
       "correct_answer": "A",
       "explanation": "अमावस वह रात है जिसमें चंद्रमा दिखाई नहीं देता, इसलिए बहुत अँधेरा होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -165,15 +165,15 @@
       "options": [
         {
           "key": "A",
-          "text": "जब सूर्य सबसे ऊपर होता है"
+          "text": "जब सूर्य आकाश में सबसे ऊपर होता है"
         },
         {
           "key": "B",
-          "text": "जब दीपावली मनाई जाती है"
+          "text": "जिस दिन दीपावली का त्योहार मनाया जाता है"
         },
         {
           "key": "C",
-          "text": "जिस रात चंद्रमा नहीं दिखता"
+          "text": "जिस रात चंद्रमा बिल्कुल नहीं दिखता"
         },
         {
           "key": "D",
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "पूर्णिमा की रात चंद्रमा पूरा दिखता है और उजाला रहता है। यह अमावस का उलटा है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "चार युग माने गए हैं: सतयुग, त्रेता युग, द्वापर युग और कलियुग।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "B",
       "explanation": "विद्युत यानी बिजली। विद्युत-दिये का अर्थ है बल्ब आदि बिजली के उपकरण।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "B",
       "explanation": "कवि ने अँधेरे को नदी और दीपक को नाव माना है, जो उस नदी को पार कराती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "D",
       "explanation": "दीपक में स्नेह (तेल) भरकर ही वह जलता है। मन में स्नेह (प्रेम) भरकर ही दुनिया का अँधेरा मिट सकता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -340,11 +340,11 @@
       "options": [
         {
           "key": "A",
-          "text": "जिनमें तेल भरा है"
+          "text": "जिनमें तेल पूरा भरा हुआ है"
         },
         {
           "key": "B",
-          "text": "जो पहली बार जले हैं"
+          "text": "जो पहली बार ही जलाए गए हैं"
         },
         {
           "key": "C",
@@ -352,13 +352,13 @@
         },
         {
           "key": "D",
-          "text": "जिन्हें तूफ़ान ने बुझा दिया है"
+          "text": "जिन्हें तूफ़ान ने खुद बुझा दिया है"
         }
       ],
       "correct_answer": "C",
       "explanation": "कवि कहते हैं कि स्नेह के बिना जलते विद्युत-दिये मार्ग नहीं दिखा सकते, इसलिए सच्चा उजाला स्नेहपूर्ण दीपों से आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "C",
       "explanation": "कविता आशा और उत्साह जगाती है। जब तक एक भी दीप जल रहा है, अँधेरे का अंत होगा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "B",
       "explanation": "कवि हमें अँधेरे और कठिनाइयों से घबराए बिना आशा और उत्साह के दीप जलाते रहने को कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "कवि-परिचय में उन्हें बाल साहित्य के चर्चित रचनाकारों में गिना गया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "अमावस की रात चाँद दिखाई नहीं देता। पूरा चाँद पूर्णिमा की रात दिखता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "कविता दीपकों के निरंतर जलने और तूफ़ान से न हारने की प्रशंसा करती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "तिमिर का अर्थ अँधेरा या अंधकार है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

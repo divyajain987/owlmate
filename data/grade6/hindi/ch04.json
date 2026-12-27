@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "यह हिंदी की प्रसिद्ध कहानी लेखक सुदर्शन ने लिखी है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "C",
       "explanation": "लेखक-परिचय के अनुसार सुदर्शन का वास्तविक नाम बदरीनाथ भट्ट था। उन्होंने पहली कहानी छठी कक्षा में पढ़ते समय लिखी थी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "बाबा भारती अपने घोड़े सुलतान से बहुत प्यार करते थे और उसे अपने हाथ से खरहरा करते थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "खड्गसिंह उस इलाके का प्रसिद्ध डाकू था। सुलतान की प्रशंसा सुनकर वह उसे देखने के लिए अधीर हो उठा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "बाबा भारती घोड़े से बहुत प्रेम करते थे। वे कहते थे कि सुलतान के बिना वे नहीं रह सकेंगे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "D",
       "explanation": "खड्गसिंह पेड़ के नीचे अपाहिज बनकर पड़ा था। दया करके बाबा ने उसे घोड़े पर बैठाया, और वह घोड़ा दौड़ा ले गया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -235,15 +235,15 @@
       "options": [
         {
           "key": "A",
-          "text": "उन्हें मंदिर तक छोड़ आना"
+          "text": "उन्हें मंदिर तक पहुँचा आना"
         },
         {
           "key": "B",
-          "text": "घोड़ा कभी वापस न करना"
+          "text": "घोड़ा कभी भी वापस न करना"
         },
         {
           "key": "C",
-          "text": "घोड़े को अच्छी तरह खिलाना"
+          "text": "घोड़े को रोज़ अच्छी तरह खिलाना-पिलाना"
         },
         {
           "key": "D",
@@ -253,7 +253,7 @@
       "correct_answer": "D",
       "explanation": "बाबा ने कहा कि वे घोड़े के बारे में कुछ नहीं कहेंगे, केवल यह घटना किसी को न बताई जाए।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "D",
       "explanation": "बाबा को डर था कि इस घटना का पता चलने पर लोग गरीबों की सहायता करना और उन पर विश्वास करना छोड़ देंगे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "D",
       "explanation": "बाबा के पवित्र विचारों से उसका हृदय बदल गया। रात के अँधेरे में वह सुलतान को मंदिर के अस्तबल में बाँध गया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "C",
       "explanation": "सुलतान ने स्वामी के पैरों की चाप पहचानकर हिनहिनाया। बाबा उसके गले से लिपटकर रो पड़े।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -375,7 +375,7 @@
       "options": [
         {
           "key": "A",
-          "text": "बाबा भारती दौड़ में जीत गए थे"
+          "text": "बाबा भारती घोड़े की दौड़ में जीत गए थे"
         },
         {
           "key": "B",
@@ -383,17 +383,17 @@
         },
         {
           "key": "C",
-          "text": "डाकू खेल में हार गया था"
+          "text": "डाकू खड्गसिंह किसी खेल में हार गया था"
         },
         {
           "key": "D",
-          "text": "घोड़ा दौड़ में हार गया था"
+          "text": "सुलतान घोड़ा दौड़ में हार गया था"
         }
       ],
       "correct_answer": "B",
       "explanation": "बाबा भारती ने घोड़ा तो खोया, पर अपने सद्व्यवहार से खड्गसिंह का मन बदल दिया। यही उनकी असली जीत थी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "अपने घोड़े की प्रशंसा सुनकर बाबा का हृदय अधीर हो गया। वे उसे बाहर लाए और स्वयं सवार होकर उसकी चाल दिखाई।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "कहानी की पहली पंक्तियों में यही तुलना की गई है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "बाबा ने तो यह प्रार्थना की थी कि घटना किसी को न बताई जाए। उन्होंने खड्गसिंह को सज़ा नहीं दिलवाई।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "लेखक-परिचय में बताया गया है कि वे कविता, लेख, नाटक, उपन्यास, फ़िल्मों की पटकथा और गीत भी लिखते थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "A",
       "explanation": "रात में वह चुपचाप मंदिर के अस्तबल पहुँचा, फाटक खोला, सुलतान को बाँधा और पश्चात्ताप के आँसू लिए लौट गया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

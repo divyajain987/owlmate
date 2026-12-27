@@ -29,21 +29,21 @@
         },
         {
           "key": "B",
-          "text": "एक बड़े मेले को"
+          "text": "एक बहुत बड़े मेले की रौनक को"
         },
         {
           "key": "C",
-          "text": "अपने मित्रों को खेलते हुए"
+          "text": "अपने मित्रों को खेल खेलते हुए"
         },
         {
           "key": "D",
-          "text": "एक पर्वत की यात्रा को"
+          "text": "एक ऊँचे पर्वत की यात्रा को"
         }
       ],
       "correct_answer": "A",
       "explanation": "पाठ के आरंभ में लिखा है कि माधव ने स्वप्न में अपने शरीर के अंगों को देखा, जो आपस में चर्चा कर रहे थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "उदर ने सबको शांत करके पूछा, 'कः श्रेष्ठः?' यानी सबसे श्रेष्ठ कौन है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "पाद कहता है 'अहं श्रेष्ठः। मम कारणे माधवः चलति।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "हस्त कहता है 'मम कारणेन माधवः लिखति, गृहकार्यं करोति, वस्तूनि आनयति च।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "नयन ने कहा 'मां विना माधवः किमपि द्रष्टुं शक्नोति किम्?'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "कर्ण ने मुस्कुराते हुए कहा कि माधव जब मार्ग में चलता है और पीछे से यानों की ध्वनि न सुने तो दुर्घटना हो सकती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "B",
       "explanation": "माधव बोला 'भवन्तः सर्वेऽपि श्रेष्ठाः। भवन्तः सर्वेऽपि मम प्रियाः।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "B",
       "explanation": "शब्दार्थ में अङ्गानि का अर्थ अवयवाः यानी अंग दिया है। जैसे हाथ, पैर, आँख और कान।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "A",
       "explanation": "शब्दार्थ में स्वप्ने का अर्थ स्वप्नसमये यानी सपने के समय में दिया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "C",
       "explanation": "कोलाहलम् का अर्थ आरवः यानी शोर है। उदर कहता है 'कोलाहलं न कुर्वन्तु' (शोर मत करो)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "C",
       "explanation": "शब्दार्थ में सबलाः का अर्थ बलवन्तः यानी बलवान लिखा है। मुख ने कहा 'भवन्तः सर्वे सबलाः भवन्ति'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "A",
       "explanation": "द्वात्रिंशत् का अर्थ बत्तीस है। पाठ के अभ्यास में 'दन्ताः' के लिए संख्या विकल्पों में द्वात्रिंशत् एक है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "माधव कहता है 'पादाभ्यां च चलामि' यानी मैं पैरों से चलता हूँ।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "A",
       "explanation": "कर्ण कहता है कि माधव शिक्षक का उपदेश सुनकर ज्ञान बढ़ाता है और संगीत सुनकर आनंद पाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "B",
       "explanation": "माधव ने सभी अंगों को सहायक, श्रेष्ठ और प्रिय बताया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "A",
       "explanation": "अभ्यास में नासिका के कार्य के रूप में 'आघ्राणं करोति' विकल्प दिया गया है, जिसका अर्थ है सूँघना।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

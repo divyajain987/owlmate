@@ -4,11 +4,11 @@
     "subject": "social-science",
     "chapter_no": 2,
     "chapter_title": "Oceans and Continents",
-    "textbook": "Exploring Society: India and Beyond (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 20,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "Asia, Africa, North America, South America, Antarctica, Europe and Australia.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "Asia is the largest continent in both area and population.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "Australia is the smallest of the seven continents.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "The Pacific Ocean covers about a third of the Earth's surface.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "The Indian Ocean takes its name from India.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "Only scientists stay in Antarctica, in research stations.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "Mount Everest is in the Himalayas, on the border of Nepal and China (Tibet).",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,412 @@
       "correct_answer": "B",
       "explanation": "The Arctic Ocean is the smallest. The Atlantic is the second largest.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "About how much of the Earth's surface is covered with water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "almost three-fourths"
+        },
+        {
+          "key": "B",
+          "text": "about one-tenth"
+        },
+        {
+          "key": "C",
+          "text": "about one-fourth"
+        },
+        {
+          "key": "D",
+          "text": "almost all of it"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "This is why early astronauts called the Earth the 'blue planet'.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The largest ocean on the Earth is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Southern Ocean"
+        },
+        {
+          "key": "B",
+          "text": "Atlantic Ocean"
+        },
+        {
+          "key": "C",
+          "text": "Pacific Ocean"
+        },
+        {
+          "key": "D",
+          "text": "Indian Ocean"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Pacific is the largest, followed by the Atlantic. The Indian Ocean is third and the Southern Ocean is fourth.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which ocean is the third largest?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Arctic Ocean"
+        },
+        {
+          "key": "B",
+          "text": "Pacific Ocean"
+        },
+        {
+          "key": "C",
+          "text": "Indian Ocean"
+        },
+        {
+          "key": "D",
+          "text": "Atlantic Ocean"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The order is Pacific, Atlantic, Indian, Southern and then Arctic.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A large continuous expanse of land is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "ocean"
+        },
+        {
+          "key": "B",
+          "text": "continent"
+        },
+        {
+          "key": "C",
+          "text": "peninsula"
+        },
+        {
+          "key": "D",
+          "text": "island"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Smaller pieces of land surrounded by water on all sides are islands.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A huge and powerful wave generally caused by a strong earthquake or volcanic eruption under the ocean is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tide"
+        },
+        {
+          "key": "B",
+          "text": "cyclone"
+        },
+        {
+          "key": "C",
+          "text": "tsunami"
+        },
+        {
+          "key": "D",
+          "text": "storm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Tsunami warnings help to protect lives and property.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the largest island in the world, according to the book?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Greenland"
+        },
+        {
+          "key": "B",
+          "text": "Sri Lanka"
+        },
+        {
+          "key": "C",
+          "text": "Madagascar"
+        },
+        {
+          "key": "D",
+          "text": "Australia"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The book asks you to locate Greenland on a globe.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why are the oceans called 'the planet's lungs'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They make the air around the Earth cold."
+        },
+        {
+          "key": "B",
+          "text": "They are the deepest part of the Earth."
+        },
+        {
+          "key": "C",
+          "text": "They hold many fish that give us food."
+        },
+        {
+          "key": "D",
+          "text": "More than half of the world's oxygen is produced by the oceans' plants."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The marine flora, including tiny algae and seaweeds, produces over half of the world's oxygen.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-108",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Where is freshwater found?",
+      "options": [
+        {
+          "key": "A",
+          "text": "only in the rain that falls on the oceans"
+        },
+        {
+          "key": "B",
+          "text": "only in the wells dug by people"
+        },
+        {
+          "key": "C",
+          "text": "only in the salty oceans of the world"
+        },
+        {
+          "key": "D",
+          "text": "in glaciers, rivers, lakes, the atmosphere and underground"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Freshwater makes up a very small proportion of the planet's water. Water under the ground is called groundwater.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-109",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "India's first scientific base station in Antarctica, set up in 1983, is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bharati, in the Larsemann Hills"
+        },
+        {
+          "key": "B",
+          "text": "Dakshin Gangotri"
+        },
+        {
+          "key": "C",
+          "text": "Maitri, in the Schirmacher Oasis"
+        },
+        {
+          "key": "D",
+          "text": "Himadri, in the Arctic region"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "About 40 teams of Indian scientists have researched in this faraway region.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-110",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How many small islands does India have, according to the book?",
+      "options": [
+        {
+          "key": "A",
+          "text": "more than 1,300"
+        },
+        {
+          "key": "B",
+          "text": "exactly 100"
+        },
+        {
+          "key": "C",
+          "text": "about 130"
+        },
+        {
+          "key": "D",
+          "text": "about 13"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The book says India has more than 1,300 small islands.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The Earth is called the 'blue planet' because most of its surface is covered with water.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Early astronauts lovingly gave it this name.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Continents are considered islands because they are surrounded by water.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Continents are so large that they are not considered islands.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

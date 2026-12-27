@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "'अहं प्रातः उत्तिष्ठामि' का अर्थ है 'मैं सुबह उठता हूँ'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "'करोमि' क्रिया का अर्थ है 'करता हूँ', जैसे 'स्नानं करोमि' (मैं स्नान करता हूँ)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "'वादनम्' का अर्थ बजे है। पञ्चवादने यानी 5 बजे (५:००)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "'षट्' का अर्थ छह है। षड्वादने यानी 6 बजे (६:००)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "'सपाद' का अर्थ है सवा (एक चौथाई जोड़कर)। इसलिए सपाद-पञ्चवादने = सवा पाँच बजे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "'सार्ध' का अर्थ है आधा जोड़कर, यानी साढ़े। इसलिए सार्ध-षड्वादने = साढ़े छह।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "C",
       "explanation": "'पादोन' का अर्थ है चौथाई कम, यानी पौने। इसलिए पादोन-सप्तवादने = पौने सात बजे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "A",
       "explanation": "'अष्टवादने' = 8 बजे। 'विद्यालयं गच्छामि' = विद्यालय जाता हूँ।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "A",
       "explanation": "पाठ में लिखा है 'उषःपानं करोमि, कवोष्णं जलं पिबामि'। कवोष्ण का अर्थ हल्का गरम है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "B",
       "explanation": "नपुंसकलिंग में १ एकम्, २ द्वे, ३ त्रीणि और ४ चत्वारि कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "B",
       "explanation": "दश (10), एकादश (11), द्वादश (12)। घड़ी में बारह तक की संख्याएँ दी गई हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "७:३० बजे का काम है प्रातराश, यानी सुबह का नाश्ता। उसके बाद ८ बजे वह विद्यालय जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "'प्रथमं भूमेः वन्दनं करोमि, मातापितरौ च नमामि' — पाठ की यही पंक्ति है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "'सपाद' का अर्थ सवा है और 'सार्ध' का अर्थ साढ़े।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "षट् (छह) + वादने (बजे) = षड्वादने।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "वह प्रतिदिन सुबह पाँच बजे (पञ्चवादने) उठता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

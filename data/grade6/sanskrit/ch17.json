@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "अ, आ, इ, ई, उ, ऊ आदि स्वर हैं। इनका उच्चारण बिना किसी दूसरे वर्ण की सहायता के होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "क, ख, ग, घ आदि व्यञ्जन हैं। इनका उच्चारण स्वर की सहायता से होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "'ं' अनुस्वार है, जैसे 'अंकः' में। उसका उच्चारण नाक से होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "'ः' विसर्ग है, जैसे 'बालकः' में। इसका उच्चारण हल्के 'ह' जैसा होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "ए, ऐ, ओ और औ संयुक्त स्वर कहलाते हैं, क्योंकि वे दो स्वरों के मेल से बनते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "क-वर्ग, च-वर्ग, ट-वर्ग, त-वर्ग और प-वर्ग: कुल पाँच वर्ग हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "हिंदी की तरह संस्कृत भी देवनागरी में लिखी जाती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'ख' व्यञ्जन है। अ, आ, इ, ई आदि स्वर हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

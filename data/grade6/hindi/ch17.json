@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "'खाना', 'पढ़ना', 'सोना' क्रियाएँ हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "जो काम अभी हो रहा हो, उसे वर्तमान काल कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "जो काम बीत चुका हो, वह भूतकाल है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "जो काम आगे होने वाला हो, वह भविष्यत् काल है। 'जाएँगे' इसकी पहचान है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "'उसने पाठ पढ़ा' भूतकाल है। 'पढ़ता' वर्तमान और 'पढ़ेगा' भविष्यत् है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "'दौड़ना' काम बताता है, इसलिए क्रिया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "'-एगा' का रूप भविष्य में होने वाले काम को बताता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'लिखा' भूतकाल की क्रिया है, क्योंकि काम हो चुका है। वर्तमान में 'लिखता है' कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "'बच्चा' एक के लिए है और 'बच्चे' एक से अधिक के लिए है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "'यह पुस्तक अच्छी है' कहा जाता है, इसलिए 'पुस्तक' स्त्रीलिंग है। हिंदी में दो ही लिंग होते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "'सूरज निकला' कहा जाता है, इसलिए यह पुल्लिंग है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "'नदी बह रही है' कहा जाता है, इसलिए यह स्त्रीलिंग है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "घोड़ा का स्त्रीलिंग घोड़ी है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "लड़का (पुल्लिंग) और लड़की (स्त्रीलिंग) एक जोड़ी हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "शेर (पुल्लिंग) और शेरनी (स्त्रीलिंग)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'किताब' स्त्रीलिंग है, क्योंकि हम 'मेरी किताब' कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "यह कहानी प्रेमचंद ने लिखी है, जिन्हें कथा-सम्राट कहा जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "लेखक-परिचय के अनुसार प्रेमचंद का वास्तविक नाम धनपतराय था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "'हार की जीत' सुदर्शन की कहानी है। बाकी तीनों कहानियाँ प्रेमचंद ने लिखी हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "देवगढ़ के दीवान सरदार सुजानसिंह चालीस साल की सेवा के बाद बूढ़े हो गए थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -169,21 +169,21 @@
         },
         {
           "key": "B",
-          "text": "कि उन्हें और धन दिया जाए"
+          "text": "कि उन्हें इनाम में और धन दिया जाए"
         },
         {
           "key": "C",
-          "text": "कि उनके बेटे को दीवान बनाया जाए"
+          "text": "कि उनके बेटे को नया दीवान बनाया जाए"
         },
         {
           "key": "D",
-          "text": "कि रियासत छोड़ने दी जाए"
+          "text": "कि उन्हें रियासत छोड़कर जाने दिया जाए"
         }
       ],
       "correct_answer": "A",
       "explanation": "वे बूढ़े हो गए थे और डरते थे कि कहीं भूल-चूक से उनकी चालीस साल की नेकनामी मिट्टी में न मिल जाए।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -200,15 +200,15 @@
       "options": [
         {
           "key": "A",
-          "text": "कि वे अपना धन रियासत को दें"
+          "text": "कि वे अपना सारा धन रियासत को दे दें"
         },
         {
           "key": "B",
-          "text": "कि नया दीवान राजा चुनेंगे"
+          "text": "कि नया दीवान महाराज स्वयं चुनेंगे"
         },
         {
           "key": "C",
-          "text": "कि वे दो साल और काम करें"
+          "text": "कि वे दो साल और दीवान का काम करें"
         },
         {
           "key": "D",
@@ -218,7 +218,7 @@
       "correct_answer": "D",
       "explanation": "राजा ने हारकर प्रार्थना स्वीकार कर ली, पर शर्त रखी कि नया दीवान सुजानसिंह को ही खोजना पड़ेगा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "A",
       "explanation": "विज्ञापन में लिखा था कि ग्रेजुएट होना ज़रूरी नहीं, पर हृष्ट-पुष्ट होना आवश्यक है। विद्या से अधिक कर्तव्य का विचार किया जाएगा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "A",
       "explanation": "एक महीने तक उम्मीदवारों के रहन-सहन और आचार-विचार को देखा गया, ताकि उनके सच्चे गुण पता चलें।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "B",
       "explanation": "कुछ फ़ैशनवालों ने हॉकी का खेल रखा। रियासत देवगढ़ में यह खेल बिल्कुल निराली बात थी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "C",
       "explanation": "जो खिलाड़ी लँगड़ाता हुआ आया था, उसी ने कोट उतारकर, कीचड़ में उतरकर गाड़ी निकलवाई।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "D",
       "explanation": "सुजानसिंह ने कहा कि जो घायल होकर भी एक गरीब किसान की मदद के लिए आगे आया, उसके हृदय में साहस, आत्मबल और उदारता है। वही दीवान होने योग्य है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "यहाँ सुजानसिंह ने सच्चे गुणों वाले व्यक्ति की खोज के लिए की गई परीक्षा की ओर इशारा किया। कठिन परिश्रम और खोज से ही अच्छा परिणाम मिलता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "वे भेष बदलकर किसान बने और गाड़ी नाले में फँसाकर देखा कि कौन सहायता करता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "विज्ञापन में ही कहा गया था कि विद्या कम, पर कर्तव्य का अधिक विचार किया जाएगा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "लेखक-परिचय में लिखा है कि प्रेमचंद हिंदी के महान लेखक और कथा-सम्राट के नाम से प्रसिद्ध हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "पाठ में लिखा है कि संध्या तक खेल जारी रहा, लोग पसीने से तर हो गए, पर हार-जीत का निर्णय न हो सका।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

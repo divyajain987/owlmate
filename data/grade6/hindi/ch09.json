@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "यह पद महाकवि सूरदास ने लिखा है। उनकी रचनाओं में श्रीकृष्ण की बाल-लीलाओं का सुंदर वर्णन मिलता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "कवि-परिचय के अनुसार उनकी रचनाएँ ब्रजभाषा में उपलब्ध हैं। उन्होंने अधिकतर जीवन मथुरा और ब्रज क्षेत्र में बिताया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -95,11 +95,11 @@
       "options": [
         {
           "key": "A",
-          "text": "सुदामा की माँ को"
+          "text": "सुदामा की माँ को, जो गाँव में रहती थीं"
         },
         {
           "key": "B",
-          "text": "श्रीकृष्ण की बहन को"
+          "text": "श्रीकृष्ण की बहन को, जो साथ रहती थीं"
         },
         {
           "key": "C",
@@ -107,13 +107,13 @@
         },
         {
           "key": "D",
-          "text": "राधा को"
+          "text": "राधा को, जो वृंदावन में रहती थीं"
         }
       ],
       "correct_answer": "C",
       "explanation": "'जसोदा' यशोदा का ब्रजभाषा रूप है। यशोदा ने श्रीकृष्ण को पाला था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "तीन घंटे का एक पहर होता है। एक दिन में आठ पहर होते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "छींका छत से लटकाया जाता है ताकि उसमें रखी चीज़ें कुत्ते-बिल्ली से बची रहें।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "ग्वाल-बाल श्रीकृष्ण के गोपालक मित्र थे, जिनके साथ वे गाय चराने जाते थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "D",
       "explanation": "मान्यता है कि श्रीकृष्ण गाय चराने जाते समय लाठी और कंबल साथ रखते थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "B",
       "explanation": "पद में श्रीकृष्ण कहते हैं कि सुबह होते ही माँ ने उन्हें गायों के पीछे मधुबन भेज दिया था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "A",
       "explanation": "श्रीकृष्ण कहते हैं कि वे छोटे बालक हैं। उनके हाथ ऊँचे छींके तक कैसे पहुँचेंगे?",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "C",
       "explanation": "वे कहते हैं कि ग्वाल-बाल उनसे बैर रखते हैं, इसलिए ज़बरदस्ती उनके मुँह पर माखन लपेट दिया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "B",
       "explanation": "श्रीकृष्ण भोलेपन से कहते हैं कि माँ बहुत सीधी हैं और ग्वाल-बालों के कहने पर यकीन कर लेती हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "'सूरदास तब बिहँसि जसोदा, लै उर कंठ लगायो' का अर्थ है कि यशोदा हँस पड़ीं और श्रीकृष्ण को हृदय से लगा लिया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "कवि-परिचय में लिखा है कि अपनी उत्कृष्ट रचनाओं के कारण वे महाकवि सूरदास कहलाते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "A",
       "explanation": "एक पहर तीन घंटे का होता है। 24 घंटे में आठ पहर होते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "पद में वे कहते हैं कि सुबह उन्हें गायों के पीछे भेज दिया गया था और चार पहर भटकने के बाद साँझ को घर लौटे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "'माता' का अर्थ जन्म देने वाली, यानी माँ है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

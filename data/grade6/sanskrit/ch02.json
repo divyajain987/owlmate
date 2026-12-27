@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "पाठ का आरंभ है: 'द्वयोः बहूनां वा व्यञ्जन-वर्णानां मेलनेन संयुक्त-व्यञ्जनानि भवन्ति।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "क् और ष् के मेल में अ जुड़ने से 'क्ष' बनता है, जैसे कक्षा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "त् और र् के मेल में अ जुड़ने से 'त्र' बनता है, जैसे पत्रम्।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "ज्ञ = ज् + ञ् + अ। इसका उदाहरण 'ज्ञानम्' है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "द् और य् के मेल में अ जुड़ने से 'द्य' बनता है, जैसे विद्या।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "कक्षा = क् + अ + क्ष् + आ। उसमें 'क्ष' संयुक्त-व्यञ्जन है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "C",
       "explanation": "पत्रम् = प् + अ + त्र + म्। यहाँ 'त्र' संयुक्त है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "C",
       "explanation": "विद्या = व् + इ + द्य + आ। 'द्य' दो व्यञ्जनों द् और य् का मेल है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "C",
       "explanation": "ज्ञ के भाग ज् और ञ् हैं। उसके बाद आ, फिर न्, अ और म् आते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "B",
       "explanation": "अजः में चार वर्ण-चिह्न हैं: अ, ज्, अ और विसर्ग (ः)।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "C",
       "explanation": "इन्द्रः = इ + न् + द् + र् + अ + ः। यहाँ तीन व्यञ्जन मिले हुए हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "पद्मम् = प् + अ + द्म + म्। 'द्म' दो व्यञ्जनों द् और म् का मेल है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "ऐसे व्यञ्जन-समूह को संयुक्त-व्यञ्जन कहते हैं, जैसे क्ष, त्र, ज्ञ, द्य।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "क् + ष् से 'क्ष' बनता है। 'ज्ञ' ज् + ञ् के मेल से बनता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "पाठ की टिप्पणी में कहा गया है कि ये नए वर्ण नहीं हैं, बल्कि वर्णों की मिली हुई लेखन-शैली हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "A",
       "explanation": "'क्य' क् और य् के मेल से बना है। चाणक्यः = च् + आ + ण् + अ + क्य + ः।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

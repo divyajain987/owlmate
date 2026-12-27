@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "श्लोक है 'आलस्यं हि मनुष्याणां शरीरस्थो महान् रिपुः'। आलस्य के कारण कार्य सिद्ध नहीं होते।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -60,15 +60,15 @@
       "options": [
         {
           "key": "A",
-          "text": "आराम"
+          "text": "आराम (विश्राम करना)"
         },
         {
           "key": "B",
-          "text": "विद्या"
+          "text": "विद्या (पढ़ाई-लिखाई)"
         },
         {
           "key": "C",
-          "text": "धन"
+          "text": "धन (रुपए-पैसे)"
         },
         {
           "key": "D",
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "'नास्त्युद्यमसमो बन्धुः कृत्वा यं नावसीदति' — परिश्रम के समान कोई बंधु नहीं, जिसे करके कोई दुःखी नहीं होता।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "रिपु शत्रु का पर्यायवाची शब्द है। भावार्थ में इसी के लिए 'शत्रुः' शब्द आया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "शब्दार्थ में दृढकायः का अर्थ दृढशरीरः यानी दृढ़ शरीर वाला दिया है। कहानी का भिक्षुक भी दृढकाय युवक था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -165,7 +165,7 @@
       "options": [
         {
           "key": "A",
-          "text": "खेत में काम करना"
+          "text": "खेत में जाकर काम करना"
         },
         {
           "key": "B",
@@ -173,17 +173,17 @@
         },
         {
           "key": "C",
-          "text": "यात्रा पर जाना"
+          "text": "यात्रा पर किसी दूर देश जाना"
         },
         {
           "key": "D",
-          "text": "भोजन बनाना"
+          "text": "रसोई में भोजन बनाना"
         }
       ],
       "correct_answer": "B",
       "explanation": "शब्दार्थ के अनुसार भिक्षाटनम् का अर्थ भिक्षार्थं भ्रमणम् यानी भिक्षा के लिए घूमना है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "'निराकृतवान्' का अर्थ 'न स्वीकृतवान्' यानी अस्वीकार किया है। भिक्षुक ने धनिक का प्रस्ताव अस्वीकार किया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "A",
       "explanation": "दुर्बलम् का अर्थ बलहीनम् यानी निर्बल है। धनिक ने भिक्षुक से पूछा कि तुम अपने को दुर्बल क्यों मानते हो।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "B",
       "explanation": "धनिक ने पहले कहा 'तुभ्यं सहस्रं रूप्यकाणि यच्छामि। त्वं मह्यं तव पादौ यच्छ।' यानी एक हज़ार रूपये दूँगा, तुम अपने पैर दे दो।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "D",
       "explanation": "भिक्षुक के पैर न देने पर धनिक ने कहा 'पञ्चसहस्रं रूप्यकाणि स्वीकुरु। मह्यं तव हस्तौ यच्छ।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "A",
       "explanation": "भिक्षुक ने कहा 'विना पादौ कथं वा चलामि?' और 'हस्ताभ्यां विना अहं कथं भिक्षां स्वीकरोमि?' यानी बिना हाथ-पैर के वह चल या ले नहीं सकता था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "A",
       "explanation": "पाठ के अनुसार 'भिक्षाटनं त्यक्त्वा परिश्रमेण धनार्जनं कृत्वा सगौरवं जीवनयापनम् आरब्धवान्'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -420,7 +420,7 @@
       "correct_answer": "A",
       "explanation": "पाठ में लिखा है कि वह उन्नत और दृढकाय युवक था, फिर भी भिक्षाटन करता था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -447,7 +447,7 @@
       "correct_answer": "A",
       "explanation": "धनिक ने कहा 'तव समीपे एव सहस्राधिकमूल्यानि वस्तूनि सन्ति'। यानी तुम्हारे अपने अंग बहुत मूल्यवान हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -474,7 +474,7 @@
       "correct_answer": "A",
       "explanation": "'नास्त्युद्यमसमो बन्धुः' यानी उद्यम के समान कोई बंधु नहीं है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -501,7 +501,7 @@
       "correct_answer": "B",
       "explanation": "माँ ने कहा कि छुट्टी विद्यालय की है, स्वाध्याय की नहीं, और बच्चे से उठकर परिश्रम करने को कहा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

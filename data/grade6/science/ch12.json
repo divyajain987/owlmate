@@ -4,11 +4,11 @@
     "subject": "science",
     "chapter_no": 12,
     "chapter_title": "Beyond Earth",
-    "textbook": "Curiosity, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 23,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "The eight planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "Iron-rich dust gives the surface of Mars a reddish colour.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "Jupiter is so large that more than a thousand Earths could fit inside it.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "A satellite goes around a planet. The Moon goes around the Earth.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "A star makes its own light and heat. The Sun is the star at the centre of our solar system.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "D",
       "explanation": "Chandrayaan-3's lander touched down on 23 August 2023.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "B",
       "explanation": "The Moon reflects the light of the Sun.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,517 @@
       "correct_answer": "A",
       "explanation": "Stars are so far away that their light flickers as it passes through our air. Planets are closer and look steadier.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Sky",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Groups of stars forming patterns were called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "comets that travel around the Sun"
+        },
+        {
+          "key": "B",
+          "text": "planets that go around the Sun"
+        },
+        {
+          "key": "C",
+          "text": "galaxies that hold billions of stars"
+        },
+        {
+          "key": "D",
+          "text": "constellations"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Today the term refers to defined regions of the sky that often include these patterns.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Sky",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the brightest star in the night sky?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rohini"
+        },
+        {
+          "key": "B",
+          "text": "the Pole Star"
+        },
+        {
+          "key": "C",
+          "text": "Aldebaran"
+        },
+        {
+          "key": "D",
+          "text": "Sirius"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sirius is in the constellation Canis Major and is close to Orion.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Sky",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In India, the Big Dipper is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dhruva tara"
+        },
+        {
+          "key": "B",
+          "text": "Saptarishi"
+        },
+        {
+          "key": "C",
+          "text": "Rohini"
+        },
+        {
+          "key": "D",
+          "text": "Orion"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Pole Star is known as Dhruva tara and helps to find North.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Sky",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Pole Star helps us find which direction?",
+      "options": [
+        {
+          "key": "A",
+          "text": "East"
+        },
+        {
+          "key": "B",
+          "text": "South"
+        },
+        {
+          "key": "C",
+          "text": "West"
+        },
+        {
+          "key": "D",
+          "text": "North"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It helps to locate the North direction in the northern hemisphere.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Sky",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why can more stars be seen from villages than from big cities?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stars shine only over the villages."
+        },
+        {
+          "key": "B",
+          "text": "There is less light pollution in villages."
+        },
+        {
+          "key": "C",
+          "text": "Big cities have no sky at all."
+        },
+        {
+          "key": "D",
+          "text": "Villages are closer to the stars than cities."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "In big cities the sky is rarely clear and few stars are seen.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The Sun is a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "moon"
+        },
+        {
+          "key": "B",
+          "text": "planet"
+        },
+        {
+          "key": "C",
+          "text": "star"
+        },
+        {
+          "key": "D",
+          "text": "comet"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It is an extremely hot spherical ball of gases that gives us heat and light.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The distance between the Sun and the Earth is about ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1500 km"
+        },
+        {
+          "key": "B",
+          "text": "150 million km"
+        },
+        {
+          "key": "C",
+          "text": "15 000 km"
+        },
+        {
+          "key": "D",
+          "text": "150 km"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The book says about 150 million km.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-108",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Sun looks small in the sky because ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "it is behind the Moon"
+        },
+        {
+          "key": "B",
+          "text": "it is cold"
+        },
+        {
+          "key": "C",
+          "text": "it is smaller than the Earth"
+        },
+        {
+          "key": "D",
+          "text": "it is very far from the Earth"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Sun is about 100 times bigger than the Earth in diameter, but very far away.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-109",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "One full rotation of the Earth takes about ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12 hours, which makes half a day"
+        },
+        {
+          "key": "B",
+          "text": "one month, which is a long time"
+        },
+        {
+          "key": "C",
+          "text": "365 days, which makes a year"
+        },
+        {
+          "key": "D",
+          "text": "24 hours, which is a day"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Rotation about the axis makes day and night. The movement around the Sun is revolution.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-110",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The movement of an object around the Sun is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "revolution"
+        },
+        {
+          "key": "B",
+          "text": "evaporation"
+        },
+        {
+          "key": "C",
+          "text": "reflection"
+        },
+        {
+          "key": "D",
+          "text": "rotation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Earth revolves around the Sun and also rotates about its axis.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-111",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which planet is called the Red Planet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Venus"
+        },
+        {
+          "key": "B",
+          "text": "Mars"
+        },
+        {
+          "key": "C",
+          "text": "Neptune"
+        },
+        {
+          "key": "D",
+          "text": "Earth"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Mars appears red because its soil is reddish in colour.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-112",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is the Earth called the Blue Planet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Its soil is blue in colour."
+        },
+        {
+          "key": "B",
+          "text": "It has no clouds in its sky."
+        },
+        {
+          "key": "C",
+          "text": "It is the closest planet to the Sun."
+        },
+        {
+          "key": "D",
+          "text": "Water covers a large part of its surface."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Large areas of water make it look blue from space.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-113",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Venus is called the Morning or Evening Star, but is it really a star?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, it is a comet with a long tail."
+        },
+        {
+          "key": "B",
+          "text": "No, it is a planet shining brightly at dawn and dusk."
+        },
+        {
+          "key": "C",
+          "text": "Yes, it is the nearest star to the Earth."
+        },
+        {
+          "key": "D",
+          "text": "Yes, it is a smaller sun far away."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The book says it is called so even though it is not a star.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Proxima Centauri is the nearest star to us after the Sun.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It lies at a distance of about 269 000 au.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The Earth is a planet because it revolves around the Sun.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A planet is a large, nearly spherical object that revolves around the Sun.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

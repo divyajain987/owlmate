@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "यह पाठ प्रसिद्ध वैज्ञानिक जगदीशचंद्र बसु ने लिखा है। उन्होंने पेड़-पौधों के जीवन पर बहुत काम किया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "पाठ मूल रूप से बांग्ला में लिखा गया था। शंकर सेन ने इसका हिंदी में अनुवाद किया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "लेखक-परिचय में लिखा है कि उन्होंने सर्वप्रथम रेडियो तरंगों के द्वारा संचार स्थापित करके बड़ी वैज्ञानिक खोज की थी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "अंकुर का नीचे वाला भाग जड़ है और ऊपर वाला भाग तना कहलाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "प्रयोग से पता चला कि पौधे को सब भेद मालूम हैं। जड़ नीचे की ओर और तना ऊपर की ओर ही बढ़ता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -212,13 +212,13 @@
         },
         {
           "key": "D",
-          "text": "छोटे जानवरों और कीड़ों को खाकर"
+          "text": "छोटे जानवरों और कीड़ों को पकड़कर खाकर"
         }
       ],
       "correct_answer": "C",
       "explanation": "पेड़-पौधों के दाँत नहीं होते, इसलिए वे केवल तरल द्रव्य या वायु से भोजन ग्रहण करते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "A",
       "explanation": "सूक्ष्मदर्शी से अत्यंत सूक्ष्म पदार्थ स्पष्ट देखे जा सकते हैं। पत्तों में अनगिनत मुँह और उनके होंठ दिखाई देते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "C",
       "explanation": "प्रश्वास के साथ जो विषाक्त वायु बाहर निकलती है, उसे पाठ में 'अंगारक' वायु कहा गया है। पेड़ उसे ग्रहण करके शुद्ध कर देते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "D",
       "explanation": "पेड़-पौधे सूर्य की ऊर्जा से अंगारक वायु से भोजन बनाते हैं। हम और अन्य जंतु अनाज और सब्ज़ी खाकर इसी प्रकाश की खुराक पाते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "C",
       "explanation": "पाठ के अनुसार पराग-कण के बिना बीज पक नहीं सकता। मधुमक्खियों के आने से पेड़ का भी उपकार होता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "D",
       "explanation": "लेखक कहते हैं कि सब पेड़ मरने से पहले संतान छोड़ जाने के लिए व्यग्र हैं। बीज ही उनकी संतान हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "A",
       "explanation": "लेखक ने पेड़ को माता-पिता की तरह दिखाया है, जो संतान के लिए अपना सब कुछ दे देते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "यह प्रकृति का आश्चर्य है कि जड़ नीचे जाती है और तना ऊपर उठता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "पेड़-पौधों के दाँत नहीं होते। वे केवल तरल पदार्थ और वायु से भोजन ग्रहण करते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "लेखक-परिचय के अनुसार उन्होंने दिखाया कि पौधे भी अपने परिवेश के प्रति जागरूक होते हैं और जीवित प्राणी की तरह व्यवहार करते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "A",
       "explanation": "पाठ में कहा गया है कि रंग-बिरंगे फूल मानो निशान लगाते हैं, जिससे मधुमक्खियाँ और तितलियाँ दूर से पहचान लें।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

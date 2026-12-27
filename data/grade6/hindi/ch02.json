@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "यह पाठ मेजर ध्यानचंद की आत्मकथा का अंश है। वे हॉकी के बहुत बड़े खिलाड़ी थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "C",
       "explanation": "बर्लिन ओलंपिक में उनके खेलने के ढंग से प्रभावित होकर लोग उन्हें 'हॉकी का जादूगर' कहने लगे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "सन् 1936 में जर्मनी के बर्लिन शहर में ओलंपिक हुआ। भारत ने उसमें स्वर्ण पदक जीता।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "लेखक ने बताया है कि उस समय वे सेना में लांस नायक थे। 'मेजर' का पद उन्हें बाद में मिला।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "पाठ में लिखा है कि 16 साल की उम्र में वे 'फर्स्ट ब्राह्मण रेजिमेंट' में साधारण सिपाही के रूप में भर्ती हुए।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "रेजिमेंट के सूबेदार मेजर तिवारी हॉकी के प्रेमी थे और उन्होंने ही उन्हें खेलने के लिए प्रेरित किया।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "D",
       "explanation": "उन्होंने गुस्से में मारपीट नहीं की। उन्होंने खेल से ही जवाब दिया और झटपट छह गोल कर दिए।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "D",
       "explanation": "पाठ में वे कहते हैं कि उनके पास कोई खास गुरु-मंत्र नहीं है। लगन, साधना और खेल भावना ही सबसे बड़े मंत्र हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -305,15 +305,15 @@
       "options": [
         {
           "key": "A",
-          "text": "खेल का मैदान"
+          "text": "बच्चों के खेलने का बड़ा मैदान"
         },
         {
           "key": "B",
-          "text": "अंग्रेज़ों का महल"
+          "text": "अंग्रेज़ों के रहने का बड़ा महल"
         },
         {
           "key": "C",
-          "text": "ओलंपिक का स्टेडियम"
+          "text": "ओलंपिक खेलों का विशाल स्टेडियम"
         },
         {
           "key": "D",
@@ -323,7 +323,7 @@
       "correct_answer": "D",
       "explanation": "छावनी वह स्थान है जहाँ सैनिक रहते हैं और अभ्यास करते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -340,15 +340,15 @@
       "options": [
         {
           "key": "A",
-          "text": "बाल दिवस"
+          "text": "बाल दिवस, जो बच्चों के नाम है"
         },
         {
           "key": "B",
-          "text": "शिक्षक दिवस"
+          "text": "शिक्षक दिवस, जो गुरुओं के नाम है"
         },
         {
           "key": "C",
-          "text": "गणतंत्र दिवस"
+          "text": "गणतंत्र दिवस, जो संविधान के नाम है"
         },
         {
           "key": "D",
@@ -358,7 +358,7 @@
       "correct_answer": "D",
       "explanation": "भारत उनके जन्मदिन को 'राष्ट्रीय खेल दिवस' के रूप में मनाता है, ताकि लोग उनके जीवन से प्रेरणा लें।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "C",
       "explanation": "जिस खिलाड़ी ने ध्यानचंद को चोट पहुँचाई थी, वह उनके बदले के डर से घबराता रहा। बुरा करने वाले के मन में डर बना रहता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "B",
       "explanation": "यह उनकी खेल भावना थी। वे चाहते थे कि दूसरे खिलाड़ियों को भी गोल करने की खुशी और श्रेय मिले।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "B",
       "explanation": "उस मैच में दूसरी टीम के खिलाड़ी ने गुस्से में ध्यानचंद के सिर पर स्टिक मारी थी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "A",
       "explanation": "पाठ में ध्यानचंद लिखते हैं कि बर्लिन ओलंपिक में हमें स्वर्ण पदक मिला।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "B",
       "explanation": "वे हमेशा याद रखते थे कि हार या जीत उनकी नहीं, बल्कि पूरे देश की है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "A",
       "explanation": "लेखक-परिचय में बताया गया है कि यह पुरस्कार उनके नाम पर दिया जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

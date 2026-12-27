@@ -4,11 +4,11 @@
     "subject": "social-science",
     "chapter_no": 4,
     "chapter_title": "Timeline and Sources of History",
-    "textbook": "Exploring Society: India and Beyond (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
+    "total_questions": 21,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "Archaeologists study artefacts, buildings and remains from the past.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "Inscriptions, such as Ashoka's edicts, last a long time and tell us about rulers and events.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "Manuscripts are handwritten books or documents. Coins, tools and pots are archaeological sources.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "BCE counts years backwards before year 1. CE counts forwards from year 1.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "A decade is 10 years, a century 100 years and a millennium 1000 years.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "The 20th century covers the years 1901 to 2000.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "It helps us see what happened first and what came after.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,447 @@
       "correct_answer": "B",
       "explanation": "Oral traditions, songs and folk stories help historians understand how people lived and what they remembered.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "BCE and CE stand for ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Before Christmas and Christmas"
+        },
+        {
+          "key": "B",
+          "text": "Big Calendar Era and Calendar Era"
+        },
+        {
+          "key": "C",
+          "text": "Before Common Era and Common Era"
+        },
+        {
+          "key": "D",
+          "text": "Before Counting and Counting Era"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "CE is used instead of AD and BCE instead of BC across the world today.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which event gives the starting point for counting years in the Common Era, by convention?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the conventional birth year of Jesus"
+        },
+        {
+          "key": "B",
+          "text": "the beginning of the Indus civilisation"
+        },
+        {
+          "key": "C",
+          "text": "the birth of the Buddha, about 560 BCE"
+        },
+        {
+          "key": "D",
+          "text": "the time of the Mahabharata war"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Years are counted forward from this point and backward before it.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-103",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Gregorian calendar has ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "13 months and 400 days in each year"
+        },
+        {
+          "key": "B",
+          "text": "10 months and 300 days in each year"
+        },
+        {
+          "key": "C",
+          "text": "12 months adding up to 365 days, and a leap year every four years"
+        },
+        {
+          "key": "D",
+          "text": "12 months and always 360 days"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "This calendar is used the world over.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-104",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A period of ten years is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "era"
+        },
+        {
+          "key": "B",
+          "text": "millennium"
+        },
+        {
+          "key": "C",
+          "text": "decade"
+        },
+        {
+          "key": "D",
+          "text": "century"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A century is 100 years and a millennium is 1,000 years.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-105",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which years does the 3rd century BCE include?",
+      "options": [
+        {
+          "key": "A",
+          "text": "301 BCE to 400 BCE"
+        },
+        {
+          "key": "B",
+          "text": "200 BCE to 101 BCE"
+        },
+        {
+          "key": "C",
+          "text": "100 BCE to 1 BCE"
+        },
+        {
+          "key": "D",
+          "text": "300 BCE to 201 BCE"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Specific centuries are counted every 100 years from the year 1 CE, backwards for BCE.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-106",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a pañchāṅga?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a map showing the villages of a region"
+        },
+        {
+          "key": "B",
+          "text": "a type of coin used by ancient kings"
+        },
+        {
+          "key": "C",
+          "text": "a list of the kings of a kingdom"
+        },
+        {
+          "key": "D",
+          "text": "a book of tables listing days with astronomical data such as eclipses and sunrise times"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It can precisely predict events like solar and lunar eclipses.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-107",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does a timeline help us to understand?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the height of the mountains of the world"
+        },
+        {
+          "key": "B",
+          "text": "the names of the rivers in a country"
+        },
+        {
+          "key": "C",
+          "text": "the order in which historical events took place"
+        },
+        {
+          "key": "D",
+          "text": "the weather in each month of a year"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The birth of the Buddha, about 560 BCE, is one example placed on a timeline.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-108",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who is a historian?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a person who sells old coins in a market"
+        },
+        {
+          "key": "B",
+          "text": "a person who makes maps of a region"
+        },
+        {
+          "key": "C",
+          "text": "a person who studies and writes about the past"
+        },
+        {
+          "key": "D",
+          "text": "a person who builds roads and bridges"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Historians gather information from as many sources as they can find.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-109",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a source for studying recent history (the last two or three centuries)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "rock shelters"
+        },
+        {
+          "key": "B",
+          "text": "stone tools"
+        },
+        {
+          "key": "C",
+          "text": "newspapers"
+        },
+        {
+          "key": "D",
+          "text": "cave paintings"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Electronic media can also be consulted for the last few decades.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-110",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Early humans mostly relied on ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hunting and gathering food"
+        },
+        {
+          "key": "B",
+          "text": "farming with tractors"
+        },
+        {
+          "key": "C",
+          "text": "buying food"
+        },
+        {
+          "key": "D",
+          "text": "trading in shops"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "They constantly looked for shelter and food and lived in bands or groups.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-111",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is an 'Ice Age'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a time before the Earth had come into being"
+        },
+        {
+          "key": "B",
+          "text": "a time when there were no animals at all"
+        },
+        {
+          "key": "C",
+          "text": "a period of heavy rains that lasted a year"
+        },
+        {
+          "key": "D",
+          "text": "a period when much of the Earth was covered with ice"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Earth's climate has gone through many changes over long ages.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-tf-101",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A century has 100 years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A millennium has 1,000 years.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-tf-102",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Museums help us understand history by preserving objects like coins and statues.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Such museums preserve objects from the past.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

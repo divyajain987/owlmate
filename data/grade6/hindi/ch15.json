@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "'मोहन स्कूल गया। वह पढ़ता है।' यहाँ 'वह' मोहन की जगह आया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "'वह' किसी संज्ञा के स्थान पर आता है। 'सुंदर' विशेषण, 'किताब' संज्ञा और 'दौड़ना' क्रिया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "बोलने वाले के लिए प्रयुक्त सर्वनाम (मैं, हम) उत्तम पुरुष कहलाते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "सुनने वाले के लिए प्रयुक्त सर्वनाम (तुम, आप) मध्यम पुरुष कहलाते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "जो सर्वनाम प्रश्न पूछने के लिए आता है, वह प्रश्नवाचक है: कौन, क्या, कब।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "'आप', 'खुद', 'स्वयं' जैसे शब्द कर्ता पर ज़ोर देते हैं, इसलिए निजवाचक सर्वनाम हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "'हम' एक से अधिक लोगों (मैं और दूसरे) के लिए आता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'कोई' किसी अनिश्चित व्यक्ति के लिए आता है, इसलिए यह अनिश्चयवाचक सर्वनाम है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

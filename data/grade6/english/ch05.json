@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "An adverb tells more about a verb. 'Sweetly' tells how she sings.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "A preposition shows where something is in relation to something else.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "'Early' tells when the train arrived.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "We use 'in' with years and months, and 'on' with days and dates.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "We use 'on' with days of the week.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -200,7 +200,7 @@
       "options": [
         {
           "key": "A",
-          "text": "only a pronoun"
+          "text": "only a pronoun or a noun in the sentence"
         },
         {
           "key": "B",
@@ -208,17 +208,17 @@
         },
         {
           "key": "C",
-          "text": "only a noun"
+          "text": "only a preposition that follows it"
         },
         {
           "key": "D",
-          "text": "only a preposition"
+          "text": "only an article placed before a noun"
         }
       ],
       "correct_answer": "B",
       "explanation": "For example: 'runs fast' (verb), 'very tall' (adjective), 'quite slowly' (adverb).",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "In, on, under, between and behind are all prepositions.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'Quickly' is an adverb, because it tells how something is done.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

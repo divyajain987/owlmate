@@ -43,7 +43,7 @@
       "correct_answer": "D",
       "explanation": "'बालकः पठति' में बालकः कर्ता है और प्रथमा विभक्ति में है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "'बालकः फलं खादति' में 'फलम्' कर्म है और द्वितीया विभक्ति में है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "'बालकस्य पुस्तकम्' यानी बालक की पुस्तक, यहाँ षष्ठी है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "C",
       "explanation": "'गृहे' यानी घर में, यहाँ सप्तमी है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "B",
       "explanation": "प्रथमा से सप्तमी तक सात विभक्तियाँ हैं। आठवीं सम्बोधन है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "बालकः (एक बालक) प्रथमा एकवचन है। बालकौ द्विवचन और बालकाः बहुवचन है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "बालकाः का अर्थ है बहुत से बालक।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'बालकौ' द्विवचन है, यानी दो बालक।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

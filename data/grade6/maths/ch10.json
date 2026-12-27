@@ -5,8 +5,8 @@
     "chapter_no": 10,
     "chapter_title": "The Other Side of Zero",
     "textbook": "Ganita Prakash, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 79,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "Negative integers are less than zero and are written with a minus sign.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "On the number line, the number furthest to the left is the smallest, and that is −7.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "A",
       "explanation": "Start at 5 on the number line and move 3 steps left. You land on 2.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "Start at −4 and move 2 more steps to the left: −6.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "9 and −9 are opposites. They are equally far from zero.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "D",
       "explanation": "−3 + 5 = 2, so it is 2°C.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "Positive numbers are greater than zero and negative numbers are less than zero. Zero is neither.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,2048 @@
       "correct_answer": "B",
       "explanation": "Numbers to the left of zero are negative. Positive numbers are to the right.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-math-ch10-mcq-803006",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Counting integers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "How many integers are there between (−19) and 16?",
+      "explanation": "The integers are −18, −17, …, −1 (18 numbers), 0 (1 number) and 1, 2, …, 15 (15 numbers): 18 + 1 + 15 = 34.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "36"
+        },
+        {
+          "key": "B",
+          "text": "35"
+        },
+        {
+          "key": "C",
+          "text": "34"
+        },
+        {
+          "key": "D",
+          "text": "37"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch10-mcq-803007",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "The statement \"The sum of two integers is greater than both the integers\" is",
+      "explanation": "If both integers are positive, adding either one increases the other, so the sum is greater than both. If one is zero or negative, the sum is not greater than the other number. For example (−2) + (−3) = −5 is smaller than both.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "always true"
+        },
+        {
+          "key": "B",
+          "text": "never true"
+        },
+        {
+          "key": "C",
+          "text": "true only when both the integers are positive"
+        },
+        {
+          "key": "D",
+          "text": "true for negative integers"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch10-short-803009",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Write all negative integers whose absolute value is less than 5.",
+      "explanation": "Absolute value is the distance from zero. The negative integers within 5 of zero are −1, −2, −3 and −4.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−1, −2, −3, −4"
+    },
+    {
+      "id": "g6-math-ch10-short-803010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "In a competition, Megha scored +15 points in the first round, −8 in the second round and +9 in the third round. Find her total score in the competition.",
+      "explanation": "15 + (−8) + 9 = 15 − 8 + 9 = 16.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "16"
+    },
+    {
+      "id": "g6-math-ch10-short-803023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Subtracting integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Subtract 15 from (−15). Also subtract (−15) from 15. Which difference is greater?",
+      "explanation": "(−15) − 15 = −30. 15 − (−15) = 15 + 15 = 30. 30 is greater than −30.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−30 and 30; 30 is greater",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-803030",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Add the sum of 924 and (−492) to the sum of (−1234) and 156.",
+      "explanation": "(924 + (−492)) + ((−1234) + 156) = 432 + (−1078) = −646.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−646",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-803031",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding and subtracting integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find: 14 + (−99) + (−101) + 96 − (−14)",
+      "explanation": "14 − 99 − 101 + 96 + 14 = (14 + 96 + 14) − (99 + 101) = 124 − 200 = −76.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-exam-2025-26",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−76",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-810004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Write all integers between −5 and 2.",
+      "explanation": "The integers strictly between −5 and 2 are −4, −3, −2, −1, 0 and 1.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−4, −3, −2, −1, 0, 1"
+    },
+    {
+      "id": "g6-math-ch10-short-810014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: (−12) + (−22) + (38) − (−63)",
+      "explanation": "−12 − 22 + 38 + 63 = (38 + 63) − (12 + 22) = 101 − 34 = 67.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "67",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-810015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The sum of two integers is −94. If one integer is −113, find the other integer.",
+      "explanation": "Other integer = −94 − (−113) = −94 + 113 = 19.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "19"
+    },
+    {
+      "id": "g6-math-ch10-short-810016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Number line",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Using a number line, find an integer which is (a) 7 more than −3 (b) 8 less than −6.",
+      "explanation": "(a) Start at −3 and move 7 steps right: 4. (b) Start at −6 and move 8 steps left: −14.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(a) 4 (b) −14",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-811002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Write the following integers in the increasing order: −3, 0, −6, 5, −4, 6, 3, −8",
+      "explanation": "Negative numbers with larger absolute value are smaller: −8 < −6 < −4 < −3, then 0, then 3 < 5 < 6.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−8, −6, −4, −3, 0, 3, 5, 6"
+    },
+    {
+      "id": "g6-math-ch10-short-811011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the sum using a number line: (−5) + (−7)",
+      "explanation": "Start at −5 and move 7 steps to the left: you reach −12.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−12"
+    },
+    {
+      "id": "g6-math-ch10-short-811012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The sum of two integers is −24. If one integer is −58, find the other integer.",
+      "explanation": "Other integer = −24 − (−58) = −24 + 58 = 34.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "34"
+    },
+    {
+      "id": "g6-math-ch10-short-811013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: (−12) + (−21) + (40) − (−65)",
+      "explanation": "−12 − 21 + 40 + 65 = (40 + 65) − (12 + 21) = 105 − 33 = 72.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "72"
+    },
+    {
+      "id": "g6-math-ch10-short-811014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "On a particular day, the temperature of Delhi at 10 am was 13°C but by midnight it fell down to 6°C. The temperature of Chennai at 10 am on the same day was 18°C, but fell down to 10°C by midnight. Which fall is greater?",
+      "explanation": "Delhi's fall = 13 − 6 = 7°C. Chennai's fall = 18 − 10 = 8°C. 8 > 7, so Chennai's temperature fell more.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Chennai's fall (8°C) is greater than Delhi's (7°C)",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-811015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Write 4 integers which are less than −27 and greater than −52.",
+      "explanation": "Any integers from −51 to −28 work, because they are greater than −52 and less than −27.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-annual-exam-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example −28, −30, −40, −51"
+    },
+    {
+      "id": "g6-math-ch10-mcq-812002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The smallest integer lying between −13 and −7 is",
+      "explanation": "The integers strictly between −13 and −7 are −12, −11, −10, −9 and −8. The smallest of these is −12.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "−12"
+        },
+        {
+          "key": "B",
+          "text": "−7"
+        },
+        {
+          "key": "C",
+          "text": "−13"
+        },
+        {
+          "key": "D",
+          "text": "−8"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch10-short-812011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Meera has 4 integer cards on which −8, 15, −27 and −2 are written. What is the sum of these integers?",
+      "explanation": "−8 + 15 − 27 − 2 = 15 − (8 + 27 + 2) = 15 − 37 = −22.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−22"
+    },
+    {
+      "id": "g6-math-ch10-short-812033",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "The sum of 2 integers is 78. If one of them is −25, find the other.",
+      "explanation": "Other = 78 − (−25) = 78 + 25 = 103.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "103"
+    },
+    {
+      "id": "g6-math-ch10-short-812034",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Subtracting integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Subtract the sum of −245 and 157 from −45.",
+      "explanation": "Sum of −245 and 157 = −88. Then −45 − (−88) = −45 + 88 = 43.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "43"
+    },
+    {
+      "id": "g6-math-ch10-short-812035",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Absolute value",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Evaluate: (−25) − |8 − 12|",
+      "explanation": "|8 − 12| = |−4| = 4. So (−25) − 4 = −29.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−29"
+    },
+    {
+      "id": "g6-math-ch10-mcq-813002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Absolute value",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The value of 25 − |−8| is",
+      "explanation": "|−8| = 8, so 25 − 8 = 17.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "21"
+        },
+        {
+          "key": "B",
+          "text": "17"
+        },
+        {
+          "key": "C",
+          "text": "−17"
+        },
+        {
+          "key": "D",
+          "text": "−21"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch10-short-813010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "If the sum of 2 integers is −256 and one integer is −68, find the other integer.",
+      "explanation": "Other integer = −256 − (−68) = −256 + 68 = −188.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−188"
+    },
+    {
+      "id": "g6-math-ch10-short-813030",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Subtract the sum of (−103) and (−127) from the sum of (25) and (−225).",
+      "explanation": "Sum of 25 and (−225) = −200. Sum of (−103) and (−127) = −230. Then −200 − (−230) = −200 + 230 = 30.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "30",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-mcq-821010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Assertion (A): The successor of −99 is −98. Reason (R): The successor of a number is one less than the number. Choose the correct answer.",
+      "explanation": "The successor of a number is the number plus 1, so the successor of −99 is −98: A is true. R says one less, which is wrong, so R is false.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "key": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch10-short-821014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Simplify: 23 + (−17) − (−51) + 16",
+      "explanation": "23 − 17 + 51 + 16 = 6 + 51 + 16 = 73.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "73",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-mcq-822010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A Mumbai–Delhi flight reaches a maximum height of 38000 m above the ground (the surface of a lake is taken as ground level). The maximum height of the flight from the ground can be represented by",
+      "explanation": "A height above the ground level is a positive integer: +38000 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "+38000 m"
+        },
+        {
+          "key": "B",
+          "text": "−38000 m"
+        },
+        {
+          "key": "C",
+          "text": "±38000 m"
+        },
+        {
+          "key": "D",
+          "text": "none of these"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    {
+      "id": "g6-math-ch10-short-822011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The depth of Lake Pichola in Udaipur varies from a minimum of 4.32 m to a maximum of 8.5 m below the surface. Find the difference of the maximum and the minimum depths.",
+      "explanation": "Difference = 8.5 − 4.32 = 4.18 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4.18 m"
+    },
+    {
+      "id": "g6-math-ch10-short-822012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How many integers lie between −53 and 23?",
+      "explanation": "The integers from −52 to −1 are 52 numbers, then 0, then 1 to 22 are 22 numbers: 52 + 1 + 22 = 75.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "75"
+    },
+    {
+      "id": "g6-math-ch10-short-822013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "On a flight, the temperature outside the plane is −53°C and the temperature inside the plane is 23°C. Find the difference between the outside and inside temperatures of the plane.",
+      "explanation": "Difference = 23 − (−53) = 23 + 53 = 76°C.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "76°C"
+    },
+    {
+      "id": "g6-math-ch10-mcq-822014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The minimum depth of Pichola Lake is 4.32 m below the surface (taken as ground level). It can be represented by",
+      "explanation": "A depth below ground level is shown by a negative number: −4.32 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-2-exam-mar-2024-part-2",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "+4.32 m"
+        },
+        {
+          "key": "B",
+          "text": "−4.32 m"
+        },
+        {
+          "key": "C",
+          "text": "± 4.32 m"
+        },
+        {
+          "key": "D",
+          "text": "none of these"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch10-short-833017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Ronny is in a helicopter, 200 feet above sea level, and Daniel is in a submarine, 150 feet below sea level. If sea level is considered to be zero, represent the two positions using integers with the appropriate signs.",
+      "explanation": "Above sea level is positive and below is negative: Ronny is at +200 and Daniel is at −150.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Ronny +200 ft; Daniel −150 ft"
+    },
+    {
+      "id": "g6-math-ch10-short-833018",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Ronny is in a helicopter 200 feet above sea level and Daniel is in a submarine 150 feet below sea level. Find the distance between Ronny and Daniel.",
+      "explanation": "Distance = 200 − (−150) = 200 + 150 = 350 feet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "350 feet"
+    },
+    {
+      "id": "g6-math-ch10-short-833019",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a mall, 0 is the ground floor, the two-wheeler parking area is at −1 (basement level 1) and the car parking area is at −2 (basement level 2). Ahmed enters the lift at floor 3 and exits at the two-wheeler parking area. How many floors did the lift go down?",
+      "explanation": "From floor 3 to floor −1 is 3 − (−1) = 4 floors down.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4 floors"
+    },
+    {
+      "id": "g6-math-ch10-short-833020",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a mall, 0 is the ground floor and the car parking area is at −2. Meera entered the lift at the car parking floor and pressed '6'. How many floors up does she go?",
+      "explanation": "From −2 to 6 is 6 − (−2) = 8 floors up.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "8 floors"
+    },
+    {
+      "id": "g6-math-ch10-short-833021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Comparing integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Arrange in descending order: −2, 7, 5, −1, 0, −4",
+      "explanation": "Positive numbers are greater than zero and negatives are smaller. In descending order: 7, 5, 0, −1, −2, −4.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "7, 5, 0, −1, −2, −4"
+    },
+    {
+      "id": "g6-math-ch10-mcq-833023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The smallest negative integer is",
+      "explanation": "Negative integers go on forever (−1, −2, −3, …) with no smallest one, so it cannot be determined.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "−9999"
+        },
+        {
+          "key": "B",
+          "text": "−1"
+        },
+        {
+          "key": "C",
+          "text": "−100"
+        },
+        {
+          "key": "D",
+          "text": "cannot be determined"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch10-mcq-833025",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The temperature on a certain morning is −11°C at 5 a.m. If the temperature rises 3 degrees at 6 a.m., drops 5 degrees at 8 a.m. and again rises 3 degrees at 9 a.m., what is the temperature at 9 a.m.?",
+      "explanation": "−11 + 3 = −8, then −8 − 5 = −13, then −13 + 3 = −10°C.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "−9°C"
+        },
+        {
+          "key": "B",
+          "text": "−1°C"
+        },
+        {
+          "key": "C",
+          "text": "−10°C"
+        },
+        {
+          "key": "D",
+          "text": "0°C"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch10-short-833036",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Subtract the sum of (−530) and (+139) from the sum of (−210) and (−200).",
+      "explanation": "Sum of (−530) and 139 = −391. Sum of (−210) and (−200) = −410. Then −410 − (−391) = −410 + 391 = −19.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−19",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-833037",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Absolute value",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Find the value of (−6) + 7 + |−6|.",
+      "explanation": "|−6| = 6. So −6 + 7 + 6 = 7.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-cyclic-test-1-oct-2021-and-term-1-oct-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "7",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-834004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The faces of two dice are marked +1 to +6 and −1 to −6 respectively. Two players throw the pair of dice 4 times and the numbers on both dice are added to find the score. Player 1's throws: (+4, −3), (+2, −6), (+1, −1), (+2, −5). Player 2's throws: (+3, −6), (+4, −4), (+5, −1), (+6, −2). Find the total score of each player. Who scored the maximum?",
+      "explanation": "Player 1: 1 + (−4) + 0 + (−3) = −6. Player 2: (−3) + 0 + 4 + 4 = 5. Since 5 > −6, Player 2 wins.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "Player 1: −6; Player 2: 5; Player 2 scored the maximum",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-834005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "analyse",
+      "stem": "The faces of two dice are marked +1 to +6 and −1 to −6 respectively. What is the maximum score a player can get in a single throw, when both dice are thrown together?",
+      "explanation": "The largest number on the first die is +6 and the largest on the second is −1 (the smallest in size). So the maximum is 6 + (−1) = 5.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "5"
+    },
+    {
+      "id": "g6-math-ch10-mcq-834024",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Absolute value",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The value of −|9 − 7| is",
+      "explanation": "9 − 7 = 2 and |2| = 2. The minus sign in front makes it −2.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "−2"
+        },
+        {
+          "key": "C",
+          "text": "|−2|"
+        },
+        {
+          "key": "D",
+          "text": "none of these"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch10-short-834030",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Indicate the following using integers: withdrawal of ₹2500 from a bank.",
+      "explanation": "A withdrawal reduces the balance, so it is shown by a negative integer: −2500.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-sep-2023-and-2024-and-geometry-ws",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−2500"
+    },
+    {
+      "id": "g6-math-ch10-short-835002",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Srinagar is located 1585 m above sea level. Represent the height of Srinagar using integers.",
+      "explanation": "A height above sea level is a positive integer: +1585.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "+1585 m"
+    },
+    {
+      "id": "g6-math-ch10-short-835003",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "On a Monday, the temperature at Srinagar was −2°C and then it dropped by 3°C on Tuesday. What was the temperature of Srinagar on Tuesday?",
+      "explanation": "−2 − 3 = −5°C.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−5°C"
+    },
+    {
+      "id": "g6-math-ch10-mcq-835004",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The lowest temperature ever recorded in Srinagar in recent years was −7°C. The minus sign represents",
+      "explanation": "A minus sign shows a temperature below zero, which is cold.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "hot temperature"
+        },
+        {
+          "key": "B",
+          "text": "cold temperature"
+        },
+        {
+          "key": "C",
+          "text": "normal temperature"
+        },
+        {
+          "key": "D",
+          "text": "none of these"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch10-short-835005",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In Srinagar the temperature on Tuesday was −5°C. On Wednesday the temperature rose by 2°C. What was the temperature on this day?",
+      "explanation": "−5 + 2 = −3°C.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−3°C"
+    },
+    {
+      "id": "g6-math-ch10-short-835021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Simplify: 30 + (−25) + (−10)",
+      "explanation": "30 − 25 − 10 = 5 − 10 = −5.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−5"
+    },
+    {
+      "id": "g6-math-ch10-short-835022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Simplify: (−20) + (−5)",
+      "explanation": "Adding two negative numbers: −(20 + 5) = −25.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−25"
+    },
+    {
+      "id": "g6-math-ch10-short-835023",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Simplify: 70 + (−20) + (−30)",
+      "explanation": "70 − 20 − 30 = 20.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "20"
+    },
+    {
+      "id": "g6-math-ch10-short-835024",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Simplify: −50 + (−60) + 50",
+      "explanation": "−50 + 50 = 0, so the sum is −60.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−60"
+    },
+    {
+      "id": "g6-math-ch10-short-835046",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Using a number line find (+6) + (−2).",
+      "explanation": "Start at +6 and move 2 steps to the left: you reach 4.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "4",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-835047",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Subtracting integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Subtract the successor of −27 from the predecessor of −39.",
+      "explanation": "Successor of −27 = −26. Predecessor of −39 = −40. Then −40 − (−26) = −40 + 26 = −14.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−14",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-835050",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The sum of 2 integers is −423. If one of them is 89, find the other number.",
+      "explanation": "Other = −423 − 89 = −512.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−512",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-835051",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Among the integers 32, −7, 361, −143, −423, find the difference of the largest and the smallest integers.",
+      "explanation": "Largest = 361 and smallest = −423. Difference = 361 − (−423) = 361 + 423 = 784.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "784"
+    },
+    {
+      "id": "g6-math-ch10-short-835052",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Subtracting integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Subtract the sum of (−345) and (49) from the sum of (−205) and (−160).",
+      "explanation": "Sum of (−205) and (−160) = −365. Sum of (−345) and 49 = −296. Then −365 − (−296) = −365 + 296 = −69.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "sp-term-1-oct-2023-part-2-and-cyclic-test-1-jun-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−69",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 2
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-838010",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers on a number line",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "On a number line, point A represents +8 and the distance between two consecutive letters is 2. The letters in order are A, B, C, D, E, F, G, H, I (going left). Name the letter representing −6.",
+      "explanation": "A = +8, B = +6, C = +4, D = +2, E = 0, F = −2, G = −4, H = −6, I = −8. So −6 is H.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "H"
+    },
+    {
+      "id": "g6-math-ch10-short-838011",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers on a number line",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "On a number line, point A represents +8 and the distance between consecutive letters is 2 (A = +8, B = +6, C = +4, D = +2, E = 0, F = −2, G = −4, H = −6, I = −8). Is point C a negative number or a positive integer?",
+      "explanation": "C is at +4, which is to the right of 0, so it is a positive integer.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "A positive integer (+4)"
+    },
+    {
+      "id": "g6-math-ch10-short-838012",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers on a number line",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "On a number line, A = +8, B = +6, C = +4, D = +2, E = 0, F = −2, G = −4, H = −6, I = −8. Which point has the least value?",
+      "explanation": "The farther to the left, the smaller the number. The leftmost point is I = −8.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "I (−8)"
+    },
+    {
+      "id": "g6-math-ch10-short-838013",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "create",
+      "stem": "Five participants each finish with a different number of points, some positive and some negative, and the total score of the team is 8. List five different integers that could be the participants' scores.",
+      "explanation": "Choose five different integers that add up to 8: 10 + 5 + (−1) + (−2) + (−4) = 15 − 7 = 8. Other sets work too.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "For example +10, +5, −1, −2, −4",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-838014",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers on a number line",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A number line shows an arrow of 12 units to the left from 0, followed by another arrow of 2 units to the left. Write the mathematical statement and the result.",
+      "explanation": "Each move to the left is a negative number. Moving 12 left gives −12, and 2 more to the left gives −12 + (−2) = −14.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "(−12) + (−2) = −14"
+    },
+    {
+      "id": "g6-math-ch10-short-838015",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Subtracting integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Subtract the sum of 623 and (−584) from the sum of (−795) and (+475).",
+      "explanation": "Sum of 623 and (−584) = 39. Sum of (−795) and 475 = −320. Then −320 − 39 = −359.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−359",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-838016",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a pyramid of integers, each box is the sum of the two boxes below it. The bottom row is 7, −5, −3, 2, −7. Find the number at the top.",
+      "explanation": "Row 2: 7 + (−5) = 2, −5 + (−3) = −8, −3 + 2 = −1, 2 + (−7) = −5. Row 3: 2 + (−8) = −6, −8 + (−1) = −9, −1 + (−5) = −6. Row 4: −6 + (−9) = −15 and −9 + (−6) = −15. Top: −15 + (−15) = −30.",
+      "marks": 5,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "−30",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 4
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-short-838017",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Nilesh ended round one of a quiz with 325 points. In round two he scored −130 and in the third round he gained 78 points. What was his score at the end of the third round?",
+      "explanation": "325 + (−130) + 78 = 195 + 78 = 273 points.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "correct_answer": "273",
+      "marking_rubric": [
+        {
+          "point": "Correct method and working",
+          "marks": 1
+        },
+        {
+          "point": "Correct final answer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-math-ch10-mcq-838018",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Riya has 5 integer cards on which the numbers −7, 15, −19, 27 and −2 are written. The sum of all five cards is",
+      "explanation": "−7 + 15 = 8, 8 − 19 = −11, −11 + 27 = 16, 16 − 2 = 14.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "15"
+        },
+        {
+          "key": "B",
+          "text": "−16"
+        },
+        {
+          "key": "C",
+          "text": "−13"
+        },
+        {
+          "key": "D",
+          "text": "14"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    {
+      "id": "g6-math-ch10-mcq-838019",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Absolute value",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "|−8| − |−4| is equal to",
+      "explanation": "|−8| = 8 and |−4| = 4, so 8 − 4 = 4.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "−4"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "12"
+        },
+        {
+          "key": "D",
+          "text": "none"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch10-mcq-838020",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Adding integers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The sum of 2 integers is −23. If one of the integers is 145, then the other integer is",
+      "explanation": "Other = −23 − 145 = −168.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "122"
+        },
+        {
+          "key": "B",
+          "text": "168"
+        },
+        {
+          "key": "C",
+          "text": "−168"
+        },
+        {
+          "key": "D",
+          "text": "−122"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    {
+      "id": "g6-math-ch10-mcq-838021",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Integers in real life",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Kavay's house is 165 m to my left and Richa's house is 239 m to my right. Then the distance between their houses is",
+      "explanation": "The houses are on opposite sides of me, so the distances add: 165 + 239 = 404 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "74 m"
+        },
+        {
+          "key": "B",
+          "text": "404 m"
+        },
+        {
+          "key": "C",
+          "text": "400 m"
+        },
+        {
+          "key": "D",
+          "text": "356 m"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    {
+      "id": "g6-math-ch10-mcq-838022",
+      "grade": 6,
+      "subject": "maths",
+      "chapter_no": 10,
+      "chapter_title": "The Other Side of Zero",
+      "sub_topic": "Subtracting integers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which of the following gives a negative number?",
+      "explanation": "0 − (−7) = 7, (−7) − 0 = −7, 7 − (−7) = 14 and 7 − 0 = 7. Only (−7) − 0 is negative.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "sp-integers-worksheet-and-cyclic-test-3-aug-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-26",
+      "options": [
+        {
+          "key": "A",
+          "text": "7 − (−7)"
+        },
+        {
+          "key": "B",
+          "text": "(−7) − 0"
+        },
+        {
+          "key": "C",
+          "text": "0 − (−7)"
+        },
+        {
+          "key": "D",
+          "text": "7 − 0"
+        }
+      ],
+      "correct_answer": "B"
     }
   ]
 }

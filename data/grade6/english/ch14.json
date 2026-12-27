@@ -1,0 +1,446 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 14,
+    "chapter_title": "The Chair",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 13,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch14-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Characters",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What was Mario proud of?",
+      "options": [
+        {
+          "key": "A",
+          "text": "his school marks and his school bag"
+        },
+        {
+          "key": "B",
+          "text": "having so many friends"
+        },
+        {
+          "key": "C",
+          "text": "his fast running in races"
+        },
+        {
+          "key": "D",
+          "text": "his strong voice in the class"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Mario loved to have lots of friends and showed off about it.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What did Mario's grandfather bet him?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a new bicycle"
+        },
+        {
+          "key": "B",
+          "text": "a fruit chaat"
+        },
+        {
+          "key": "C",
+          "text": "a story book"
+        },
+        {
+          "key": "D",
+          "text": "a ball"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The grandfather said, 'I bet you a fruit chaat.'",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What was special about the chair the grandfather gave Mario?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It was made of gold."
+        },
+        {
+          "key": "B",
+          "text": "It was very small."
+        },
+        {
+          "key": "C",
+          "text": "It could fly."
+        },
+        {
+          "key": "D",
+          "text": "It was invisible."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The chair was invisible, so it was tricky to sit on.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What happened when Mario first tried to sit on the invisible chair?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He sat on it easily."
+        },
+        {
+          "key": "B",
+          "text": "The chair broke."
+        },
+        {
+          "key": "C",
+          "text": "He missed it and fell down."
+        },
+        {
+          "key": "D",
+          "text": "His friends carried him away."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "He fell, and his classmates laughed. He kept trying.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who held Mario up so that he would not fall?",
+      "options": [
+        {
+          "key": "A",
+          "text": "his grandfather"
+        },
+        {
+          "key": "B",
+          "text": "Guneet, Asma and Deepa"
+        },
+        {
+          "key": "C",
+          "text": "Mario's teacher"
+        },
+        {
+          "key": "D",
+          "text": "all his classmates"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Only three friends held him up. Many others laughed at his falls.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What did the 'magic' of the chair really show?",
+      "options": [
+        {
+          "key": "A",
+          "text": "How to sit on air"
+        },
+        {
+          "key": "B",
+          "text": "Where grandfather's attic was"
+        },
+        {
+          "key": "C",
+          "text": "What fruit chaat was"
+        },
+        {
+          "key": "D",
+          "text": "Who his true friends were"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The three who held him up were real friends, unlike those who enjoyed his falls.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "According to the story, a true friend is someone who ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "cares for us and does not enjoy our bad luck"
+        },
+        {
+          "key": "B",
+          "text": "laughs when we fall down in front of everyone"
+        },
+        {
+          "key": "C",
+          "text": "is the most popular child in school"
+        },
+        {
+          "key": "D",
+          "text": "always agrees with everything we say"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The story says a friend wouldn't be someone who takes joy in our bad luck.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'determined' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "very tired"
+        },
+        {
+          "key": "B",
+          "text": "very hungry"
+        },
+        {
+          "key": "C",
+          "text": "easily scared"
+        },
+        {
+          "key": "D",
+          "text": "firm in decision"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The glossary says determined means firm in decision.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why did Mario's grandfather say many of his 'friends' were just companions?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Many people like to be around us only when it is easy or fun."
+        },
+        {
+          "key": "B",
+          "text": "Mario really had no friends at all."
+        },
+        {
+          "key": "C",
+          "text": "Friends should always live far away from us."
+        },
+        {
+          "key": "D",
+          "text": "His grandfather did not like children."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The chair test showed that only a few children truly cared when Mario was in trouble.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "What did Mario and his three friends do after the chair test?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They used the test on other people too."
+        },
+        {
+          "key": "B",
+          "text": "They took it back to the attic forever."
+        },
+        {
+          "key": "C",
+          "text": "They sold the chair."
+        },
+        {
+          "key": "D",
+          "text": "They stopped going to school."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The story ends with them using the magic chair test on many occasions.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Mario sat on the invisible chair on his first attempt.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "He missed the seat and fell more than once before he finally sat.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Mario won the bet with his grandfather.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "He found three real friends, and the children enjoyed fruit chaat with grandfather.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch14-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 14,
+      "chapter_title": "The Chair",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: All of Mario's classmates held him up when he sat on the chair.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Only Guneet, Asma and Deepa held him up. Many others made fun of him.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

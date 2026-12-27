@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "किसी विशेष व्यक्ति, स्थान या वस्तु के नाम को व्यक्तिवाचक संज्ञा कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "जिस शब्द से किसी भाव, गुण या अवस्था का बोध हो, उसे भाववाचक संज्ञा कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "जिससे एक ही प्रकार के लोगों या वस्तुओं के समूह का बोध हो, वह समूहवाचक संज्ञा है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "जिससे पूरी जाति का बोध हो, वह जातिवाचक संज्ञा है। गंगा, दिल्ली और मोहन विशेष नाम हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "जिससे किसी पदार्थ या द्रव्य का बोध हो, वह द्रव्यवाचक संज्ञा है, जैसे सोना, चाँदी, दूध।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "हिमालय एक विशेष पर्वत का नाम है। पर्वत, नदी और शहर सामान्य नाम हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "संज्ञा नाम बताने वाला शब्द है, जैसे मीरा, किताब, जयपुर।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'मिठास' एक गुण का नाम है, इसलिए यह भाववाचक संज्ञा है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

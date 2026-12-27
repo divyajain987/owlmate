@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 9,
+    "chapter_title": "A Bottle of Dew",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch09-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What did Rama Natha believe could turn any object into gold?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a golden bottle"
+        },
+        {
+          "key": "B",
+          "text": "a secret mantra"
+        },
+        {
+          "key": "C",
+          "text": "a magic potion"
+        },
+        {
+          "key": "D",
+          "text": "a magic stone"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "He spent all his time trying to learn about a magic potion that could change any object into gold.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Characters",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who was the famous sage who came to Rama Natha's town?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mahipati"
+        },
+        {
+          "key": "B",
+          "text": "Sudha"
+        },
+        {
+          "key": "C",
+          "text": "Madhumati"
+        },
+        {
+          "key": "D",
+          "text": "Reynard"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The sage was Mahipati. Madhumati was Rama Natha's wife.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What did the sage tell Rama Natha to collect in a bottle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "rain from a river"
+        },
+        {
+          "key": "B",
+          "text": "dew from banana leaves"
+        },
+        {
+          "key": "C",
+          "text": "water from the Himalayas"
+        },
+        {
+          "key": "D",
+          "text": "juice of bananas"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The sage asked him to plant banana plants and collect the dew that formed on their leaves in winter.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How much dew did the sage ask Rama Natha to bring?",
+      "options": [
+        {
+          "key": "A",
+          "text": "five litres"
+        },
+        {
+          "key": "B",
+          "text": "ten litres"
+        },
+        {
+          "key": "C",
+          "text": "one litre"
+        },
+        {
+          "key": "D",
+          "text": "one bottle of any size"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "He had to bring five litres of dew before the sage would chant the magic words.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How long did it take Rama Natha to collect the five litres of dew?",
+      "options": [
+        {
+          "key": "A",
+          "text": "six months"
+        },
+        {
+          "key": "B",
+          "text": "sixteen years"
+        },
+        {
+          "key": "C",
+          "text": "one winter"
+        },
+        {
+          "key": "D",
+          "text": "six years"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "At the end of six years he finally had his five litres.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What did Madhumati do with the banana crop?",
+      "options": [
+        {
+          "key": "A",
+          "text": "gave all of it away to the villagers"
+        },
+        {
+          "key": "B",
+          "text": "sold it in the market for a good price"
+        },
+        {
+          "key": "C",
+          "text": "fed it to the cattle on the farm"
+        },
+        {
+          "key": "D",
+          "text": "stored it at home until it rotted"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Madhumati took the bananas to the market and got a good price, which helped the family earn money.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Theme",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was the sage's real lesson in the story?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bananas are worth more than gold."
+        },
+        {
+          "key": "B",
+          "text": "Hard work, not magic, creates wealth."
+        },
+        {
+          "key": "C",
+          "text": "Magic works only in winter."
+        },
+        {
+          "key": "D",
+          "text": "Sages cannot be trusted."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The sage said it was Rama Natha's hard work, not magic, that created the wealth.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was inside the big box that Madhumati brought?",
+      "options": [
+        {
+          "key": "A",
+          "text": "stacks of gold coins"
+        },
+        {
+          "key": "B",
+          "text": "a magic potion"
+        },
+        {
+          "key": "C",
+          "text": "a bottle of dew"
+        },
+        {
+          "key": "D",
+          "text": "banana plants"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The box held gold coins, the money the family had earned from the plantation.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "In the story, the word 'tended' means ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "cut down"
+        },
+        {
+          "key": "B",
+          "text": "ignored"
+        },
+        {
+          "key": "C",
+          "text": "looked after"
+        },
+        {
+          "key": "D",
+          "text": "sold"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The glossary explains that 'tended' means looked after.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Vocabulary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The word 'chant' means to ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "shout loudly in anger at someone"
+        },
+        {
+          "key": "B",
+          "text": "write a long letter to a friend"
+        },
+        {
+          "key": "C",
+          "text": "sleep very deeply at night time"
+        },
+        {
+          "key": "D",
+          "text": "repeat or sing a word or phrase"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The glossary explains that to chant is to repeat or sing a word or phrase.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-111",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why did the sage say he had played a trick on Rama Natha?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rama Natha would not have listened to plain advice about working hard."
+        },
+        {
+          "key": "B",
+          "text": "He did not know how to make the real potion."
+        },
+        {
+          "key": "C",
+          "text": "He wanted to test how the banana plants grew."
+        },
+        {
+          "key": "D",
+          "text": "He wanted to keep all the gold for himself."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The sage explained that if he had told Rama Natha the truth earlier, Rama Natha would not have listened.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-mcq-112",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Inference",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "How did Rama Natha change at the end of the story?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He stopped believing in the sage completely."
+        },
+        {
+          "key": "B",
+          "text": "He worked even harder on his plantation."
+        },
+        {
+          "key": "C",
+          "text": "He gave the plantation away to the poor."
+        },
+        {
+          "key": "D",
+          "text": "He left to look for the sage in the Himalayas."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Rama Natha understood the wisdom and worked even harder from that day on.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Rama Natha was the son of a poor farmer.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "He was the son of a rich landlord whose father left him large tracts of land.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The sage said the dew had to be collected in winter.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "In winter the morning dew gathers on the leaves, and that is the dew he asked for.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Plot",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The magic potion in the story really turned objects into gold.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nothing happened when Rama Natha sprinkled the water on a copper vessel. There was no magic potion.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch09-tf-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 9,
+      "chapter_title": "A Bottle of Dew",
+      "sub_topic": "Characters",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Madhumati helped her husband with the plantation.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "She gathered the banana crop and sold it in the market.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

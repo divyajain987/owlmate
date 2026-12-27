@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "'लाल गुलाब' में 'लाल' शब्द गुलाब की विशेषता बताता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "B",
       "explanation": "विशेषण वह शब्द है जो किसी संज्ञा की विशेषता बताए। यहाँ 'लाल' रंग बताता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "जो विशेषण संख्या बताए, वह संख्यावाचक है, जैसे चार, दस, सौ।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "A",
       "explanation": "जो विशेषण किसी गुण, रंग, स्वाद आदि का बोध कराए, वह गुणवाचक विशेषण है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "जो विशेषण मात्रा या नाप-तौल बताए, वह परिमाणवाचक है, जैसे थोड़ा, बहुत, सारा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "C",
       "explanation": "'सुंदर' किसी की विशेषता बताता है। 'मैं' सर्वनाम, 'चलना' क्रिया और 'पर' संबंधबोधक है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "'सुंदर फूल' में 'सुंदर' विशेषण है और 'फूल' विशेष्य है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'दौड़ना' एक क्रिया है, क्योंकि इससे काम का पता चलता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

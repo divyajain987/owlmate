@@ -4,11 +4,11 @@
     "subject": "science",
     "chapter_no": 6,
     "chapter_title": "Materials Around Us",
-    "textbook": "Curiosity, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "textbook": "Curiosity, Grade 6 Science (NCERT)",
+    "total_questions": 21,
+    "last_updated": "2026-12-27",
     "maintainer": "divyajain987",
-    "drafted_by": "AI (Claude), awaiting a parent's review"
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
   "questions": [
     {
@@ -43,7 +43,7 @@
       "correct_answer": "B",
       "explanation": "Clear glass and clean water are transparent.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "C",
       "explanation": "Opaque materials block light completely. Translucent materials let some light through.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "C",
       "explanation": "Salt dissolves and seems to disappear. Sand, chalk powder and iron filings do not.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "Lustre is the shine of a material, as seen on a polished metal.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "A",
       "explanation": "Cotton comes from a plant. Plastic, nylon and polythene are made in factories.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "A cork is light for its size, so it floats. Iron, stone and steel sink.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "We can see clearly through a clear glass window.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,8 +272,447 @@
       "correct_answer": "B",
       "explanation": "Those that dissolve are soluble. Those that do not are insoluble.",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Any substance used to create an object is called a ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "property"
+        },
+        {
+          "key": "B",
+          "text": "unit"
+        },
+        {
+          "key": "C",
+          "text": "material"
+        },
+        {
+          "key": "D",
+          "text": "scale"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A tumbler, for example, may be made of the materials glass, steel or plastic.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Arranging objects into groups based on a common property is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "observation"
+        },
+        {
+          "key": "B",
+          "text": "evaporation"
+        },
+        {
+          "key": "C",
+          "text": "measurement"
+        },
+        {
+          "key": "D",
+          "text": "classification"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Classification helps us study patterns in the properties of things.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-103",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The shine seen on a freshly cut metal surface is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "lustre"
+        },
+        {
+          "key": "B",
+          "text": "density"
+        },
+        {
+          "key": "C",
+          "text": "texture"
+        },
+        {
+          "key": "D",
+          "text": "hardness"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Metals show lustre, often seen on freshly cut surfaces.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-104",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Materials that can be compressed or scratched easily are ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "soluble"
+        },
+        {
+          "key": "B",
+          "text": "soft"
+        },
+        {
+          "key": "C",
+          "text": "transparent"
+        },
+        {
+          "key": "D",
+          "text": "hard"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Materials difficult to compress or scratch are hard.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-105",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Materials through which things can be seen clearly are called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "opaque"
+        },
+        {
+          "key": "B",
+          "text": "soluble"
+        },
+        {
+          "key": "C",
+          "text": "transparent"
+        },
+        {
+          "key": "D",
+          "text": "translucent"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Translucent materials let things be seen, but not clearly. Opaque ones do not let light pass.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-106",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Which material is translucent?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a steel plate"
+        },
+        {
+          "key": "B",
+          "text": "frosted glass"
+        },
+        {
+          "key": "C",
+          "text": "clear glass"
+        },
+        {
+          "key": "D",
+          "text": "a wooden door"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Through translucent materials things can be seen, but not clearly.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-107",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How can ORS be prepared at home?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Heat some sugar in a pan until it burns."
+        },
+        {
+          "key": "B",
+          "text": "Mix six teaspoons of sugar and half a teaspoon of salt in one litre of boiled and cooled water."
+        },
+        {
+          "key": "C",
+          "text": "Mix a full cup of salt in a litre of water."
+        },
+        {
+          "key": "D",
+          "text": "Mix six teaspoons of salt with half a teaspoon of sugar in a litre of water."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The book gives this recipe for dehydration due to diarrhoea or other illnesses.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-108",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Baked clay is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "dye"
+        },
+        {
+          "key": "B",
+          "text": "lustre"
+        },
+        {
+          "key": "C",
+          "text": "glaze"
+        },
+        {
+          "key": "D",
+          "text": "terracotta"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Clay is baked in kilns to make terracotta.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-109",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Matter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Anything that occupies space and has mass is called ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "motion"
+        },
+        {
+          "key": "B",
+          "text": "a scale"
+        },
+        {
+          "key": "C",
+          "text": "matter"
+        },
+        {
+          "key": "D",
+          "text": "energy"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Water, sand, pebbles and a cup are all matter.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-110",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Matter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The SI unit of mass is the ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kilogram"
+        },
+        {
+          "key": "B",
+          "text": "metre"
+        },
+        {
+          "key": "C",
+          "text": "litre"
+        },
+        {
+          "key": "D",
+          "text": "degree"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Kilogram is the unit of mass in the International System of Units.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-111",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Matter",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Which of these is NOT matter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a pebble"
+        },
+        {
+          "key": "B",
+          "text": "a beam of light"
+        },
+        {
+          "key": "C",
+          "text": "water in a glass"
+        },
+        {
+          "key": "D",
+          "text": "air in a balloon"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Matter has mass and occupies space. Light has no mass and occupies no space.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-tf-101",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Materials",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Sugar dissolves in water while sawdust does not.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Water can dissolve many materials, but not all.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-tf-102",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Matter",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: 1 cubic metre is equal to 1000 litres.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The book states 1 m³ = 1000 L.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
     }
   ]
 }

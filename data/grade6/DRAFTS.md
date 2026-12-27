@@ -1,16 +1,18 @@
 # Drafted questions: what they are and what to check
 
 On 24 December 2026, 472 multiple-choice and true/false questions were drafted by AI (Claude) for
-Grade 6. They are marked `"source": "pending_review"`, so **students cannot see any of them until the
-app owner approves them** in the app (owner login, then *Review questions*). Chapter 8 of Social
+Grade 6. They were first marked `"source": "pending_review"`, which hides a question from students until the app
+owner approves it. **On 27 December 2026, after the owner's spot check, every question was changed to
+`"source": "curated"`, so students can now see all of them.** Chapter 8 of Social
 Science (13 questions) is separate: it was written by hand and is already live.
 
 | Subject | Chapters | Questions | Based on |
 |---|---|---|---|
 | Maths | 1 to 10 | 80 | *Ganita Prakash* (NCERT Grade 6) |
-| Science | 1 to 12 | 96 | *Curiosity* (NCERT Grade 6) |
-| Social Science | 1 to 7, 9 to 14 | 104 | *Exploring Society: India and Beyond* (NCERT) |
-| English | 1 to 8 | 64 | Grammar and vocabulary topics, not book chapters |
+| Science | 1 to 12 | 240 | *Curiosity* (NCERT Grade 6) |
+| Social Science | 1 to 14 | 253 | *Exploring Society: India and Beyond* (NCERT) |
+| English | 1 to 8 | 64 | Grammar and vocabulary topics, kept as extra practice |
+| English | 9 to 23 | 191 | The 15 lessons of *Poorvi* (NCERT Grade 6 English), written from the lesson text |
 | Hindi | 1 to 13 | 209 | The 13 lessons of *Malhar* (NCERT Grade 6 Hindi), read from the book's pages |
 | Hindi | 14 to 21 | 64 | The earlier grammar and vocabulary drafts, renumbered |
 | Sanskrit | 1 to 16 | 253 | The 16 lessons of *Deepakam* (NCERT Grade 6 Sanskrit), read from the book's pages |
@@ -22,14 +24,13 @@ applies: they all show as *awaiting review* until the owner approves them again.
 
 ## Please check these first
 
-1. **Chapter numbers and titles were written from memory.** The drafts could not be compared with
-   the books. Compare each chapter's title with your son's textbook contents page. If a title or
-   number is off, edit `chapter_no` / `chapter_title` in that file (and rename the file to match).
-2. **English is not tied to textbook chapters.** Its stories and poems were not known, so those are
-   grammar and vocabulary topics. Hindi and Sanskrit follow the books' lessons, but I read the lesson
-   pages, not the exercises' answer keys, so check the questions against the lesson. In many
-   multiple-choice questions the right answer is a little longer than the others; the worst cases
-   were evened out, but a sharp student may still notice.
+1. **Chapter titles for Science, Social Science and English now match the books.** The first 8 questions of
+   each Science and Social Science chapter were drafted from memory on 24 December. On 27 December about
+   500 more were written from the books' own text. Maths chapters 1 to 10 are still from memory.
+2. **English chapters 9 to 23 follow the 15 lessons of *Poorvi*;** chapters 1 to 8 stay as grammar practice.
+   Read each question against the lesson and the answer key. In many multiple-choice questions the right
+   answer is a little longer than the others (about 57% in the new Science, Social Science and English
+   questions), so a sharp student may notice a pattern.
 3. **Maths, chapter 4 (Data Handling):** the questions on mean, range and mode may be ahead of what
    the chapter covers. Reject any that his class has not reached.
 4. **No page references** (`ncert_ref`) were added, because the real page numbers weren't available.

@@ -1,0 +1,551 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "english",
+    "chapter_no": 22,
+    "chapter_title": "Kalakritiyon ka Bharat",
+    "textbook": "Poorvi, Grade 6 English (NCERT)",
+    "total_questions": 16,
+    "last_updated": "2026-12-27",
+    "maintainer": "divyajain987",
+    "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
+  },
+  "questions": [
+    {
+      "id": "g6-eng-ch22-mcq-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What does the programme 'Ek Bharat, Shreshtha Bharat' celebrate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "only one state's culture"
+        },
+        {
+          "key": "B",
+          "text": "a single festival"
+        },
+        {
+          "key": "C",
+          "text": "unity in diversity"
+        },
+        {
+          "key": "D",
+          "text": "a sports league"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It aims to celebrate unity in diversity and strengthen emotional bonds between citizens.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How does the Ek Bharat, Shreshtha Bharat programme connect people?",
+      "options": [
+        {
+          "key": "A",
+          "text": "by changing the languages of the states"
+        },
+        {
+          "key": "B",
+          "text": "by joining the rivers of the states"
+        },
+        {
+          "key": "C",
+          "text": "by pairing states and Union Territories"
+        },
+        {
+          "key": "D",
+          "text": "by closing the borders of the states"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The programme uses the concept of state/UT pairing to promote mutual understanding.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Aipan is a folk art from which state?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Odisha"
+        },
+        {
+          "key": "B",
+          "text": "Kerala"
+        },
+        {
+          "key": "C",
+          "text": "Uttarakhand"
+        },
+        {
+          "key": "D",
+          "text": "Andhra Pradesh"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aakansha from Uttarakhand described Aipan.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-104",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is Aipan made with?",
+      "options": [
+        {
+          "key": "A",
+          "text": "white rice flour paste on walls coloured with geru"
+        },
+        {
+          "key": "B",
+          "text": "black ink on sheets of white paper"
+        },
+        {
+          "key": "C",
+          "text": "clay and wax baked in a fire"
+        },
+        {
+          "key": "D",
+          "text": "coconut shells polished with oil"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aipan is drawn with white rice flour paste on brick-red walls coloured with geru.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-105",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Dhokra is a 4000-year-old metal craft of which state?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Andhra Pradesh"
+        },
+        {
+          "key": "B",
+          "text": "Kerala"
+        },
+        {
+          "key": "C",
+          "text": "Uttarakhand"
+        },
+        {
+          "key": "D",
+          "text": "Odisha"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Priyaranjan from Odisha described Dhokra.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-106",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In making a Dhokra figure, what is melted and poured into the empty space?",
+      "options": [
+        {
+          "key": "A",
+          "text": "wax that is poured into the clay mould"
+        },
+        {
+          "key": "B",
+          "text": "brass scrap"
+        },
+        {
+          "key": "C",
+          "text": "clay that is baked into a pot"
+        },
+        {
+          "key": "D",
+          "text": "wood that is cut from the forest"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The wax melts and comes out, and then brass scrap is melted and poured into the empty space.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-107",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which craft is made from a brown coconut shell?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the Kondapalli toys of Andhra Pradesh"
+        },
+        {
+          "key": "B",
+          "text": "the coconut shell craft of Kerala"
+        },
+        {
+          "key": "C",
+          "text": "the Aipan art of Uttarakhand"
+        },
+        {
+          "key": "D",
+          "text": "the Dhokra metal craft of Odisha"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Chitra from Kerala explained the coconut shell craft.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-108",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is the coconut shell craft called biodegradable?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is very costly to make and to buy."
+        },
+        {
+          "key": "B",
+          "text": "It cannot break even if it falls."
+        },
+        {
+          "key": "C",
+          "text": "It is made only by big machines."
+        },
+        {
+          "key": "D",
+          "text": "It will not harm the environment."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The glossary says biodegradable means something that will not harm the environment.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-109",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is 'makku' used for in making Kondapalli toys?",
+      "options": [
+        {
+          "key": "A",
+          "text": "to carve the wood into small parts"
+        },
+        {
+          "key": "B",
+          "text": "to dry the toys in the Sun"
+        },
+        {
+          "key": "C",
+          "text": "to join the pieces together"
+        },
+        {
+          "key": "D",
+          "text": "to colour the toys with bright paints"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Makku is a paste of tamarind seed powder and sawdust used to join the pieces.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-110",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Kondapalli toys are made of what kind of wood?",
+      "options": [
+        {
+          "key": "A",
+          "text": "bamboo"
+        },
+        {
+          "key": "B",
+          "text": "soft wood from the nearby hills"
+        },
+        {
+          "key": "C",
+          "text": "teak from the coast"
+        },
+        {
+          "key": "D",
+          "text": "hard iron-wood from forests far away"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The artist said they take soft wood from the nearby hills.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-111",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which words show the order in which something is made?",
+      "options": [
+        {
+          "key": "A",
+          "text": "very, quite, too, rather"
+        },
+        {
+          "key": "B",
+          "text": "first, then, next, finally"
+        },
+        {
+          "key": "C",
+          "text": "but, and, or, so"
+        },
+        {
+          "key": "D",
+          "text": "there, here, now, soon"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Words like to begin, first, then, after that, next, finally and at last show sequence.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-112",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Choose the correct present tense sentence.",
+      "options": [
+        {
+          "key": "A",
+          "text": "She have draw beautiful flowers."
+        },
+        {
+          "key": "B",
+          "text": "She draw beautiful flowers."
+        },
+        {
+          "key": "C",
+          "text": "She drawing beautiful flowers."
+        },
+        {
+          "key": "D",
+          "text": "She draws beautiful flowers."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "With he, she and it, -s or -es is added to the verb in the present tense.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-mcq-113",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Choose the correct sentence.",
+      "options": [
+        {
+          "key": "A",
+          "text": "They spoke very loudly now."
+        },
+        {
+          "key": "B",
+          "text": "They speak very loudly."
+        },
+        {
+          "key": "C",
+          "text": "They speaks very loudly."
+        },
+        {
+          "key": "D",
+          "text": "They speaking very loudly."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "With 'they', the present tense verb has no -s.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-tf-101",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: Aipan designs are made mostly by the women in the family.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aakansha says Aipan is an art form made by the women in the family.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-tf-102",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Kondapalli toys are made in Kerala.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Kondapalli is a village in Andhra Pradesh.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-eng-ch22-tf-103",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 22,
+      "chapter_title": "Kalakritiyon ka Bharat",
+      "sub_topic": "Facts",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The Dhokra figure is first made in clay and covered in wax.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The process starts with a clay figure that is dried and covered with a layer of wax.",
+      "marks": 1,
+      "source": "curated",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

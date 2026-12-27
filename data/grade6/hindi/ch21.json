@@ -43,7 +43,7 @@
       "correct_answer": "A",
       "explanation": "अ, आ, इ, ई, उ, ऊ आदि स्वर हैं। क, ख, ग व्यंजन हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "क से ज्ञ तक के वर्ण व्यंजन कहलाते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "'ि' इ की मात्रा है, और यह व्यंजन के पहले लिखी जाती है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "'पुल' में 'प' के नीचे ु लगा है, यह उ की मात्रा है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "C",
       "explanation": "'कै' में 'क' के ऊपर ै लगा है, जो ऐ की मात्रा है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "B",
       "explanation": "'ं' अनुस्वार है, जैसे 'अंगूर' में। 'ँ' को चंद्रबिंदु और 'ः' को विसर्ग कहते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "विसर्ग का उच्चारण थोड़े 'ह' जैसा होता है, जैसे 'दुःख' में।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'अ' स्वर है। व्यंजन क से शुरू होते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

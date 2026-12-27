@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "समान अर्थ वाले शब्दों को पर्यायवाची कहते हैं। सूर्य के पर्यायवाची हैं रवि, भानु, दिनकर।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "जल, पानी, नीर और वारि एक ही अर्थ के शब्द हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "पृथ्वी, धरती, धरा और भूमि समान अर्थ वाले शब्द हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "हाथी के पर्यायवाची हैं गज, कुंजर और द्विप। अश्व का अर्थ घोड़ा है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "पक्षी के पर्यायवाची हैं खग, विहग और चिड़िया। मीन का अर्थ मछली है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "चंद्रमा के पर्यायवाची हैं शशि, चाँद और निशाकर। रवि, दिनकर और भानु सूर्य के नाम हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -245,7 +245,7 @@
       "correct_answer": "A",
       "explanation": "दोनों का अर्थ आसमान है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -272,7 +272,7 @@
       "correct_answer": "B",
       "explanation": "'पुष्प' का पर्यायवाची 'फूल' है। 'पत्ता' एक अलग चीज़ है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

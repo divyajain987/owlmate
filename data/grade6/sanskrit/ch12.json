@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "शब्दार्थ-सारणी में आपणम् का अर्थ वस्तु-विक्रय-केन्द्रम् यानी बाज़ार दिया है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -78,7 +78,7 @@
       "correct_answer": "A",
       "explanation": "स्यूतम् का अर्थ प्रसेवम् यानी थैला है। राकेश इसी में सामान रखता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "D",
       "explanation": "'आनय' का अर्थ आहर यानी 'लाओ' है। इसका विपरीत 'नय' है, जिसका अर्थ 'ले जाओ' है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "B",
       "explanation": "अम्बा कहती है 'धनम् अपि नय'। इसका अर्थ है 'धन भी ले जाओ'। शब्दार्थ में नय का अर्थ गृहाण (ले जाओ) है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -183,7 +183,7 @@
       "correct_answer": "D",
       "explanation": "नामावली का अर्थ नामसूचिः यानी नामों की सूची है। अम्बा ने राकेश को वस्तुओं की नामावली दी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "A",
       "explanation": "'अवशिष्टम्' का अर्थ शेषभागः यानी बचा हुआ है। आपणिक ने कहा 'अवशिष्टं च ददातु'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "B",
       "explanation": "द्विदलम् का अर्थ दाल है। 'मुद्गः' मूँग है, 'शर्करा' चीनी है और 'सर्षपः' सरसों है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "B",
       "explanation": "माँ कहती है 'अद्य तव तातः कार्यालयात् विलम्बेन आगमिष्यति। त्वम् आपणं गच्छ, वस्तूनि आनय।'",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "C",
       "explanation": "माँ ने कहा 'अधिकं चाकलेह-खादनं स्वास्थ्याय हानिकरं भवति।' राकेश ने कहा कि वह केवल आज ही खाएगा।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "D",
       "explanation": "सामान के ४६० रूपये, चॉकलेट के १० और लेखनी के २० मिलाकर ४९० रूपये हुए। राकेश के पास ५०० रूपये थे, इसलिए १० रूपये बचे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -393,7 +393,7 @@
       "correct_answer": "B",
       "explanation": "लोट्लकार में पठ् के रूप हैं: प्रथम पुरुष पठतु-पठताम्-पठन्तु, मध्यम पुरुष पठ-पठतम्-पठत, उत्तम पुरुष पठानि-पठाव-पठाम।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "'वयम्' का अर्थ हम सब है, इसलिए क्रिया उत्तम पुरुष बहुवचन में है। पठ् के रूप में यही स्थान 'पठाम' का है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "पाठ में कहा गया है कि लोट्लकार भावसूचक (Mood) है और ये क्रियापद आज्ञा या प्रार्थना के अर्थ में हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "A",
       "explanation": "आपणिक ने मुद्ग (आधा किलो), गुड़ (एक किलो), शर्करा (एक किलो), द्विदल (एक किलो) और सर्षप (पाव किलो) दिए।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "आपणिक कहता है 'चत्वारि शतानि षष्टिं (४६०) च रूप्यकाणि ददातु'।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "'विपणिम्' का अर्थ आपण-वीथिम् यानी बाज़ार है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]

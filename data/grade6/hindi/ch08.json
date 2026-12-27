@@ -43,7 +43,7 @@
       "correct_answer": "C",
       "explanation": "पाठ की शुरुआत में बताया गया है कि एंजेला लंदन के एक जाने-माने इलाके में रहती थी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -60,15 +60,15 @@
       "options": [
         {
           "key": "A",
-          "text": "चाय के बागान चलाना"
+          "text": "असम में चाय के बागान चलाना"
         },
         {
           "key": "B",
-          "text": "नृत्य सिखाना"
+          "text": "नृत्य की कक्षा में बच्चों को सिखाना"
         },
         {
           "key": "C",
-          "text": "स्कूल में पढ़ाना"
+          "text": "किसी स्कूल में विद्यार्थियों को पढ़ाना"
         },
         {
           "key": "D",
@@ -78,7 +78,7 @@
       "correct_answer": "D",
       "explanation": "वे डॉक्यूमेंट्री फ़िल्म निर्माता थीं और असम की नृत्य परंपरा पर फ़िल्म बनाने भारत आई थीं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -113,7 +113,7 @@
       "correct_answer": "B",
       "explanation": "पाठ में बताया गया है कि असम भारत के उत्तर-पूर्वी क्षेत्र में है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -148,7 +148,7 @@
       "correct_answer": "D",
       "explanation": "यात्रा के दौरान माँ ने बताया कि असम वन्य-जीवन, रेशम और चाय के बागानों के लिए जाना जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -165,11 +165,11 @@
       "options": [
         {
           "key": "A",
-          "text": "शिकार का त्योहार"
+          "text": "शिकार पर आधारित त्योहार"
         },
         {
           "key": "B",
-          "text": "दीपों का त्योहार"
+          "text": "दीपों के प्रकाश का त्योहार"
         },
         {
           "key": "C",
@@ -177,13 +177,13 @@
         },
         {
           "key": "D",
-          "text": "सेना का त्योहार"
+          "text": "सेना की विजय का त्योहार"
         }
       ],
       "correct_answer": "C",
       "explanation": "भारत में जनसंख्या का बड़ा हिस्सा किसानों का है। असम में बिहू खेती से जुड़ा त्योहार है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -218,7 +218,7 @@
       "correct_answer": "D",
       "explanation": "बीज बोने के समय, धान रोपने के समय और अनाज तैयार होने पर, इस प्रकार बिहू साल में तीन बार मनाया जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -253,7 +253,7 @@
       "correct_answer": "B",
       "explanation": "अप्रैल में असम में नया साल और बसंत का आगमन होता है। उसी की खुशी में बिहू मनाया जाता है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -288,7 +288,7 @@
       "correct_answer": "B",
       "explanation": "पाठ में लिखा है कि लड़कियों ने लाल और बादामी रंग की गहरी डिज़ाइन वाली खूबसूरत पोशाक पहनी थी।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -323,7 +323,7 @@
       "correct_answer": "B",
       "explanation": "'सत्र' का अर्थ है मठों की पीठ। 'दक्षिणपथ सत्र' ऐसा ही एक मठ था, जो माजुली में है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -358,7 +358,7 @@
       "correct_answer": "A",
       "explanation": "रीना सेन असम की जानी-मानी लेखिका थीं। उनके घर पर ही एंजेला का परिवार रुका था।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -379,11 +379,11 @@
         },
         {
           "key": "B",
-          "text": "यह नृत्य केवल विदेशियों को ही सिखाया जाने लगा"
+          "text": "यह नृत्य केवल विदेशी लोगों को सिखाया जाने लगा"
         },
         {
           "key": "C",
-          "text": "यह नृत्य केवल त्योहारों में ही किया जाने लगा"
+          "text": "यह नृत्य केवल त्योहारों के दिनों में किया जाने लगा"
         },
         {
           "key": "D",
@@ -393,7 +393,7 @@
       "correct_answer": "A",
       "explanation": "पहले यह नृत्य मठों के साधु करते थे। बाद में यह मठों से बाहर आया और आज महिला कलाकार भी मंच पर इसे करती हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -428,7 +428,7 @@
       "correct_answer": "D",
       "explanation": "माँ ने बताया कि भारत में ही नहीं, पूरी दुनिया में लोग नृत्य और संगीत के ज़रिए भावनाएँ व्यक्त करते हैं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -455,7 +455,7 @@
       "correct_answer": "A",
       "explanation": "ताकि एंजेला और उसके पिता भी उनके साथ जा सकें, माँ ने छुट्टियाँ एक हफ़्ते और बढ़वा लीं।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -482,7 +482,7 @@
       "correct_answer": "B",
       "explanation": "असम में बिहू साल में तीन बार मनाया जाता है: बीज बोते समय, धान रोपते समय और फ़सल तैयार होने पर।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -509,7 +509,7 @@
       "correct_answer": "A",
       "explanation": "पाठ में बताया गया है कि वैष्णव मठों में युवा साधु सत्रिया नृत्य करते थे।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     },
     {
@@ -536,7 +536,7 @@
       "correct_answer": "B",
       "explanation": "असम भारत के उत्तर-पूर्वी भाग में स्थित है।",
       "marks": 1,
-      "source": "pending_review",
+      "source": "curated",
       "created_at": "2026-12-24"
     }
   ]
