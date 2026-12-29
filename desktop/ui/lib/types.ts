@@ -225,10 +225,11 @@ export interface ReportContext {
 
 export interface NoticeItem {
   id: number;
-  kind: "report_received" | "report_sent" | "report_decided" | "treat_asked";
+  kind: "report_received" | "report_sent" | "report_decided" | "treat_asked" | "test_assigned" | "test_due_soon" | "test_overdue" | "test_done";
   title: string;
   body: string;
   report_id: number | null;
+  assignment_id?: number | null;
   created_at: string;
   read: boolean;
 }
@@ -461,6 +462,9 @@ export interface SyllabusMatch {
   matched: { key: string; chapter_no: number; title: string; subject: string; subject_name: string; because: string[] }[];
   ambiguous: { text: string; candidates: { key: string; chapter_no: number; title: string }[] }[];
   not_found: string[];
+  subject_guess?: string | null;            // the subject it looks like, when none was chosen
+  subject_unclear?: { subject: string; subject_name: string }[]; // two subjects fit equally (Hindi and Sanskrit): choose one
+  needs_subject?: boolean;                  // it names only chapter numbers, which mean nothing without a subject
 }
 
 export type ChapterStatus = "not_started" | "weak" | "in_progress" | "covered";
@@ -561,8 +565,13 @@ export interface ParentRewards {
 
 export interface PaperBank {
   student: { id: number; first_name: string; grade: number; board: string; board_name: string; school: string };
-  subjects: { subject: string; name: string; chapters: { key: string; chapter_no: number; title: string; counts: Record<QGroup, number>; total: number }[] }[];
+  subjects: {
+    subject: string; name: string; chapters: { key: string; chapter_no: number; title: string; counts: Record<QGroup, number>; total: number }[];
+    section_kinds: { kind: SectionKind; title: string }[]; writing_topics: { key: string; label: string }[];
+  }[];
 }
+/** bank = questions from the question bank (objective, short or long); the rest are library tasks, or the parent's own. */
+export type SectionKind = "bank" | "passage" | "writing" | "map" | "diagram" | "own";
 export interface PaperQuestion {
   id: string; number: number; type: string; stem: string; options: { key: string; text: string }[]; marks: number;
   difficulty: string; chapter_no: number; sub_topic: string; answer: string; rubric: { point: string; marks: number }[]; explanation: string;
@@ -572,5 +581,9 @@ export interface Paper {
   exam_name: string | null; duration: string | null; total_marks: number; question_count: number; warnings: string[];
   created_at: string; for: string | null; student_id: number;
   sections: { name: string; group: QGroup; title: string; marks: number; questions: PaperQuestion[] }[];
+}
+export interface Assignment {
+  id: number; paper_id: number; title: string; student_id: number; child: string; subject_name: string; total_marks: number;
+  due_at: string; due_label: string; note: string | null; status: "assigned" | "done" | "cancelled"; overdue: boolean; done_at: string | null; assigned_at: string;
 }
 export interface PaperRow { id: number; title: string; subject_name: string; total_marks: number; created_at: string; for: string; questions: number }

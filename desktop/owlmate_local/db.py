@@ -592,6 +592,47 @@ MIGRATIONS = [
     );
     CREATE INDEX papers_student ON papers(student_id, id);
     """,
+    # v19: a parent assigns a practice test to children with a date and time to finish it by. The child sees it and is
+    # alerted. Notices gain the kinds for this and a link to the assignment (the table is rebuilt to allow them).
+    """
+    CREATE TABLE paper_assignments (
+        id          INTEGER PRIMARY KEY,
+        paper_id    INTEGER NOT NULL REFERENCES papers(id) ON DELETE CASCADE,
+        student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        parent_id   INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        due_at      TEXT NOT NULL,
+        note        TEXT,
+        status      TEXT NOT NULL DEFAULT 'assigned' CHECK (status IN ('assigned', 'done', 'cancelled')),
+        assigned_at TEXT NOT NULL,
+        done_at     TEXT,
+        UNIQUE (paper_id, student_id)
+    );
+    CREATE INDEX paper_assignments_student ON paper_assignments(student_id, status, due_at);
+    ALTER TABLE notices RENAME TO notices_old;
+    DROP INDEX notices_inbox;
+    DROP INDEX notices_parent;
+    CREATE TABLE notices (
+        id            INTEGER PRIMARY KEY,
+        recipient     TEXT NOT NULL CHECK (recipient IN ('admin', 'child', 'parent')),
+        student_id    INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        parent_id     INTEGER REFERENCES parents(id) ON DELETE CASCADE,
+        kind          TEXT NOT NULL CHECK (kind IN ('report_received', 'report_sent', 'report_decided', 'treat_asked',
+                                                    'test_assigned', 'test_due_soon', 'test_overdue', 'test_done')),
+        report_id     INTEGER REFERENCES question_feedback(id) ON DELETE CASCADE,
+        claim_id      INTEGER,
+        assignment_id INTEGER REFERENCES paper_assignments(id) ON DELETE CASCADE,
+        title         TEXT NOT NULL,
+        body          TEXT NOT NULL,
+        created_at    TEXT NOT NULL,
+        read_at       TEXT,
+        emailed_at    TEXT
+    );
+    INSERT INTO notices (id, recipient, student_id, parent_id, kind, report_id, claim_id, title, body, created_at, read_at, emailed_at)
+        SELECT id, recipient, student_id, parent_id, kind, report_id, claim_id, title, body, created_at, read_at, emailed_at FROM notices_old;
+    DROP TABLE notices_old;
+    CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
+    CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
+    """,
 ]
 
 

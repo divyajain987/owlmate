@@ -1,17 +1,37 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Download, FileText, FileUp, Trash2 } from "lucide-react";
+import { ArrowDown, ArrowUp, CalendarClock, Download, FileText, FileUp, Trash2, X } from "lucide-react";
 import clsx from "clsx";
 import { api, ApiError } from "@/lib/api";
-import type { CalendarEvent, Child, Paper, PaperBank, PaperRow, QGroup, SyllabusMatch } from "@/lib/types";
-import { Alert, Badge, Button, Card, EmptyState, Loading, SectionTitle, SelectField, TextField } from "@/components/ui";
+import type { Assignment, CalendarEvent, Child, Paper, PaperBank, PaperRow, QGroup, SectionKind, SyllabusMatch } from "@/lib/types";
+import { Alert, Badge, Button, Card, EmptyState, ResetSelections, SectionTitle, SelectField, TextField } from "@/components/ui";
 
-const KINDS: { group: QGroup; label: string; count: number; marks: number }[] = [
-  { group: "objective", label: "Objective (multiple choice, true or false)", count: 10, marks: 1 },
-  { group: "short", label: "Short answer", count: 5, marks: 2 },
-  { group: "long", label: "Long answer", count: 2, marks: 5 },
+const BANK_KINDS: { group: QGroup; label: string; count: number; marks: number }[] = [
+  { group: "objective", label: "Objective questions (multiple choice, true or false)", count: 10, marks: 1 },
+  { group: "short", label: "Short answer questions", count: 5, marks: 2 },
+  { group: "long", label: "Long answer questions", count: 2, marks: 5 },
 ];
+/** One section of the test being built. */
+interface Sec { key: number; kind: SectionKind; group?: QGroup; title: string; count: number; marks: number; topic: string; text: string }
+let nextKey = 1;
+const newSec = (s: Omit<Sec, "key">): Sec => ({ ...s, key: nextKey++ });
+const defaultSections = (): Sec[] => BANK_KINDS.map((k) => newSec({ kind: "bank", group: k.group, title: "", count: k.count, marks: k.marks, topic: "", text: "" }));
+const LIBRARY_DEFAULTS: Record<Exclude<SectionKind, "bank">, { count: number; marks: number }> = {
+  passage: { count: 1, marks: 1 }, writing: { count: 1, marks: 5 }, map: { count: 2, marks: 5 }, diagram: { count: 2, marks: 4 }, own: { count: 0, marks: 2 },
+};
+const KIND_NAME: Record<string, string> = {
+  objective: "Objective questions", short: "Short answer questions", long: "Long answer questions",
+  passage: "Reading: unseen passage", writing: "Writing", map: "Map work", diagram: "Diagrams", own: "Your own questions",
+};
+const ownLines = (t: string) => t.split("\n").map((x) => x.trim()).filter(Boolean);
+/** Tomorrow at 6 pm, as the browser's date and time box wants it (2026-12-30T18:00). */
+function defaultDue(): string {
+  const d = new Date(Date.now() + 24 * 3600 * 1000);
+  d.setHours(18, 0, 0, 0);
+  const p = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
+}
 const input = "block w-20 rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30";
 const pill = (on: boolean) => clsx("rounded-lg border-2 px-3 py-1.5 text-sm font-semibold transition-colors", on ? "border-indigo-600 bg-indigo-600 text-white" : "border-slate-200 bg-white text-slate-800 hover:border-slate-300");
 
@@ -30,7 +50,7 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
   const [exams, setExams] = useState<CalendarEvent[]>([]);
   const [examId, setExamId] = useState("");
   const [layout, setLayout] = useState<Layout>("custom");
-  const [sections, setSections] = useState(KINDS.map((k) => ({ group: k.group, count: k.count, marks: k.marks })));
+  const [sections, setSections] = useState<Sec[]>(defaultSections);
   const [template, setTemplate] = useState<Template | null>(null);
   const [mix, setMix] = useState({ easy: 40, medium: 40, hard: 20 });
   const [paper, setPaper] = useState<Paper | null>(null);
@@ -39,6 +59,16 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
   const [error, setError] = useState("");
   const [fields, setFields] = useState<Record<string, string>>({});
   const [examTitle, setExamTitle] = useState("");
+  const [resetKey, setResetKey] = useState(0); // remounts the form and the upload boxes, which keep their own text and files
+
+  function resetSelections() {
+    const first = children[0]?.id ?? null;
+    setPicked(new Set()); setSubject(""); setCover("chapters"); setExamId(""); setExamTitle("");
+    setLayout("custom"); setSections(defaultSections());
+    setTemplate(null); setMix({ easy: 40, medium: 40, hard: 20 }); setFields({}); setError("");
+    setChildId(first);
+    setResetKey((k) => k + 1);
+  }
 
   const loadRecent = useCallback(() => api.get<PaperRow[]>("/parent/papers").then(setRecent).catch(() => undefined), []);
   useEffect(() => { loadRecent(); }, [loadRecent]);
@@ -54,8 +84,35 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
   const current = bank?.subjects.find((s) => s.subject === subject) ?? null;
   const chosen = useMemo(() => (current?.chapters ?? []).filter((c) => picked.has(c.key)), [current, picked]);
   const available = (g: QGroup) => chosen.reduce((n, c) => n + c.counts[g], 0);
-  const asked = sections.reduce((n, s) => n + s.count, 0);
-  const marks = sections.reduce((n, s) => n + s.count * s.marks, 0);
+  const asked = sections.reduce((n, s) => n + (s.kind === "own" ? ownLines(s.text).length : s.count), 0);
+  const marks = sections.reduce((n, s) => n + (s.kind === "own" ? ownLines(s.text).length * s.marks : s.kind === "passage" ? s.count * 5 : s.count * s.marks), 0);
+  const addable = [
+    ...BANK_KINDS.map((k) => ({ value: `bank:${k.group}`, label: KIND_NAME[k.group] })),
+    ...(current?.section_kinds ?? []).map((k) => ({ value: k.kind, label: KIND_NAME[k.kind] ?? k.title })),
+  ];
+  // a different subject cannot keep a section only another subject has (a map in a Maths test)
+  useEffect(() => {
+    const ok = new Set<string>(["bank", ...(current?.section_kinds.map((k) => k.kind) ?? ["own"])]);
+    setSections((all) => (all.some((s) => !ok.has(s.kind)) ? all.filter((s) => ok.has(s.kind)) : all));
+  }, [current]);
+  const patch = (key: number, p: Partial<Sec>) => setSections((all) => all.map((s) => (s.key === key ? { ...s, ...p } : s)));
+  const move = (key: number, by: number) => setSections((all) => {
+    const i = all.findIndex((s) => s.key === key), j = i + by;
+    if (i < 0 || j < 0 || j >= all.length) return all;
+    const n = [...all];
+    [n[i], n[j]] = [n[j], n[i]];
+    return n;
+  });
+  function addSection(value: string) {
+    if (!value) return;
+    if (value.startsWith("bank:")) {
+      const k = BANK_KINDS.find((x) => x.group === value.slice(5))!;
+      setSections((all) => [...all, newSec({ kind: "bank", group: k.group, title: "", count: k.count, marks: k.marks, topic: "", text: "" })]);
+    } else {
+      const d = LIBRARY_DEFAULTS[value as Exclude<SectionKind, "bank">];
+      setSections((all) => [...all, newSec({ kind: value as SectionKind, title: "", count: d.count, marks: d.marks, topic: "", text: "" })]);
+    }
+  }
   const examsHere = exams.filter((e) => !e.subject || !subject || e.subject === subject);
 
   function chooseExam(id: string) {
@@ -79,7 +136,10 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
     try {
       const p = await api.post<Paper>("/parent/papers", {
         student_id: childId, subject, chapter_keys: chosen.map((c) => c.key),
-        sections: sections.filter((s) => s.count > 0).map((s) => ({ group: s.group, count: s.count, marks_each: s.marks })),
+        sections: sections.filter((s) => (s.kind === "own" ? ownLines(s.text).length > 0 : s.count > 0)).map((s) => ({
+          kind: s.kind, group: s.kind === "bank" ? s.group : undefined, title: s.title.trim(), count: s.kind === "own" ? 0 : s.count,
+          marks_each: s.kind === "passage" ? 1 : s.marks, topic: s.kind === "writing" ? s.topic : "", text: s.kind === "own" ? ownLines(s.text) : [],
+        })),
         mix, target_marks: layout === "template" && template ? template.total_marks : null,
         title: String(f.get("title") || ""), school: String(f.get("school") || bank?.student.school || ""),
         exam_name: String(f.get("exam_name") || examTitle || ""), duration: String(f.get("duration") || ""),
@@ -103,8 +163,7 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
 
   function useTemplate(t: Template) {
     setTemplate(t);
-    const by = Object.fromEntries(t.sections.map((s) => [s.group, s]));
-    setSections(KINDS.map((k) => ({ group: k.group, count: by[k.group]?.count ?? 0, marks: by[k.group]?.marks_each ?? k.marks })));
+    setSections(t.sections.map((s) => newSec({ kind: "bank", group: s.group, title: "", count: s.count, marks: s.marks_each, topic: "", text: "" })));
   }
 
   if (children.length === 0) return <EmptyState title="Add a child first">Practice tests follow a child&apos;s grade and board.</EmptyState>;
@@ -112,12 +171,17 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
   return (
     <>
       {error && <Alert tone="error" className="mb-4">{error}</Alert>}
-      {paper && <TestPreview paper={paper} onClose={() => setPaper(null)} onDelete={() => remove(paper.id)} />}
+      {paper && <TestPreview paper={paper} children={children} onClose={() => setPaper(null)} onDelete={() => remove(paper.id)} />}
 
       <Card>
-        <h2 className="text-lg font-semibold text-slate-900">Practice Test Generator</h2>
-        <p className="mt-1 text-sm text-slate-600">Make a practice test from the question bank, then print it as a PDF, with or without the answer key.</p>
-        <form noValidate onSubmit={make} className="mt-4">
+        <div className="flex flex-wrap items-start justify-between gap-2">
+          <div>
+            <h2 className="text-lg font-semibold text-slate-900">Practice Test Generator</h2>
+            <p className="mt-1 text-sm text-slate-600">Make a practice test from the question bank, then print it as a PDF, with or without the answer key.</p>
+          </div>
+          <ResetSelections onReset={resetSelections} />
+        </div>
+        <form key={resetKey} noValidate onSubmit={make} className="mt-4">
           <div className="grid gap-x-4 sm:grid-cols-2">
             <SelectField name="child" label="For" value={String(childId ?? "")} onChange={(e) => setChildId(Number(e.target.value))}
               options={children.map((c) => [String(c.id), `${c.first_name} (Grade ${c.grade})`])}
@@ -185,30 +249,11 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
               {layout === "template" && <TemplateUpload template={template} onRead={useTemplate} onClear={() => setTemplate(null)} />}
 
               {(layout === "custom" || template) && (
-                <>
-                  <p className="mb-1 mt-4 text-sm font-medium text-slate-900">{layout === "template" ? "Sections found in your old paper (change them if needed)" : "Sections"}</p>
-                  <div className="overflow-x-auto">
-                    <table className="w-full text-sm">
-                      <thead><tr className="text-left text-xs text-slate-500"><th className="py-1 font-medium">Kind of question</th><th className="font-medium">How many</th><th className="font-medium">Marks each</th><th className="font-medium">Found</th></tr></thead>
-                      <tbody>
-                        {sections.map((s, i) => (
-                          <tr key={s.group} className="border-t border-slate-100">
-                            <td className="py-2 pr-3 text-slate-900">{KINDS[i].label}</td>
-                            <td><input type="number" min={0} max={80} className={input} value={s.count} aria-label={`${KINDS[i].label}: how many`}
-                              onChange={(e) => setSections((all) => all.map((x, j) => j === i ? { ...x, count: Math.max(0, Number(e.target.value) || 0) } : x))} /></td>
-                            <td><input type="number" min={0.5} step={0.5} max={20} className={input} value={s.marks} aria-label={`${KINDS[i].label}: marks each`}
-                              onChange={(e) => setSections((all) => all.map((x, j) => j === i ? { ...x, marks: Math.max(0.5, Number(e.target.value) || 1) } : x))} /></td>
-                            <td className={clsx("text-xs", chosen.length && available(s.group) < s.count ? "font-semibold text-amber-700" : "text-slate-500")}>{chosen.length ? `${available(s.group)} available` : ""}</td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                  <p className="mt-1 text-xs text-slate-600">
-                    About {asked} questions, around {marks} marks{layout === "template" && template ? ` (your old paper: ${template.total_marks} marks)` : ""}.
-                    Questions worth other marks may be used if there are not enough that match.
-                  </p>
-                </>
+                <SectionEditor
+                  sections={sections} subject={current} chosenCount={chosen.length} available={available} heading={layout === "template" ? "Sections found in your old paper (change them if needed)" : "Sections"}
+                  addable={addable} onAdd={addSection} onPatch={patch} onMove={move} onRemove={(key) => setSections((all) => all.filter((s) => s.key !== key))}
+                  summary={`About ${asked} questions, around ${marks} marks${layout === "template" && template ? ` (your old paper: ${template.total_marks} marks)` : ""}. Questions worth other marks may be used if there are not enough that match.`}
+                />
               )}
 
               <p className="mb-1 mt-5 text-sm font-medium text-slate-900">Easy, medium and hard mix <span className="font-normal text-slate-500">(shares, not percentages)</span></p>
@@ -232,13 +277,15 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
                 <textarea id="instructions" name="instructions" rows={3} maxLength={1200} className="mt-1 block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
               </details>
               {fields.sections && <Alert tone="error" className="mt-3">{fields.sections}</Alert>}
-              <Button type="submit" loading={busy} disabled={picked.size === 0 || asked === 0 || (layout === "template" && !template)} className="mt-5">Make a practice test</Button>
+              <Button type="submit" loading={busy} disabled={picked.size === 0 || asked === 0 || sections.length === 0 || (layout === "template" && !template)} className="mt-5">Make a practice test</Button>
             </>
           ) : (
             <p className="mt-4 text-sm text-slate-500">Choose a subject to see its chapters.</p>
           )}
         </form>
       </Card>
+
+      <AssignedOverview refresh={recent.length} />
 
       {recent.length > 0 && (
         <>
@@ -252,7 +299,7 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
                     <p className="text-xs text-slate-500">For {r.for} · {r.questions} questions · {r.total_marks} marks · {r.created_at.slice(0, 10)}</p>
                   </div>
                   <div className="flex flex-wrap gap-1">
-                    <Button variant="secondary" className="!px-3 !py-1.5" onClick={() => open(r.id)}><FileText className="h-4 w-4" aria-hidden /> Open</Button>
+                    <Button variant="secondary" className="!px-3 !py-1.5" onClick={() => open(r.id)}><FileText className="h-4 w-4" aria-hidden /> Open and give it</Button>
                     <a className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-800 hover:bg-slate-50" href={`/api/parent/papers/${r.id}/pdf`}><Download className="h-4 w-4" aria-hidden /> PDF</a>
                     <Button variant="ghost" className="!text-rose-700" onClick={() => remove(r.id)} aria-label={`Delete ${r.title}`}><Trash2 className="h-4 w-4" aria-hidden /></Button>
                   </div>
@@ -314,8 +361,10 @@ function SyllabusUpload({ childId, subject, bank, onMatched }: { childId: number
       {error && <Alert tone="error" className="mt-2">{error}</Alert>}
       {result && (
         <div className="mt-3 text-sm text-slate-700">
+          {result.needs_subject && <Alert tone="warning">That syllabus names only chapter numbers. Choose the subject above first, then find the chapters again.</Alert>}
+          {(result.subject_unclear?.length ?? 0) > 0 && <Alert tone="warning">That fits {result.subject_unclear!.map((u) => u.subject_name).join(" and ")} equally well, so no chapters were picked. Choose the subject above, then find the chapters again.</Alert>}
           {result.matched.length === 0
-            ? <Alert tone="warning">Nothing in that syllabus matched a chapter{subject ? " of this subject" : ""}. Tick chapters yourself below.</Alert>
+            ? (!result.needs_subject && !(result.subject_unclear?.length) ? <Alert tone="warning">Nothing in that syllabus matched a chapter{subject ? " of this subject" : ""}. Tick chapters yourself below.</Alert> : null)
             : <p>Found {result.matched.length} chapter{result.matched.length === 1 ? "" : "s"}: {result.matched.map((m) => `${m.chapter_no}. ${m.title}`).join(", ")}.</p>}
           {result.ambiguous.length > 0 && <p className="mt-1 text-xs text-slate-600">Too general to choose: {result.ambiguous.map((a) => `“${a.text}”`).join(", ")}.</p>}
           {result.not_found.length > 0 && <p className="mt-1 text-xs text-slate-600">Not found: {result.not_found.map((n) => `“${n}”`).join(", ")}.</p>}
@@ -387,7 +436,7 @@ function TemplateUpload({ template, onRead, onClear }: { template: Template | nu
   );
 }
 
-function TestPreview({ paper, onClose, onDelete }: { paper: Paper; onClose: () => void; onDelete: () => void }) {
+function TestPreview({ paper, children, onClose, onDelete }: { paper: Paper; children: Child[]; onClose: () => void; onDelete: () => void }) {
   return (
     <Card className="mb-6 border-indigo-300">
       <div className="flex flex-wrap items-start justify-between gap-3">
@@ -402,6 +451,7 @@ function TestPreview({ paper, onClose, onDelete }: { paper: Paper; onClose: () =
         </div>
       </div>
       {paper.warnings.map((w) => <Alert key={w} tone="warning" className="mt-3">{w}</Alert>)}
+      <AssignPanel key={paper.id} paper={paper} children={children} />
       <div className="mt-4 space-y-4">
         {paper.sections.map((s) => (
           <div key={s.name}>
@@ -420,5 +470,176 @@ function TestPreview({ paper, onClose, onDelete }: { paper: Paper; onClose: () =
         <Button variant="ghost" className="ml-auto !text-rose-700" onClick={onDelete}>Delete this test</Button>
       </div>
     </Card>
+  );
+}
+
+
+/** The sections of the test: add, remove, reorder and customise each one. */
+function SectionEditor({
+  sections, subject, chosenCount, available, heading, addable, onAdd, onPatch, onMove, onRemove, summary,
+}: {
+  sections: Sec[]; subject: PaperBank["subjects"][number] | null; chosenCount: number; available: (g: QGroup) => number; heading: string;
+  addable: { value: string; label: string }[]; onAdd: (v: string) => void; onPatch: (key: number, p: Partial<Sec>) => void;
+  onMove: (key: number, by: number) => void; onRemove: (key: number) => void; summary: string;
+}) {
+  const [adding, setAdding] = useState("");
+  const small = "block w-20 rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30";
+  return (
+    <div className="mt-4">
+      <p className="mb-2 text-sm font-medium text-slate-900">{heading}</p>
+      {sections.length === 0 && <Alert tone="info" className="mb-2">There are no sections yet. Add one below.</Alert>}
+      <ol className="space-y-3">
+        {sections.map((s, i) => {
+          const label = s.kind === "bank" ? KIND_NAME[s.group!] : KIND_NAME[s.kind];
+          const need = s.kind === "bank" && s.group ? s.count : 0;
+          const short = chosenCount > 0 && s.kind === "bank" && s.group && available(s.group) < need;
+          return (
+            <li key={s.key} className="rounded-lg border border-slate-200 bg-white p-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-sm font-semibold text-slate-900">Section {String.fromCharCode(65 + i)}: {label}</span>
+                <span className="ml-auto flex items-center gap-1">
+                  <Button type="button" variant="ghost" className="!px-2 !py-1" disabled={i === 0} onClick={() => onMove(s.key, -1)} aria-label={`Move section ${i + 1} up`}><ArrowUp className="h-4 w-4" aria-hidden /></Button>
+                  <Button type="button" variant="ghost" className="!px-2 !py-1" disabled={i === sections.length - 1} onClick={() => onMove(s.key, 1)} aria-label={`Move section ${i + 1} down`}><ArrowDown className="h-4 w-4" aria-hidden /></Button>
+                  <Button type="button" variant="ghost" className="!px-2 !py-1 !text-rose-700" onClick={() => onRemove(s.key)} aria-label={`Remove section ${i + 1}`}><X className="h-4 w-4" aria-hidden /></Button>
+                </span>
+              </div>
+              <div className="mt-2 flex flex-wrap items-end gap-x-4 gap-y-2">
+                <label className="text-xs font-medium text-slate-600">Heading in the paper
+                  <input className="mt-1 block w-56 rounded-lg border border-slate-300 px-2 py-1.5 text-sm text-slate-900" value={s.title} maxLength={80} placeholder={label}
+                    onChange={(e) => onPatch(s.key, { title: e.target.value })} /></label>
+                {s.kind === "writing" && (
+                  <label className="text-xs font-medium text-slate-600">Kind of writing
+                    <select className="mt-1 block rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900" value={s.topic} onChange={(e) => onPatch(s.key, { topic: e.target.value })}>
+                      <option value="">Any</option>
+                      {(subject?.writing_topics ?? []).map((t) => <option key={t.key} value={t.key}>{t.label}</option>)}
+                    </select></label>
+                )}
+                {s.kind !== "own" && (
+                  <label className="text-xs font-medium text-slate-600">{s.kind === "passage" ? "How many passages" : s.kind === "bank" ? "How many questions" : "How many tasks"}
+                    <input type="number" min={0} max={s.kind === "bank" ? 80 : 10} className={clsx(small, "mt-1")} value={s.count}
+                      onChange={(e) => onPatch(s.key, { count: Math.max(0, Number(e.target.value) || 0) })} /></label>
+                )}
+                {s.kind !== "passage" && (
+                  <label className="text-xs font-medium text-slate-600">Marks each
+                    <input type="number" min={0.5} step={0.5} max={50} className={clsx(small, "mt-1")} value={s.marks}
+                      onChange={(e) => onPatch(s.key, { marks: Math.max(0.5, Number(e.target.value) || 1) })} /></label>
+                )}
+                {s.kind === "bank" && s.group && chosenCount > 0 && (
+                  <span className={clsx("pb-2 text-xs", short ? "font-semibold text-amber-700" : "text-slate-500")}>{available(s.group)} available</span>
+                )}
+              </div>
+              {s.kind === "own" && (
+                <label className="mt-2 block text-xs font-medium text-slate-600">Your questions, one on each line
+                  <textarea rows={4} maxLength={6000} className="mt-1 block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900" value={s.text}
+                    onChange={(e) => onPatch(s.key, { text: e.target.value })} placeholder={"Describe the place where you live.\nWhy do we need rules in a school?"} /></label>
+              )}
+              {s.kind === "passage" && <p className="mt-1 text-xs text-slate-500">Each passage comes with its own questions (about 5 marks).</p>}
+              {(s.kind === "map" || s.kind === "diagram") && <p className="mt-1 text-xs text-slate-500">{s.kind === "map" ? "Map work follows the chosen chapters. The student marks places on an outline map." : "Diagrams follow the chosen chapters. A blank box is left to draw in."}</p>}
+            </li>
+          );
+        })}
+      </ol>
+      <div className="mt-3 flex flex-wrap items-center gap-2">
+        <label className="sr-only" htmlFor="add-section">Add a section</label>
+        <select id="add-section" className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900" value={adding}
+          onChange={(e) => { onAdd(e.target.value); setAdding(""); }}>
+          <option value="">+ Add a section…</option>
+          {addable.map((a) => <option key={a.value} value={a.value}>{a.label}</option>)}
+        </select>
+      </div>
+      <p className="mt-2 text-xs text-slate-600">{summary}</p>
+    </div>
+  );
+}
+
+/** Give a test to one or more children, with the date and time to finish it by. They are alerted. */
+function AssignPanel({ paper, children }: { paper: Paper; children: Child[] }) {
+  const [ids, setIds] = useState<Set<number>>(new Set([paper.student_id]));
+  const [due, setDue] = useState(defaultDue());
+  const [note, setNote] = useState("");
+  const [list, setList] = useState<Assignment[]>([]);
+  const [warnings, setWarnings] = useState<string[]>([]);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [fields, setFields] = useState<Record<string, string>>({});
+  const load = useCallback(() => api.get<Assignment[]>(`/parent/papers/${paper.id}/assignments`).then(setList).catch(() => undefined), [paper.id]);
+  useEffect(() => { load(); }, [load]);
+
+  async function assign() {
+    setBusy(true); setError(""); setFields({}); setWarnings([]);
+    try {
+      const r = await api.post<{ assignments: Assignment[]; warnings: string[] }>(`/parent/papers/${paper.id}/assign`, { student_ids: [...ids], due_at: due, note });
+      setList(r.assignments); setWarnings(r.warnings);
+    } catch (e) {
+      if (e instanceof ApiError) { setError(e.message); setFields(e.fields); } else setError("Couldn't give the test.");
+    } finally { setBusy(false); }
+  }
+  async function cancel(studentId: number) {
+    await api.delete(`/parent/papers/${paper.id}/assignments/${studentId}`).catch(() => undefined);
+    load();
+  }
+
+  return (
+    <div className="mt-4 rounded-lg border border-indigo-200 bg-indigo-50/40 p-4" aria-label="Give this test to a child">
+      <p className="flex items-center gap-2 text-sm font-semibold text-slate-900"><CalendarClock className="h-4 w-4 text-indigo-600" aria-hidden /> Give this test to a child</p>
+      <p className="mt-1 text-xs text-slate-600">The child sees it in their Study plan, gets an alert, and has it on their list until they mark it done. You are told if it is late.</p>
+      <div className="mt-2 flex flex-wrap gap-3">
+        {children.map((c) => (
+          <label key={c.id} className="flex items-center gap-2 text-sm text-slate-800">
+            <input type="checkbox" className="h-4 w-4 rounded border-slate-300" checked={ids.has(c.id)}
+              onChange={() => setIds((p) => { const n = new Set(p); if (n.has(c.id)) n.delete(c.id); else n.add(c.id); return n; })} />
+            {c.first_name}
+          </label>
+        ))}
+      </div>
+      <div className="mt-3 flex flex-wrap items-end gap-3">
+        <label className="text-xs font-medium text-slate-600">Finish by (date and time)
+          <input type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)}
+            className={clsx("mt-1 block rounded-lg border bg-white px-3 py-1.5 text-sm text-slate-900", fields.due_at ? "border-rose-400" : "border-slate-300")} /></label>
+        <label className="min-w-0 flex-1 text-xs font-medium text-slate-600">Note for the child (optional)
+          <input value={note} maxLength={300} onChange={(e) => setNote(e.target.value)} placeholder="Try it without the book first"
+            className="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-900" /></label>
+        <Button type="button" onClick={assign} loading={busy} disabled={ids.size === 0 || !due}>Give the test</Button>
+      </div>
+      {error && <Alert tone="error" className="mt-2">{error}</Alert>}
+      {warnings.map((w) => <Alert key={w} tone="warning" className="mt-2">{w}</Alert>)}
+      {list.length > 0 && (
+        <ul className="mt-3 space-y-1 text-sm">
+          {list.map((a) => (
+            <li key={a.id} className="flex flex-wrap items-center gap-2">
+              <span className="font-medium text-slate-900">{a.child}</span>
+              <span className="text-slate-600">finish by {a.due_label}</span>
+              <Badge tone={a.status === "done" ? "emerald" : a.overdue ? "rose" : "amber"}>{a.status === "done" ? "Done" : a.overdue ? "Overdue" : "To do"}</Badge>
+              {a.status !== "done" && <Button type="button" variant="ghost" className="!px-2 !py-0.5 text-xs !text-rose-700" onClick={() => cancel(a.student_id)}>Take it back</Button>}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+/** Every test given to a child, with whether it is done. */
+function AssignedOverview({ refresh }: { refresh: number }) {
+  const [rows, setRows] = useState<Assignment[]>([]);
+  useEffect(() => { api.get<Assignment[]>("/parent/assignments").then(setRows).catch(() => undefined); }, [refresh]);
+  if (rows.length === 0) return null;
+  return (
+    <>
+      <SectionTitle hint="What you have given your children, and whether it is done">Given to children</SectionTitle>
+      <ul className="space-y-2">
+        {rows.slice(0, 12).map((a) => (
+          <li key={a.id}>
+            <Card className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p className="font-medium text-slate-900">{a.title}</p>
+                <p className="text-xs text-slate-500">{a.child} · finish by {a.due_label}{a.done_at ? ` · done ${a.done_at.slice(0, 10)}` : ""}</p>
+              </div>
+              <Badge tone={a.status === "done" ? "emerald" : a.overdue ? "rose" : "amber"}>{a.status === "done" ? "Done" : a.overdue ? "Overdue" : "To do"}</Badge>
+            </Card>
+          </li>
+        ))}
+      </ul>
+    </>
   );
 }

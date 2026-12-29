@@ -6,7 +6,7 @@ import clsx from "clsx";
 import type { Progress, SubjectSummary } from "@/lib/types";
 import { pct } from "@/lib/format";
 import { ActivityStrip, ChapterBars, ScoreTrend, TopicHeatmap } from "./charts";
-import { Alert, Card, EmptyState, Loading, ProgressBar, SectionTitle, Stat } from "./ui";
+import { Alert, Card, EmptyState, Loading, ProgressBar, ResetSelections, SectionTitle, Stat } from "./ui";
 
 /**
  * Everything about one student's progress, overall or for one subject (tabs along the top).
@@ -46,7 +46,8 @@ export function ProgressView({
 
   return (
     <>
-      <div role="tablist" aria-label="Subject" className="mb-5 flex flex-wrap gap-1 rounded-lg bg-slate-100 p-1">
+      <div className="mb-5 flex flex-wrap items-center gap-2">
+      <div role="tablist" aria-label="Subject" className="flex flex-wrap gap-1 rounded-lg bg-slate-100 p-1">
         {[{ subject: null, label: "Overall" }, ...subjects.map((s) => ({ subject: s.subject as string | null, label: s.subject_name }))].map((t) => (
           <button
             key={t.subject ?? "all"}
@@ -61,6 +62,8 @@ export function ProgressView({
             {t.label}
           </button>
         ))}
+      </div>
+      <ResetSelections onReset={() => choose(null)} disabled={subject === null} />
       </div>
 
       {error && <Alert tone="error" className="mb-4">{error}</Alert>}

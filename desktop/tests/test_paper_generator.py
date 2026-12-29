@@ -128,7 +128,7 @@ def test_too_few_questions_says_so(parent, kid):
 def test_bad_requests_are_refused(parent, kid):
     assert parent.post("/api/parent/papers", json=body(kid, subject="nonsense")).status_code == 422
     assert parent.post("/api/parent/papers", json=body(kid, sections=[{"group": "objective", "count": 0, "marks_each": 1}])).status_code == 422
-    assert parent.post("/api/parent/papers", json=body(kid, sections=[{"group": "objective", "count": 2, "marks_each": 1}, {"group": "objective", "count": 2, "marks_each": 1}])).status_code == 422
+    assert parent.post("/api/parent/papers", json=body(kid, sections=[{"group": "objective", "count": 2, "marks_each": 1}, {"group": "objective", "count": 2, "marks_each": 1}])).status_code == 201  # the same kind twice is fine
     assert parent.post("/api/parent/papers", json=body(kid, chapter_keys=["g6-social-science-ch09"])).status_code == 404
     assert parent.post("/api/parent/papers", json=body(kid, mix={"easy": 0, "medium": 0, "hard": 0})).status_code == 422
     assert parent.post("/api/parent/papers", json=body(kid, sections=[{"group": "long", "count": 2, "marks_each": 5}], chapter_keys=["g6-social-science-ch01"], subject="maths")).status_code in (404, 422)
@@ -271,3 +271,111 @@ def test_a_test_that_misses_the_template_marks_says_so(parent, kid):
     assert any("template has 40 marks but this test comes to 23" in w for w in p["warnings"])
     ok = parent.post("/api/parent/papers", json=body(kid, sections=[{"group": "objective", "count": 5, "marks_each": 1}], target_marks=5)).json()
     assert not any("template" in w for w in ok["warnings"])
+
+
+# ---- custom sections: library tasks and the parent's own questions ---------------------------------------
+
+from owlmate_local import paper_library  # noqa: E402
+
+
+def test_every_library_task_has_what_a_test_needs():
+    for e in paper_library.ALL.values():
+        assert e["id"].startswith("lib:") and e["kind"] in ("passage", "writing", "map", "diagram")
+        if e["kind"] == "passage":
+            assert len(e["parts"]) >= 3 and all(p["answer"] and p["marks"] > 0 for p in e["parts"])
+            assert all(len(p["options"]) in (0, 4) for p in e["parts"])
+        else:
+            assert e["stem"] and e["points"]
+    assert paper_library.kinds_for("english") == ["passage", "writing", "own"]
+    assert paper_library.kinds_for("science") == ["diagram", "own"] and paper_library.kinds_for("social-science") == ["map", "own"]
+    assert paper_library.kinds_for("maths") == ["own"]
+    assert [t["key"] for t in paper_library.writing_topics("sanskrit")] == ["letter", "sentences"]
+    assert sum(r["marks"] for r in paper_library.rubric([("a", 1), ("b", 2)], 6)) == 6
+
+
+def test_the_bank_lists_which_extra_sections_a_subject_can_have(parent, kid):
+    b = parent.get(f"/api/parent/papers/bank?student_id={kid}").json()
+    [sub] = b["subjects"]  # the social science test bank
+    assert [k["kind"] for k in sub["section_kinds"]] == ["map", "own"]
+
+
+def test_map_work_follows_the_chosen_chapters(parent, kid):
+    spec = body(kid, sections=[{"kind": "map", "count": 2, "marks_each": 4, "title": "Map work"}])
+    r = parent.post("/api/parent/papers", json=spec)
+    # the small test bank has only chapters 1 and 2: map tasks are for chapters 2, 3, 1 and 6 in the library
+    assert r.status_code == 201, r.text
+    p = r.json()
+    [sec] = p["sections"]
+    assert sec["title"] == "Map work" and sec["kind"] == "map"
+    assert all(q["type"] == "map" and q["marks"] == 4 for q in sec["questions"]) and len(sec["questions"]) == 2
+    assert {e["chapter_no"] for e in sec["questions"]} <= {1, 2}
+
+
+def test_a_subject_only_gets_its_own_kinds_of_section(parent, kid):
+    for kind in ("diagram", "passage", "writing"):
+        r = parent.post("/api/parent/papers", json=body(kid, sections=[{"kind": kind, "count": 1, "marks_each": 3}]))
+        assert r.status_code == 422, kind
+
+
+def test_sections_can_be_many_in_any_order_with_their_own_titles(parent, kid):
+    sections = [
+        {"kind": "bank", "group": "objective", "count": 3, "marks_each": 1, "title": "Quick questions"},
+        {"kind": "map", "count": 1, "marks_each": 5},
+        {"kind": "bank", "group": "short", "count": 2, "marks_each": 2},
+        {"kind": "own", "marks_each": 3, "text": ["Describe the place where you live.", "  ", "Why do we need rules in a school?"], "title": "Think and write"},
+    ]
+    p = parent.post("/api/parent/papers", json=body(kid, sections=sections)).json()
+    assert [(s["name"], s["title"], s["kind"]) for s in p["sections"]] == [
+        ("Section A", "Quick questions", "bank"), ("Section B", "Map work", "map"),
+        ("Section C", "Short answer questions", "bank"), ("Section D", "Think and write", "own")]
+    own = p["sections"][3]["questions"]
+    assert [q["stem"] for q in own] == ["Describe the place where you live.", "Why do we need rules in a school?"]  # the blank line is dropped
+    assert p["total_marks"] == 3 + 5 + 4 + 6 and [q["number"] for s in p["sections"] for q in s["questions"]] == list(range(1, 9))
+
+
+def test_a_later_test_avoids_the_library_tasks_used_before(parent, kid):
+    spec = body(kid, sections=[{"kind": "map", "count": 1, "marks_each": 4}])
+    first = parent.post("/api/parent/papers", json=spec).json()
+    second = parent.post("/api/parent/papers", json=spec).json()
+    a = first["sections"][0]["questions"][0]["id"]
+    b = second["sections"][0]["questions"][0]["id"]
+    assert a != b and second["warnings"] == []
+
+
+def test_library_tasks_ask_for_too_many_says_so(parent, kid):
+    p = parent.post("/api/parent/papers", json=body(kid, sections=[{"kind": "map", "count": 9, "marks_each": 3}])).json()
+    assert len(p["sections"][0]["questions"]) < 9 and any("map work task" in w and "asked for 9" in w for w in p["warnings"])
+
+
+def test_a_bad_section_is_refused(parent, kid):
+    assert parent.post("/api/parent/papers", json=body(kid, sections=[{"kind": "bank", "count": 3, "marks_each": 1}])).status_code == 422  # no kind of question
+    assert parent.post("/api/parent/papers", json=body(kid, sections=[{"kind": "own", "marks_each": 2, "text": ["", "  "]}])).status_code == 422  # nothing written
+    assert parent.post("/api/parent/papers", json=body(kid, sections=[{"kind": "own", "marks_each": 2, "text": ["x" * 401]}])).status_code == 422
+    assert parent.post("/api/parent/papers", json=body(kid, sections=[{"kind": "bank", "group": "objective", "count": 100, "marks_each": 1}])).status_code == 422
+    assert parent.post("/api/parent/papers", json=body(kid, sections=[{"kind": "nonsense", "count": 1}])).status_code == 422
+
+
+def test_a_pdf_with_every_kind_of_section_is_made(parent, kid):
+    sections = [{"kind": "bank", "group": "objective", "count": 4, "marks_each": 1}, {"kind": "map", "count": 2, "marks_each": 4},
+                {"kind": "own", "marks_each": 3, "text": ["Write about your favourite place."]}]
+    p = parent.post("/api/parent/papers", json=body(kid, sections=sections)).json()
+    for url in (f"/api/parent/papers/{p['id']}/pdf", f"/api/parent/papers/{p['id']}/pdf?answers=true"):
+        r = parent.get(url)
+        assert r.status_code == 200 and r.content[:5] == b"%PDF-"
+    text = "\n".join(pg.extract_text() for pg in PdfReader(io.BytesIO(parent.get(f"/api/parent/papers/{p['id']}/pdf?answers=true").content)).pages)
+    assert "Outline map" in text and "Write about your favourite place." in text and "Answer key and marking scheme" in text
+    assert "mark it yourself" in text
+
+
+def test_a_test_stored_before_sections_had_kinds_still_opens(parent, kid, settings):
+    import sqlite3
+
+    p = parent.post("/api/parent/papers", json=body(kid)).json()
+    conn = sqlite3.connect(settings.db_path)
+    row = conn.execute("SELECT layout FROM papers WHERE id = ?", (p["id"],)).fetchone()
+    old = [{"group": s["group"], "marks_each": s["marks_each"], "ids": s["ids"]} for s in json.loads(row[0])]
+    conn.execute("UPDATE papers SET layout = ? WHERE id = ?", (json.dumps(old), p["id"]))
+    conn.commit()
+    conn.close()
+    again = parent.get(f"/api/parent/papers/{p['id']}").json()
+    assert again["question_count"] == 15 and again["sections"][0]["kind"] == "bank"

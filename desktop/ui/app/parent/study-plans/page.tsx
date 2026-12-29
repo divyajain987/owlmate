@@ -11,7 +11,7 @@ import type {
 import { EventCard, KIND, MonthCalendar, UpcomingList, eventsOn } from "@/components/calendar";
 import { PreparationToggle } from "@/components/preparation";
 import { PracticeTestGenerator } from "@/components/practice-tests";
-import { Alert, Badge, Button, Card, Loading, PageHeader, SectionTitle } from "@/components/ui";
+import { Alert, Badge, Button, Card, Loading, PageHeader, ResetSelections, SectionTitle } from "@/components/ui";
 
 const input =
   "block w-full rounded-lg border bg-white px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30";
@@ -82,6 +82,7 @@ export default function StudyPlanParentPage() {
               </select>
             </label>
             <Button onClick={() => { setEditing("new"); setNotice(""); }}><CalendarPlus className="h-4 w-4" aria-hidden /> Add to {dayLabel(selected)}</Button>
+            <ResetSelections onReset={() => { setWho("all"); setSelected(isoDay(new Date())); setEditing(null); setNotice(""); }} />
           </div>
 
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_22rem]">
@@ -548,6 +549,9 @@ function SyllabusBox({
           {error && <Alert tone="error" className="mt-2">{error}</Alert>}
           {result && (
             <div className="mt-3 space-y-2 text-sm">
+{result.needs_subject && <Alert tone="warning">That syllabus names only chapter numbers, which mean different chapters in each subject. Choose the subject first, then find the chapters again.</Alert>}
+              {(result.subject_unclear?.length ?? 0) > 0 && <Alert tone="warning">That fits {result.subject_unclear!.map((u) => u.subject_name).join(" and ")} equally well, so no chapters were picked. Choose the subject, then find the chapters again.</Alert>}
+              {result.subject_guess && result.matched.length > 0 && <p className="text-xs text-slate-600">No subject was chosen, so the subject was worked out from the words: {result.matched[0].subject_name}.</p>}
               {result.matched.length ? (
                 <>
                   <p className="font-medium text-slate-900">Found {result.matched.length} chapter{result.matched.length === 1 ? "" : "s"}. Untick any that are wrong:</p>
@@ -564,7 +568,7 @@ function SyllabusBox({
                     ))}
                   </ul>
                 </>
-              ) : <Alert tone="warning">Nothing in the syllabus matched a chapter. Check the chapter names, or tick chapters below.</Alert>}
+              ) : !result.needs_subject && !(result.subject_unclear?.length) ? <Alert tone="warning">Nothing in the syllabus matched a chapter. Check the chapter names, or tick chapters below.</Alert> : null}
               {result.ambiguous.length > 0 && (
                 <Alert tone="info">Too general to choose for you: {result.ambiguous.map((a) => `“${a.text}”`).join(", ")}. Tick the chapters yourself below.</Alert>
               )}

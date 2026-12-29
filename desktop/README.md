@@ -228,15 +228,39 @@ marking scheme**.
    you to tick that the pages may be sent to Anthropic; they are not kept. The total marks and the split are filled into the
    table, and you can change them. If the questions found are worth different marks, the page says the test misses the old
    paper's total.
+   The sections can be changed freely: add, remove and reorder them, give each its own heading, and repeat a kind. Besides
+   objective, short and long questions from the bank there are: **Reading: unseen passage** and **Writing** (letter, story,
+   notice, paragraph, dialogue) for English, Hindi and Sanskrit; **Map work** for Social Science; **Diagrams** for Science;
+   and **Your own questions** that you type, for any subject. These tasks are written by hand for Grade 6 (a small library in
+   `owlmate_local/paper_library.py`), with marking points in the answer key. Map work and diagrams follow the chosen chapters.
 3. Set the mix of easy, medium and hard (40:40:20 by default), add a heading and instructions if you like, and make the test.
 
 Questions are picked so that nothing repeats inside a test, the chosen chapters are spread evenly, and a later test for the
 same child avoids questions from their earlier tests (reusing some, and saying so, only when there are not enough new ones).
 If there are too few questions of a kind, the page says how many it could find.
 
+**Give the test to a child.** On a test's preview, choose one or more children, the date and time to finish by, and an
+optional note. The child sees the test on their **Study plan** page with a PDF (never the answer key) and an **I've finished
+it** button, and gets an alert in their bell now, again when under a day is left, and again when it is overdue. You are told in
+your bell (and by email, if you have email reminders on) when it is overdue, and in your bell when it is done. The times are the
+local time of this computer. Taking the test on the screen is not built.
+
 Hindi and Sanskrit print correctly (the PDF library shapes Devanagari). The text font is a system font: Arial Unicode on a
 Mac. On another computer set `OWLMATE_PDF_FONT` in `config.env` to a `.ttf` file that covers your languages. New packages:
 `pip install -r requirements.txt` (adds `fpdf2` and `uharfbuzz`). Word (.docx) output is not built yet.
+
+## Finding chapters from a syllabus
+
+A pasted or uploaded syllabus is matched to chapters by their words (no AI), in three places: an exam's syllabus in the
+calendar, the Practice Test Generator, and a student's list of topics for a test. It only suggests: you confirm.
+
+- Choose the **subject** when you can. Chapter numbers ("chapters 1 to 5", "पाठ 1 से 5") mean a different chapter in each
+  subject, so they are only used for a chosen subject; with none the page asks you to choose one.
+- With no subject chosen, the clearly best subject is used. Hindi and Sanskrit share a script and some chapter names (grammar):
+  when they fit equally, nothing is guessed and you are asked which one.
+- To check it after a change: `python evals/matching/run.py` (from `desktop/`) matches chapter titles, titles with extra words,
+  sub-topics and three-title syllabi from the real question bank and reports how many were found, and whether a chapter of
+  another subject came with them.
 
 ## Accounts: the owner, parents and children
 

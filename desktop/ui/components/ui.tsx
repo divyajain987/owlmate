@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import clsx from "clsx";
-import { AlertCircle, CheckCircle2, Info, Loader2, TriangleAlert } from "lucide-react";
+import { AlertCircle, CheckCircle2, Info, Loader2, RotateCcw, TriangleAlert } from "lucide-react";
 import type {
   AnchorHTMLAttributes, ComponentPropsWithRef, InputHTMLAttributes, ReactNode, SelectHTMLAttributes,
 } from "react";
@@ -213,6 +213,15 @@ export function FormError({ message, fields }: { message: string; fields: Record
   if (!message) return null;
   const onlyFieldErrors = Object.keys(fields).length > 0 && message.startsWith("Please fix");
   return onlyFieldErrors ? null : <Alert tone="error" className="mb-4">{message}</Alert>;
+}
+
+/** Puts a page's choices back to how it opened. Shown wherever a page has selections to make. */
+export function ResetSelections({ onReset, disabled, className }: { onReset: () => void; disabled?: boolean; className?: string }) {
+  return (
+    <Button type="button" variant="ghost" className={className} onClick={onReset} disabled={disabled}>
+      <RotateCcw className="h-4 w-4" aria-hidden /> Reset Selections
+    </Button>
+  );
 }
 
 export function Tabs({ items }: { items: { href: string; label: string; active: boolean }[] }) {

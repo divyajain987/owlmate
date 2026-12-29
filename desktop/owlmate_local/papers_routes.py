@@ -15,7 +15,7 @@ from pathlib import Path
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Response, UploadFile
 from pydantic import BaseModel, Field
 
-from . import db, knowledge, paper_pdf, paper_template, papers
+from . import assignments, db, knowledge, paper_library as library, paper_pdf, paper_template, papers
 from .ai import AiClient, AiError
 from .qbank import BOARDS, QTYPE_GROUPS, SUBJECT_NAMES, QuestionBank
 
@@ -23,16 +23,28 @@ BOARD_NAMES = {"CBSE": "CBSE", "ICSE": "ICSE", "STATE": "State board", "OTHER": 
 
 
 class SectionIn(BaseModel):
-    group: str = Field(pattern="^(objective|short|long)$")
-    count: int = Field(ge=0, le=papers.MAX_QUESTIONS)
-    marks_each: float = Field(default=1, ge=0.5, le=20)
+    """One section of a test. kind: questions from the bank (with a group), a task from the library (passage, writing,
+    map, diagram), or the parent's own typed questions."""
+    kind: str = Field(default="bank", pattern="^(bank|passage|writing|map|diagram|own)$")
+    group: str | None = Field(default=None, pattern="^(objective|short|long)$")
+    title: str = Field(default="", max_length=80)
+    count: int = Field(default=0, ge=0, le=papers.MAX_QUESTIONS)
+    marks_each: float = Field(default=1, ge=0.5, le=50)
+    topic: str = Field(default="", max_length=20)  # for writing: letter, story, notice, essay, dialogue, sentences
+    text: list[str] = Field(default_factory=list, max_length=20)  # for the parent's own questions: one per entry
+
+
+class AssignIn(BaseModel):
+    student_ids: list[int] = Field(min_length=1, max_length=10)
+    due_at: str = Field(max_length=20)  # the local date and time to finish by, like 2026-12-30T18:00
+    note: str = Field(default="", max_length=300)
 
 
 class PaperIn(BaseModel):
     student_id: int
     subject: str = Field(max_length=30)
     chapter_keys: list[str] = Field(min_length=1, max_length=60)
-    sections: list[SectionIn] = Field(min_length=1, max_length=3)
+    sections: list[SectionIn] = Field(min_length=1, max_length=12)
     mix: dict[str, int] = Field(default_factory=lambda: dict(papers.DEFAULT_MIX))
     target_marks: float | None = Field(default=None, ge=1, le=1000)  # the marks the test should come to (from a template)
     title: str = Field(default="", max_length=120)
@@ -45,6 +57,7 @@ class PaperIn(BaseModel):
 def register(
     app: FastAPI, *, settings: Any, state: dict[str, QuestionBank], current_parent: Callable[..., sqlite3.Row],
     child_of: Callable[..., sqlite3.Row], approved_ids: Callable[[sqlite3.Connection], Any], ai_client: AiClient,
+    current_child: Callable[..., sqlite3.Row], notify_parent: Callable[..., None], now: Callable[[], Any],
 ) -> None:
     def bank() -> QuestionBank:
         return state["bank"]
@@ -80,7 +93,11 @@ def register(
 
             for q in live:
                 counts[question_group(q)] += 1
-            sub = subjects.setdefault(ch.subject, {"subject": ch.subject, "name": SUBJECT_NAMES.get(ch.subject, ch.subject), "chapters": []})
+            sub = subjects.setdefault(ch.subject, {
+                "subject": ch.subject, "name": SUBJECT_NAMES.get(ch.subject, ch.subject), "chapters": [],
+                # the extra kinds of section this subject can have, and the kinds of writing task there are
+                "section_kinds": [{"kind": k, "title": library.KINDS[k]["title"]} for k in library.kinds_for(ch.subject)],
+                "writing_topics": library.writing_topics(ch.subject)})
             sub["chapters"].append({"key": ch.key, "chapter_no": ch.chapter_no, "title": ch.title, "counts": counts, "total": len(live)})
         return {"student": {"id": child["id"], "first_name": child["first_name"], "grade": child["grade"],
                             "board": child["board"], "board_name": BOARD_NAMES.get(child["board"], child["board"]),
@@ -91,12 +108,31 @@ def register(
     def make_paper(body: PaperIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
         if body.subject not in SUBJECT_NAMES:
             raise HTTPException(422, {"message": "Choose a subject.", "fields": {"subject": "Choose a subject."}})
-        if sum(s.count for s in body.sections) < 1:
+        allowed = library.kinds_for(body.subject)
+        sections = []
+        for i, s in enumerate(body.sections, 1):
+            where = f"Section {i}"
+            if s.kind == "bank":
+                if s.group is None:
+                    raise HTTPException(422, {"message": f"{where}: choose objective, short answer or long answer.", "fields": {"sections": f"{where} needs a kind of question."}})
+            elif s.kind != "own" and s.kind not in allowed:
+                raise HTTPException(422, {"message": f"{where}: {library.KINDS[s.kind]['title']} is not offered for this subject.", "fields": {"sections": "That section isn't for this subject."}})
+            if s.kind == "own":
+                lines = [t.strip() for t in s.text if t.strip()]
+                if any(len(t) > 400 for t in lines):
+                    raise HTTPException(422, {"message": f"{where}: a question is too long (at most 400 characters).", "fields": {"sections": "A question is too long."}})
+                data = s.model_dump()
+                data["text"], data["count"] = lines, len(lines)
+            else:
+                data = s.model_dump()
+                if s.kind == "writing" and s.topic and s.topic not in library.WRITING_TOPICS:
+                    raise HTTPException(422, {"message": f"{where}: choose a kind of writing from the list.", "fields": {"sections": "Unknown kind of writing."}})
+            if data["count"] > 0:
+                sections.append(data)
+        if not sections:
             raise HTTPException(422, {"message": "Ask for at least one question.", "fields": {"sections": "Ask for at least one question."}})
-        if sum(s.count for s in body.sections) > papers.MAX_QUESTIONS:
-            raise HTTPException(422, {"message": f"A paper can have at most {papers.MAX_QUESTIONS} questions.", "fields": {"sections": "Too many questions."}})
-        if len({s.group for s in body.sections}) != len(body.sections):
-            raise HTTPException(422, "Each kind of question can be in the paper once.")
+        if sum(s["count"] for s in sections) > papers.MAX_QUESTIONS:
+            raise HTTPException(422, {"message": f"A test can have at most {papers.MAX_QUESTIONS} questions.", "fields": {"sections": "Too many questions."}})
         mix = {k: max(int(v), 0) for k, v in body.mix.items() if k in papers.LEVELS}
         if sum(mix.values()) <= 0:
             raise HTTPException(422, {"message": "Give the easy, medium and hard mix some weight.", "fields": {"mix": "Give some weight to a level."}})
@@ -115,9 +151,8 @@ def register(
                 for sec in json.loads(r["layout"]):
                     avoid |= set(sec["ids"])
             pool = papers.pool_for(bank(), approved, chapters, child["board"])
-            sections = [s.model_dump() for s in body.sections]
-            layout, warnings = papers.choose(pool, sections, mix, avoid, random.Random())
-            if not layout or not any(sec["ids"] for sec in layout):
+            layout, warnings = papers.choose(pool, sections, mix, avoid, random.Random(), body.subject, frozenset(c.chapter_no for c in chapters))
+            if not layout or not any(sec["ids"] or sec.get("items") for sec in layout):
                 raise HTTPException(409, "No questions of those kinds were found in those chapters. Choose more chapters or other kinds.")
             subject_name = SUBJECT_NAMES[body.subject]
             title = body.title.strip() or f"{subject_name} practice test"
@@ -242,3 +277,128 @@ def register(
         with db.session(settings.db_path) as conn:
             paper_of(conn, parent, paper_id)
             conn.execute("DELETE FROM papers WHERE id = ?", (paper_id,))
+
+
+    # ---- assigning a test to children ------------------------------------------------------------------
+    def assignment_view(r: sqlite3.Row, current: Any) -> dict[str, Any]:
+        due = assignments.parse_due(r["due_at"])
+        return {
+            "id": r["id"], "paper_id": r["paper_id"], "title": r["title"], "student_id": r["student_id"], "child": r["first_name"],
+            "subject_name": SUBJECT_NAMES.get(r["subject"], r["subject"]), "total_marks": r["total_marks"],
+            "due_at": r["due_at"], "due_label": assignments.pretty(due) if due else r["due_at"], "note": r["note"], "status": r["status"],
+            "overdue": r["status"] == "assigned" and due is not None and due < current, "done_at": r["done_at"],
+            "assigned_at": r["assigned_at"],
+        }
+
+    ASSIGN_SQL = ("SELECT a.*, p.title, p.subject, p.total_marks, p.layout, s.first_name FROM paper_assignments a"
+                  " JOIN papers p ON p.id = a.paper_id JOIN students s ON s.id = a.student_id")
+
+    def run_sweep(conn: sqlite3.Connection) -> int:
+        return assignments.sweep(conn, now(), db.now(), notify_parent)
+
+    app.state.sweep_assignments = run_sweep
+
+    @app.post("/api/parent/papers/{paper_id}/assign")
+    def assign_paper(paper_id: int, body: AssignIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
+        due = assignments.parse_due(body.due_at)
+        if due is None:
+            raise HTTPException(422, {"message": "Choose the date and time to finish by.", "fields": {"due_at": "Choose a date and time."}})
+        if due <= now():
+            raise HTTPException(422, {"message": "That date and time has already passed. Choose a later one.", "fields": {"due_at": "Choose a time in the future."}})
+        due_text = due.strftime(assignments.FORMAT)
+        warnings: list[str] = []
+        with db.session(settings.db_path) as conn:
+            paper_row = paper_of(conn, parent, paper_id)
+            head = json.loads(paper_row["head"])
+            paper_total = paper_row["total_marks"]
+            count = sum(len(s.get("ids") or s.get("items") or []) for s in json.loads(paper_row["layout"]))
+            stamp = db.now()
+            for sid in dict.fromkeys(body.student_ids):
+                child = child_of(conn, parent, sid)
+                if child["grade"] != head["grade"] or child["board"] != head["board"]:
+                    warnings.append(f"{child['first_name']} is in Grade {child['grade']} ({child['board']}), but this test was made for Grade "
+                                    f"{head['grade']} ({head['board']}).")
+                conn.execute(
+                    "INSERT INTO paper_assignments (paper_id, student_id, parent_id, due_at, note, status, assigned_at) VALUES (?, ?, ?, ?, ?, 'assigned', ?)"
+                    " ON CONFLICT(paper_id, student_id) DO UPDATE SET due_at = excluded.due_at, note = excluded.note, status = 'assigned',"
+                    " assigned_at = excluded.assigned_at, done_at = NULL",
+                    (paper_id, sid, parent["id"], due_text, body.note.strip() or None, stamp))
+                a = conn.execute("SELECT id FROM paper_assignments WHERE paper_id = ? AND student_id = ?", (paper_id, sid)).fetchone()
+                assignments.clear_notices(conn, a["id"], stamp, "child")  # an earlier alert for the same test is replaced
+                conn.execute("DELETE FROM notices WHERE assignment_id = ? AND recipient = 'child'", (a["id"],))
+                assignments.child_notice(
+                    conn, sid, a["id"], "test_assigned", f"New practice test: {paper_row['title']}",
+                    f"{parent['first_name']} gave you a practice test: {head['subject_name']}, {count} questions, {paper_total:g} marks. "
+                    f"Please finish it by {assignments.pretty(due)}." + (f" Note: {body.note.strip()}" if body.note.strip() else ""), stamp)
+            rows = conn.execute(ASSIGN_SQL + " WHERE a.paper_id = ? AND a.parent_id = ? ORDER BY s.first_name", (paper_id, parent["id"])).fetchall()
+            return {"assignments": [assignment_view(r, now()) for r in rows], "warnings": warnings}
+
+    @app.get("/api/parent/papers/{paper_id}/assignments")
+    def paper_assignments(paper_id: int, parent: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
+        with db.session(settings.db_path) as conn:
+            paper_of(conn, parent, paper_id)
+            run_sweep(conn)
+            rows = conn.execute(ASSIGN_SQL + " WHERE a.paper_id = ? AND a.parent_id = ? AND a.status != 'cancelled' ORDER BY s.first_name",
+                                (paper_id, parent["id"])).fetchall()
+        return [assignment_view(r, now()) for r in rows]
+
+    @app.delete("/api/parent/papers/{paper_id}/assignments/{student_id}", status_code=204)
+    def cancel_assignment(paper_id: int, student_id: int, parent: sqlite3.Row = Depends(current_parent)) -> None:
+        with db.session(settings.db_path) as conn:
+            a = conn.execute("SELECT id FROM paper_assignments WHERE paper_id = ? AND student_id = ? AND parent_id = ?",
+                             (paper_id, student_id, parent["id"])).fetchone()
+            if a is None:
+                raise HTTPException(404, "That test wasn't given to that child")
+            conn.execute("UPDATE paper_assignments SET status = 'cancelled' WHERE id = ?", (a["id"],))
+            assignments.clear_notices(conn, a["id"], db.now())
+
+    @app.get("/api/parent/assignments")
+    def all_assignments(parent: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
+        with db.session(settings.db_path) as conn:
+            run_sweep(conn)
+            rows = conn.execute(ASSIGN_SQL + " WHERE a.parent_id = ? AND a.status != 'cancelled'"
+                                " ORDER BY (a.status = 'assigned') DESC, a.due_at DESC LIMIT 100", (parent["id"],)).fetchall()
+        return [assignment_view(r, now()) for r in rows]
+
+    # ---- what a child sees ---------------------------------------------------------------------------
+    def mine(conn: sqlite3.Connection, student: sqlite3.Row, assignment_id: int) -> sqlite3.Row:
+        r = conn.execute(ASSIGN_SQL + " WHERE a.id = ? AND a.student_id = ? AND a.status != 'cancelled'", (assignment_id, student["id"])).fetchone()
+        if r is None:
+            raise HTTPException(404, "No such test")
+        return r
+
+    @app.get("/api/tests")
+    def my_tests(student: sqlite3.Row = Depends(current_child)) -> list[dict[str, Any]]:
+        with db.session(settings.db_path) as conn:
+            run_sweep(conn)
+            rows = conn.execute(ASSIGN_SQL + " WHERE a.student_id = ? AND a.status != 'cancelled'"
+                                " ORDER BY (a.status = 'assigned') DESC, a.due_at, a.id", (student["id"],)).fetchall()
+        return [assignment_view(r, now()) for r in rows]
+
+    @app.get("/api/tests/{assignment_id}/pdf")
+    def my_test_file(assignment_id: int, student: sqlite3.Row = Depends(current_child)) -> Response:
+        with db.session(settings.db_path) as conn:
+            a = mine(conn, student, assignment_id)
+            paper = view(conn, conn.execute("SELECT * FROM papers WHERE id = ?", (a["paper_id"],)).fetchone())
+        try:
+            data = paper_pdf.render(paper, include_answers=False)  # a child never gets the answer key
+        except paper_pdf.NoFont as exc:
+            raise HTTPException(500, str(exc)) from exc
+        name = re.sub(r"[^A-Za-z0-9]+", "-", paper["title"]).strip("-").lower() or "test"
+        return Response(data, media_type="application/pdf",
+                        headers={"Content-Disposition": f'attachment; filename="{name}.pdf"', "Cache-Control": "no-store"})
+
+    @app.post("/api/tests/{assignment_id}/done")
+    def finish_test(assignment_id: int, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
+        with db.session(settings.db_path) as conn:
+            a = mine(conn, student, assignment_id)
+            if a["status"] == "done":
+                raise HTTPException(409, "You already marked that one done.")
+            stamp = db.now()
+            conn.execute("UPDATE paper_assignments SET status = 'done', done_at = ? WHERE id = ?", (stamp, assignment_id))
+            assignments.clear_notices(conn, assignment_id, stamp)
+            late = assignments.parse_due(a["due_at"]) is not None and assignments.parse_due(a["due_at"]) < now()
+            notify_parent(conn, a["parent_id"], "test_done", f"{student['first_name']} finished a practice test",
+                          f"{student['first_name']} marked “{a['title']}” as done" + (" (after the due time)." if late else "."),
+                          assignment_id=assignment_id, link="/parent/study-plans/#tests", link_label="See the practice tests")
+            return assignment_view(mine(conn, student, assignment_id), now())
