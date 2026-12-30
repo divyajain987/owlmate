@@ -695,6 +695,12 @@ MIGRATIONS = [
     CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
     CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
     """,
+    # v21: a marked question that isn't from the question bank (passage, writing, map, diagram, or one a parent typed) can still
+    # count in topic mastery: the chapter it belongs to, and the label it shows under (its section's title).
+    """
+    ALTER TABLE submission_marks ADD COLUMN chapter_key TEXT;
+    ALTER TABLE submission_marks ADD COLUMN topic TEXT;
+    """,
 ]
 
 

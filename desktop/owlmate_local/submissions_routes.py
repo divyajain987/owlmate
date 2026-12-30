@@ -22,7 +22,7 @@ from fastapi import Depends, FastAPI, File, Form, HTTPException, Response, Uploa
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
-from . import assignments, db, paper_pdf, papers
+from . import assignments, db, paper_pdf, papers, rewards
 from .qbank import SUBJECT_NAMES, QuestionBank, chapter_key
 
 MAX_FILES = 12
@@ -33,6 +33,7 @@ HALF_OR_MORE = 0.5  # as in practice: half the marks or more counts as right for
 class MarkIn(BaseModel):
     question_id: str = Field(max_length=60)
     awarded: float = Field(ge=0, le=1000)
+    chapter_key: str | None = Field(default=None, max_length=40)  # for a question that isn't from the bank: the chapter it belongs to
 
 
 class MarksIn(BaseModel):
@@ -43,6 +44,7 @@ class MarksIn(BaseModel):
 def register(
     app: FastAPI, *, settings: Any, state: dict[str, QuestionBank], current_parent: Callable[..., sqlite3.Row],
     current_child: Callable[..., sqlite3.Row], notify_parent: Callable[..., None], now: Callable[[], Any],
+    today: Callable[[], Any], approved_ids: Callable[[sqlite3.Connection], Any], reward_checks: Callable[..., Any],
 ) -> None:
     folder = settings.library_dir.parent / "submissions"
 
@@ -118,6 +120,26 @@ def register(
             for q in sec["questions"]:
                 out.append({**q, "section": sec["title"]})
         return out
+
+    def in_bank(qid: str) -> bool:
+        return qid in bank().questions
+
+    def chapter_options(a: sqlite3.Row, grade: int) -> list[dict[str, Any]]:
+        """The chapters of this test's subject for the child's grade: what a question outside the bank can be filed under."""
+        return [{"key": c.key, "label": f"Chapter {c.chapter_no}: {c.title}"} for c in bank().chapters.values()
+                if c.subject == a["subject"] and c.grade == grade]
+
+    def resolve_chapter(a: sqlite3.Row, grade: int, q: dict[str, Any], stored: str | None) -> str | None:
+        """Where a question outside the bank counts in topic mastery: the chapter the parent chose, else the one the library
+        question belongs to (map work and diagrams follow the chapters), else none (it still counts in the test score)."""
+        valid = {c["key"] for c in chapter_options(a, grade)}
+        if stored in valid:
+            return stored
+        if q.get("chapter_no"):
+            key = chapter_key(grade, a["subject"], int(q["chapter_no"]))
+            if key in valid:
+                return key
+        return None
 
     def submission_of(conn: sqlite3.Connection, assignment_id: int) -> sqlite3.Row | None:
         return conn.execute("SELECT * FROM test_submissions WHERE assignment_id = ?", (assignment_id,)).fetchone()
@@ -245,10 +267,15 @@ def register(
             paper = paper_of(conn, a)
             sub = submission_of(conn, assignment_id)
             marks = marks_of(conn, sub["id"]) if sub is not None else {}
+            child = conn.execute("SELECT grade FROM students WHERE id = ?", (a["student_id"],)).fetchone()
+            stored_ch = {m["question_id"]: m["chapter_key"] for m in conn.execute(
+                "SELECT question_id, chapter_key FROM submission_marks WHERE submission_id = ?", (sub["id"],))} if sub is not None else {}
             qs = [{"id": q["id"], "number": q["number"], "section": q["section"], "stem": q["stem"], "type": q["type"], "marks": q["marks"],
                    "answer": q["answer"], "rubric": q["rubric"], "options": q["options"], "awarded": marks.get(q["id"]),
-                   "sub_topic": q["sub_topic"]} for q in questions_of(paper)]
-            return {"assignment_id": assignment_id, "title": a["title"], "child": a["first_name"], "total_marks": paper["total_marks"],
+                   "sub_topic": q["sub_topic"], "in_bank": in_bank(q["id"]),
+                   "chapter_key": None if in_bank(q["id"]) else resolve_chapter(a, child["grade"], q, stored_ch.get(q["id"]))}
+                  for q in questions_of(paper)]
+            return {"assignment_id": assignment_id, "chapters": chapter_options(a, child["grade"]), "title": a["title"], "child": a["first_name"], "total_marks": paper["total_marks"],
                     "submission": sub_view(conn, sub, paper["total_marks"]), "files": files_of(conn, sub["id"]) if sub else [],
                     "questions": qs, "result": result_of(conn, a, sub) if sub is not None and sub["status"] == "marked" else None}
 
@@ -293,13 +320,19 @@ def register(
                     raise HTTPException(422, f"Question {q['number']}: marks go up in halves (0, 0.5, 1 ...).")
                 if m.awarded > q["marks"]:
                     raise HTTPException(422, f"Question {q['number']} is worth {q['marks']:g} marks.")
+            grade = conn.execute("SELECT grade FROM students WHERE id = ?", (a["student_id"],)).fetchone()["grade"]
+            valid = {c["key"] for c in chapter_options(a, grade)}
+            for m in body.marks:
+                if m.chapter_key and m.chapter_key not in valid:
+                    raise HTTPException(422, f"Question {qs[m.question_id]['number']}: choose one of this subject's chapters.")
             sub, _ = ensure_submission(conn, a, "parent")
             for m in body.marks:
                 q = qs[m.question_id]
                 conn.execute(
-                    "INSERT INTO submission_marks (submission_id, question_id, number, max_marks, awarded) VALUES (?, ?, ?, ?, ?)"
-                    " ON CONFLICT (submission_id, question_id) DO UPDATE SET awarded = excluded.awarded",
-                    (sub["id"], m.question_id, q["number"], q["marks"], m.awarded))
+                    "INSERT INTO submission_marks (submission_id, question_id, number, max_marks, awarded, chapter_key) VALUES (?, ?, ?, ?, ?, ?)"
+                    " ON CONFLICT (submission_id, question_id) DO UPDATE SET awarded = excluded.awarded,"
+                    " chapter_key = COALESCE(excluded.chapter_key, submission_marks.chapter_key)",
+                    (sub["id"], m.question_id, q["number"], q["marks"], m.awarded, None if in_bank(m.question_id) else m.chapter_key))
             have = marks_of(conn, sub["id"])
             if body.finish or sub["status"] == "marked":  # once marked, every change is a re-mark
                 missing = [q["number"] for q in qs.values() if q["id"] not in have]
@@ -318,15 +351,28 @@ def register(
         stamp = db.now()
         total = sum(have.get(qid, 0) for qid in qs)
         round_id = sync_round(conn, a, sub, paper, qs, have)
+        student = conn.execute("SELECT * FROM students WHERE id = ?", (a["student_id"],)).fetchone()
+        # questions outside the bank count in topic mastery too, under the chapter they belong to and their section's title
+        for qid, q in qs.items():
+            if in_bank(qid):
+                continue
+            ch = resolve_chapter(a, student["grade"], q, conn.execute(
+                "SELECT chapter_key FROM submission_marks WHERE submission_id = ? AND question_id = ?", (sub["id"], qid)).fetchone()["chapter_key"])
+            conn.execute("UPDATE submission_marks SET chapter_key = ?, topic = ? WHERE submission_id = ? AND question_id = ?",
+                         (ch, q["section"] if ch else None, sub["id"], qid))
         conn.execute("UPDATE test_submissions SET status = 'marked', marked_at = ?, total_awarded = ?, round_id = ? WHERE id = ?",
                      (stamp, total, round_id, sub["id"]))
+        reward = rewards.on_marked_test(conn, student, a["id"], awarded=total, total_marks=paper["total_marks"], questions=len(qs),
+                                        today=today(), now=stamp, chapters_live=reward_checks(student, approved_ids(conn)))
         conn.execute("UPDATE notices SET read_at = COALESCE(read_at, ?) WHERE assignment_id = ? AND kind = 'test_marked' AND recipient = 'child'",
                      (stamp, a["id"]))  # a re-mark replaces the earlier message
         pct = round(100 * total / paper["total_marks"]) if paper["total_marks"] else 0
         conn.execute(
             "INSERT INTO notices (recipient, student_id, kind, assignment_id, title, body, created_at) VALUES ('child', ?, 'test_marked', ?, ?, ?, ?)",
             (a["student_id"], a["id"], f"Marked: {a['title']}",
-             f"You scored {total:g} out of {paper['total_marks']:g} ({pct}%). Open it to see where you did well and what to practise.", stamp))
+             f"You scored {total:g} out of {paper['total_marks']:g} ({pct}%)."
+             + (f" You earned {reward['stars']} star{'s' if reward['stars'] != 1 else ''}!" if reward["stars"] else "")
+             + " Open it to see where you did well and what to practise.", stamp))
 
     def sync_round(conn: sqlite3.Connection, a: sqlite3.Row, sub: sqlite3.Row, paper: dict[str, Any], qs: dict[str, dict[str, Any]],
                    have: dict[str, float]) -> int | None:

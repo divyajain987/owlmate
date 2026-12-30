@@ -157,6 +157,33 @@ def on_finish(
     return out
 
 
+def on_marked_test(
+    conn: sqlite3.Connection, student: sqlite3.Row, assignment_id: int, *, awarded: float, total_marks: float, questions: int,
+    today: date, now: str, chapters_live: Any = None,
+) -> dict[str, Any]:
+    """The stars for a practice test a parent marked by hand, once per test, by the share of its marks earned (the same tiers as
+    any test: 85% one star, 95% two, 100% three). A re-mark never pays again. Shares the day's cap with other tests."""
+    sid, day = student["id"], today.isoformat()
+    exact = 100 * awarded / total_marks if total_marks else 0.0
+    percent = round(exact)
+    out: dict[str, Any] = {"points": 0, "stars": 0, "percent": percent, "counted": True, "why": None}
+    if questions < TEST_MIN_QUESTIONS:
+        out.update(counted=False, why="short")
+    elif not conn.execute("SELECT 1 FROM reward_events WHERE student_id = ? AND kind = 'test' AND ref LIKE ?", (sid, f"paper{assignment_id}:%")).fetchone():
+        stars = stars_for(exact)
+        used = conn.execute("SELECT COALESCE(SUM(points), 0) FROM reward_events WHERE student_id = ? AND day = ? AND kind = 'test'",
+                            (sid, day)).fetchone()[0]
+        given = min(stars, max(DAILY_CAP - used, 0))
+        if given < stars:
+            out["why"] = "cap"
+        add_event(conn, sid, "test", given, f"paper{assignment_id}:{percent}", day, now)  # kept at 0 stars too, so it is never paid twice
+        out.update(points=given, stars=given)
+    extra = _milestones(conn, student, today, now, full=True, chapters_live=chapters_live)
+    out["points"] += extra["points"]
+    out["badges"], out["streak_bonus"] = extra["badges"], extra["streak_bonus"]
+    return out
+
+
 def on_report_accepted(conn: sqlite3.Connection, student_id: int, report_id: int, *, today: date, now: str) -> int:
     """REPORT_STARS for a report the app owner accepted (once per report). Returns the stars, 0 if already given."""
     if conn.execute("SELECT 1 FROM reward_events WHERE student_id = ? AND kind = 'report' AND ref = ?", (student_id, str(report_id))).fetchone():

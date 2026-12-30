@@ -121,3 +121,76 @@ def test_nobody_else_can_reach_it(app, mailer, parent, client, test_id):
     m = parent.get(f"/api/parent/assignments/{test_id}/marking").json()
     assert other.get(f"/api/parent/submission-files/{m['files'][0]['id']}").status_code == 404
     assert child_client(app).get(f"/api/parent/assignments/{test_id}/marking").status_code in (401, 403)
+
+
+# ---- stars for a marked test, and questions outside the bank in topic mastery --------------------------------
+
+def stars(client):
+    s = client.get("/api/rewards").json()
+    return s["today_stars"] if "today_stars" in s else s.get("stars", s)
+
+
+def test_a_marked_test_earns_stars_by_its_score_once(parent, client, test_id):
+    from .test_submissions import everything_right  # noqa: F401
+    hand_in(client, test_id)
+    before = client.get("/api/rewards").json()["balance"]
+    m, marks = everything_right(parent, test_id, 1.0)  # every mark: 100% is 3 stars
+    r = parent.put(f"/api/parent/assignments/{test_id}/marks", json={"marks": marks, "finish": True}).json()
+    assert r["result"]["percent"] == 100
+    after = client.get("/api/rewards").json()["balance"]
+    assert after - before >= 3
+    note = [x for x in client.get("/api/notices").json() if x["kind"] == "test_marked"][0]
+    assert "earned 3 stars" in note["body"]
+    parent.put(f"/api/parent/assignments/{test_id}/marks", json={"marks": marks})  # a re-mark never pays again
+    assert client.get("/api/rewards").json()["balance"] == after
+
+
+def test_a_low_score_earns_no_stars(parent, client, test_id):
+    hand_in(client, test_id)
+    before = client.get("/api/rewards").json()["balance"]
+    m, marks = everything_right(parent, test_id, 0.5)
+    parent.put(f"/api/parent/assignments/{test_id}/marks", json={"marks": marks, "finish": True})
+    ev = [e for e in client.get("/api/rewards").json()["history"] if e["kind"] == "test"] if "history" in client.get("/api/rewards").json() else []
+    assert not [e for e in ev if e.get("points")]  # no test stars (badge bonuses are separate)
+    note = [x for x in client.get("/api/notices").json() if x["kind"] == "test_marked"][0]
+    assert "star" not in note["body"]
+
+
+@pytest.fixture
+def mixed_test(clock, parent, client, kid):
+    from .test_paper_generator import body
+    b = body(kid, sections=[{"group": "objective", "count": 4, "marks_each": 1}, {"kind": "own", "title": "Quick questions", "marks_each": 2,
+                                                                                    "text": ["Name two rivers of India.", "What is a delta?"]}])
+    paper = parent.post("/api/parent/papers", json=b).json()
+    parent.post(f"/api/parent/papers/{paper['id']}/assign", json={"student_ids": [kid], "due_at": due(30)})
+    return client.get("/api/tests").json()[0]["id"]
+
+
+def topic_rows(client):
+    return [t for ch in client.get("/api/progress").json()["chapters"] for t in ch["topics"]]
+
+
+def test_parent_typed_questions_count_in_the_score_and_in_mastery_when_a_chapter_is_chosen(parent, client, mixed_test):
+    hand_in(client, mixed_test)
+    m = parent.get(f"/api/parent/assignments/{mixed_test}/marking").json()
+    own = [q for q in m["questions"] if not q["in_bank"]]
+    assert len(own) == 2 and own[0]["chapter_key"] is None and m["chapters"]
+    chapter = m["chapters"][0]["key"]
+    marks = [{"question_id": q["id"], "awarded": q["marks"], **({"chapter_key": chapter} if q in own[:1] else {})} for q in m["questions"]]
+    bad = [{"question_id": own[0]["id"], "awarded": 1, "chapter_key": "g6-nope-ch99"}]
+    assert parent.put(f"/api/parent/assignments/{mixed_test}/marks", json={"marks": bad}).status_code == 422
+    r = parent.put(f"/api/parent/assignments/{mixed_test}/marks", json={"marks": marks, "finish": True}).json()
+    assert r["result"]["total_awarded"] == r["result"]["total_marks"]  # both typed questions are in the score
+    filed = [t for t in topic_rows(client) if t["sub_topic"] == "Quick questions"]
+    assert len(filed) == 1 and filed[0]["seen"] == 1 and filed[0]["right"] == 1  # only the one with a chapter counts in mastery
+
+
+def test_a_wrong_typed_question_shows_as_weak(parent, client, mixed_test):
+    hand_in(client, mixed_test)
+    m = parent.get(f"/api/parent/assignments/{mixed_test}/marking").json()
+    chapter = m["chapters"][0]["key"]
+    marks = [{"question_id": q["id"], "awarded": 0 if not q["in_bank"] else q["marks"], **({"chapter_key": chapter} if not q["in_bank"] else {})}
+             for q in m["questions"]]
+    parent.put(f"/api/parent/assignments/{mixed_test}/marks", json={"marks": marks, "finish": True})
+    weak = [w for ch in client.get("/api/progress").json()["chapters"] for w in ch["weak_sub_topics"] if w["sub_topic"] == "Quick questions"]
+    assert weak and weak[0]["right"] == 0 and weak[0]["seen"] == 2

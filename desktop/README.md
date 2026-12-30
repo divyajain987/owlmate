@@ -255,6 +255,11 @@ under **Going well**, weaknesses under **Needs more practice**) for its question
 only after you tick that OwlMate may learn from it; it is kept in `desktop/var/submissions` (not in git) for the later AI
 marking, which is not built.
 
+**Stars and mastery for a marked test.** Finishing the marks pays the child stars by the share of the marks they earned (85%
+one star, 95% two, 100% three), once per test, with the same daily cap as other tests. A question that is not from the question
+bank (one you typed, or a passage, writing, map or diagram question) always counts in the score. To count it in topic mastery
+too, pick a chapter under **Counts towards** while marking; map and diagram questions already know theirs.
+
 Hindi and Sanskrit print correctly (the PDF library shapes Devanagari). The text font is a system font: Arial Unicode on a
 Mac. On another computer set `OWLMATE_PDF_FONT` in `config.env` to a `.ttf` file that covers your languages. New packages:
 `pip install -r requirements.txt` (adds `fpdf2` and `uharfbuzz`). Word (.docx) output is not built yet.

@@ -969,6 +969,19 @@ def create_app(
             ).fetchall()
             approved = approved_ids(conn)
             finished = [(r, round_results(conn, r)) for r in rounds]
+            # Marked practice-test questions from outside the bank (passages, writing, map work, diagrams, a parent's own),
+            # filed under a chapter: the latest mark of each counts, as for bank questions.
+            filed: dict[tuple[str, str, str], bool] = {}
+            for m in conn.execute(
+                "SELECT m.question_id, m.max_marks, m.awarded, m.chapter_key, m.topic, m.submission_id FROM submission_marks m"
+                " JOIN test_submissions t ON t.id = m.submission_id JOIN paper_assignments a ON a.id = t.assignment_id"
+                " WHERE a.student_id = ? AND t.status = 'marked' AND m.chapter_key IS NOT NULL AND m.topic IS NOT NULL"
+                " ORDER BY t.marked_at, m.rowid", (sid,)):
+                who = f"{m['submission_id']}:{m['question_id']}" if m["question_id"].startswith("own:") else m["question_id"]
+                filed[(m["chapter_key"], m["topic"], who)] = m["awarded"] >= m["max_marks"] * 0.5
+        extra_topics: dict[str, dict[str, list[bool]]] = defaultdict(lambda: defaultdict(list))
+        for (ch_key, label, _), right in filed.items():
+            extra_topics[ch_key][label].append(right)
 
         # Latest answer per question, across all of this student's rounds.
         latest_all = {a["question_id"]: bool(a["is_correct"]) for a in answers_all}
@@ -1023,6 +1036,9 @@ def create_app(
                 totals[q["sub_topic"]] += 1
                 if q["id"] in latest:
                     topics[q["sub_topic"]].append(latest[q["id"]])
+            for label, results in extra_topics.get(ch.key, {}).items():  # marked test questions from outside the bank
+                topics[label].extend(results)
+                totals[label] += len(results)
             weak = sorted(
                 (
                     {"sub_topic": t, "right": sum(v), "seen": len(v)}
@@ -3037,7 +3053,8 @@ def create_app(
     from . import submissions_routes
 
     submissions_routes.register(app, settings=settings, state=state, current_parent=current_parent, current_child=current_child,
-                                notify_parent=notify_parent, now=lambda: app.state.now())
+                                notify_parent=notify_parent, now=lambda: app.state.now(), today=today,
+                                approved_ids=approved_ids, reward_checks=reward_checks)
 
     # ---- the owner's "Add to knowledge base" ---------------------------------------------------
     from . import knowledge_routes

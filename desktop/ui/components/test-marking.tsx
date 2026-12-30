@@ -15,12 +15,14 @@ export function TestMarking({ assignmentId, onChanged }: { assignmentId: number;
   const [error, setError] = useState("");
   const [saved, setSaved] = useState("");
   const [learnOk, setLearnOk] = useState(false);
+  const [chapters, setChapters] = useState<Record<string, string>>({});  // the chapter chosen for a question outside the bank
 
   const load = useCallback(async () => {
     try {
       const d = await api.get<MarkingData>(`/parent/assignments/${assignmentId}/marking`);
       setData(d);
       setMarks(Object.fromEntries(d.questions.map((q) => [q.id, q.awarded === null ? "" : String(q.awarded)])));
+      setChapters(Object.fromEntries(d.questions.filter((q) => !q.in_bank && q.chapter_key).map((q) => [q.id, q.chapter_key as string])));
     } catch (e) { setError(e instanceof Error ? e.message : "Couldn't open this test."); }
   }, [assignmentId]);
   useEffect(() => { load(); }, [load]);
@@ -34,7 +36,7 @@ export function TestMarking({ assignmentId, onChanged }: { assignmentId: number;
     if (!data) return;
     setBusy(true); setError(""); setSaved("");
     try {
-      const body = { marks: data.questions.filter((q) => (marks[q.id] ?? "") !== "").map((q) => ({ question_id: q.id, awarded: parseFloat(marks[q.id]) })), finish };
+      const body = { marks: data.questions.filter((q) => (marks[q.id] ?? "") !== "").map((q) => ({ question_id: q.id, awarded: parseFloat(marks[q.id]), ...(q.in_bank || !chapters[q.id] ? {} : { chapter_key: chapters[q.id] }) })), finish };
       await api.put(`/parent/assignments/${assignmentId}/marks`, body);
       setSaved(finish || marked ? "Marked. The child can see the result." : "Draft saved.");
       await load(); onChanged?.();
@@ -96,6 +98,15 @@ export function TestMarking({ assignmentId, onChanged }: { assignmentId: number;
                   className="mt-1 block w-24 rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900" />
               </label>
             </div>
+            {!q.in_bank && (
+              <label className="mt-2 block text-xs font-medium text-slate-600">Counts towards (for the progress report)
+                <select value={chapters[q.id] ?? ""} onChange={(e) => setChapters((c) => ({ ...c, [q.id]: e.target.value }))}
+                  className="mt-1 block w-full max-w-md rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900">
+                  <option value="">Only the test score</option>
+                  {data.chapters.map((c) => <option key={c.key} value={c.key}>{c.label}</option>)}
+                </select>
+              </label>
+            )}
             {showKey && (
               <div className="mt-2 rounded-md bg-emerald-50 p-2 text-sm text-emerald-950">
                 <p><span className="font-semibold">Answer:</span> {q.answer || "No single right answer; mark the points below."}</p>
