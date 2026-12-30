@@ -5,8 +5,8 @@
     "chapter_no": 12,
     "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,72 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch12-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "पाठ की घटना",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "नैरोबी के नेशनल पार्क में हिरनों का झुंड भागने की बजाय ठिठककर क्यों खड़ा रह गया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "क्योंकि सिंह भागकर पिछड़ जाने वाले जानवर का शिकार करते हैं",
+      "explanation": "लेखक ने समझा कि सिंह झुंड से पिछड़ जाने वाले जानवर को पकड़ते हैं। इसलिए हिरन गोल बनाकर खड़े रहे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch12-mcq-005"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch12-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "मॉरिशस की जानकारी",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "परी-तालाब क्या है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "मॉरिशस के बीच की झील, जहाँ शिवरात्रि पर बड़ा मेला लगता है",
+      "explanation": "वह झील है जिसे हिंदुओं ने परियों से जोड़ दिया है। शिवरात्रि पर लोग वहाँ से जल भरकर अपने शिवालयों में ले जाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch12-mcq-011"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch12-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 12,
+      "chapter_title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+      "sub_topic": "पाठ का संदेश",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "लेखक ने मॉरिशस को 'छोटा-सा हिंदुस्तान' क्यों कहा है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "क्योंकि भारतीयों ने वहाँ अपना धर्म और संस्कृति बचाए रखी",
+      "explanation": "लेखक के अनुसार भारतीय अत्याचार सहकर भी अपने धर्म पर डटे रहे और उन्होंने द्वीप को छोटा-सा हिंदुस्तान बना डाला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch12-mcq-012"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

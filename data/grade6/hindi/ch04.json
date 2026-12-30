@@ -5,8 +5,8 @@
     "chapter_no": 4,
     "chapter_title": "हार की जीत",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 21,
-    "last_updated": "2026-12-29",
+    "total_questions": 31,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -702,6 +702,226 @@
         "school-paper"
       ],
       "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch04-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "बाबा भारती ने रुपया, माल, ज़मीन आदि सब कुछ छोड़ दिया था, फिर भी वे किस चीज़ के बिना नहीं रह सकते थे? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "अपने घोड़े सुलतान के बिना। (बाबा भारती घोड़े से बहुत प्रेम करते थे।)",
+      "explanation": "बाबा भारती घोड़े से बहुत प्रेम करते थे। वे कहते थे कि सुलतान के बिना वे नहीं रह सकेंगे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-005"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "खड्गसिंह ने बाबा भारती से घोड़ा कैसे ले लिया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "अपाहिज बनकर, घोड़े पर चढ़ाने की प्रार्थना करके",
+      "explanation": "खड्गसिंह पेड़ के नीचे अपाहिज बनकर पड़ा था। दया करके बाबा ने उसे घोड़े पर बैठाया, और वह घोड़ा दौड़ा ले गया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-006"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "घोड़ा ले जाते हुए खड्गसिंह को रोककर बाबा भारती ने उससे क्या प्रार्थना की? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "इस घटना को किसी के सामने प्रकट न करना। (बाबा ने कहा कि वे घोड़े के बारे में कुछ नहीं कहेंगे, केवल यह घटना किसी को न बताई जाए।)",
+      "explanation": "बाबा ने कहा कि वे घोड़े के बारे में कुछ नहीं कहेंगे, केवल यह घटना किसी को न बताई जाए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-007"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "बाबा भारती यह घटना किसी को बताने से क्यों रोक रहे थे? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "ताकि लोग गरीबों और दुखियों पर विश्वास करना न छोड़ दें",
+      "explanation": "बाबा को डर था कि इस घटना का पता चलने पर लोग गरीबों की सहायता करना और उन पर विश्वास करना छोड़ देंगे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-008"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "खड्गसिंह के मन में पश्चात्ताप कब हुआ और उसने घोड़ा क्या किया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "बाबा के शब्दों से बदलकर उसने रात को घोड़ा लौटा दिया",
+      "explanation": "बाबा के पवित्र विचारों से उसका हृदय बदल गया। रात के अँधेरे में वह सुलतान को मंदिर के अस्तबल में बाँध गया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-009"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सुलतान को वापस पाकर बाबा भारती ने क्या किया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "उसके गले से लिपटकर रोने लगे। (सुलतान ने स्वामी के पैरों की चाप पहचानकर हिनहिनाया।)",
+      "explanation": "सुलतान ने स्वामी के पैरों की चाप पहचानकर हिनहिनाया। बाबा उसके गले से लिपटकर रो पड़े।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-010"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "कहानी का नाम 'हार की जीत' क्यों उचित है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "घोड़ा खोकर भी बाबा ने डाकू का हृदय जीत लिया। (बाबा भारती ने घोड़ा तो खोया, पर अपने सद्व्यवहार से खड्गसिंह का मन बदल दिया।)",
+      "explanation": "बाबा भारती ने घोड़ा तो खोया, पर अपने सद्व्यवहार से खड्गसिंह का मन बदल दिया। यही उनकी असली जीत थी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-011"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "खड्गसिंह के कहने पर बाबा भारती ने उसे सुलतान की चाल कैसे दिखाई? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "घोड़े को अस्तबल से निकालकर उस पर सवार होकर दौड़ाया",
+      "explanation": "अपने घोड़े की प्रशंसा सुनकर बाबा का हृदय अधीर हो गया। वे उसे बाहर लाए और स्वयं सवार होकर उसकी चाल दिखाई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-012"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "हार की जीत",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बाबा जी भी मनुष्य ही थे’ — लेखक ने ऐसा क्यों कहा है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "क्योंकि अपनी वस्तु की प्रशंसा दूसरों से सुनने को उनका हृदय अधीर हो गया",
+      "explanation": "घोड़े की तारीफ़ सुनने की उनकी इच्छा एक मानवीय कमज़ोरी थी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-900001"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch04-short-800010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "हार की जीत",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "खड्गसिंह घोड़े को बाबा भारती के पास क्यों नहीं रहने देना चाहता था? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "क्योंकि वह डाकू था और पसंद की हर वस्तु पर अपना अधिकार समझता था",
+      "explanation": "खड्गसिंह को घोड़ा पसंद आ गया था और उसके पास बाहुबल और आदमी थे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch04-mcq-900002"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

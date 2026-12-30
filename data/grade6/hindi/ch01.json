@@ -5,8 +5,8 @@
     "chapter_no": 1,
     "chapter_title": "मातृभूमि",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 23,
-    "last_updated": "2026-12-29",
+    "total_questions": 26,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -759,6 +759,72 @@
         "school-paper"
       ],
       "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch01-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "कविता का भाव",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'मातृभूमि' कविता में मुख्य रूप से किसके प्रति प्रेम प्रकट किया गया है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "अपने देश भारत के प्रति। (कविता में हिमालय, नदियों, झरनों और महापुरुषों का वर्णन करके भारत के प्रति प्रेम और गर्व दिखाया गया है।)",
+      "explanation": "कविता में हिमालय, नदियों, झरनों और महापुरुषों का वर्णन करके भारत के प्रति प्रेम और गर्व दिखाया गया है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch01-mcq-002"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch01-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "मात्रा का महत्त्व",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'दया' और 'दिया' शब्दों से हमें क्या पता चलता है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "एक मात्रा बदलने से शब्द का अर्थ पूरी तरह बदल जाता है",
+      "explanation": "'दया' का अर्थ करुणा है और 'दिया' का अर्थ दिया हुआ। केवल एक मात्रा के अंतर से अर्थ बदल गया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch01-mcq-013"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch01-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "भाव-बोध",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘जग को दया सिखाई, जग को दिया दिखाई’ — इस पंक्ति से कवि का क्या तात्पर्य है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "भारत ने दुनिया को दया सिखाई और ज्ञान का प्रकाश दिखाया",
+      "explanation": "भारत ने संसार को दया, करुणा और ज्ञान का मार्ग दिखाया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch01-mcq-900003"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

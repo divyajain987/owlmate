@@ -5,8 +5,8 @@
     "chapter_no": 9,
     "chapter_title": "मैया मैं नहिं माखन खायो",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 23,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,160 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch09-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "पद में 'जसोदा' किसे कहा गया है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "श्रीकृष्ण की माँ यशोदा को। ('जसोदा' यशोदा का ब्रजभाषा रूप है।)",
+      "explanation": "'जसोदा' यशोदा का ब्रजभाषा रूप है। यशोदा ने श्रीकृष्ण को पाला था।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch09-mcq-003"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch09-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'छींको' क्या होता है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "रस्सियों का बुना जाल, जिसमें दूध-दही लटकाकर रखते हैं",
+      "explanation": "छींका छत से लटकाया जाता है ताकि उसमें रखी चीज़ें कुत्ते-बिल्ली से बची रहें।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch09-mcq-005"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch09-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "शब्दार्थ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'मधुबन' क्या है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "मथुरा के पास यमुना किनारे का एक वन। (पद में श्रीकृष्ण कहते हैं कि सुबह होते ही माँ ने उन्हें गायों के पीछे मधुबन भेज दिया था।)",
+      "explanation": "पद में श्रीकृष्ण कहते हैं कि सुबह होते ही माँ ने उन्हें गायों के पीछे मधुबन भेज दिया था।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch09-mcq-008"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch09-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्रीकृष्ण ने माखन न खाने के पक्ष में माँ को क्या तर्क दिया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "मैं छोटा बालक हूँ, मेरे हाथ छींके तक कैसे पहुँचेंगे",
+      "explanation": "श्रीकृष्ण कहते हैं कि वे छोटे बालक हैं। उनके हाथ ऊँचे छींके तक कैसे पहुँचेंगे?",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch09-mcq-009"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch09-short-800005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्रीकृष्ण ने अपनी शिकायत का दोष किस पर डाला? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "ग्वाल-बालों पर, जिन्होंने ज़बरदस्ती मुख पर माखन लगा दिया",
+      "explanation": "वे कहते हैं कि ग्वाल-बाल उनसे बैर रखते हैं, इसलिए ज़बरदस्ती उनके मुँह पर माखन लपेट दिया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch09-mcq-010"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch09-short-800006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"तू माता मन की अति भोरी, इनके कहे पतियायो।\" पंक्ति में श्रीकृष्ण माँ को क्या कह रहे हैं? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "तुम भोली हो और दूसरों की बातों पर विश्वास कर लेती हो",
+      "explanation": "श्रीकृष्ण भोलेपन से कहते हैं कि माँ बहुत सीधी हैं और ग्वाल-बालों के कहने पर यकीन कर लेती हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch09-mcq-011"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch09-short-800007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 9,
+      "chapter_title": "मैया मैं नहिं माखन खायो",
+      "sub_topic": "पद का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "पद के अंत में यशोदा ने क्या किया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "हँसकर श्रीकृष्ण को गले से लगा लिया। ('सूरदास तब बिहँसि जसोदा, लै उर कंठ लगायो' का अर्थ है कि यशोदा हँस पड़ीं और श्रीकृष्ण को हृदय से लगा लिया।)",
+      "explanation": "'सूरदास तब बिहँसि जसोदा, लै उर कंठ लगायो' का अर्थ है कि यशोदा हँस पड़ीं और श्रीकृष्ण को हृदय से लगा लिया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch09-mcq-012"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

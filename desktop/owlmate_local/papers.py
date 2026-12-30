@@ -26,6 +26,9 @@ SECTION_TITLES = {
     "long": "Long answer questions",
 }
 DEFAULT_MIX = {"easy": 40, "medium": 40, "hard": 20}
+PASSAGE_STEMS = {"english": "Read the passage carefully and answer the questions that follow.",
+                 "hindi": "गद्यांश को ध्यानपूर्वक पढ़िए और नीचे दिए गए प्रश्नों के उत्तर लिखिए।",
+                 "sanskrit": "अधोलिखितं गद्यांशं पठित्वा प्रश्नानाम् उत्तराणि लिखत।"}
 MAX_QUESTIONS = 80
 
 
@@ -100,13 +103,14 @@ def choose(
             group = s["group"]
             pool = [q for q in pool_by_group.get(group, []) if q["id"] not in taken]
             themes = [t for t in s.get("themes", []) if t]
-            if themes:  # an exam-style section asks for certain themes (grammar, literature...): those first, then any others
-                themed = [q for q in pool if any(t in q["sub_topic"] for t in themes)]
+            only_in = set(s.get("chapters") or [])
+            if themes or only_in:  # an exam-style section asks for certain themes or chapters (grammar, lessons...): those first, then any others
+                themed = [q for q in pool if (not only_in or q["chapter_no"] in only_in) and (not themes or any(t in q["sub_topic"] for t in themes))]
                 picked, info = pick_section(themed, want, mix, s["marks_each"], avoid, rng)
                 if len(picked) < want:
                     rest = [q for q in pool if q["id"] not in {p["id"] for p in picked}]
                     more, info2 = pick_section(rest, want - len(picked), mix, s["marks_each"], avoid, rng)
-                    warnings.append(f"Only {len(picked)} of {want} questions on the themes for '{title or group}' were found in these chapters; "
+                    warnings.append(f"Only {len(picked)} of {want} questions of the kind for '{title or group}' were found in these chapters; "
                                     f"{len(more)} other question{'s' if len(more) != 1 else ''} filled the section.")
                     picked += more
                     info = {"found": len(picked), "repeated": info["repeated"] + info2["repeated"]}
@@ -162,7 +166,7 @@ def _library_question(entry: dict[str, Any], sec: dict[str, Any], number: int) -
             "sub_topic": "", "explanation": "", "answer": "", "rubric": []}
     if kind == "passage":
         parts = [{"label": f"({'abcdefgh'[i]})", **p} for i, p in enumerate(entry["parts"])]
-        return {**base, "stem": "Read the passage carefully and answer the questions that follow.", "passage": entry["text"],
+        return {**base, "stem": PASSAGE_STEMS.get(entry["id"].split(":")[1], PASSAGE_STEMS["english"]), "passage": entry["text"],
                 "passage_title": entry.get("title", ""), "parts": parts, "marks": sum(p["marks"] for p in parts)}
     if kind == "writing":
         return {**base, "stem": entry["stem"], "marks": marks, "lines": entry["lines"],

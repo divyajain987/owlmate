@@ -615,7 +615,7 @@ export interface MarkingData {
 export interface PaperRow { id: number; title: string; subject_name: string; total_marks: number; created_at: string; for: string; questions: number }
 
 export interface PaperLayoutSection {
-  kind: SectionKind; group: QGroup | null; title: string; count: number; marks_each: number; themes: string[]; topic: string;
+  kind: SectionKind; group: QGroup | null; title: string; count: number; marks_each: number; themes: string[]; chapters: number[]; topic: string;
 }
 /** An exam-style layout: the cyclic test (25 marks) or the term / semester exam (80 marks). */
 export interface PaperLayout {

@@ -5,8 +5,8 @@
     "chapter_no": 13,
     "chapter_title": "पेड़ की बात",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 20,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,94 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch13-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ के भाग",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "गमले में लगे पौधे को उल्टा लटका देने पर कुछ दिन बाद क्या हुआ? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "पत्तियाँ-डालियाँ ऊपर की ओर और जड़ नीचे की ओर मुड़ गईं",
+      "explanation": "प्रयोग से पता चला कि पौधे को सब भेद मालूम हैं। जड़ नीचे की ओर और तना ऊपर की ओर ही बढ़ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch13-mcq-005"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch13-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पेड़ का भोजन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पेड़-पौधे भोजन कैसे ग्रहण करते हैं? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "जड़ों से तरल द्रव्य और पत्तों से वायु लेकर। (पेड़-पौधों के दाँत नहीं होते, इसलिए वे केवल तरल द्रव्य या वायु से भोजन ग्रहण करते हैं।)",
+      "explanation": "पेड़-पौधों के दाँत नहीं होते, इसलिए वे केवल तरल द्रव्य या वायु से भोजन ग्रहण करते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch13-mcq-006"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch13-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "प्रकाश का महत्त्व",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "पाठ में 'प्रकाश ही जीवन का मूलमंत्र है' क्यों कहा गया है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "क्योंकि सूर्य के प्रकाश से ही पेड़ों को और उनसे सबको भोजन मिलता है",
+      "explanation": "पेड़-पौधे सूर्य की ऊर्जा से अंगारक वायु से भोजन बनाते हैं। हम और अन्य जंतु अनाज और सब्ज़ी खाकर इसी प्रकाश की खुराक पाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch13-mcq-009"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch13-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 13,
+      "chapter_title": "पेड़ की बात",
+      "sub_topic": "पाठ का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंतिम अनुच्छेद 'संतान के लिए अपना जीवन न्योछावर करके वृक्ष समाप्त हो जाता है' से क्या संदेश मिलता है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "पेड़ भी माता-पिता की तरह संतान के लिए सब कुछ लुटा देता है",
+      "explanation": "लेखक ने पेड़ को माता-पिता की तरह दिखाया है, जो संतान के लिए अपना सब कुछ दे देते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch13-mcq-012"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

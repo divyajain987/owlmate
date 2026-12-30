@@ -5,8 +5,8 @@
     "chapter_no": 11,
     "chapter_title": "चेतक की वीरता",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,72 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch11-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 11,
+      "chapter_title": "चेतक की वीरता",
+      "sub_topic": "कविता की पंक्तियाँ",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'वह दौड़ रहा अरि-मस्तक पर, या आसमान पर घोड़ा था' का क्या भावार्थ है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "चेतक शत्रुओं के सिर के ऊपर से आसमान में दौड़ता-सा लगता था",
+      "explanation": "यह अतिशयोक्ति है। कवि कहते हैं कि चेतक की गति ऐसी थी मानो वह शत्रुओं के ऊपर से हवा में उड़ रहा हो।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch11-mcq-009"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch11-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 11,
+      "chapter_title": "चेतक की वीरता",
+      "sub_topic": "कविता की पंक्तियाँ",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "चेतक शत्रुओं की सेना पर किस रूप में टूट पड़ा? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "वज्र जैसे भयानक बादल की तरह। (कविता में कहा गया है 'विकराल वज्र-मय बादल-सा अरि की सेना पर घहर गया'।)",
+      "explanation": "कविता में कहा गया है 'विकराल वज्र-मय बादल-सा अरि की सेना पर घहर गया'।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch11-mcq-010"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch11-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 11,
+      "chapter_title": "चेतक की वीरता",
+      "sub_topic": "कविता की पंक्तियाँ",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'वह गया गया फिर ठहर गया' पंक्ति में चेतक की किस विशेषता का वर्णन है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "तेज़ गति के साथ तुरंत रुकने की कुशलता। (चेतक तेज़ी से आगे बढ़ता और ज़रूरत पड़ने पर तुरंत ठहर जाता था।)",
+      "explanation": "चेतक तेज़ी से आगे बढ़ता और ज़रूरत पड़ने पर तुरंत ठहर जाता था। यह उसके कौशल को दिखाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch11-mcq-011"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

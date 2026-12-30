@@ -5,8 +5,8 @@
     "chapter_no": 7,
     "chapter_title": "जलाते चलो",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 20,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,94 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch07-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "शब्दार्थ",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "अमावस की रात की क्या पहचान है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "आकाश में चंद्रमा दिखाई नहीं देता। (अमावस वह रात है जिसमें चंद्रमा दिखाई नहीं देता, इसलिए बहुत अँधेरा होता है।)",
+      "explanation": "अमावस वह रात है जिसमें चंद्रमा दिखाई नहीं देता, इसलिए बहुत अँधेरा होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch07-mcq-004"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch07-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता के अनुसार 'दीप की नाव' क्यों बनाई गई? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "अंधकार की नदी पार करने के लिए। (कवि ने अँधेरे को नदी और दीपक को नाव माना है, जो उस नदी को पार कराती है।)",
+      "explanation": "कवि ने अँधेरे को नदी और दीपक को नाव माना है, जो उस नदी को पार कराती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch07-mcq-008"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch07-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"रहेगा धरा पर दिया एक भी यदि, कभी तो निशा को सवेरा मिलेगा।\" पंक्ति का क्या संदेश है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "एक भी आशा का दीप जलता रहे तो अँधेरा मिट जाएगा। (कविता आशा और उत्साह जगाती है।)",
+      "explanation": "कविता आशा और उत्साह जगाती है। जब तक एक भी दीप जल रहा है, अँधेरे का अंत होगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch07-mcq-011"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch07-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 7,
+      "chapter_title": "जलाते चलो",
+      "sub_topic": "कविता का भाव",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता का मुख्य संदेश क्या है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "निराशा के अँधेरे में भी आशा का दीप जलाए रखना चाहिए",
+      "explanation": "कवि हमें अँधेरे और कठिनाइयों से घबराए बिना आशा और उत्साह के दीप जलाते रहने को कहते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch07-mcq-012"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

@@ -5,8 +5,8 @@
     "chapter_no": 30,
     "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
     "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
-    "total_questions": 45,
-    "last_updated": "2026-12-31"
+    "total_questions": 65,
+    "last_updated": "2026-12-30"
   },
   "questions": [
     {
@@ -1394,6 +1394,446 @@
         "ai-drafted"
       ],
       "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘असत्य’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "अ",
+      "explanation": "असत्य = अ + सत्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900001"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनपढ़’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "अन",
+      "explanation": "अनपढ़ = अन + पढ़।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900002"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सुपुत्र’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "सु",
+      "explanation": "सुपुत्र = सु + पुत्र।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900003"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कुपुत्र’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "कु",
+      "explanation": "कुपुत्र = कु + पुत्र।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900004"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘दुर्जन’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "दुर्",
+      "explanation": "दुर्जन = दुर् + जन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900005"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘निर्धन’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "निर्",
+      "explanation": "निर्धन = निर् + धन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900006"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘प्रबल’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "प्र",
+      "explanation": "प्रबल = प्र + बल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900007"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘विदेश’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "वि",
+      "explanation": "विदेश = वि + देश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900008"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनुशासन’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "अनु",
+      "explanation": "अनुशासन = अनु + शासन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900009"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘प्रतिदिन’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "प्रति",
+      "explanation": "प्रतिदिन = प्रति + दिन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900010"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उपकार’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "उप",
+      "explanation": "उपकार = उप + कार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900011"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अपमान’ शब्द में लगा उपसर्ग लिखिए।",
+      "correct_answer": "अप",
+      "explanation": "अपमान = अप + मान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900012"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘मानवता’ शब्द में लगा प्रत्यय लिखिए।",
+      "correct_answer": "ता",
+      "explanation": "मानवता = मानव + ता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900014"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बचपन’ शब्द में लगा प्रत्यय लिखिए।",
+      "correct_answer": "पन",
+      "explanation": "बचपन = बच्चा + पन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900015"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘लड़ाई’ शब्द में लगा प्रत्यय लिखिए।",
+      "correct_answer": "आई",
+      "explanation": "लड़ाई = लड़ + आई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900016"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सजावट’ शब्द में लगा प्रत्यय लिखिए।",
+      "correct_answer": "आवट",
+      "explanation": "सजावट = सज + आवट।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900017"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सामाजिक’ शब्द में लगा प्रत्यय लिखिए।",
+      "correct_answer": "इक",
+      "explanation": "सामाजिक = समाज + इक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900018"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘धनवान’ शब्द में लगा प्रत्यय लिखिए।",
+      "correct_answer": "वान",
+      "explanation": "धनवान = धन + वान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900019"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बुद्धिमान’ शब्द में लगा प्रत्यय लिखिए।",
+      "correct_answer": "मान",
+      "explanation": "बुद्धिमान = बुद्धि + मान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900020"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch30-short-800020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘दयालु’ शब्द में लगा प्रत्यय लिखिए।",
+      "correct_answer": "लु",
+      "explanation": "दयालु = दया + लु।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch30-mcq-900021"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

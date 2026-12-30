@@ -5,8 +5,8 @@
     "chapter_no": 23,
     "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
     "textbook": "Added from school papers",
-    "total_questions": 57,
-    "last_updated": "2026-12-31"
+    "total_questions": 63,
+    "last_updated": "2026-12-30"
   },
   "questions": [
     {
@@ -1802,6 +1802,138 @@
         "school-paper"
       ],
       "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "चिड़िया को ‘गरबीली’ क्यों कहा गया है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "क्योंकि वह स्वाभिमानी और निर्भीक है। (गरबीली = आत्मसम्मान से भरी, जो नदी की चढ़ी धारा का भी दिल टटोल लेती है।)",
+      "explanation": "गरबीली = आत्मसम्मान से भरी, जो नदी की चढ़ी धारा का भी दिल टटोल लेती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch23-mcq-900004"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch23-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार ‘मई दिवस’ हमें क्या सिखाता है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "श्रमिकों का आदर करना और अन्न से नाता जोड़ना। (कविता: ‘करें सदा आदर श्रमिकों का, जोड़ें श्रम से नाता’।)",
+      "explanation": "कविता: ‘करें सदा आदर श्रमिकों का, जोड़ें श्रम से नाता’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch23-mcq-900011"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch23-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार आगे बढ़ने के लिए सबसे ज़रूरी क्या है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "मेहनत और हिम्मत बनाए रखना। (कविता: ‘मुश्किल चाहे आए कितनी, हिम्मत को तुम छोड़ना मत’।)",
+      "explanation": "कविता: ‘मुश्किल चाहे आए कितनी, हिम्मत को तुम छोड़ना मत’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch23-mcq-900015"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch23-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता में ‘सूरज का चमकना’ किसका प्रतीक है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "नई उम्मीद और खुशियों का आना। (कविता: ‘हर अँधियारा छँट जाएगा, सूरज फिर से दमक जाएगा’।)",
+      "explanation": "कविता: ‘हर अँधियारा छँट जाएगा, सूरज फिर से दमक जाएगा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch23-mcq-900017"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch23-short-800005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार झरने का काम क्या है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "निरंतर चलना और राह में आने वालों के दुःख दूर करना",
+      "explanation": "कविता: ‘चलना उसका काम निरंतर... होते दूर दुख सभी के, राह में जो आता है’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch23-mcq-900023"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch23-short-800006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता में रानी को किसकी तरह लड़ने वाली ‘मर्दानी’ कहा गया है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "खूब लड़ने वाली मर्दानी, झाँसी वाली रानी। (कविता: ‘खूब लड़ी मर्दानी वह तो झाँसी वाली रानी थी’।)",
+      "explanation": "कविता: ‘खूब लड़ी मर्दानी वह तो झाँसी वाली रानी थी’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch23-mcq-900026"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }
