@@ -5,8 +5,8 @@
     "chapter_no": 14,
     "chapter_title": "Economic Activities Around Us",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 19,
-    "last_updated": "2026-12-27",
+    "total_questions": 33,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -643,6 +643,386 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the main feature of the organised sector?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Work done at home"
+        },
+        {
+          "key": "B",
+          "text": "No rules or regulations"
+        },
+        {
+          "key": "C",
+          "text": "Regular wages and job security"
+        },
+        {
+          "key": "D",
+          "text": "No fixed working hours"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "In the organised sector workers have fixed hours, regular pay and job security.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Primary activities",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "With the help of a figure show how a cotton ball is turned into a shirt. Explain the idea of value addition in this case.",
+      "correct_answer": "Cotton boll, then ginning (to remove seeds), spinning into yarn, weaving into cloth, then cutting and stitching a shirt. Each step adds value, so the finished shirt is worth far more than raw cotton.",
+      "explanation": "Value addition is the extra worth gained at each step of making a product.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Steel industries belong to which sector?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Secondary sector"
+        },
+        {
+          "key": "B",
+          "text": "Primary sector"
+        },
+        {
+          "key": "C",
+          "text": "Tertiary sector"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Making steel from ore is a manufacturing activity, so it is a secondary activity.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The banking sector belongs to which sector?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tertiary sector"
+        },
+        {
+          "key": "B",
+          "text": "Primary sector"
+        },
+        {
+          "key": "C",
+          "text": "Secondary sector"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Banking is a service, so it is tertiary.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Fishing belongs to which sector?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Primary sector"
+        },
+        {
+          "key": "B",
+          "text": "Secondary sector"
+        },
+        {
+          "key": "C",
+          "text": "Tertiary sector"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Fishing takes food directly from nature, so it is primary.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain with an example the interdependence between the primary and the tertiary sectors.",
+      "correct_answer": "Farmers (primary) need transport, banks and traders (tertiary) to sell their crops and get loans, and traders and banks depend on farm produce for their business.",
+      "explanation": "Each sector needs the others.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "If there were no farmers, what impact would it have on secondary and tertiary activities?",
+      "correct_answer": "Food-processing and cloth-making industries would have no raw materials, and transport, trade and shops dealing with farm goods would lose business, so jobs and food would be short.",
+      "explanation": "Farming supplies the raw material for industry.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-long-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A mining company digs iron ore; the ore goes to a factory that makes steel; steel is used to make cars sold in showrooms. Name the sector of mining, explain how the secondary sector helps produce cars, and say what role the tertiary sector plays.",
+      "correct_answer": "Mining is the primary sector. The secondary sector turns ore into steel and builds cars from it. The tertiary sector sells the cars in showrooms and provides transport, banking and advertising.",
+      "explanation": "Each step adds a different kind of work.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-long-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are services like teaching, banking and transportation important for the economy? How do they help a country develop?",
+      "correct_answer": "They train people, move money and goods, and support farming and industry; this creates jobs and income and helps the country grow.",
+      "explanation": "Services support all other activities.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-long-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Resources",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do natural resources affect economic activities? Explain with an example.",
+      "correct_answer": "The resources of a place decide what work people do. For example, the iron ore and coal of the Chota Nagpur plateau gave rise to iron and steel industries, and fertile plains support farming.",
+      "explanation": "People make use of nearby resources.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-long-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Trade",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What were Shrenis? What functions did Shrenis perform?",
+      "correct_answer": "Shrenis were guilds of craftspeople and traders. They made rules about work and quality, trained workers, gave loans like banks and helped in trade and in religious works.",
+      "explanation": "Shrenis were early business groups.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Trade",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What were ring wells? How did people use them?",
+      "correct_answer": "Ring wells were wells made of baked-clay rings piled one above another. People used them to draw drinking water, for irrigation, and for drainage of waste water.",
+      "explanation": "They were found in ancient towns.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Types of work",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "You want to open a shop and your friend wants to become a doctor. Which one is a business and which is a profession? Give reasons.",
+      "correct_answer": "The shop is a business: it is run for profit and carries risk. A doctor follows a profession: it needs special training and is based on fees for service.",
+      "explanation": "Business seeks profit; a profession needs skill and qualification.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch14-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 14,
+      "chapter_title": "Economic Activities Around Us",
+      "sub_topic": "Sectors",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A picture shows a large factory with machines and workers. Which sector of the economy is shown, what is the role of the workers there, and give one example of an industry in this sector.",
+      "correct_answer": "The secondary sector. Workers turn raw materials into finished goods. An example is the textile or steel industry.",
+      "explanation": "Manufacturing is secondary activity.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

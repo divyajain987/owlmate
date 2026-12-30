@@ -5,8 +5,8 @@
     "chapter_no": 2,
     "chapter_title": "Oceans and Continents",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 20,
-    "last_updated": "2026-12-27",
+    "total_questions": 44,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -678,6 +678,742 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Indian islands in the Bay of Bengal are called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Andaman and Nicobar Islands"
+        },
+        {
+          "key": "B",
+          "text": "Maldives"
+        },
+        {
+          "key": "C",
+          "text": "Lakshadweep Islands"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Andaman and Nicobar Islands lie in the Bay of Bengal; Lakshadweep is in the Arabian Sea.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which continent is called the continent of safari?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Antarctica"
+        },
+        {
+          "key": "B",
+          "text": "Australia"
+        },
+        {
+          "key": "C",
+          "text": "Asia"
+        },
+        {
+          "key": "D",
+          "text": "Africa"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Africa is famous for its safaris and wildlife.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which continent is known as the White Continent?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Asia"
+        },
+        {
+          "key": "B",
+          "text": "Australia"
+        },
+        {
+          "key": "C",
+          "text": "Africa"
+        },
+        {
+          "key": "D",
+          "text": "Antarctica"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Antarctica is covered with ice and snow.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which is the world's smallest continent and its largest island?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Europe"
+        },
+        {
+          "key": "B",
+          "text": "Africa"
+        },
+        {
+          "key": "C",
+          "text": "Antarctica"
+        },
+        {
+          "key": "D",
+          "text": "Australia"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Australia is the smallest continent.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which ocean is called the busiest ocean in the world?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pacific Ocean"
+        },
+        {
+          "key": "B",
+          "text": "Indian Ocean"
+        },
+        {
+          "key": "C",
+          "text": "Arctic Ocean"
+        },
+        {
+          "key": "D",
+          "text": "Atlantic Ocean"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Atlantic is the busiest because of the heavy trade and shipping between Europe, Africa and the Americas.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Mariana Trench, the deepest part of the world's oceans, is in the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pacific Ocean"
+        },
+        {
+          "key": "B",
+          "text": "Arctic Ocean"
+        },
+        {
+          "key": "C",
+          "text": "Indian Ocean"
+        },
+        {
+          "key": "D",
+          "text": "Atlantic Ocean"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Mariana Trench lies in the western Pacific Ocean.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which ocean is triangular in shape?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pacific Ocean"
+        },
+        {
+          "key": "B",
+          "text": "Atlantic Ocean"
+        },
+        {
+          "key": "C",
+          "text": "Arctic Ocean"
+        },
+        {
+          "key": "D",
+          "text": "Indian Ocean"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Indian Ocean has a roughly triangular shape.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which ocean is joined to the Pacific Ocean by the Bering Strait?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Southern Ocean"
+        },
+        {
+          "key": "B",
+          "text": "Arctic Ocean"
+        },
+        {
+          "key": "C",
+          "text": "Atlantic Ocean"
+        },
+        {
+          "key": "D",
+          "text": "Indian Ocean"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Bering Strait joins the Arctic Ocean and the Pacific Ocean.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which statement is NOT true about the Antarctic Treaty?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It keeps Antarctica for peace and research"
+        },
+        {
+          "key": "B",
+          "text": "Scientists fear that pollution may melt Antarctic ice"
+        },
+        {
+          "key": "C",
+          "text": "Countries may use the natural resources of Antarctica"
+        },
+        {
+          "key": "D",
+          "text": "It was signed in 1959"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The treaty protects Antarctica from mining and exploiting its resources.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In what ways do oceans affect human life on Earth?",
+      "correct_answer": "Oceans give us food such as fish and salt, affect climate and rainfall, are used for trade and travel, and give us resources such as oil and gas.",
+      "explanation": "The oceans influence weather and trade.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do oceans cause disasters? Explain with examples.",
+      "correct_answer": "Under-sea earthquakes cause tsunamis (the 2004 Indian Ocean tsunami); storms over warm seas become cyclones that flood the coast (Cyclone Amphan).",
+      "explanation": "Oceans store energy that powers storms.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the difference between a gulf and a bay (any two points).",
+      "correct_answer": "A gulf is a deeper inlet with a narrower mouth (for example the Gulf of Khambhat); a bay has a wider mouth and is usually less enclosed (for example the Bay of Bengal).",
+      "explanation": "A gulf is more cut into the land.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the impact of pollution on the ocean, and give two steps to conserve the ocean.",
+      "correct_answer": "Plastic and oil harm fish, turtles and coral. Steps: reduce plastic and treat waste before it enters the sea, and avoid overfishing.",
+      "explanation": "Cleaner seas protect marine life.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the Palk Strait connect, and what does the Isthmus of Panama connect?",
+      "correct_answer": "The Palk Strait connects the Bay of Bengal and the Gulf of Mannar; the Isthmus of Panama connects North America and South America.",
+      "explanation": "A strait joins water; an isthmus joins land.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Oceans",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Why is the Atlantic Ocean the busiest ocean in the world, and what helps natural harbours to develop here?",
+      "correct_answer": "It lies between Europe, Africa and the Americas, so it carries a lot of trade; its very irregular, indented coastline forms many bays and natural harbours.",
+      "explanation": "A coastline with many inlets gives good ports.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any four special features of the continent of Asia.",
+      "correct_answer": "It is the largest and most populous continent; it has Mount Everest and the Himalayas; it holds the lowest point (Dead Sea) and long rivers; it has deserts and very varied climates.",
+      "explanation": "Asia has the greatest variety of land and people.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Where are the Andaman and Nicobar Islands located? What kind of island group are they? Write any two features.",
+      "correct_answer": "They lie in the Bay of Bengal, southeast of India, and form a chain of islands (an archipelago). Features: dense tropical forests, beautiful beaches and a number of indigenous tribes.",
+      "explanation": "They are a union territory of India.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-tf-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Antarctica is called the White Continent.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Antarctica is covered in ice and snow, so it is called the White Continent.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Water and resources",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Earth is called the blue planet since about 70% of it is water, yet we suffer from water scarcity. Explain.",
+      "correct_answer": "About 97% of Earth's water is salty ocean water and most of the fresh water is frozen, so only a tiny part is available for use, and it is wasted and polluted.",
+      "explanation": "Usable water is a small fraction.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-long-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give reasons: (a) Africa was called the 'Dark Continent'; (b) the Antarctic Treaty was signed by all countries; (c) Antarctica is called the White Continent.",
+      "correct_answer": "(a) Its inner parts were unexplored and unknown to the outside world for a long time. (b) Not true: it was first signed by 12 countries in 1959 and more later. (c) It is covered with ice and snow.",
+      "explanation": "The treaty keeps Antarctica for peace and science.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Dakshin Gangotri is a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tourist place"
+        },
+        {
+          "key": "B",
+          "text": "River"
+        },
+        {
+          "key": "C",
+          "text": "Research station in Antarctica"
+        },
+        {
+          "key": "D",
+          "text": "Temple"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Dakshin Gangotri was India's first research station in Antarctica.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Water and resources",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do rivers contribute to the economic activities of a region?",
+      "correct_answer": "They support agriculture with water, provide transport routes, and support fishing, trade and hydroelectric power.",
+      "explanation": "Rivers are lifelines of regions.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-mcq-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Mount Aconcagua is in which continent?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Asia"
+        },
+        {
+          "key": "B",
+          "text": "South America"
+        },
+        {
+          "key": "C",
+          "text": "Africa"
+        },
+        {
+          "key": "D",
+          "text": "Europe"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aconcagua, in the Andes, is the highest peak of South America.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch02-short-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 2,
+      "chapter_title": "Oceans and Continents",
+      "sub_topic": "Continents",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give a reason: the Arctic Ocean remains covered with snow and ice throughout the year.",
+      "correct_answer": "It is near the North Pole, where the Sun's rays fall very slantingly, so it is always cold.",
+      "explanation": "Low heat keeps the ice from melting.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

@@ -5,8 +5,8 @@
     "chapter_no": 10,
     "chapter_title": "Grassroots Democracy: Governance",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 20,
-    "last_updated": "2026-12-27",
+    "total_questions": 59,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -686,6 +686,1008 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why is it important for people to take part in grassroots democracy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To avoid responsibility in the community"
+        },
+        {
+          "key": "B",
+          "text": "To make sure local issues are dealt with well"
+        },
+        {
+          "key": "C",
+          "text": "To depend more on the government"
+        },
+        {
+          "key": "D",
+          "text": "To compete with other communities"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "When people take part, the problems of their own area are heard and solved.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "According to APJ Abdul Kalam, the youth should:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stay away from politics and focus on studies only"
+        },
+        {
+          "key": "B",
+          "text": "Take part actively in building a better society"
+        },
+        {
+          "key": "C",
+          "text": "Avoid discussing national issues"
+        },
+        {
+          "key": "D",
+          "text": "Only support the existing leaders"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Kalam believed in active youth who take part in building the nation.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A cybercrime stole people's bank details. The government passed a new law and set up a special police unit. What are the roles of the legislature, executive and judiciary in tackling it?",
+      "correct_answer": "Legislature: makes the new law. Executive: the government and police enforce the law and investigate. Judiciary: hears the cases and punishes the guilty.",
+      "explanation": "The three organs of government each do a different job.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Voting",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is Universal Adult Franchise?",
+      "correct_answer": "The right of every adult citizen (18 years and above) to vote, whatever their caste, religion, gender, or wealth.",
+      "explanation": "Every adult has one vote.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Voting",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is it important to vote?",
+      "correct_answer": "Voting lets citizens choose their representatives and share in decisions; it keeps the government answerable to the people.",
+      "explanation": "Our vote is our voice in a democracy.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is a democratic government known as a representative democracy?",
+      "correct_answer": "Because people elect representatives who make decisions and laws on their behalf.",
+      "explanation": "The people do not govern directly; their elected members do.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do you mean by separation of powers?",
+      "correct_answer": "Dividing the powers of government among three organs, the legislature, the executive and the judiciary, so that no single organ becomes too powerful.",
+      "explanation": "It prevents misuse of power.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the Constitution say about equality? Why is it important for all people to be equal?",
+      "correct_answer": "All persons are equal before the law, and there should be no discrimination on grounds of religion, race, caste, sex or place of birth; untouchability is abolished. Equality gives everyone the same respect and chance.",
+      "explanation": "Equality is one of our fundamental rights.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is it essential to give Universal Adult Franchise to all in a modern democracy?",
+      "correct_answer": "So that every adult citizen has an equal say in choosing the government.",
+      "explanation": "Every vote counts equally.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "List two developmental functions of the government.",
+      "correct_answer": "Building roads, schools and hospitals; providing electricity, water and welfare schemes.",
+      "explanation": "Governments help the whole country to develop.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the three branches (organs) of the government in detail.",
+      "correct_answer": "Legislature makes laws (Parliament); executive carries out the laws (the Prime Minister, ministers and officials); judiciary gives justice and explains the laws (courts).",
+      "explanation": "Each branch checks the others.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which level of government will decide: (a) opening a new school in Hazira, (b) keeping peaceful relations with China?",
+      "correct_answer": "(a) Local government; (b) the Union (national) government.",
+      "explanation": "Local matters go to the local government and foreign relations to the Union government.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why was there a suffrage movement in the UK and America?",
+      "correct_answer": "Women did not have the right to vote, so they fought to get the same voting rights as men.",
+      "explanation": "Suffrage means the right to vote.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Distinguish between a monarchy and a republic.",
+      "correct_answer": "In a monarchy a king or queen rules for life and power passes to a child; in a republic the head of state is elected by the people for a fixed time.",
+      "explanation": "India is a republic.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is it important for people to be involved in decision making? (One reason)",
+      "correct_answer": "So that decisions reflect what people need and want.",
+      "explanation": "People know their own problems best.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is the highest court at the state level?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Supreme Court"
+        },
+        {
+          "key": "B",
+          "text": "Rajya Sabha"
+        },
+        {
+          "key": "C",
+          "text": "Vidhan Sabha"
+        },
+        {
+          "key": "D",
+          "text": "High Court"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Each state has a High Court; the Supreme Court is the highest court of the country.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Who is the nominal head at the state level?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Governor"
+        },
+        {
+          "key": "B",
+          "text": "Defence Minister"
+        },
+        {
+          "key": "C",
+          "text": "Chief Minister"
+        },
+        {
+          "key": "D",
+          "text": "Prime Minister"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Governor is the nominal (formal) head of a state; the Chief Minister holds the real power.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Which system encourages ordinary citizens to take part in decision making?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Direct democracy"
+        },
+        {
+          "key": "B",
+          "text": "Grassroot democracy"
+        },
+        {
+          "key": "C",
+          "text": "Political democracy"
+        },
+        {
+          "key": "D",
+          "text": "Representative democracy"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Grassroot democracy gives people a role in decisions at the village and town level.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which level of government is responsible for: (a) a new train route to Manipur's capital, (b) India's decision to keep peaceful relations with Sri Lanka?",
+      "correct_answer": "Both (a) and (b) are decided by the Union (central) government.",
+      "explanation": "Railways and foreign affairs are Union subjects.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-long-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write three points of difference between a dictatorship and a democracy.",
+      "correct_answer": "In a dictatorship one person or a small group rules with unlimited power, people have no say, there are no free elections and freedoms are limited; in a democracy people elect their rulers, have rights and the government is answerable to them.",
+      "explanation": "Power and choice are what separate them.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-long-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Bhutan is a monarchy. Differentiate between the type of government in Bhutan and in India, and mention the right that is denied to the people in Bhutan (in a monarchy).",
+      "correct_answer": "Bhutan: a monarch rules for life and the position passes to a family member. India: a democratic republic where people elect the government. In a monarchy, people cannot choose their ruler (no right to vote for the head of state).",
+      "explanation": "A hereditary ruler is not elected.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of the following describes governance: the process of involving the people in local decision-making?",
+      "correct_answer": "Governance is the process through which people take part in decisions and the government runs the area.",
+      "explanation": "It means running the area with people's involvement.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900014",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the category of public service shown (soldiers on duty, and a doctor treating a patient) and discuss the role of government in each.",
+      "correct_answer": "Defence: the government protects the nation's borders. Health: the government runs hospitals and health schemes for everyone.",
+      "explanation": "Public services serve everyone.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A fire station is to be built in Hazira. Which level of government is responsible?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Local government"
+        },
+        {
+          "key": "B",
+          "text": "Central government"
+        },
+        {
+          "key": "C",
+          "text": "State government"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Local services such as fire stations are run by local government.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-long-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe the check and balance system of our Constitution.",
+      "correct_answer": "Power is divided among the legislature, executive and judiciary so that each can check the others; Parliament makes laws, the government carries them out, and courts can cancel laws or acts that break the Constitution.",
+      "explanation": "No single organ becomes too powerful.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900015",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "In Teravilia people elect representatives who make laws; in Monarchia the king makes all decisions; in Directiva citizens vote but a leader decides finally. How is decision-making different in Teravilia and Monarchia?",
+      "correct_answer": "In Teravilia elected representatives decide for the people; in Monarchia one king decides and people do not take part.",
+      "explanation": "One is a representative democracy; the other is a monarchy.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900016",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the main objective of the midday meal scheme, and how does it help education?",
+      "correct_answer": "To give free meals to school children. It lowers hunger, raises attendance and helps children learn, especially those from poor families.",
+      "explanation": "Meals bring children to school.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-long-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the main functions of the judiciary.",
+      "correct_answer": "It interprets laws, settles disputes, punishes those who break the law, protects fundamental rights, and checks that laws and the government follow the Constitution.",
+      "explanation": "Courts provide justice.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900017",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When did American women get the right to vote?",
+      "correct_answer": "In 1920.",
+      "explanation": "Women in the USA won suffrage after a long struggle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900018",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How is democracy different from monarchy? Give examples.",
+      "correct_answer": "In a democracy people elect their rulers (India); in a monarchy a king or queen rules for life and the position passes to a family member (Bhutan, earlier).",
+      "explanation": "Elections versus inheritance.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900019",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Governance",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do conflicts arise? Give one example of a conflict in our society and explain how the government resolves it.",
+      "correct_answer": "Conflicts arise because people have different interests and opinions, for example over land or water. The government resolves them through talks, laws and courts.",
+      "explanation": "A water dispute between two villages is one example.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which of these countries is a monarchy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "North Korea"
+        },
+        {
+          "key": "B",
+          "text": "USA"
+        },
+        {
+          "key": "C",
+          "text": "China"
+        },
+        {
+          "key": "D",
+          "text": "UAE"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The United Arab Emirates is ruled by hereditary rulers (emirs).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900020",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Democracy",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Do you think life would be better without a government? Give two reasons to support your answer.",
+      "correct_answer": "No. Without a government there would be no laws or protection, and no schools, roads or hospitals, so life would be unsafe and unequal.",
+      "explanation": "Governments make laws and provide services.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-mcq-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "In a case study, a factory pollutes a river. Which organ of government makes laws like the environment law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Judiciary"
+        },
+        {
+          "key": "B",
+          "text": "Executive"
+        },
+        {
+          "key": "C",
+          "text": "Police"
+        },
+        {
+          "key": "D",
+          "text": "Legislature"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The legislature makes laws; the executive enforces them and the judiciary settles disputes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900021",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "If a citizen wants to complain about a factory polluting a river, which organ of government should they approach?",
+      "correct_answer": "The judiciary (the courts); they can also report to the executive, such as the pollution control board.",
+      "explanation": "Courts give justice and can fine polluters.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900022",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How can the executive organ prevent such pollution in the future?",
+      "correct_answer": "By inspecting factories regularly, enforcing the law and fining or closing those who break it.",
+      "explanation": "The executive carries out the law.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900023",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "Levels of government",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which level of government takes these decisions: (a) the Indian Government's decision to keep peaceful relations with Russia, (b) the West Bengal Government's decision on whether to have a board exam in Class 8 for all government schools?",
+      "correct_answer": "(a) The Union (central) government; (b) the State government.",
+      "explanation": "Foreign affairs are central; school education here is state.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-long-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are the different organs of the government? Explain their functions.",
+      "correct_answer": "The legislature makes laws; the executive carries them out; the judiciary settles disputes and gives justice.",
+      "explanation": "These are the three organs.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch10-short-900024",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 10,
+      "chapter_title": "Grassroots Democracy: Governance",
+      "sub_topic": "The Constitution",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Complete the flow chart of the organs of government: the legislature has two houses, the executive is led by the council of ministers, and the judiciary has courts in a chain.",
+      "correct_answer": "The legislature: Lok Sabha and Rajya Sabha; the executive: the Council of Ministers; the judiciary: Supreme Court, High Courts, District Courts and local courts.",
+      "explanation": "Parliament has two houses.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

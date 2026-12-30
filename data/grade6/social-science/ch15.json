@@ -1,0 +1,3229 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "social-science",
+    "chapter_no": 15,
+    "chapter_title": "School paper questions (Social Science)",
+    "textbook": "Added from school papers",
+    "total_questions": 129,
+    "last_updated": "2026-12-30"
+  },
+  "questions": [
+    {
+      "id": "g6-ss-ch15-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The Sun is important to the solar system because it:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keeps the planets hot with its own moons"
+        },
+        {
+          "key": "B",
+          "text": "Is a planet that moves around the Earth"
+        },
+        {
+          "key": "C",
+          "text": "Is the smallest star"
+        },
+        {
+          "key": "D",
+          "text": "Gives light and heat to all the planets"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Sun is the star at the centre; its gravity holds the planets, and it gives light and heat.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why is the Sun important in the solar system? Give any two points.",
+      "correct_answer": "It gives light and heat to all the planets, and its gravity holds the planets in their orbits.",
+      "explanation": "Life on Earth depends on the Sun's energy, and the planets orbit it because of its gravity.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Where does the Sun get its energy from?",
+      "correct_answer": "From nuclear fusion in its core, where hydrogen changes into helium.",
+      "explanation": "In the core, hydrogen atoms join to form helium and release huge energy.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the Big Bang theory.",
+      "correct_answer": "The universe began about 13.8 billion years ago from a very hot, tiny and dense point that exploded and began to expand; as it cooled, stars and galaxies formed.",
+      "explanation": "According to this theory the universe has been expanding since that first explosion.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Which planet is hotter: Neptune or Mercury? Why?",
+      "correct_answer": "Mercury, because it is much closer to the Sun than Neptune.",
+      "explanation": "The closer a planet is to the Sun, the more heat it gets; Neptune is far away and very cold.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Give reasons: Venus is the hottest planet even though Mercury is closest to the Sun.",
+      "correct_answer": "Venus has a very thick atmosphere of carbon dioxide that traps the Sun's heat, so it stays hotter than Mercury, which has almost no atmosphere.",
+      "explanation": "Thick gases act like a blanket and trap heat on Venus.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define the term asteroid. Where are asteroids found?",
+      "correct_answer": "Asteroids are small rocky bodies that orbit the Sun. Most are found between the orbits of Mars and Jupiter in the asteroid belt.",
+      "explanation": "They are leftovers from the early solar system.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do we see craters on the Moon?",
+      "correct_answer": "Because meteoroids crashed into the Moon; with no air or water to wear them away, the craters remain.",
+      "explanation": "The Moon has almost no atmosphere or weather to erase the marks.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "If your weight on Earth is 36 kg, what would it be on the Moon, and why?",
+      "correct_answer": "About 6 kg, because the Moon's gravity is about one-sixth of the Earth's.",
+      "explanation": "36 divided by 6 equals 6; weaker gravity means lower weight.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Stars are different from planets. Explain with two points.",
+      "correct_answer": "Stars have their own light and heat and twinkle; planets have no light of their own, shine by reflected sunlight and move around a star.",
+      "explanation": "A star is a hot glowing ball of gas; a planet is a cold body that circles a star.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Draw a labelled diagram of the Saptarishi Mandal and explain its significance in ancient times.",
+      "correct_answer": "It is a group of seven bright stars shaped like a big ladle. The two end stars of its bowl point to the Pole Star, so people used it to find the north direction at night.",
+      "explanation": "Sailors and travellers used the Saptarishi to find direction.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are artificial satellites? Give two uses of them.",
+      "correct_answer": "Artificial satellites are man-made objects placed in orbit around the Earth or another body. They are used for communication, weather forecasting, navigation (GPS) and scientific research.",
+      "explanation": "They carry instruments that send data to ground stations.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between a natural satellite and an artificial satellite (any two points).",
+      "correct_answer": "A natural satellite (such as the Moon) formed in space on its own; an artificial satellite is built by people and launched by a rocket. Natural satellites are large and old; artificial ones are small and have a limited life.",
+      "explanation": "The Moon is natural; weather and communication satellites are artificial.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "During ancient times sailors had no compass at night. How did they find the four directions?",
+      "correct_answer": "They looked at the Saptarishi (Great Bear) stars, whose pointer stars lead to the Pole Star, which shows north; the other directions were found from north.",
+      "explanation": "The Pole Star stays in the north and guides sailors.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900014",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between the inner planets and the outer planets (any two points).",
+      "correct_answer": "Inner planets (Mercury, Venus, Earth, Mars) are small, rocky and near the Sun, with few or no moons; outer planets (Jupiter, Saturn, Uranus, Neptune) are huge, made mostly of gas or ice, far from the Sun, with many moons and rings.",
+      "explanation": "The asteroid belt separates the two groups.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900015",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are comets? Name the comet that is seen once in about every 76 years.",
+      "correct_answer": "Comets are balls of ice, dust and rock that grow a bright tail when they come near the Sun. Halley's comet is seen about every 76 years.",
+      "explanation": "The tail points away from the Sun.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900016",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define the term satellite.",
+      "correct_answer": "A satellite is an object that revolves around a planet.",
+      "explanation": "The Moon is a natural satellite of the Earth.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900017",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the oldest Veda. Why is the period known as the 'Vedic Period'?",
+      "correct_answer": "The Rigveda. The period is named after the Vedas, which are the main source of what we know about it.",
+      "explanation": "The Rigveda is the oldest of the four Vedas.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900018",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between the religious beliefs of the early Vedic age and the later Vedic age.",
+      "correct_answer": "Early Vedic: people prayed to nature gods such as Indra, Agni and Varuna, with simple prayers. Later Vedic: rituals and sacrifices became long and costly, priests became powerful, and gods such as Vishnu and Shiva became important.",
+      "explanation": "Religion became more ritual-based over time.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900019",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between the position of women in the early Vedic age and the later Vedic age.",
+      "correct_answer": "In the early Vedic age women were respected, could study and attend assemblies; in the later Vedic age they lost many of these rights and their position fell.",
+      "explanation": "Society became stricter in the later period.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900020",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Why did the caste system become very rigid in the later Vedic period?",
+      "correct_answer": "Groups were fixed by birth, not work; priests and warriors claimed higher status and made strict rules on marriage, food and occupation, so people could not change their varna.",
+      "explanation": "Duties became hereditary.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900021",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Complete the political structure of the Vedic period: King, Purohita (a), (b), Gramini (c).",
+      "correct_answer": "(a) the religious adviser and priest, (b) Senani (army chief), (c) head of the village.",
+      "explanation": "The king was helped by these three officers.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900022",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did the Purohita and the Senani help the king in day-to-day work?",
+      "correct_answer": "The Purohita performed rituals and gave religious advice; the Senani led the army and kept the kingdom safe.",
+      "explanation": "One looked after religion, the other defence.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900023",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the four stages of life according to the later Vedic period.",
+      "correct_answer": "Brahmacharya (student life), Grihastha (family life), Vanaprastha (retiring to the forest) and Sannyasa (giving up worldly life).",
+      "explanation": "These are the four ashramas.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Who was the Purohita in the Vedic period?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The king's religious adviser"
+        },
+        {
+          "key": "B",
+          "text": "The king's political adviser"
+        },
+        {
+          "key": "C",
+          "text": "The king's military adviser"
+        },
+        {
+          "key": "D",
+          "text": "The king's financial adviser"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Purohita was the priest who guided the king in religious matters.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900024",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do you mean by constellations? Give an example.",
+      "correct_answer": "A constellation is a group of stars that makes a pattern in the sky, for example the Saptarishi (Great Bear) or Orion.",
+      "explanation": "People in ancient times named star patterns.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900025",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How can the Pole Star help in finding directions?",
+      "correct_answer": "The Pole Star always stays in the north, so if you face it you are facing north, and the other directions can be found from it.",
+      "explanation": "It does not seem to move in the sky.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "When we fix people into one image, we create a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Unity"
+        },
+        {
+          "key": "B",
+          "text": "Stereotype"
+        },
+        {
+          "key": "C",
+          "text": "Diversity"
+        },
+        {
+          "key": "D",
+          "text": "Prejudice"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A stereotype is a fixed, simple picture of a group of people.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the harmful effect of stereotype thinking in a classroom?",
+      "options": [
+        {
+          "key": "A",
+          "text": "All students must eat the same food"
+        },
+        {
+          "key": "B",
+          "text": "People of different regions cannot celebrate together"
+        },
+        {
+          "key": "C",
+          "text": "Students love and respect each other"
+        },
+        {
+          "key": "D",
+          "text": "It lowers a student's focus and performance"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Stereotypes can make students feel less able, which lowers their effort and results.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900026",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do you understand by the term 'discrimination'?",
+      "correct_answer": "Unfair treatment of a person or group because of caste, religion, gender, language or the like.",
+      "explanation": "Discrimination means treating people differently without fair cause.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Ram of a village thinks Shyam of a town is lazy and cunning, and Shyam thinks Ram is superstitious and backward. Is this a stereotype or a prejudice? Give a reason.",
+      "correct_answer": "Both. They judge a whole group by one fixed idea (stereotype) and think badly of each other before knowing them (prejudice).",
+      "explanation": "Neither has met enough people to say it is true.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900027",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any two stereotypes related to the role of women in society.",
+      "correct_answer": "That women should only do housework and cooking; that women are not good at science, mathematics or driving.",
+      "explanation": "These ideas are not true and stop women from developing.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900028",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the biggest disadvantage of believing in stereotypes?",
+      "correct_answer": "We judge people as a group and not as individuals; it can lead to discrimination.",
+      "explanation": "Stereotypes limit what people think they can do.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900029",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Did you imagine a man when you read the words electrician and footballer? Can't a woman do these jobs? Explain.",
+      "correct_answer": "Yes, a woman can be an electrician or a footballer. These ideas are stereotypes; ability and training matter, not gender or age.",
+      "explanation": "Any job can be done by any capable person.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900030",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A region in the mountains in eastern Jammu and Kashmir is a cold desert with very little rain and snow. Identify the region.",
+      "correct_answer": "Ladakh.",
+      "explanation": "Ladakh is a high-altitude cold desert.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900031",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Little agriculture is possible in Ladakh. Give a reason.",
+      "correct_answer": "It is freezing cold, snow covered for most of the year and gets very little rain, so crops grow only for a short time.",
+      "explanation": "Cold, dryness and high altitude limit farming.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900032",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What type of clothes do people of Ladakh wear?",
+      "correct_answer": "Thick woollen clothes, such as long woollen robes (gonchas) and caps.",
+      "explanation": "Wool keeps them warm in the cold.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900033",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A passage says the caste system was a social evil in which groups were placed on a ladder, some above and some below. Name the groups that were discriminated against and the general causes of discrimination.",
+      "correct_answer": "The so-called lower castes were discriminated against. Causes: prejudice, stereotypes, and unequal power and wealth.",
+      "explanation": "Unfair ideas about birth led to discrimination.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Epics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How have Indian epics such as the Ramayana and the Mahabharata been adapted in different regions?",
+      "options": [
+        {
+          "key": "A",
+          "text": "By ignoring them in most regions of the country"
+        },
+        {
+          "key": "B",
+          "text": "By turning them only into songs and dances"
+        },
+        {
+          "key": "C",
+          "text": "By keeping the original text unchanged in every region"
+        },
+        {
+          "key": "D",
+          "text": "By translating them into regional languages and adding local culture"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Retellings in regional languages carry local customs and art forms.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900034",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Water and resources",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why is water scarcity a global concern despite the abundance of water on Earth?",
+      "correct_answer": "Most water is salty (in the oceans) or frozen; only a small part is fresh water we can use, and it is spread unevenly while demand, waste and pollution are rising.",
+      "explanation": "Usable fresh water is only a very small part of Earth's water.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Environment",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Sea turtles have become endangered because of human activities. What are these activities? How can we save them?",
+      "correct_answer": "Plastic pollution, fishing nets that trap turtles, building on nesting beaches, and poaching of turtles and eggs. We can reduce plastic, protect nesting beaches, use turtle-friendly nets and follow wildlife laws.",
+      "explanation": "Protecting habitats helps wildlife survive.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900035",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who were the Indo-Aryans? What was their main occupation?",
+      "correct_answer": "A group of people who came to north-western India and settled there. Their main occupation was cattle rearing (and later farming).",
+      "explanation": "Cattle were their wealth.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900036",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Complete the pyramid of social groups in the later Vedic age (Brahmins, (b), Vaishyas, (d)) and explain the role of (b) and (d).",
+      "correct_answer": "(b) Kshatriyas: rulers and warriors who protected the people. (d) Shudras: servants and workers who served the other three groups.",
+      "explanation": "The four groups were called varnas.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900037",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the role of the Brahmins in later Vedic society?",
+      "correct_answer": "They were priests who performed rituals and sacrifices, taught the Vedas and advised the king.",
+      "explanation": "They had a high position in society.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900038",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Meena is on a ship travelling to Lakshadweep. Which type of satellite will she use to find the direction?",
+      "correct_answer": "A navigation satellite (GPS).",
+      "explanation": "GPS satellites help to find position and direction.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900039",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In the ancient times how did sailors find out directions at night? Give an example.",
+      "correct_answer": "They looked at stars such as the Pole Star, found with the help of the Saptarishi.",
+      "explanation": "The Pole Star shows north.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900040",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Is Chandrayaan a rocket or a satellite?",
+      "correct_answer": "A satellite (a spacecraft that orbited the Moon); a rocket launched it.",
+      "explanation": "Chandrayaan-1 went around the Moon.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900041",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Solar system",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When was Chandrayaan-3 launched?",
+      "correct_answer": "14 July 2023.",
+      "explanation": "It landed near the Moon's south pole in August 2023.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900042",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "State one point of difference between Kerala and Ladakh.",
+      "correct_answer": "Kerala is hot, wet and green with a long coast; Ladakh is a cold, dry mountain desert.",
+      "explanation": "Climate and landscape differ.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these statements is NOT true about the Aryans?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They were cattle herders"
+        },
+        {
+          "key": "B",
+          "text": "They composed the Vedas"
+        },
+        {
+          "key": "C",
+          "text": "They were the original inhabitants of India"
+        },
+        {
+          "key": "D",
+          "text": "They moved to India from the north-west"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Aryans came and settled in northern India; they were not its original inhabitants, so that statement is not true.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900043",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What happens when we act upon stereotypes and prejudices? Give an example.",
+      "correct_answer": "It leads to discrimination. For example, not giving a job to a woman because we believe women cannot do it.",
+      "explanation": "Acting on unfair ideas harms others.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900044",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "A patient speaks over a Black woman consultant surgeon to the nurse and asks for a white male doctor instead. Is this a stereotype or prejudice? Give a reason.",
+      "correct_answer": "Prejudice, based on stereotypes. The patient judged her by her race and gender before knowing her skill, and assumed that a doctor must be a white man.",
+      "explanation": "A stereotype is the fixed idea; prejudice is the judgement made from it.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these statements is NOT a stereotype?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Today women pursue all kinds of careers"
+        },
+        {
+          "key": "B",
+          "text": "Women are better than men at looking after children"
+        },
+        {
+          "key": "C",
+          "text": "Only boys can be firefighters"
+        },
+        {
+          "key": "D",
+          "text": "All nurses are women"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The first statement is a fact about today; the others fix an image of what men and women can do.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900045",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Jamie uses a wheelchair and loves sports. His neighbour asks which sport he likes watching best. What wrong assumption did the neighbour make?",
+      "correct_answer": "That a person who uses a wheelchair cannot play sports and can only watch.",
+      "explanation": "Disabled people can play sports too.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900046",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Priyal says she wants to be a fighter pilot. Minal says she should marry and stay at home. Is Minal right or wrong, and why?",
+      "correct_answer": "Wrong. Minal holds a stereotype that women should stay at home; women can be fighter pilots.",
+      "explanation": "Careers are open to everyone.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900047",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How were the Mahajanapadas different from the Janapadas? (any two points)",
+      "correct_answer": "Mahajanapadas were bigger and stronger kingdoms than the Janapadas; they had fixed capital cities with forts, collected regular taxes and kept standing armies.",
+      "explanation": "Janapadas were smaller tribal territories.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900048",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'The Rajas of the Mahajanapadas built forts around their capital cities.' Why?",
+      "correct_answer": "To protect the city and the people from enemy attacks and to show the strength of the raja.",
+      "explanation": "Forts kept the capitals safe.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900049",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In what way are present-day elections different from the ways rulers were chosen in the Janapadas?",
+      "correct_answer": "Today every adult citizen votes in a secret ballot for a fixed term; in the Janapadas the raja was chosen by a small group or the position passed in the family.",
+      "explanation": "Voting is now open to all adults.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900050",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who paid taxes to the rajas of the Mahajanapadas and what did they give as tax?",
+      "correct_answer": "Farmers gave a share of their crops; herders gave animals; craftspeople gave goods or labour; traders gave money or goods.",
+      "explanation": "Taxes paid for the army and the court.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What were the natural advantages that helped Magadha to become a powerful kingdom in the north?",
+      "correct_answer": "It had fertile land in the Ganga plains, rivers (Ganga, Son) for transport and trade, nearby iron mines for tools and weapons, and forests that gave elephants and timber.",
+      "explanation": "Rivers, iron and fertile land made it rich.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain how the changes in agriculture helped the people during that time.",
+      "correct_answer": "Iron ploughs and the transplanting of paddy gave more crops; extra grain could be stored and traded, and the king could collect more taxes, so towns and the population grew.",
+      "explanation": "Better farming meant more food and wealth.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900051",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "'Vajji emerged as the most powerful republic.' Why? Explain.",
+      "correct_answer": "Vajji (with its capital at Vaishali) was ruled by an assembly (sangha) in which important decisions were taken together; it had a strong army, trade and rich land, so it grew powerful.",
+      "explanation": "A republic is ruled by a group, not a single king.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900052",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do you understand by an empire?",
+      "correct_answer": "A very large state made up of many kingdoms and regions, ruled by one powerful ruler and needing many officials and resources to run it.",
+      "explanation": "An empire is larger than a kingdom.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900053",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Who founded the Mauryan Empire and when? Which city was its capital?",
+      "correct_answer": "Chandragupta Maurya, around 322 BCE; the capital was Pataliputra (modern Patna).",
+      "explanation": "The empire lasted until about 185 BCE.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Key players of the Kalinga War, where Kalinga is located, the reason for the war and its result.",
+      "correct_answer": "The players were Ashoka and the kingdom of Kalinga. Kalinga was on the coast of present-day Odisha. Ashoka fought to conquer it and won.",
+      "explanation": "Ashoka won the war at a great cost.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did the Kalinga War prove to be a turning point in Ashoka's life?",
+      "correct_answer": "Seeing more than a lakh of people killed and many more suffering, he was filled with sorrow, gave up war and began to follow the path of peace (Dhamma).",
+      "explanation": "He chose peace after victory.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain Ashoka's Dhamma.",
+      "correct_answer": "It was a code of good conduct, not a religion: respect elders, be kind to all living beings including animals, be tolerant of other beliefs and speak the truth.",
+      "explanation": "It aimed at peace and harmony.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What measures did Ashoka take to spread his message?",
+      "correct_answer": "He had edicts carved on rocks and pillars, appointed officials to explain the Dhamma, and sent messengers and missionaries (including his son Mahendra and daughter Sanghamitra) to other lands such as Sri Lanka.",
+      "explanation": "He used inscriptions and messengers.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What steps did Ashoka take for the welfare of his people?",
+      "correct_answer": "He built roads with rest houses, dug wells, planted shade trees, and arranged for treatment of people and animals with medicinal herbs.",
+      "explanation": "His welfare steps are described in his edicts.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Lion Capital of Ashoka at Sarnath has been adopted as the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "National anthem of India"
+        },
+        {
+          "key": "B",
+          "text": "National emblem of India"
+        },
+        {
+          "key": "C",
+          "text": "National song of India"
+        },
+        {
+          "key": "D",
+          "text": "National flag of India"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The four lions on the Sarnath capital form India's national emblem; the Ashoka Chakra is on the flag.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900054",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Lion Capital at Sarnath shows lions sitting back to back and the Wheel of Dharma. What is the wheel called?",
+      "correct_answer": "The Ashoka Chakra, which is also on India's national flag.",
+      "explanation": "It stands for the Dharma.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900055",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the stupa shown in a picture of a large dome-shaped monument that holds relics of the Buddha, built in the time of Ashoka.",
+      "correct_answer": "The Sanchi Stupa (in Madhya Pradesh).",
+      "explanation": "Sanchi is a World Heritage Site.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900056",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who was the Grama Bhojaka? Is it true that he was an important person in the village?",
+      "correct_answer": "Yes, he was the head of the village and an important person; he was usually the biggest landowner and collected taxes for the king.",
+      "explanation": "He led the village.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The Vellalar were the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Slaves"
+        },
+        {
+          "key": "B",
+          "text": "Large landowners in the Tamil region"
+        },
+        {
+          "key": "C",
+          "text": "Common people"
+        },
+        {
+          "key": "D",
+          "text": "Small farmers"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Vellalar was the Tamil term for large landowners.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900057",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the shiny black pottery in the picture. Where was it mainly found, and why was it shiny and black in colour?",
+      "correct_answer": "Northern Black Polished Ware (NBPW). It was mainly found in the Ganga plains of northern India. It looked shiny and black because it was made of fine clay and given a special polish.",
+      "explanation": "It was a costly pottery.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900058",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the coins shown (rectangular silver pieces with symbols). What were they made of and how did they get their name?",
+      "correct_answer": "Punch-marked coins. They were made of silver (and copper), and the symbols were punched into them with dies, so they are called punch-marked.",
+      "explanation": "They were among the first coins in India.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900059",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Some of the earliest Tamil works are known as Sangam Literature. Why?",
+      "correct_answer": "They were composed in the gatherings (sangams) of poets and scholars held at Madurai in the ancient Tamil land.",
+      "explanation": "The word sangam means assembly.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900060",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give a reason: why are the northern plains and not the plateaus very useful for farming?",
+      "correct_answer": "The plains are rich in fertile soil and water for farming; plateaus are useful for their minerals.",
+      "explanation": "Rivers deposit fertile silt on the plains.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'All domains of the Earth interact with each other.' Discuss and illustrate with examples.",
+      "correct_answer": "The lithosphere (land), hydrosphere (water), atmosphere (air) and biosphere (living things) are linked. For example, rain from the atmosphere fills rivers (hydrosphere), erodes rocks (lithosphere) and helps plants and animals (biosphere) to live.",
+      "explanation": "Changes in one domain affect the others.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900061",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give an important source for the study of the reign of Emperor Ashoka.",
+      "correct_answer": "His inscriptions (edicts) on rocks and pillars.",
+      "explanation": "Ashoka's own edicts are the main source.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900062",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do you think Ashoka was called 'Ashoka the Great'?",
+      "correct_answer": "He ruled one of the largest empires in India, gave up war after Kalinga, spread Dhamma and worked for the welfare of his people.",
+      "explanation": "His achievements in peace and welfare made him great.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900063",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What problems did Ashoka want to solve by introducing Dhamma?",
+      "correct_answer": "Quarrels and violence among people of different faiths and groups, and the lack of respect for elders, servants and animals; he wanted peace and harmony in his empire.",
+      "explanation": "Dhamma was a code of conduct, not a religion.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900064",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between an empire and a kingdom (two points).",
+      "correct_answer": "A kingdom is smaller and ruled by one king; an empire is larger, made of many kingdoms, and needs more officials, army and resources.",
+      "explanation": "An empire has several kingdoms under it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What did Ashoka do to make the life of his people more comfortable?",
+      "correct_answer": "He built roads lined with shade trees, rest houses and wells, arranged medical care for people and animals, and planted herbs and fruit trees.",
+      "explanation": "He cared for travellers and the sick.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900065",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did Ashoka give up war?",
+      "correct_answer": "He was deeply shocked by the death and suffering in the Kalinga war and chose to follow the path of non-violence and Dhamma.",
+      "explanation": "Kalinga was the turning point.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900066",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Ashoka's Rock Edict III says he planted herbs, roots and fruit trees, and dug wells on the highways. Why do you think he did this?",
+      "correct_answer": "He wanted to give treatment and comfort to people and animals, so that they would be healthy and well cared for.",
+      "explanation": "The edict records his welfare work.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The literary assemblies held in South India were known as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Satraps"
+        },
+        {
+          "key": "B",
+          "text": "Tamilakam"
+        },
+        {
+          "key": "C",
+          "text": "Dasakarmakaras"
+        },
+        {
+          "key": "D",
+          "text": "Sangams"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sangams were gatherings of Tamil poets and scholars.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is NOT true for the villages in southern and northern India of that time?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Adimais were large landowners"
+        },
+        {
+          "key": "B",
+          "text": "Dasakarmakaras worked in fields owned by others"
+        },
+        {
+          "key": "C",
+          "text": "Gramabhojakas had slaves and hired workers to cultivate land"
+        },
+        {
+          "key": "D",
+          "text": "Independent farmers were called Grihapatis, most of them small landowners"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Adimais were slaves, not landowners.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The capital of the Mauryan empire was:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Taxila"
+        },
+        {
+          "key": "B",
+          "text": "Kosala"
+        },
+        {
+          "key": "C",
+          "text": "Pataliputra"
+        },
+        {
+          "key": "D",
+          "text": "Ujjain"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Pataliputra (modern Patna) was the Mauryan capital.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900067",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did kings build large and tall walls around the capital cities of the Mahajanapadas? (any one reason)",
+      "correct_answer": "To protect the city from attack by enemies.",
+      "explanation": "Walls kept the capital safe.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain how the travelogue of Fa-Xian is a good source to study the Gupta kings.",
+      "correct_answer": "Fa-Xian was a Chinese Buddhist monk who travelled in India during the Gupta period; he wrote about the peace, the roads, the cities, the justice and the religions, so it gives a clear picture of that time.",
+      "explanation": "A visitor's account gives an outsider's view.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900068",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A famous mathematician of the Gupta period is shown. Who was he and what did he contribute?",
+      "correct_answer": "Aryabhata. He wrote the Aryabhatiya, gave a good value of pi, explained eclipses and said that the Earth spins on its axis.",
+      "explanation": "He made advances in mathematics and astronomy.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900069",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did some kings try to control a trade route (such as the Silk Route), and what did they do in return?",
+      "correct_answer": "To get a share of the trade through taxes, and to become wealthy; in return they protected traders and made roads and rest places.",
+      "explanation": "Control of trade meant wealth.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900070",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who used the ancient trade route linking India, China, Persia and Europe, and what was carried along it?",
+      "correct_answer": "Traders, travellers, monks and pilgrims used it. Silk, spices, cotton, pearls, gems, ivory and horses were carried.",
+      "explanation": "Trade routes connected distant lands.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900071",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What were the policies adopted by King Samudragupta towards the rulers of Aryavarta and of Dakshinapatha?",
+      "correct_answer": "Aryavarta (the north): he defeated the rulers and added their kingdoms to his own. Dakshinapatha (the south): he defeated the rulers but allowed them to rule, as long as they accepted his power and paid tribute.",
+      "explanation": "He used different policies in the north and the south.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900072",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do you know that Samudragupta was good at music?",
+      "correct_answer": "Some of his coins show him playing the veena.",
+      "explanation": "Coins are a source of history.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900073",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe the achievements of the Gupta period in the field of literature and medicine.",
+      "correct_answer": "Literature: Kalidasa wrote plays and poems such as Shakuntalam, and Sanskrit literature flourished. Medicine: the works of Charaka and Sushruta on diseases and surgery were carried on, and Ayurveda developed.",
+      "explanation": "The Gupta age is called a golden age.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900074",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Ragu lives in a village in Magadha where trade flourishes, there is no fear of war, health care is better and roads are lined with trees. Who could have been the ruler, and what changes did he bring about?",
+      "correct_answer": "Ashoka. He gave up war, built roads with shade trees, rest houses and wells, and set up medical care.",
+      "explanation": "The changes made life comfortable.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900075",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was the Nagarashreshthi in the Gupta period?",
+      "correct_answer": "The chief banker or merchant of the city.",
+      "explanation": "He was a leading person in city administration.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900076",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the type of forest where thorny bushes and cactus grow. Name an area where it is seen and give two characteristics.",
+      "correct_answer": "Thorny forests or desert vegetation. It is seen in Rajasthan. Plants have thorns, small leaves and long roots to save water.",
+      "explanation": "They grow where rainfall is very little.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which pair is correct: Gir forest",
+      "options": [
+        {
+          "key": "A",
+          "text": "Assam"
+        },
+        {
+          "key": "B",
+          "text": "Himalayas"
+        },
+        {
+          "key": "C",
+          "text": "Sundarbans"
+        },
+        {
+          "key": "D",
+          "text": "Gujarat"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Gir forest is in Gujarat and is known for Asiatic lions.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900014",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Assam is famous for the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiger of the Sundarbans"
+        },
+        {
+          "key": "B",
+          "text": "Snow leopard"
+        },
+        {
+          "key": "C",
+          "text": "One-horned rhino"
+        },
+        {
+          "key": "D",
+          "text": "Asiatic lion"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Kaziranga in Assam is home to the one-horned rhinoceros.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900015",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Sundarbans are famous for:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Camels"
+        },
+        {
+          "key": "B",
+          "text": "The Bengal tiger"
+        },
+        {
+          "key": "C",
+          "text": "Asiatic lion"
+        },
+        {
+          "key": "D",
+          "text": "One-horned rhino"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Sundarbans mangrove forests are home to the Royal Bengal tiger.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900077",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the forest that occupies most of our country. Give an example of an important tree of this forest and name one state where it is found.",
+      "correct_answer": "Tropical deciduous (monsoon) forest. Teak is an important tree. It is found in Madhya Pradesh (also Maharashtra, Jharkhand).",
+      "explanation": "Monsoon forests shed their leaves in the dry season.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900078",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "State one negative stereotype that common people have about a blind person.",
+      "correct_answer": "That a blind person is helpless and cannot study or work.",
+      "explanation": "Blind people can do many jobs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900079",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'People in the villages do not like to use modern technology.' Is it a stereotype or prejudice? Define the term.",
+      "correct_answer": "A stereotype: a fixed and simple idea about a group of people. It is a stereotype because it judges all villagers by one picture.",
+      "explanation": "Many villagers use technology.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900080",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How was society divided in the later Vedic period? Discuss its impact in modern times.",
+      "correct_answer": "Society was divided into four varnas: Brahmins, Kshatriyas, Vaishyas and Shudras. Its effect today is the idea of caste discrimination, which is against the Constitution.",
+      "explanation": "Birth-based groups led to inequality.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900081",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Vedic period",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is meant by a tribe? What is the result of long interactions between tribal beliefs and Hinduism?",
+      "correct_answer": "A tribe is a group of people with common ancestors, language and customs, living in a region. Over time tribal gods and practices were absorbed into Hinduism, and Hinduism too took in many of their ideas.",
+      "explanation": "Cultures borrowed from each other.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900082",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Environment",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Olive Ridley turtle population has declined in recent years. Mention any two reasons.",
+      "correct_answer": "They get caught in fishing nets, plastic pollution harms them, nesting beaches are disturbed, and eggs are poached.",
+      "explanation": "Human activity threatens them.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900016",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Match: large landowners in the Tamil region were called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vellalar"
+        },
+        {
+          "key": "B",
+          "text": "Dasa Karmakara"
+        },
+        {
+          "key": "C",
+          "text": "Uzhavar"
+        },
+        {
+          "key": "D",
+          "text": "Kadaisiyar"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Vellalar were large landowners; Uzhavar were ploughmen.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900017",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Ordinary ploughmen in the Tamil region were called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Grama Bhojaka"
+        },
+        {
+          "key": "B",
+          "text": "Vellalar"
+        },
+        {
+          "key": "C",
+          "text": "Uzhavar"
+        },
+        {
+          "key": "D",
+          "text": "Adimai"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Uzhavar were ordinary ploughmen.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900018",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The landless labourers of the Tamil region were called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Uzhavar"
+        },
+        {
+          "key": "B",
+          "text": "Vellalar"
+        },
+        {
+          "key": "C",
+          "text": "Kadaisiyar and Adimai"
+        },
+        {
+          "key": "D",
+          "text": "Grama Bhojaka"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Kadaisiyar and Adimai were landless labourers and slaves.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900019",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The village headman in the north was called the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Grama Bhojaka"
+        },
+        {
+          "key": "B",
+          "text": "Vellalar"
+        },
+        {
+          "key": "C",
+          "text": "Uzhavar"
+        },
+        {
+          "key": "D",
+          "text": "Dasa Karmakara"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Grama Bhojaka was the head of the village.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900020",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Men and women who did not own land and worked for others in the north were called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Uzhavar"
+        },
+        {
+          "key": "B",
+          "text": "Vellalar"
+        },
+        {
+          "key": "C",
+          "text": "Grama Bhojaka"
+        },
+        {
+          "key": "D",
+          "text": "Dasa Karmakara"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Dasa Karmakara were landless workers.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900083",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did the craftsmen pay their taxes in a Mahajanapada?",
+      "correct_answer": "By working for the king for a day each month, or by giving a share of what they made.",
+      "explanation": "Craftsmen paid in labour.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900084",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name a ritual used to recognise someone as a powerful Raja.",
+      "correct_answer": "The Ashvamedha (horse sacrifice).",
+      "explanation": "A horse was let loose and the king claimed all the land it crossed.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900085",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mahajanapadas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Study the location of Magadha on the map of India. Infer two reasons which made Magadha the most powerful kingdom, with emphasis on its location.",
+      "correct_answer": "It lay on the fertile Ganga plain with rivers for farming, trade and travel, and was close to iron mines and forests.",
+      "explanation": "Location gave it resources.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Silk route",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was the Silk Route? Name the items carried by traders. Name the kings who tried to control it, and why.",
+      "correct_answer": "The Silk Route was a network of land and sea routes linking China, India, Persia and Europe. Traders carried silk, spices, gems, tea and horses. Kings such as the Kushana ruler Kanishka tried to control it to collect taxes and become rich.",
+      "explanation": "Control of the route meant wealth.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900086",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Silk route",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is silk so valuable and expensive?",
+      "correct_answer": "Making silk is a long and difficult process, and for many years only China knew how to make it.",
+      "explanation": "Silk was rare and costly.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900014",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Gupta period",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the Allahabad pillar known for? During which dynasty did it gain importance? How does it describe Samudragupta as a king?",
+      "correct_answer": "It has a long inscription (praise-poem) about Samudragupta's victories. It belongs to the Gupta dynasty. It describes him as a great warrior, a patron of art, and a poet and musician.",
+      "explanation": "The poem was written by Harishena.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900087",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Where did Ashoka fight his last war?",
+      "correct_answer": "At Kalinga (modern Odisha).",
+      "explanation": "The Kalinga war changed him.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900088",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Landforms and life",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mangroves have special roots. What are they called and how are they helpful?",
+      "correct_answer": "Pneumatophores (breathing roots). They take in air in waterlogged, salty mud and hold the soil together.",
+      "explanation": "They help mangroves live in swampy land.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900015",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A picture shows a daughter wishing to inherit family land. What did the Hindu Succession Amendment Act, 2005 say, and how did it benefit women?",
+      "correct_answer": "It gave daughters equal rights with sons to inherit their father's property. It gives women a fair share of family property and more security and independence.",
+      "explanation": "The law ended an unfair inequality.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900016",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Water and resources",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "The Cauvery river is shared by Karnataka, Tamil Nadu, Kerala and Puducherry. How did the river become a cause of dispute between Karnataka and Tamil Nadu?",
+      "correct_answer": "The earlier agreements of 1892 and 1924 gave most of the water to Tamil Nadu and Puducherry (about 75%) and less to Karnataka (about 23%). After the states were reorganised in 1956 Karnataka wanted a bigger share of the water, so the two states disagreed.",
+      "explanation": "Sharing river water is a common conflict.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900089",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Water and resources",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How was the Cauvery water dispute solved?",
+      "correct_answer": "A Water Disputes Tribunal and the Supreme Court decided how much water each state gets, and an authority was set up to share it.",
+      "explanation": "Conflicts are resolved through law.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-mcq-900021",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Early India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Landless labourers in South India were known as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vellalar"
+        },
+        {
+          "key": "B",
+          "text": "Grama Bhojaka"
+        },
+        {
+          "key": "C",
+          "text": "Kadaisiyar"
+        },
+        {
+          "key": "D",
+          "text": "Uzhavar"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Kadaisiyar (and Adimai) were the landless labourers of the Tamil region.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-long-900017",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Silk route",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Henry, a merchant from Italy, wants to buy silk from China and carry it to Italy. Which route will he follow, which continents will he cover, and why was the route dangerous?",
+      "correct_answer": "He will follow the Silk Route, going from Asia (China) to Europe (Italy). The route was dangerous because of robbers, harsh deserts and mountains, bad weather and poor roads.",
+      "explanation": "Traders travelled in caravans for safety.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900090",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Mauryan empire",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was Ashoka's Dhamma? What did the Dhamma Mahamattas do?",
+      "correct_answer": "Dhamma was a code of good conduct that asked people to be kind, respect elders and be tolerant. The Dhamma Mahamattas were officers who spread the message of Dhamma and looked after people's welfare.",
+      "explanation": "They carried Ashoka's message to the people.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch15-short-900091",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 15,
+      "chapter_title": "School paper questions (Social Science)",
+      "sub_topic": "Stereotypes and discrimination",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A picture shows a woman builder and a male nurse. Explain how the stereotypes have been broken in each picture.",
+      "correct_answer": "The woman builder shows that women can do heavy construction work, and the male nurse shows that men can do caring jobs, so jobs are not fixed by gender.",
+      "explanation": "Any job can be done by any capable person.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    }
+  ]
+}

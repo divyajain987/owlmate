@@ -5,8 +5,8 @@
     "chapter_no": 6,
     "chapter_title": "The Beginnings of Indian Civilisation",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 15,
-    "last_updated": "2026-12-27",
+    "total_questions": 32,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -511,6 +511,470 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch06-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan trade",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do we know the Harappans had trade relations with neighbouring civilisations?",
+      "correct_answer": "Harappan seals have been found in Mesopotamia, and goods such as beads and metals from far away have been found at Harappan sites.",
+      "explanation": "Objects found far from their source show trade.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any two causes of the decline of the Indus Valley Civilisation.",
+      "correct_answer": "Climate change and drying of rivers, floods, and a fall in trade (any two).",
+      "explanation": "Rivers like the Ghaggar-Hakra dried up, so farming and cities weakened.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Civilisation",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What was the main occupation of the people of the Indus Valley Civilisation?",
+      "correct_answer": "Farming.",
+      "explanation": "Most people grew wheat, barley and other crops.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'Harappan people had an advanced drainage system.' Justify this statement.",
+      "correct_answer": "Houses had their own bathrooms and drains that joined covered drains along the streets, with manholes for cleaning, so waste water was carried away.",
+      "explanation": "This shows careful town planning.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Where was the Great Bath located? What was special about it?",
+      "correct_answer": "At Mohenjo-daro. It was a large rectangular tank built of baked bricks, made waterproof with bitumen, with steps on both sides; it was probably used for ritual bathing.",
+      "explanation": "It shows the building skill of the Harappans.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the two parts into which a Harappan city was divided.",
+      "correct_answer": "The Citadel (upper city) and the Lower Town.",
+      "explanation": "Rulers and rich people lived in the Citadel; common people lived in the Lower Town.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan sites",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Write the names of two major centres of the Indus Valley Civilisation.",
+      "correct_answer": "Harappa and Mohenjo-daro (also Lothal, Dholavira, Kalibangan).",
+      "explanation": "These are the main excavated cities.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the structure shown (a large brick tank with steps) and mention any three of its features.",
+      "correct_answer": "The Great Bath at Mohenjo-daro. Features: a big rectangular tank made of baked bricks, steps on two sides, made waterproof with bitumen, with drains to empty the water.",
+      "explanation": "It was probably used for ritual bathing.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Indus Valley Civilisation had excellent town planning. Explain their drainage system and houses.",
+      "correct_answer": "Streets were wide and straight with covered drains; house drains joined the street drains and there were manholes. Houses were made of baked bricks, some had two floors, courtyards, wells and bathrooms.",
+      "explanation": "Care in planning shows advanced skills.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan crafts",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What information do you get about the Indus people from a pot with paintings and a necklace of beads?",
+      "correct_answer": "They made fine pottery and jewellery and were skilled craftspeople who liked decoration.",
+      "explanation": "Artefacts show the skills of the people.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan sites",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A great public bath was excavated at:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mohenjo-daro"
+        },
+        {
+          "key": "B",
+          "text": "Lothal"
+        },
+        {
+          "key": "C",
+          "text": "Ropar"
+        },
+        {
+          "key": "D",
+          "text": "Harappa"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Great Bath was found at Mohenjo-daro.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan sites",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which of the following sites is NOT related to the Indus Valley Civilisation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bhimbetka"
+        },
+        {
+          "key": "B",
+          "text": "Harappa"
+        },
+        {
+          "key": "C",
+          "text": "Ropar"
+        },
+        {
+          "key": "D",
+          "text": "Lothal"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Bhimbetka is a Stone Age rock-shelter site; Ropar, Lothal and Harappa are Harappan sites.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan crafts",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A large number of toys and dolls were excavated at a ancient site, made of terracotta or baked clay. To which civilisation does this belong?",
+      "correct_answer": "The Indus Valley (Harappan) Civilisation.",
+      "explanation": "Toys such as whistles, carts and marbles were found there.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-short-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan crafts",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How were the toys of the Indus civilisation different from modern toys?",
+      "correct_answer": "They were made of baked clay or terracotta, while modern toys are mostly plastic, metal or electronic.",
+      "explanation": "The materials and technology are different.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan sites",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which was the only Indus Valley site with an artificial brick dockyard?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kalibangan"
+        },
+        {
+          "key": "B",
+          "text": "Lothal"
+        },
+        {
+          "key": "C",
+          "text": "Mohenjo-daro"
+        },
+        {
+          "key": "D",
+          "text": "Harappa"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lothal in Gujarat had a dockyard made of baked bricks for ships.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan trade",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "How do we know that the Harappans traded with neighbouring civilisations?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Harappan seals were found in other lands"
+        },
+        {
+          "key": "B",
+          "text": "Cotton was found at Harappa"
+        },
+        {
+          "key": "C",
+          "text": "Coins were found in the cities"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Harappan seals found in Mesopotamia show trade links.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch06-mcq-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 6,
+      "chapter_title": "The Beginnings of Indian Civilisation",
+      "sub_topic": "Harappan cities",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which feature of Indus town planning is evidence that the people gave importance to personal hygiene?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Wide and straight streets"
+        },
+        {
+          "key": "B",
+          "text": "A courtyard in each house"
+        },
+        {
+          "key": "C",
+          "text": "Separate bathing areas in many houses"
+        },
+        {
+          "key": "D",
+          "text": "Houses built on a raised platform"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Bathrooms in houses show their care for cleanliness.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

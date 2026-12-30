@@ -5,8 +5,8 @@
     "chapter_no": 1,
     "chapter_title": "Locating Places on the Earth",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-27",
+    "total_questions": 81,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -538,6 +538,1628 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch01-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "India's location",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Using the map, say where India lies in terms of latitudes and longitudes.",
+      "correct_answer": "About 8°N to 37°N latitude and about 68°E to 97°E longitude.",
+      "explanation": "India lies in the northern and eastern hemispheres.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the significance of the prime meridian and how it influences time zones.",
+      "correct_answer": "The prime meridian (0°) passes through Greenwich and is the starting line for measuring longitude. Places to its east are ahead in time and places to its west are behind, so time zones are measured from it.",
+      "explanation": "Every 15° of longitude makes a difference of one hour.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the purpose of a scale on a map?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To make readers unsure of the distance"
+        },
+        {
+          "key": "B",
+          "text": "To show distances on the ground accurately"
+        },
+        {
+          "key": "C",
+          "text": "To measure the weight of the map"
+        },
+        {
+          "key": "D",
+          "text": "To decorate the map"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A scale shows how a distance on the map is related to the real distance on the ground.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A physical map shows:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Countries and states"
+        },
+        {
+          "key": "B",
+          "text": "Population only"
+        },
+        {
+          "key": "C",
+          "text": "Roads only"
+        },
+        {
+          "key": "D",
+          "text": "Natural features of the Earth"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Physical maps show mountains, rivers, plains and other natural features.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is NOT an intermediate direction?",
+      "options": [
+        {
+          "key": "A",
+          "text": "West"
+        },
+        {
+          "key": "B",
+          "text": "North-east"
+        },
+        {
+          "key": "C",
+          "text": "South-west"
+        },
+        {
+          "key": "D",
+          "text": "North-west"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The four main directions are N, S, E and W; the in-between ones are NE, SE, SW and NW.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are latitudes? Name the important latitudes.",
+      "correct_answer": "Latitudes are imaginary lines drawn east to west around the Earth, parallel to the equator. Important ones: the Equator (0°), Tropic of Cancer (23.5°N), Tropic of Capricorn (23.5°S), Arctic Circle (66.5°N) and Antarctic Circle (66.5°S).",
+      "explanation": "They are measured in degrees north or south of the equator.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "The local time of town A is 6:30 pm and its longitude is 60° west. What will be the local time of town B at 80° east?",
+      "correct_answer": "3:50 am (next day). The difference is 140°, and 140 x 4 minutes = 560 minutes = 9 hours 20 minutes. B is east of A, so it is ahead.",
+      "explanation": "Every degree of longitude means 4 minutes of time.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A cricket match begins at 1 pm in London. At what time will it be broadcast in Surat (73° E)?",
+      "correct_answer": "About 5:52 pm. 73 x 4 = 292 minutes = 4 hours 52 minutes ahead of London (0°).",
+      "explanation": "Surat is east of London so its time is ahead.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe the different types of maps and give an example of each.",
+      "correct_answer": "Physical maps show natural features (a map of mountains and rivers); political maps show countries and states (a map of India's states); thematic maps show one subject such as rainfall or population.",
+      "explanation": "Each type of map is made for a different purpose.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Chennai is an important city in southern India. In which heat zone does it lie and what is the climate there?",
+      "correct_answer": "The Torrid zone; it is hot and humid.",
+      "explanation": "The Torrid zone lies between the Tropic of Cancer and the Tropic of Capricorn.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any three features of the meridians of longitude.",
+      "correct_answer": "They are imaginary lines from the North Pole to the South Pole; they are half circles of equal length; they all meet at the poles; the distance between them is widest at the equator.",
+      "explanation": "Meridians are used to find the location and time.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "The length of the parallels of latitude decreases towards the poles, but the distance between them stays the same (111 km). Why?",
+      "correct_answer": "Parallels are circles that get smaller towards the poles. But the angle between two parallels is the same, so the distance between neighbouring ones is always about 111 km.",
+      "explanation": "Distance between parallels depends on the angle at the Earth's centre, which is constant.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Draw a well-labelled diagram showing the heat zones of the world.",
+      "correct_answer": "Torrid zone between 23.5°N and 23.5°S (hottest); two Temperate zones between 23.5° and 66.5° in each hemisphere (moderate); two Frigid zones between 66.5° and 90° (coldest).",
+      "explanation": "The zones are bounded by the important latitudes.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the eight directions used on a map.",
+      "correct_answer": "North, north-east, east, south-east, south, south-west, west and north-west.",
+      "explanation": "Four are cardinal directions and four are intermediate directions.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between a large-scale map and a small-scale map, giving an example.",
+      "correct_answer": "A large-scale map shows a small area in great detail (a city map); a small-scale map shows a large area with less detail (a map of the world).",
+      "explanation": "A bigger scale means more detail but less area.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Indian Standard Time",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is standard time? Why do we need it?",
+      "correct_answer": "It is the time of the standard meridian of a country, used for the whole country. It is needed to avoid confusion caused by each place having its own local time; India's is the 82.5° E meridian.",
+      "explanation": "IST is 5 hours 30 minutes ahead of GMT.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any three features of the parallels of latitude.",
+      "correct_answer": "They are imaginary circles parallel to the equator; the equator is the longest and the others get smaller towards the poles; they never meet and the distance between them is almost equal.",
+      "explanation": "They run east-west.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is the Frigid zone covered with snow throughout the year?",
+      "correct_answer": "Because the Sun's rays fall very slantingly there, so the place receives little heat.",
+      "explanation": "Slanting rays spread over a larger area.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are conventional symbols? Why do we need them?",
+      "correct_answer": "Conventional symbols are standard signs and colours used on maps to show features such as roads, rivers and schools. They save space and make maps easy to read by everyone.",
+      "explanation": "A map key explains the symbols.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the different types of maps according to function.",
+      "correct_answer": "Physical maps show natural features; political maps show states and countries; thematic maps show special information such as rainfall or population.",
+      "explanation": "Different maps serve different purposes.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A map is more useful than a globe. Give two reasons.",
+      "correct_answer": "A map can show a small area in detail and is easy to carry; a globe cannot show details and cannot be carried easily.",
+      "explanation": "Maps can be drawn to any scale.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How much time does the Earth take to rotate from one degree of longitude to the next?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 minutes"
+        },
+        {
+          "key": "B",
+          "text": "15 minutes"
+        },
+        {
+          "key": "C",
+          "text": "10 minutes"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Earth turns 360° in 24 hours, so 1° takes 4 minutes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900014",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A cricket match begins at 1 pm in London. At what time will it be shown in Surat if Surat is at 82.5° E?",
+      "correct_answer": "6:30 pm. 82.5 x 4 = 330 minutes = 5 hours 30 minutes ahead of London.",
+      "explanation": "This is how Indian Standard Time is calculated.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900015",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give reasons: lines of longitude are not parallel.",
+      "correct_answer": "They all meet at the North and South Poles, so they are farthest apart at the equator and closest at the poles.",
+      "explanation": "They are half circles from pole to pole.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write any three differences between parallels of latitude and meridians of longitude.",
+      "correct_answer": "Parallels run east-west, meridians run north-south; parallels never meet, meridians meet at the poles; parallels are of different lengths, meridians are of equal length.",
+      "explanation": "Latitude measures north-south, longitude measures east-west.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-tf-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "India's location",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The Tropic of Capricorn does not pass through India.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Tropic of Cancer passes through India; the Tropic of Capricorn lies in the southern hemisphere.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-tf-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Indian Standard Time",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The Standard Meridian of India is 64° E.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Standard Meridian of India is 82.5° E, which passes near Mirzapur.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which statement correctly explains the International Date Line?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An imaginary straight line at 0° that tracks the time zones of the world"
+        },
+        {
+          "key": "B",
+          "text": "The main meridian used for measuring the time difference between two places"
+        },
+        {
+          "key": "C",
+          "text": "A straight line that runs between the South Pole and the North Pole"
+        },
+        {
+          "key": "D",
+          "text": "An imaginary zig-zag line at about 180° that separates two consecutive calendar days"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The International Date Line lies near 180° longitude; crossing it changes the calendar date.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900016",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "What will be the time at place X (120° E) when it is 12:00 noon in London?",
+      "correct_answer": "8:00 pm. 120 x 4 minutes = 480 minutes = 8 hours ahead of London.",
+      "explanation": "East of the prime meridian the time is ahead.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Both the Equator and the Prime Meridian are important for locating places. In what ways are they different?",
+      "correct_answer": "The Equator is 0° latitude; it runs east-west and divides the Earth into northern and southern hemispheres. The Prime Meridian is 0° longitude, passes through Greenwich and runs north-south, dividing the Earth into eastern and western hemispheres.",
+      "explanation": "One is a latitude and the other is a longitude.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Indian Standard Time",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do some countries have more than one time zone? Name four states through which the standard meridian of India passes.",
+      "correct_answer": "Countries that stretch far east to west have a big difference in local time, so they use more than one time zone. The standard meridian (82.5° E) passes through Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha and Andhra Pradesh (any four).",
+      "explanation": "A very wide country has many local times.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900017",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write one feature of the Torrid Zone.",
+      "correct_answer": "It receives the Sun's rays almost directly, so it is the hottest zone, lying between the Tropic of Cancer and the Tropic of Capricorn.",
+      "explanation": "The Torrid zone is hot all year.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900018",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the difference between a plan and a sketch?",
+      "correct_answer": "A plan is a drawing of a small area drawn to scale with exact measurements; a sketch is a rough drawing made without a scale.",
+      "explanation": "A plan shows exact distances.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900019",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define the Circle of Illumination.",
+      "correct_answer": "The line that separates the half of the Earth that is lit by the Sun (day) from the half in darkness (night).",
+      "explanation": "It divides the day side from the night side.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "On 21 June, what is the tilt of the northern hemisphere, where is the Sun vertically overhead, what is the season in the north and what is the length of day and night there?",
+      "correct_answer": "The northern hemisphere is tilted towards the Sun; the Sun is overhead at the Tropic of Cancer; it is summer; the day is longest and the night shortest.",
+      "explanation": "This day is the summer solstice.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Draw a well-labelled diagram of the layers of the atmosphere. Which layer protects us from the harmful rays of the Sun? Why do aeroplanes fly in this layer?",
+      "correct_answer": "The layers are the troposphere, stratosphere, mesosphere, thermosphere and exosphere. The ozone layer in the stratosphere absorbs harmful ultraviolet rays. Aeroplanes fly in the lower stratosphere because it is calm, free of clouds and storms.",
+      "explanation": "Ozone is a form of oxygen.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900020",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "On 22 December, what is the tilt of the northern hemisphere and the southern hemisphere, and where is the Sun overhead?",
+      "correct_answer": "The northern hemisphere is tilted away from the Sun and the southern hemisphere towards it; the Sun is overhead at the Tropic of Capricorn.",
+      "explanation": "This is the winter solstice in the north.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900021",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "On 22 December, what is the season in the northern and the southern hemispheres, and what are the lengths of day and night?",
+      "correct_answer": "Winter in the north and summer in the south; in the north the day is shorter and the night longer, while in the south the day is longer and the night shorter.",
+      "explanation": "The two hemispheres have opposite seasons.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900022",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "On 21 June, what is the season in the southern hemisphere and the length of day and night there?",
+      "correct_answer": "Winter; the day is shorter and the night is longer in the southern hemisphere (the northern hemisphere has long days).",
+      "explanation": "The seasons are the opposite of December.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900023",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Identify the motion of the planets around the Sun shown in the diagram, and describe the shape of their path.",
+      "correct_answer": "It is revolution. The path (orbit) is an ellipse, which looks like a stretched circle.",
+      "explanation": "Planets move in elliptical orbits.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900024",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Distinguish between rotation and revolution of the Earth.",
+      "correct_answer": "Rotation: the Earth spins on its axis once in about 24 hours and causes day and night. Revolution: the Earth moves around the Sun in its orbit in about 365 days and causes the seasons.",
+      "explanation": "One is a spin; the other is a journey around the Sun.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900025",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the Earth's positions in its orbit on 21 March and on 23 September.",
+      "correct_answer": "Spring (vernal) equinox on 21 March and autumn equinox on 23 September, when day and night are equal everywhere.",
+      "explanation": "On both dates the Sun is over the equator.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900026",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name any two countries known as 'The Land of the Midnight Sun'. Explain why.",
+      "correct_answer": "Norway and Sweden (also Finland, Iceland). Near the Arctic Circle in summer the Earth's tilt keeps the Sun in the sky for a very long time, so the Sun can be seen even at midnight.",
+      "explanation": "This happens when the northern hemisphere tilts towards the Sun.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "As we move away from the Equator, the size of the parallels of latitude:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Decreases"
+        },
+        {
+          "key": "B",
+          "text": "Increases"
+        },
+        {
+          "key": "C",
+          "text": "Neither increases nor decreases"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The parallels become smaller circles towards the poles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-tf-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Seasons do not change due to the change in the position of the Earth around the Sun.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Seasons change because the Earth revolves around the Sun with its axis tilted.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900027",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does Mumbai experience moderate temperature conditions?",
+      "correct_answer": "It lies near the sea, and sea breezes keep it from becoming very hot or very cold.",
+      "explanation": "Coastal places have moderate climates.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900028",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A match between India and Australia starts at 4 pm in Delhi (74° E). At what time will it start in Sydney (134° E)?",
+      "correct_answer": "8:00 pm. The difference is 60°, and 60 x 4 minutes = 240 minutes = 4 hours; Sydney is east, so it is ahead.",
+      "explanation": "Add the time difference for places to the east.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900029",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Ram experienced a very hot and humid climate on a trip. Identify the heat zone, and state why this region is hot throughout the year.",
+      "correct_answer": "The Torrid zone. The Sun's rays fall almost directly (vertically) there all year, so it gets a lot of heat.",
+      "explanation": "The Torrid zone lies around the equator.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900030",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In a picture the northern hemisphere is tilted towards the Sun. On which latitude do the Sun's rays fall directly on that date, and what is the effect on the season and the length of day and night?",
+      "correct_answer": "The Tropic of Cancer (23.5° N). It is summer in the north, with longer days and shorter nights.",
+      "explanation": "This is 21 June, the summer solstice.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900031",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Narendra goes on an expedition to Mount Everest and is asked to carry an oxygen cylinder. Why?",
+      "correct_answer": "The air gets thinner with height and has less oxygen, so it is difficult to breathe.",
+      "explanation": "The atmosphere is thinner at great heights.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900032",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Discuss one impact of global warming.",
+      "correct_answer": "Glaciers and polar ice melt, raising sea levels and causing floods in coastal areas.",
+      "explanation": "Global warming also leads to extreme weather.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900033",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Longitudes",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A cricket match begins on Sunday at 9 am at place X (74° E). At what time will it be broadcast at place Y (72° W)?",
+      "correct_answer": "11:16 pm on Saturday. The difference is 146°, and 146 x 4 minutes = 584 minutes = 9 hours 44 minutes; Y is to the west, so it is behind.",
+      "explanation": "West is behind in time.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Maps",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "What is the 'Loo'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hot and dry winds"
+        },
+        {
+          "key": "B",
+          "text": "Cold and dry winds"
+        },
+        {
+          "key": "C",
+          "text": "Moisture-laden winds"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Loo is a hot, dry wind of the northern plains in summer.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900034",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which place experiences a cooler temperature, Shimla or Surat? Why?",
+      "correct_answer": "Shimla, because it is at a much higher altitude, and temperature falls with height.",
+      "explanation": "Hill stations are cooler.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A picture shows the Sun's rays falling on the Earth, with the northern hemisphere tilted towards the Sun. Identify the season, give the date, and say why temperature falls from the equator to the poles.",
+      "correct_answer": "Summer in the north (the summer solstice), on 21 June. The Sun's rays fall directly at the equatorial region but slantingly towards the poles, so heat decreases away from the equator.",
+      "explanation": "Direct rays heat more.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900035",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention the effects of the inclination of the Earth's axis. In which month are the days shortest? In which months are days and nights equal?",
+      "correct_answer": "The tilt (23.5°) causes the change of seasons and the different lengths of day and night. The days are shortest in December; days and nights are equal on 21 March and 23 September.",
+      "explanation": "The axis is tilted.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "On this day the Sun's rays fall vertically on the Tropic of Capricorn. This is the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Autumnal equinox"
+        },
+        {
+          "key": "B",
+          "text": "Winter solstice"
+        },
+        {
+          "key": "C",
+          "text": "Vernal equinox"
+        },
+        {
+          "key": "D",
+          "text": "Summer solstice"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "On 22 December the Sun is overhead at the Tropic of Capricorn, which is the winter solstice in the north.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-mcq-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "On 21 June, Pakistan, which is in the northern hemisphere, experiences the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Equal day and night"
+        },
+        {
+          "key": "B",
+          "text": "Shortest day"
+        },
+        {
+          "key": "C",
+          "text": "Longest night"
+        },
+        {
+          "key": "D",
+          "text": "Longest day"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "On 21 June the northern hemisphere has its longest day.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900036",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "India's location",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Two important lines pass through India. Identify which is a latitude and which is a longitude, and differentiate between the two.",
+      "correct_answer": "The Tropic of Cancer (23.5° N) is the latitude, and the 82.5° E meridian (Standard Meridian) is the longitude. A latitude runs east-west and measures distance north or south of the equator; a longitude runs north-south and measures distance east or west of the prime meridian.",
+      "explanation": "One is a parallel, the other a meridian.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900037",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which areas of the Earth have moderate temperature, and why?",
+      "correct_answer": "The temperate zones, between the Tropic of Cancer and the Arctic Circle and between the Tropic of Capricorn and the Antarctic Circle, because the Sun's rays are neither vertical nor very slanting there.",
+      "explanation": "They lie between the hot and the cold zones.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900038",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Latitudes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Compare the climatic conditions of the Torrid zone and the Frigid zone.",
+      "correct_answer": "The Torrid zone is hot all year as the Sun's rays fall almost vertically; the Frigid zone is very cold and snow-covered as the rays are slanting and give little heat.",
+      "explanation": "Rays fall differently at different latitudes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900039",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do the people of Australia celebrate Christmas in summer?",
+      "correct_answer": "Australia lies in the southern hemisphere, which is tilted towards the Sun in December, so it is summer there.",
+      "explanation": "Seasons are opposite in the two hemispheres.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-short-900040",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A diagram shows polar day and polar night with the Sun's rays falling at the Tropic of Cancer. Where are the Sun's rays falling vertically? Which hemisphere has longer days than nights, and what are the seasons in the two hemispheres?",
+      "correct_answer": "The rays fall vertically on the Tropic of Cancer; the northern hemisphere has longer days; it is summer in the north and winter in the south.",
+      "explanation": "This is 21 June.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is meant by global warming? What are the effects of global warming?",
+      "correct_answer": "A rise in the Earth's average temperature because of gases such as carbon dioxide from burning fuels. Effects: melting ice and glaciers, rising sea levels, floods and droughts and loss of species.",
+      "explanation": "It is caused by human activity.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch01-long-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 1,
+      "chapter_title": "Locating Places on the Earth",
+      "sub_topic": "Earth",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Draw a diagram showing the different layers of the atmosphere.",
+      "correct_answer": "Troposphere, stratosphere (with the ozone layer), mesosphere, thermosphere and exosphere, going upward.",
+      "explanation": "The troposphere is the layer we live in.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

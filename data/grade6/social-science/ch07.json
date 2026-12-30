@@ -5,8 +5,8 @@
     "chapter_no": 7,
     "chapter_title": "India's Cultural Roots",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 20,
-    "last_updated": "2026-12-27",
+    "total_questions": 45,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -678,6 +678,702 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Jainism",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the ultimate goal in Jainism?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Promotion of human welfare"
+        },
+        {
+          "key": "B",
+          "text": "Moksha"
+        },
+        {
+          "key": "C",
+          "text": "Non-violence"
+        },
+        {
+          "key": "D",
+          "text": "Renunciation"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Jains aim to free the soul from the cycle of birth and death, which is called moksha.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these are beliefs of Buddhism? (a) The world is full of sorrows; (b) People suffer because of desires.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both (a) and (b)"
+        },
+        {
+          "key": "B",
+          "text": "Only (a)"
+        },
+        {
+          "key": "C",
+          "text": "Neither (a) nor (b)"
+        },
+        {
+          "key": "D",
+          "text": "Only (b)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Buddha taught that the world has suffering and that desire is its cause.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Bodh Gaya, where the Buddha found enlightenment, is in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Odisha"
+        },
+        {
+          "key": "B",
+          "text": "Bihar"
+        },
+        {
+          "key": "C",
+          "text": "Uttar Pradesh"
+        },
+        {
+          "key": "D",
+          "text": "Gujarat"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Bodh Gaya is in Bihar.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Sarnath, where the Buddha gave his first sermon, is near:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lumbini"
+        },
+        {
+          "key": "B",
+          "text": "Patna"
+        },
+        {
+          "key": "C",
+          "text": "Gaya"
+        },
+        {
+          "key": "D",
+          "text": "Varanasi"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sarnath is close to Varanasi in Uttar Pradesh.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Sakya clan, to which the Buddha belonged, was a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gana (a republic)"
+        },
+        {
+          "key": "B",
+          "text": "Trading guild"
+        },
+        {
+          "key": "C",
+          "text": "Kingdom of Magadha"
+        },
+        {
+          "key": "D",
+          "text": "Large empire"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Sakyas were a gana, a tribal republic.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What was the Buddha's Middle Path?",
+      "correct_answer": "Avoiding both luxury and harsh self-denial and living a balanced life, by following the Eightfold Path.",
+      "explanation": "It is a way of moderation.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Jainism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In what ways is Buddhism different from Jainism?",
+      "correct_answer": "Jainism teaches very strict non-violence and severe self-denial to reach moksha; Buddhism teaches the Middle Path and the Four Noble Truths to reach nirvana.",
+      "explanation": "The two paths differ in discipline.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Jainism and Buddhism emerged as strong religious movements in the 6th century BCE. What led to their rise? Explain with reasons.",
+      "correct_answer": "Costly rituals and animal sacrifices were disliked; the caste system was rigid and priests were powerful; new traders and rulers wanted respect; the new religions taught simple living in local languages.",
+      "explanation": "People wanted simpler and fairer paths.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-tf-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Buddha encouraged animal sacrifices.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Buddha opposed animal sacrifices and taught kindness to all living beings.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-tf-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Jainism",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Mahavira taught about the Three Jewels of life (right faith, right knowledge and right conduct).",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Three Jewels (Triratna) of Jainism are right faith, right knowledge and right conduct.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Jainism",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'Souls are not only in plants and animals, but also in rocks, running water and many other natural objects.' Which religion holds this core belief?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jagannath cult"
+        },
+        {
+          "key": "B",
+          "text": "Hinduism"
+        },
+        {
+          "key": "C",
+          "text": "Jainism"
+        },
+        {
+          "key": "D",
+          "text": "Buddhism"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Jain teaching says that all things in nature have souls, which is why Jains practise strict non-violence.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-mcq-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of the following is NOT a belief of Buddhism? (c) People need to have desires; (d) The existence of God.",
+      "options": [
+        {
+          "key": "A",
+          "text": "c and d"
+        },
+        {
+          "key": "B",
+          "text": "only a"
+        },
+        {
+          "key": "C",
+          "text": "a and b"
+        },
+        {
+          "key": "D",
+          "text": "all of the above"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Buddha taught that desires cause suffering and did not base his teaching on the existence of God, so (c) and (d) are not Buddhist beliefs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the structure shown (a dome-shaped monument like the one at Sanchi). Why were such structures built?",
+      "correct_answer": "A stupa. Stupas were built to hold relics of the Buddha or revered monks, and as places for worship and prayer.",
+      "explanation": "Sanchi Stupa is the best-known example.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Who could join the Sangha and how?",
+      "correct_answer": "Any person, including women later, could join if they were not slaves, soldiers or in debt, and had their family's consent; they shaved their head, wore simple robes and took vows to follow its rules.",
+      "explanation": "The Sangha was a community of monks and nuns.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Discuss any three causes that led to the rise of Buddhism.",
+      "correct_answer": "People disliked costly rituals and animal sacrifices; the caste system was strict and unequal; new traders and rulers welcomed a simpler religion; the teachings were in the common language and the Sangha welcomed many.",
+      "explanation": "The new faith offered a simple, fair path.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What, according to the Buddha, is the Eightfold Path?",
+      "correct_answer": "The path to end suffering by right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness and right concentration.",
+      "explanation": "It is also called the Middle Path.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-long-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Keeping in mind the Buddha's teachings, what message did he convey through his Eightfold Path? Discuss the life of people living in a Sangha as shown in the Vinaya Pitaka.",
+      "correct_answer": "The Eightfold Path teaches a balanced life of right thought and action that ends suffering. In the Sangha, monks and nuns lived simply, owned little, begged for food, followed strict rules, meditated and taught the Dhamma.",
+      "explanation": "The Vinaya Pitaka contains the rules of the Sangha.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "According to the Buddha, why did people need to join a Sangha, and who could join?",
+      "correct_answer": "To live a disciplined life, learn the Dhamma and be free of desires; men and later women who were free from debt and bondage could join.",
+      "explanation": "The Sangha helped people follow the path.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any two similarities and dissimilarities between Buddhism and Jainism.",
+      "correct_answer": "Similar: both began in the 6th century BCE and both opposed animal sacrifice and spoke against the priests' authority. Different: Jainism teaches extreme non-violence and strict self-denial, while Buddhism follows the Middle Path.",
+      "explanation": "They were reform movements.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Where did the Buddha attain enlightenment and where did he give his first sermon?",
+      "correct_answer": "He attained enlightenment at Bodh Gaya (Bihar) and gave his first sermon at Sarnath, near Varanasi.",
+      "explanation": "Both are major Buddhist sites.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did the Buddha use the Prakrit language for teaching?",
+      "correct_answer": "Because it was the language of the common people, so that everyone could understand him.",
+      "explanation": "Sanskrit was understood only by a few.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Lord Buddha asked people to follow the Middle Path. Explain.",
+      "correct_answer": "He taught that we should avoid both a life of luxury and harsh self-denial, and live in a balanced way.",
+      "explanation": "It is a way of moderation.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "You see an expensive new pen of your classmate lying under a desk. What would you do, in the light of the Buddha's teaching about honest earning?",
+      "correct_answer": "Hand it to the teacher or return it to its owner, because taking what is not ours is dishonest.",
+      "explanation": "Honesty is an important value.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What were the teachings of the Buddha?",
+      "correct_answer": "The Four Noble Truths: life has suffering, desire is its cause, ending desire ends suffering, and the Eightfold Path leads to this end; be non-violent, kind and live by the Middle Path.",
+      "explanation": "The Buddha's teaching is called the Dhamma.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch07-short-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 7,
+      "chapter_title": "India's Cultural Roots",
+      "sub_topic": "Buddhism",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Siddhartha Gautama saw old and sick people outside his palace and realised all people suffer. How did Buddha work to end the suffering of the people?",
+      "correct_answer": "After meditating and finding enlightenment, he taught the Four Noble Truths and the Eightfold Path, and set up the Sangha so that people could learn how to end suffering.",
+      "explanation": "He taught people the path to peace.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

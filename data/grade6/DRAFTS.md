@@ -73,3 +73,9 @@ Please check these first: the noun and verb **tables** (every vibhakti and lakar
 Please check these first: the answers to lesson-based questions (the lesson texts were not in the scans, so only answers the page supports were written), the model answers for essays, letters and stories, and the multiple-choice answer lengths (rebalanced once: the correct option is clearly longer than every wrong one in 17% of them, down from 32%, and is still the longest or tied for longest in about 57%). Some PDFs were blurred or sideways and only partly readable.
 
 The Hindi school-paper questions were approved by the user on 30 December 2026 (`source: curated`).
+
+## Social Science questions read from school papers (30 December 2026)
+
+509 Social Science questions were written from the scanned school papers (18 PDFs). They are in `data/grade6/social-science/` (chapter 15 is new; the rest go into chapters 1 to 14) and were approved by the owner on 30 December 2026 (`source: curated`).
+
+Please check these first: the Gupta, Mauryan and Vedic answers (written from general textbook knowledge, not from the scans), the time-zone sums (4 minutes per degree of longitude), the Himalayan range names, and the multiple-choice answer lengths (the correct option is clearly longer than every wrong one in about 15% of them, and most questions are medium difficulty). Questions that depended on a picture (map marking, symbols, station tables) were left out, and handwritten answers on the scans were not copied.

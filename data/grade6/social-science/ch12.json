@@ -5,8 +5,8 @@
     "chapter_no": 12,
     "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-27",
+    "total_questions": 29,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -546,6 +546,346 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is NOT an urban local body in India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Zila Parishad"
+        },
+        {
+          "key": "B",
+          "text": "Municipal Corporation"
+        },
+        {
+          "key": "C",
+          "text": "Nagar Panchayat"
+        },
+        {
+          "key": "D",
+          "text": "Municipal Council"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Zila Parishad is a rural body; the other three work in towns and cities.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban government",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Discuss how urban local bodies can make eco-friendly cities. Suggest measures for environmental sustainability.",
+      "correct_answer": "Separate and recycle waste, plant trees, use solar street lights, promote public transport and cycling, harvest rainwater and control pollution.",
+      "explanation": "Cities can be made greener step by step.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe the main functions of a Municipal Corporation.",
+      "correct_answer": "It supplies drinking water, collects and disposes of garbage, builds and lights roads, runs hospitals and schools, issues birth and death certificates and looks after parks.",
+      "explanation": "It runs the city's basic services.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Wards",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A ward faced a water crisis because of leaking pipelines. How do you think the people in the ward could solve the problem?",
+      "correct_answer": "They can tell their ward councillor and the municipal office, form a ward committee, and press for repair while using water carefully.",
+      "explanation": "Citizens can raise problems with the local body.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any two compulsory functions of the municipal corporation. Who is a municipal commissioner and is he elected or appointed?",
+      "correct_answer": "Supplying water and removing waste and garbage (also sanitation and street lights). The municipal commissioner is the chief officer, appointed by the state government.",
+      "explanation": "Appointed, not elected.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Complete the flow chart: sources of income of the Municipal Corporation.",
+      "correct_answer": "Property tax, water and other taxes, fees and licences, and grants from the state and central governments.",
+      "explanation": "Taxes and grants fund city services.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Wards",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "People of ward number 21 in Chennai suffer from a water shortage. Whom will they complain to, and how will they reach a solution?",
+      "correct_answer": "They will complain to their ward councillor and the Municipal Corporation. The councillor raises the problem at the corporation, which arranges tankers, repairs the supply and plans long-term solutions such as rainwater harvesting.",
+      "explanation": "The ward councillor represents the people.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Urban government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The local self-government in an area where the population is more than ten lakh is called a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Municipality"
+        },
+        {
+          "key": "B",
+          "text": "Block Samiti"
+        },
+        {
+          "key": "C",
+          "text": "Zila Parishad"
+        },
+        {
+          "key": "D",
+          "text": "Municipal Corporation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Large cities with over ten lakh people have a Municipal Corporation.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How are the responsibilities of the Panchayati Raj system and the Municipal Corporation similar and different?",
+      "correct_answer": "Similar: both are elected local bodies that provide local services and raise local taxes. Different: Panchayati Raj works in villages with three levels (Gram Panchayat, Block Samiti, Zila Parishad); the Municipal Corporation works in big cities with wards and a commissioner.",
+      "explanation": "Rural and urban local governments have different structures.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any four compulsory functions of the Municipal Corporation.",
+      "correct_answer": "Water supply, sewage and drainage, garbage collection, roads and street lights (also primary health and birth and death records).",
+      "explanation": "These services are basic needs of a city.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of the following is a compulsory function of the Municipal Corporation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Constructing a zoo"
+        },
+        {
+          "key": "B",
+          "text": "Repairing a cinema hall"
+        },
+        {
+          "key": "C",
+          "text": "Appointing more doctors in a public hospital"
+        },
+        {
+          "key": "D",
+          "text": "Removing a pile of garbage from a locality"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Waste removal is a basic service that the municipality must provide; the others are not.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the discretionary functions of the Municipal Corporation.",
+      "correct_answer": "These are functions it may do if it has funds, such as building and maintaining parks, libraries, museums, zoos and community halls.",
+      "explanation": "They are not essential to life, so they are optional.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch12-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 12,
+      "chapter_title": "Grassroots Democracy: Local Government in Urban Areas",
+      "sub_topic": "Functions",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Imagine you are the Mayor of your city and there is a problem with garbage collection in your locality. What steps would you take?",
+      "correct_answer": "Hire more waste collectors and trucks, make sure they collect every day, promote waste segregation and recycling, and fine those who dump waste openly.",
+      "explanation": "The corporation is responsible for waste.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }
