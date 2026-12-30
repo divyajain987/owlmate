@@ -1923,15 +1923,16 @@ def create_app(
         return role, row
 
     @app.get("/api/alerts")
-    def list_alerts(request: Request) -> list[dict[str, Any]]:
+    def list_alerts(request: Request, history: int = 0) -> list[dict[str, Any]]:
         role, row = alert_owner(request)
+        days = 30 if history else None
         with db.session(settings.db_path) as conn:
             approved = approved_ids(conn)
             if role == "parent":
                 reminders.generate_alerts(conn, bank(), approved, today(), parent_id=row["id"])
-                return reminders.visible_alerts(conn, today(), recipient="parent", parent_id=row["id"])
+                return reminders.visible_alerts(conn, today(), recipient="parent", parent_id=row["id"], history_days=days)
             reminders.generate_alerts(conn, bank(), approved, today(), student_id=row["id"])
-            return reminders.visible_alerts(conn, today(), recipient="child", student_id=row["id"])
+            return reminders.visible_alerts(conn, today(), recipient="child", student_id=row["id"], history_days=days)
 
     def own_alert_clause(role: str, row: sqlite3.Row) -> tuple[str, list[Any]]:
         if role == "parent":
@@ -2461,13 +2462,15 @@ def create_app(
         raise HTTPException(403, "Notices are for students, parents and the app owner.")
 
     @app.get("/api/notices")
-    def list_notices(request: Request) -> list[dict[str, Any]]:
+    def list_notices(request: Request, history: int = 0) -> list[dict[str, Any]]:
         clause, arg = notice_scope(request)
+        # history=1: the last 30 days, read ones too, so a notice does not vanish once it has been opened
+        window = ("created_at >= ?", (datetime.now(timezone.utc) - timedelta(days=30)).isoformat(timespec="seconds")) if history else ("read_at IS NULL", None)
         with db.session(settings.db_path) as conn:
             getattr(app.state, "sweep_assignments", lambda c: 0)(conn)  # the bell asks often, so "due soon" and "overdue" appear on time
             rows = conn.execute(
-                f"SELECT * FROM notices WHERE {clause} AND read_at IS NULL ORDER BY id DESC LIMIT 50",
-                () if arg is None else (arg,)).fetchall()
+                f"SELECT * FROM notices WHERE {clause} AND {window[0]} ORDER BY id DESC LIMIT 100",
+                tuple(x for x in (arg, window[1]) if x is not None)).fetchall()
         return [notice_view(r) for r in rows]
 
     @app.post("/api/notices/{notice_id}/read")

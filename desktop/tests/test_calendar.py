@@ -726,3 +726,18 @@ def test_upgrading_from_v10_keeps_events(tmp_path):
     conn = db.connect(path)
     assert tuple(conn.execute("SELECT title, syllabus_text, syllabus_unmatched FROM calendar_events").fetchone()) == ("Old exam", None, None)
     conn.close()
+
+
+def test_a_read_alert_stays_in_the_last_month_list(app, parent, client, mailer):
+    exam(parent)
+    mine = client.get("/api/alerts").json()
+    assert mine
+    client.post(f"/api/alerts/{mine[0]['id']}/read")
+    assert all(a["id"] != mine[0]["id"] for a in client.get("/api/alerts").json())  # no longer new
+    history = client.get("/api/alerts?history=1").json()
+    kept = [a for a in history if a["id"] == mine[0]["id"]]
+    assert kept and kept[0]["read"] is True  # still listed, marked read
+    client.post("/api/alerts/read-all")
+    assert client.get("/api/alerts").json() == []
+    assert len(client.get("/api/alerts?history=1").json()) == len(mine)  # nothing vanished
+    assert client.get("/api/notices?history=1").status_code == 200

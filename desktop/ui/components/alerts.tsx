@@ -33,12 +33,12 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
   const load = useCallback(async () => {
     // exam reminders are for parents and children; notices (a report was sent or decided, a treat was asked for) for everyone
     const [next, news] = await Promise.all([
-      role === "admin" ? Promise.resolve([] as AlertItem[]) : api.get<AlertItem[]>("/alerts").catch(() => [] as AlertItem[]),
-      api.get<NoticeItem[]>("/notices").catch(() => [] as NoticeItem[]),
+      role === "admin" ? Promise.resolve([] as AlertItem[]) : api.get<AlertItem[]>("/alerts?history=1").catch(() => [] as AlertItem[]),
+      api.get<NoticeItem[]>("/notices?history=1").catch(() => [] as NoticeItem[]),
     ]);
     setItems(next);
     setNotices(news);
-    if (next.length + news.length && !sessionStorage.getItem(SEEN_KEY)) {
+    if ((next.some((x) => !x.read) || news.some((x) => !x.read)) && !sessionStorage.getItem(SEEN_KEY)) {
       sessionStorage.setItem(SEEN_KEY, "1");
       setOpen(true);
     }
@@ -82,7 +82,8 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
     load();
   }
 
-  const n = items.length + notices.length;
+  const n = items.filter((x) => !x.read).length + notices.filter((x) => !x.read).length; // the badge counts only what is new
+  const total = items.length + notices.length; // the list keeps the last month, read or not
   return (
     <div ref={box} className="relative">
       <button
@@ -90,7 +91,7 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
         onClick={() => setOpen((o) => !o)}
         aria-haspopup="dialog"
         aria-expanded={open}
-        aria-label={n ? `Reminders, ${n} waiting` : "Reminders, none waiting"}
+        aria-label={n ? `Reminders, ${n} new` : "Reminders, none new"}
         className="relative inline-flex h-9 w-9 items-center justify-center rounded-full text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"
       >
         <Bell className="h-5 w-5" aria-hidden />
@@ -109,18 +110,20 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
         >
           <div className="mb-2 flex items-center gap-2">
             <h2 className="text-sm font-semibold text-slate-900">Reminders</h2>
-            {n > 1 && <Button variant="ghost" className="ml-auto !px-2 !py-1 text-xs" onClick={doneAll}>Dismiss all</Button>}
+            <span className="text-xs text-slate-500">last 30 days</span>
+            {n > 1 && <Button variant="ghost" className="ml-auto !px-2 !py-1 text-xs" onClick={doneAll}>Mark all as read</Button>}
           </div>
-          {n === 0 ? (
-            <p className="px-1 py-6 text-center text-sm text-slate-500">Nothing to remind you about right now.</p>
+          {total === 0 ? (
+            <p className="px-1 py-6 text-center text-sm text-slate-500">No reminders in the last 30 days.</p>
           ) : (
             <ul className="max-h-[60vh] space-y-2 overflow-y-auto">
               {notices.map((a) => (
-                <li key={`n${a.id}`} className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm">
-                  <p className="font-semibold text-slate-900">{a.title}</p>
+                <li key={`n${a.id}`} className={clsx("rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm", a.read && "opacity-60")}>
+                  <p className="font-semibold text-slate-900">{a.title}{a.read && <span className="ml-2 text-xs font-normal text-slate-500">read</span>}</p>
                   <p className="mt-0.5 whitespace-pre-line text-slate-700">{a.body}</p>
+                  <p className="text-xs text-slate-500">{new Date(a.created_at).toLocaleDateString(undefined, { day: "numeric", month: "short" })}</p>
                   <div className="mt-2 flex flex-wrap gap-1.5">
-                    <Button variant="secondary" className="!px-2.5 !py-1 text-xs" onClick={() => doneNotice(a.id)}>Got it</Button>
+                    {!a.read && <Button variant="secondary" className="!px-2.5 !py-1 text-xs" onClick={() => doneNotice(a.id)}>Got it</Button>}
                     {role === "child" && a.kind.startsWith("test_") && (
                       <Link href="/study-plan/#tests" onClick={() => { doneNotice(a.id); setOpen(false); }} className="inline-flex items-center rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-indigo-700">
                         Open my tests
@@ -145,12 +148,13 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
                 </li>
               ))}
               {items.map((a) => (
-                <li key={a.id} className={clsx("rounded-lg border p-3 text-sm", TONE[a.kind])}>
-                  <p className="font-semibold text-slate-900">{a.title}</p>
+                <li key={a.id} className={clsx("rounded-lg border p-3 text-sm", TONE[a.kind], a.read && "opacity-60")}>
+                  <p className="font-semibold text-slate-900">{a.title}{a.read && <span className="ml-2 text-xs font-normal text-slate-500">read</span>}</p>
                   <p className="mt-0.5 text-slate-700">{a.body}</p>
+                  <p className="text-xs text-slate-500">{new Date(a.created_at).toLocaleDateString(undefined, { day: "numeric", month: "short" })}</p>
                   <div className="mt-2 flex flex-wrap gap-1.5">
-                    <Button variant="secondary" className="!px-2.5 !py-1 text-xs" onClick={() => done(a.id)}>Got it</Button>
-                    {role === "parent" && (
+                    {!a.read && <Button variant="secondary" className="!px-2.5 !py-1 text-xs" onClick={() => done(a.id)}>Got it</Button>}
+                    {role === "parent" && !a.read && (
                       <>
                         <Button variant="secondary" className="!px-2.5 !py-1 text-xs" disabled={busy} onClick={() => mute(a.event_id, "snooze_1")}>Snooze 1 day</Button>
                         <Button variant="secondary" className="!px-2.5 !py-1 text-xs" disabled={busy} onClick={() => mute(a.event_id, "snooze_3")}>3 days</Button>

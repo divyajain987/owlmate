@@ -325,11 +325,19 @@ def generate_alerts(
 
 def visible_alerts(
     conn: sqlite3.Connection, today: date, *, recipient: str, parent_id: int | None = None,
-    student_id: int | None = None, include_read: bool = False,
+    student_id: int | None = None, include_read: bool = False, history_days: int | None = None,
 ) -> list[dict[str, Any]]:
-    """Alerts to show on login: not read, exam not over, reminders not snoozed or turned off."""
-    where = "a.recipient = ? AND e.end_date >= ?"
-    args: list[Any] = [recipient, today.isoformat()]
+    """Alerts to show on login: not read, exam not over, reminders not snoozed or turned off.
+
+    With history_days, the list is every alert of that many past days, read or not, whatever the exam date.
+    """
+    if history_days:
+        where = "a.recipient = ? AND a.created_at >= ?"
+        args: list[Any] = [recipient, (today - timedelta(days=history_days)).isoformat()]
+        include_read = True
+    else:
+        where = "a.recipient = ? AND e.end_date >= ?"
+        args = [recipient, today.isoformat()]
     if recipient == "parent":
         where += " AND s.parent_id = ?"
         args.append(parent_id)
@@ -345,8 +353,7 @@ def visible_alerts(
     ).fetchall()
     out = []
     for r in rows:
-        mute = mute_state(conn, r["event_id"], today)
-        if mute["state"] != "on":
+        if not history_days and mute_state(conn, r["event_id"], today)["state"] != "on":
             continue
         out.append({
             "id": r["id"], "kind": r["kind"], "title": r["title"], "body": r["body"], "read": r["read_at"] is not None,
