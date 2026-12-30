@@ -5,8 +5,8 @@
     "chapter_no": 1,
     "chapter_title": "Grammar: Nouns",
     "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 13,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,116 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch01-short-900001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Nouns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Find the noun in each sentence and write its type: (a) He sensed some danger. (b) Do you like my new dress? (c) A pack of wolves roamed in the wild. (d) We can't imagine the courage it took to do that.",
+      "correct_answer": "(a) danger: abstract noun; (b) dress: common noun; (c) pack: collective noun (wolves: common noun); (d) courage: abstract noun.",
+      "explanation": "Abstract nouns name ideas and feelings.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2025-a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch01-short-900002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Collective nouns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Fill in the collective nouns: (a) Tanu was excited to see a ____ of elephants. (b) The ____ of judges gave the verdict. (c) The ____ of sailors struggled with the ship. (d) The hunter carried a ____ of arrows.",
+      "correct_answer": "(a) herd; (b) bench (or panel); (c) crew; (d) quiver.",
+      "explanation": "A quiver holds arrows.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2025-a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch01-short-900003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Plurals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Edit the error: The flock of sheeps blocked the road.",
+      "correct_answer": "The flock of sheep blocked the road. ('Sheep' has the same singular and plural.)",
+      "explanation": "Some plurals do not change.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-english-2024-2025-c",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch01-long-900001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Types of nouns",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "From the extract 'Harry had no imagination of such a strange and splendid place. It was lit by thousands of candles floating over four long tables... Professor McGonagall was there with a smile, along with Hagrid...' list two proper nouns, two common nouns and two abstract nouns.",
+      "correct_answer": "Proper: Harry, Professor McGonagall, Hagrid. Common: candles, tables, plates, hall. Abstract: imagination (and smile, if counted).",
+      "explanation": "Proper nouns name particular people or places.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-english-2023-2024-d",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch01-short-900004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 1,
+      "chapter_title": "Grammar: Nouns",
+      "sub_topic": "Noun-preposition combinations",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Quote two noun-preposition combinations from: 'It rained, all night and all day, with some gusts of wind. ... the ship had broken to pieces ... except the wreck of her...'",
+      "correct_answer": "'gusts of wind' and 'wreck of her' (also 'pieces' with 'to').",
+      "explanation": "A noun followed by a preposition, such as 'gusts of'.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

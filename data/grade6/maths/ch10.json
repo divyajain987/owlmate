@@ -338,11 +338,11 @@
       "options": [
         {
           "key": "A",
-          "text": "always true"
+          "text": "always true for every pair of integers"
         },
         {
           "key": "B",
-          "text": "never true"
+          "text": "never true for any pair of integers"
         },
         {
           "key": "C",
@@ -350,7 +350,7 @@
         },
         {
           "key": "D",
-          "text": "true for negative integers"
+          "text": "true whenever at least one of the integers is negative"
         }
       ],
       "correct_answer": "C"

@@ -5,8 +5,8 @@
     "chapter_no": 2,
     "chapter_title": "Grammar: Pronouns",
     "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 13,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,134 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch02-mcq-900001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Possessive pronouns",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Correct the sentence: 'This is my pencil box. That is your.'",
+      "options": [
+        {
+          "key": "A",
+          "text": "That is you."
+        },
+        {
+          "key": "B",
+          "text": "That is yours."
+        },
+        {
+          "key": "C",
+          "text": "That is yourself."
+        },
+        {
+          "key": "D",
+          "text": "That is yours own."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A possessive pronoun that stands alone is 'yours'.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2025-a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch02-short-900001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Object pronouns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Fill in the blanks with pronouns: Sam hasn't returned the razor ____ borrowed from ____.",
+      "correct_answer": "he; me (for example, 'the razor he borrowed from me').",
+      "explanation": "The subject of 'borrowed' is 'he'; the object after 'from' is 'me'.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2025-a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch02-short-900002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Pronouns",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Fill in the blanks with correct pronouns: They have never invited ____ to ____ parties.",
+      "correct_answer": "us; their (or 'him', 'her' and so on), for example 'They have never invited us to their parties.'",
+      "explanation": "Object pronoun, then a possessive adjective.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2025-a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch02-fill-900001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Demonstrative pronouns",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Fill in the demonstratives: ____ photos here are much better than ____ photos on the book. (near and far)",
+      "correct_answer": "These; those",
+      "explanation": "This and these are near; that and those are far.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-english-2024-2025-c",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch02-fill-900002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 2,
+      "chapter_title": "Grammar: Pronouns",
+      "sub_topic": "Demonstrative pronouns",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Fill in the demonstratives: ____ is my mobile phone and ____ is your mobile phone on the shelf over there.",
+      "correct_answer": "This; that",
+      "explanation": "This and these are near; that and those are far.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-english-2024-2025-c",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

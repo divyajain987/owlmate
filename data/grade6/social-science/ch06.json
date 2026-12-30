@@ -468,15 +468,15 @@
         },
         {
           "key": "B",
-          "text": "farmers and workers of the villages"
+          "text": "farmers and workers who lived in the villages"
         },
         {
           "key": "C",
-          "text": "foreign traders who visited the cities"
+          "text": "foreign traders who often visited the cities"
         },
         {
           "key": "D",
-          "text": "the poorest people of the cities"
+          "text": "the poorest people who lived in the cities"
         }
       ],
       "correct_answer": "A",

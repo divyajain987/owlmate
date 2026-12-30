@@ -5,8 +5,8 @@
     "chapter_no": 7,
     "chapter_title": "Vocabulary: Synonyms and Antonyms",
     "textbook": "Grade 6 English grammar and vocabulary (practice topics; not tied to one NCERT chapter)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 16,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,218 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-eng-ch07-mcq-900001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which word is a synonym for 'shudder'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "breathe"
+        },
+        {
+          "key": "B",
+          "text": "tremble"
+        },
+        {
+          "key": "C",
+          "text": "blink"
+        },
+        {
+          "key": "D",
+          "text": "snore"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "To shudder is to shake because of fear or cold, just like to tremble.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2025-a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch07-mcq-900002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which word has the same meaning as 'stamp' in a printing procedure?",
+      "options": [
+        {
+          "key": "A",
+          "text": "write"
+        },
+        {
+          "key": "B",
+          "text": "rub"
+        },
+        {
+          "key": "C",
+          "text": "press"
+        },
+        {
+          "key": "D",
+          "text": "put"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "To stamp is to press down.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2025-a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch07-fill-900001",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Find a word in the exam-hall passage that means 'uncertain'.",
+      "correct_answer": "doubtful",
+      "explanation": "Use the passage's own word.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2022-2025-b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch07-fill-900002",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Find a word in the exam-hall passage that means 'thoughtfully'.",
+      "correct_answer": "wistfully (looking with a longing)",
+      "explanation": "Use the passage's own word.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2022-2025-b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch07-fill-900003",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Find a word in the exam-hall passage that means 'uninterested'.",
+      "correct_answer": "bored",
+      "explanation": "Use the passage's own word.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2022-2025-b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch07-fill-900004",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Synonyms",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Find a word in the exam-hall passage that means 'detailed'.",
+      "correct_answer": "elaborate",
+      "explanation": "Use the passage's own word.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2022-2025-b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch07-fill-900005",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Antonyms",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give an antonym of 'feeble' (choose from: calmly, ecstatic, strong, commenced).",
+      "correct_answer": "strong",
+      "explanation": "Match each word with its opposite.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-eng-ch07-fill-900006",
+      "grade": 6,
+      "subject": "english",
+      "chapter_no": 7,
+      "chapter_title": "Vocabulary: Synonyms and Antonyms",
+      "sub_topic": "Antonyms",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give an antonym of 'anxiously' (choose from: calmly, ecstatic, strong, commenced).",
+      "correct_answer": "calmly",
+      "explanation": "Match each word with its opposite.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-english-2021-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

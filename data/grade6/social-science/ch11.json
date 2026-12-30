@@ -503,15 +503,15 @@
         },
         {
           "key": "B",
-          "text": "nobody in the village makes any rules"
+          "text": "nobody in the village makes any rules, as the government decides everything"
         },
         {
           "key": "C",
-          "text": "the army runs the village for them"
+          "text": "the army runs the village on behalf of all the people"
         },
         {
           "key": "D",
-          "text": "one officer rules the village alone"
+          "text": "one officer rules the village alone on behalf of the state"
         }
       ],
       "correct_answer": "A",
@@ -703,15 +703,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Sarpanch"
+          "text": "Sarpanch (head of the Gram Panchayat)"
         },
         {
           "key": "B",
-          "text": "Gram Sabha"
+          "text": "Gram Sabha (meeting of all adult villagers)"
         },
         {
           "key": "C",
-          "text": "Municipal Council"
+          "text": "Municipal Council (body of a small town)"
         },
         {
           "key": "D",
@@ -823,11 +823,11 @@
       "options": [
         {
           "key": "A",
-          "text": "The Sarpanch"
+          "text": "The Sarpanch, the head of the Panchayat"
         },
         {
           "key": "B",
-          "text": "The children of the village"
+          "text": "The children of the village, in a school vote"
         },
         {
           "key": "C",
@@ -835,7 +835,7 @@
         },
         {
           "key": "D",
-          "text": "The district magistrate"
+          "text": "The district magistrate, a government officer"
         }
       ],
       "correct_answer": "C",
@@ -1663,7 +1663,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Panchayati Raj Yojana"
+          "text": "Panchayati Raj Vikas Yojana"
         },
         {
           "key": "B",
@@ -1671,11 +1671,11 @@
         },
         {
           "key": "C",
-          "text": "Gram Panchayat Yojana"
+          "text": "Gram Panchayat Vikas Yojana"
         },
         {
           "key": "D",
-          "text": "Zila Parishad Yojana"
+          "text": "Zila Parishad Sadak Yojana"
         }
       ],
       "correct_answer": "B",

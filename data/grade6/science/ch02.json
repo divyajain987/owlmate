@@ -674,11 +674,11 @@
       "options": [
         {
           "key": "A",
-          "text": "fields of farmland owned by one family"
+          "text": "fields of farmland that belong to one big family"
         },
         {
           "key": "B",
-          "text": "gardens kept in the city parks"
+          "text": "gardens kept in city parks for visitors"
         },
         {
           "key": "C",
@@ -686,7 +686,7 @@
         },
         {
           "key": "D",
-          "text": "places in the forest with no trees"
+          "text": "places in the forest where no trees grow"
         }
       ],
       "correct_answer": "C",

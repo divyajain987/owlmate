@@ -289,11 +289,11 @@
       "options": [
         {
           "key": "A",
-          "text": "a subject that is only for adults"
+          "text": "a subject meant only for adults and for trained scientists in labs"
         },
         {
           "key": "B",
-          "text": "only a list of facts to be memorised"
+          "text": "only a long list of facts that students must memorise for exams"
         },
         {
           "key": "C",
@@ -301,7 +301,7 @@
         },
         {
           "key": "D",
-          "text": "only experiments done inside a lab"
+          "text": "only experiments that are done by scientists inside a laboratory"
         }
       ],
       "correct_answer": "C",

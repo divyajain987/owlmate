@@ -499,15 +499,15 @@
       "options": [
         {
           "key": "A",
-          "text": "They make the air around the Earth cold."
+          "text": "They keep the air around the Earth cold by absorbing all the heat."
         },
         {
           "key": "B",
-          "text": "They are the deepest part of the Earth."
+          "text": "They are the deepest and widest part of the whole Earth's surface."
         },
         {
           "key": "C",
-          "text": "They hold many fish that give us food."
+          "text": "They hold many fish and other sea creatures that give us food."
         },
         {
           "key": "D",
@@ -1305,11 +1305,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Tourist place"
+          "text": "Tourist place in the Himalayas"
         },
         {
           "key": "B",
-          "text": "River"
+          "text": "River in Peninsular India"
         },
         {
           "key": "C",
@@ -1317,7 +1317,7 @@
         },
         {
           "key": "D",
-          "text": "Temple"
+          "text": "Temple in South India"
         }
       ],
       "correct_answer": "C",

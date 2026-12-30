@@ -468,15 +468,15 @@
         },
         {
           "key": "B",
-          "text": "Middlemen were the ones who owned the cows."
+          "text": "Middlemen were the ones who owned all the cows and buffaloes."
         },
         {
           "key": "C",
-          "text": "Farmers had no cows of their own."
+          "text": "Farmers had no cows of their own to give milk."
         },
         {
           "key": "D",
-          "text": "Milk could not be sold anywhere."
+          "text": "Milk could not be sold anywhere in the markets."
         }
       ],
       "correct_answer": "A",
@@ -569,11 +569,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Only the primary sector matters to the economy."
+          "text": "Only the primary sector matters to the economy of a country."
         },
         {
           "key": "B",
-          "text": "Only the tertiary sector matters to the economy."
+          "text": "Only the tertiary sector matters to the economy of a country."
         },
         {
           "key": "C",
@@ -581,7 +581,7 @@
         },
         {
           "key": "D",
-          "text": "They never work together at all."
+          "text": "They never work together at all, as each works alone."
         }
       ],
       "correct_answer": "C",
