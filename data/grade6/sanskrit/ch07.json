@@ -5,8 +5,8 @@
     "chapter_no": 7,
     "chapter_title": "शूराः वयं धीराः वयम्",
     "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 21,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,170 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch07-short-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: शूराः वयं धीराः वयं सुतराम्। गुणशालिनो बलशालिनो जयगामिनो नितराम्॥",
+      "correct_answer": "हम निश्चय ही शूर हैं और धीर हैं। हम गुणवान, बलवान और सदा विजय की ओर बढ़ने वाले हैं।",
+      "explanation": "शूर = वीर; धीर = धैर्यवान; गुणशाली = गुणों से युक्त; बलशाली = बलवान; जयगामी = विजय पाने वाला।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch07-short-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: धनकामना सुखवासना न च वञ्चना हृदये। ऊर्जस्वलाः वर्चस्वलाः अतिनिश्चलाः विजये॥",
+      "correct_answer": "हमारे हृदय में न धन की कामना है, न सुख की लालसा और न ही छल। हम ऊर्जावान, तेजस्वी और विजय के विषय में अत्यन्त दृढ़ हैं।",
+      "explanation": "ऊर्जस्वल = ऊर्जा से भरा; वर्चस्वल = तेजस्वी; अतिनिश्चल = बहुत दृढ़; वञ्चना = छल।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch07-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘शूराः वयं धीराः वयम्’ में ‘शूराः’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वीर"
+        },
+        {
+          "key": "B",
+          "text": "डरपोक"
+        },
+        {
+          "key": "C",
+          "text": "धनवान"
+        },
+        {
+          "key": "D",
+          "text": "विद्वान"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शूर = वीर, बहादुर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch07-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धीराः’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कमज़ोर"
+        },
+        {
+          "key": "B",
+          "text": "धैर्यवान"
+        },
+        {
+          "key": "C",
+          "text": "आलसी"
+        },
+        {
+          "key": "D",
+          "text": "चालाक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "धीर = धैर्य रखने वाला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch07-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 7,
+      "chapter_title": "शूराः वयं धीराः वयम्",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘न च वञ्चना हृदये’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हृदय में धन है"
+        },
+        {
+          "key": "B",
+          "text": "हृदय में भय है"
+        },
+        {
+          "key": "C",
+          "text": "हृदय में छल नहीं है"
+        },
+        {
+          "key": "D",
+          "text": "हृदय में दुःख है"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "वञ्चना = छल/धोखा; ‘न’ = नहीं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

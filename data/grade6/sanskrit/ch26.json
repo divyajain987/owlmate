@@ -1,0 +1,2647 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "sanskrit",
+    "chapter_no": 26,
+    "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+    "textbook": "Added from school papers",
+    "total_questions": 78,
+    "last_updated": "2026-12-29"
+  },
+  "questions": [
+    {
+      "id": "g6-san-ch26-short-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति मानवाः। तस्मात् प्रियं हि वक्तव्यं वचने का दरिद्रता॥",
+      "correct_answer": "प्रिय वचन बोलने से सभी मनुष्य सन्तुष्ट होते हैं। इसलिए प्रिय ही बोलना चाहिए; बोलने में कैसी दरिद्रता (कंजूसी)?",
+      "explanation": "तुष्यन्ति = सन्तुष्ट होते हैं; वक्तव्यम् = बोलना चाहिए; दरिद्रता = कंजूसी।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कस्मिन् दरिद्रता न कर्तव्या?’ (श्लोक के आधार पर) एक शब्द में उत्तर दीजिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "धने"
+        },
+        {
+          "key": "B",
+          "text": "भोजने"
+        },
+        {
+          "key": "C",
+          "text": "वचने"
+        },
+        {
+          "key": "D",
+          "text": "गृहे"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘वचने का दरिद्रता’ — वाणी में कंजूसी नहीं करनी चाहिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अस्माभिः किं वक्तव्यम्?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अप्रियम्"
+        },
+        {
+          "key": "B",
+          "text": "कटुम्"
+        },
+        {
+          "key": "C",
+          "text": "असत्यम्"
+        },
+        {
+          "key": "D",
+          "text": "प्रियम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘तस्मात् प्रियं हि वक्तव्यम्’ — हमें प्रिय बोलना चाहिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सर्वे जनाः केन तुष्यन्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रियवाक्यप्रदानेन"
+        },
+        {
+          "key": "B",
+          "text": "धनदानेन"
+        },
+        {
+          "key": "C",
+          "text": "भोजनेन"
+        },
+        {
+          "key": "D",
+          "text": "उपहारेण"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति मानवाः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तुष्यन्ति’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूठते हैं"
+        },
+        {
+          "key": "B",
+          "text": "सन्तुष्ट होते हैं"
+        },
+        {
+          "key": "C",
+          "text": "डरते हैं"
+        },
+        {
+          "key": "D",
+          "text": "सोते हैं"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "तुष् धातु = सन्तुष्ट होना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः। न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः॥",
+      "correct_answer": "काम उद्यम (परिश्रम) से ही सिद्ध होते हैं, केवल इच्छाओं (मनोरथों) से नहीं। सोए हुए सिंह के मुख में हिरण स्वयं प्रवेश नहीं करते।",
+      "explanation": "उद्यम = परिश्रम; मनोरथ = मन की इच्छा; सुप्त = सोया हुआ।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कार्याणि केन सिध्यन्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "मनोरथैः"
+        },
+        {
+          "key": "B",
+          "text": "भाग्येन"
+        },
+        {
+          "key": "C",
+          "text": "उद्यमेन"
+        },
+        {
+          "key": "D",
+          "text": "धनेन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘उद्यमेन हि सिध्यन्ति कार्याणि’ — काम परिश्रम से सिद्ध होते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्लोक ‘उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः’ से हमें क्या शिक्षा मिलती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भाग्य पर भरोसा करना चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "सोते रहना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "दूसरों की प्रतीक्षा करनी चाहिए"
+        },
+        {
+          "key": "D",
+          "text": "केवल इच्छा से नहीं, परिश्रम से सफलता मिलती है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सोए सिंह के मुख में हिरण नहीं आते — काम करने से ही फल मिलता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘मनोरथैः’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मन की इच्छाओं से"
+        },
+        {
+          "key": "B",
+          "text": "परिश्रम से"
+        },
+        {
+          "key": "C",
+          "text": "धन से"
+        },
+        {
+          "key": "D",
+          "text": "बल से"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मनोरथ = मन की इच्छा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक पूरा कीजिए: उद्यमेन हि ______ मृगाः॥",
+      "correct_answer": "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः। न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः॥",
+      "explanation": "पूर्ण श्लोक: काम परिश्रम से सिद्ध होते हैं, इच्छाओं से नहीं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक पूरा कीजिए: काकः कृष्णः ______ पिकः॥",
+      "correct_answer": "काकः कृष्णः पिकः कृष्णः को भेदः पिककाकयोः। वसन्तसमये प्राप्ते काकः काकः पिकः पिकः॥",
+      "explanation": "कौआ भी काला और कोयल भी काली — दोनों में भेद क्या? वसन्त आने पर पता चलता है: कौआ कौआ है और कोयल कोयल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘काकः कृष्णः पिकः कृष्णः को भेदः पिककाकयोः’ में ‘पिकः’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कौआ"
+        },
+        {
+          "key": "B",
+          "text": "कोयल"
+        },
+        {
+          "key": "C",
+          "text": "मोर"
+        },
+        {
+          "key": "D",
+          "text": "तोता"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पिक = कोयल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक के अनुसार काक और पिक का भेद कब पता चलता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वर्षा आने पर"
+        },
+        {
+          "key": "B",
+          "text": "शीत आने पर"
+        },
+        {
+          "key": "C",
+          "text": "वसन्त आने पर"
+        },
+        {
+          "key": "D",
+          "text": "रात आने पर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘वसन्तसमये प्राप्ते काकः काकः पिकः पिकः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘मूढैः पाषाणखण्डेषु ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "गणना लघुचेतसाम्"
+        },
+        {
+          "key": "B",
+          "text": "रत्नसंज्ञा विधीयते"
+        },
+        {
+          "key": "C",
+          "text": "आयुर्विद्या यशो बलम्"
+        },
+        {
+          "key": "D",
+          "text": "बुद्धिः शक्तिः पराक्रमः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पृथिव्यां त्रीणि रत्नानि जलमन्नं सुभाषितम्। मूढैः पाषाणखण्डेषु रत्नसंज्ञा विधीयते॥",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘अयं निजः परो वेति ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "रत्नसंज्ञा विधीयते"
+        },
+        {
+          "key": "B",
+          "text": "आयुर्विद्या यशो बलम्"
+        },
+        {
+          "key": "C",
+          "text": "गणना लघुचेतसाम्"
+        },
+        {
+          "key": "D",
+          "text": "बुद्धिः शक्तिः पराक्रमः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अयं निजः परो वेति गणना लघुचेतसाम्। उदारचरितानां तु वसुधैव कुटुम्बकम्॥",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘चत्वारि तस्य वर्धन्ते ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "रत्नसंज्ञा विधीयते"
+        },
+        {
+          "key": "B",
+          "text": "गणना लघुचेतसाम्"
+        },
+        {
+          "key": "C",
+          "text": "बुद्धिः शक्तिः पराक्रमः"
+        },
+        {
+          "key": "D",
+          "text": "आयुर्विद्या यशो बलम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अभिवादनशीलस्य नित्यं वृद्धोपसेविनः। चत्वारि तस्य वर्धन्ते आयुर्विद्या यशो बलम्॥",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘उद्यमः साहसं धैर्यं ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "बुद्धिः शक्तिः पराक्रमः"
+        },
+        {
+          "key": "B",
+          "text": "रत्नसंज्ञा विधीयते"
+        },
+        {
+          "key": "C",
+          "text": "गणना लघुचेतसाम्"
+        },
+        {
+          "key": "D",
+          "text": "आयुर्विद्या यशो बलम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "उद्यमः साहसं धैर्यं बुद्धिः शक्तिः पराक्रमः। षडेते यत्र वर्तन्ते तत्र देवः सहायकृत्॥",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अर्थ लिखिए: अयं निजः परो वेति गणना लघुचेतसाम्। उदारचरितानां तु वसुधैव कुटुम्बकम्॥",
+      "correct_answer": "‘यह अपना है, यह पराया है’ — ऐसी गिनती छोटे चित्त वालों की होती है। उदार चरित्र वालों के लिए तो सारी पृथ्वी ही परिवार है।",
+      "explanation": "वसुधैव कुटुम्बकम् = सम्पूर्ण पृथ्वी एक परिवार है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अर्थ लिखिए: अभिवादनशीलस्य नित्यं वृद्धोपसेविनः। चत्वारि तस्य वर्धन्ते आयुर्विद्या यशो बलम्॥",
+      "correct_answer": "जो नित्य प्रणाम करने वाला और बड़ों की सेवा करने वाला है, उसकी चार चीज़ें बढ़ती हैं: आयु, विद्या, यश और बल।",
+      "explanation": "अभिवादनशील = प्रणाम करने के स्वभाव वाला; वृद्धोपसेवी = बड़ों की सेवा करने वाला।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अर्थ लिखिए: उद्यमः साहसं धैर्यं बुद्धिः शक्तिः पराक्रमः। षडेते यत्र वर्तन्ते तत्र देवः सहायकृत्॥",
+      "correct_answer": "उद्यम, साहस, धैर्य, बुद्धि, शक्ति और पराक्रम — ये छह गुण जहाँ रहते हैं, वहाँ देवता भी सहायक होते हैं।",
+      "explanation": "षट् गुण: उद्यम, साहस, धैर्य, बुद्धि, शक्ति, पराक्रम।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक पूरा कीजिए: पृथिव्यां ______ विधीयते॥",
+      "correct_answer": "पृथिव्यां त्रीणि रत्नानि जलमन्नं सुभाषितम्। मूढैः पाषाणखण्डेषु रत्नसंज्ञा विधीयते॥",
+      "explanation": "पृथ्वी पर तीन रत्न हैं: जल, अन्न और सुभाषित। मूर्ख लोग पत्थर के टुकड़ों को रत्न कहते हैं।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक पूरा कीजिए: उद्यमः ______ सहायकृत्॥",
+      "correct_answer": "उद्यमः साहसं धैर्यं बुद्धिः शक्तिः पराक्रमः। षडेते यत्र वर्तन्ते तत्र देवः सहायकृत्॥",
+      "explanation": "छह गुण: उद्यम, साहस, धैर्य, बुद्धि, शक्ति, पराक्रम।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चत्वारि तस्य वर्धन्ते’ — जो प्रणाम करने वाला और बड़ों की सेवा करने वाला है, उसके कौन-से चार बढ़ते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धन, भूमि, गृह, वाहन"
+        },
+        {
+          "key": "B",
+          "text": "मित्र, पुत्र, धन, यश"
+        },
+        {
+          "key": "C",
+          "text": "आयु, विद्या, यश, बल"
+        },
+        {
+          "key": "D",
+          "text": "बुद्धि, शक्ति, धैर्य, साहस"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘आयुर्विद्या यशो बलम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘षडेते यत्र वर्तन्ते’ — यहाँ ‘षट्’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चार"
+        },
+        {
+          "key": "B",
+          "text": "पाँच"
+        },
+        {
+          "key": "C",
+          "text": "सात"
+        },
+        {
+          "key": "D",
+          "text": "छह"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "षट् = छह। (संस्कृत व्याकरण)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वसुधैव कुटुम्बकम्’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सारी पृथ्वी एक परिवार है"
+        },
+        {
+          "key": "B",
+          "text": "धन ही परिवार है"
+        },
+        {
+          "key": "C",
+          "text": "पृथ्वी बहुत बड़ी है"
+        },
+        {
+          "key": "D",
+          "text": "परिवार ही सब कुछ है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "वसुधा (पृथ्वी) + एव + कुटुम्बकम् (परिवार)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: विद्या ददाति विनयं विनयात् याति पात्रताम्। पात्रत्वात् धनमाप्नोति धनात् धर्मं ततः सुखम्॥",
+      "correct_answer": "विद्या विनय देती है, विनय से पात्रता (योग्यता) आती है, पात्रता से धन मिलता है, धन से धर्म और उससे सुख प्राप्त होता है।",
+      "explanation": "विनय = नम्रता; पात्रता = योग्यता।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘विद्या किं ददाति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "विनयम्"
+        },
+        {
+          "key": "B",
+          "text": "धनम्"
+        },
+        {
+          "key": "C",
+          "text": "सुखम्"
+        },
+        {
+          "key": "D",
+          "text": "पात्रताम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘विद्या ददाति विनयम्’ — विद्या नम्रता देती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जनः पात्रतां कस्मात् याति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "धनात्"
+        },
+        {
+          "key": "B",
+          "text": "विनयात्"
+        },
+        {
+          "key": "C",
+          "text": "धर्मात्"
+        },
+        {
+          "key": "D",
+          "text": "सुखात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘विनयात् याति पात्रताम्’ — विनय से पात्रता आती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धर्मस्य आचरणेन जनः किं प्राप्नोति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "धनम्"
+        },
+        {
+          "key": "B",
+          "text": "विद्याम्"
+        },
+        {
+          "key": "C",
+          "text": "सुखम्"
+        },
+        {
+          "key": "D",
+          "text": "पात्रताम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘धनात् धर्मं ततः सुखम्’ — धर्म से सुख।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: पुस्तकस्था तु या विद्या परहस्तगतं धनम्। कार्यकाले समुत्पन्ने न सा विद्या न तद् धनम्॥",
+      "correct_answer": "जो विद्या केवल पुस्तक में रखी है और जो धन दूसरे के हाथ में गया है — काम पड़ने पर न वह विद्या काम आती है, न वह धन।",
+      "explanation": "पुस्तकस्था = पुस्तक में स्थित; परहस्तगत = दूसरे के हाथ में गया हुआ।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कीदृशं धनम् अवसरे सहायकं न भवति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "गृहस्थम्"
+        },
+        {
+          "key": "B",
+          "text": "स्वर्णमयम्"
+        },
+        {
+          "key": "C",
+          "text": "अल्पम्"
+        },
+        {
+          "key": "D",
+          "text": "परहस्तगतम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘परहस्तगतं धनम्’ — दूसरे के हाथ गया धन काम नहीं आता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "पूर्ण वाक्य में उत्तर लिखिए: कीदृशी विद्या काले कार्य-उत्पन्ने उपयोगाय न भवति?",
+      "correct_answer": "पुस्तकस्था विद्या काले कार्य-उत्पन्ने उपयोगाय न भवति।",
+      "explanation": "जो विद्या केवल पुस्तक में है, वह समय पर काम नहीं आती।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-long-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "सही (आम्) या गलत (न) लिखिए: (१) अभिवादनशीलस्य पञ्च वस्तूनि वर्धन्ते। (२) रामाय स्वर्णमयी लङ्का न रोचते। (३) शशकाः सुखेन तिष्ठन्ति (हाथियों के सरोवर पर)।",
+      "correct_answer": "(१) न — चार वस्तुएँ बढ़ती हैं; (२) आम् — राम को सोने की लङ्का नहीं भाती; (३) न — हाथियों से खरगोश दुःखी हैं।",
+      "explanation": "‘चत्वारि तस्य वर्धन्ते’ (चार बढ़ती हैं); राम ने कहा: ‘अपि स्वर्णमयी लङ्का न मे लक्ष्मण रोचते’।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अभिवादनशीलस्य’ पुरुष की कितनी वस्तुएँ बढ़ती हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चार"
+        },
+        {
+          "key": "B",
+          "text": "तीन"
+        },
+        {
+          "key": "C",
+          "text": "पाँच"
+        },
+        {
+          "key": "D",
+          "text": "छह"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘चत्वारि तस्य वर्धन्ते आयुर्विद्या यशो बलम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: गच्छन् पिपीलको याति योजनानां शतान्यपि। अगच्छन् वैनतेयोऽपि पदमेकं न गच्छति॥",
+      "correct_answer": "चलता हुआ चींटा सैकड़ों योजन चला जाता है, पर न चलने वाला गरुड़ भी एक पग आगे नहीं जाता।",
+      "explanation": "पिपीलक = चींटी; वैनतेय = गरुड़; योजन = दूरी की एक माप।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900022",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कः गच्छन् योजनानां शतानि याति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वैनतेयः"
+        },
+        {
+          "key": "B",
+          "text": "पिपीलकः"
+        },
+        {
+          "key": "C",
+          "text": "सिंहः"
+        },
+        {
+          "key": "D",
+          "text": "मृगः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘गच्छन् पिपीलको याति योजनानां शतान्यपि’ — चलती हुई चींटी सैकड़ों योजन जाती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900023",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कः एकं पदम् अपि न गच्छति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पिपीलकः"
+        },
+        {
+          "key": "B",
+          "text": "मृगः"
+        },
+        {
+          "key": "C",
+          "text": "वैनतेयः"
+        },
+        {
+          "key": "D",
+          "text": "अश्वः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘अगच्छन् वैनतेयोऽपि पदमेकं न गच्छति’ — न चलने पर गरुड़ भी एक पग नहीं जाता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900024",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कस्य मुखे मृगाः न प्रविशन्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "जागृतस्य सिंहस्य"
+        },
+        {
+          "key": "B",
+          "text": "वृक्षस्य"
+        },
+        {
+          "key": "C",
+          "text": "गजस्य"
+        },
+        {
+          "key": "D",
+          "text": "सुप्तस्य सिंहस्य"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900025",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्लोक ‘गच्छन् पिपीलको याति’ से क्या शिक्षा मिलती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लगातार चलने (प्रयास) से बड़ा लक्ष्य पूरा होता है"
+        },
+        {
+          "key": "B",
+          "text": "बड़े जीव ही आगे जाते हैं"
+        },
+        {
+          "key": "C",
+          "text": "रुकना अच्छा है"
+        },
+        {
+          "key": "D",
+          "text": "चींटी से डरना चाहिए"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "चींटी चलती रहे तो सैकड़ों योजन जाती है; न चलने वाला गरुड़ भी वहीं रहता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक पूरा कीजिए: गच्छन् ______ न गच्छति॥",
+      "correct_answer": "गच्छन् पिपीलको याति योजनानां शतान्यपि। अगच्छन् वैनतेयोऽपि पदमेकं न गच्छति॥",
+      "explanation": "निरन्तर चलते रहने का महत्त्व।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक पूरा कीजिए: प्रियवाक्य ______ दरिद्रता॥",
+      "correct_answer": "प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति मानवाः। तस्मात् प्रियं हि वक्तव्यं वचने का दरिद्रता॥",
+      "explanation": "प्रिय वचन बोलने में कंजूसी नहीं करनी चाहिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: गृहं जीर्णं न वर्षासु वृष्टिं वारयितुं क्षमम्। तथापि कर्मवीरत्वं कृषिकाणां न नश्यति॥",
+      "correct_answer": "घर पुराना है और वर्षा में बारिश को रोकने में समर्थ नहीं है, फिर भी किसानों की कर्मवीरता नष्ट नहीं होती।",
+      "explanation": "जीर्ण = पुराना; कर्मवीरत्वम् = काम करने की वीरता।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: तयोः श्रमेण क्षेत्राणि सस्यपूर्णानि सर्वदा। धरित्री सरसा जाता या शुष्का कण्टकावृता॥",
+      "correct_answer": "उन दोनों (किसानों) के परिश्रम से खेत सदा फ़सल से भरे रहते हैं। जो धरती सूखी और काँटों से ढकी थी, वह रसभरी (हरी-भरी) हो गई।",
+      "explanation": "सस्यपूर्ण = फ़सल से भरा; शुष्क = सूखा; कण्टकावृत = काँटों से ढका।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900026",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कानि सस्यपूर्णानि भवन्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "गृहाणि"
+        },
+        {
+          "key": "B",
+          "text": "पर्णानि"
+        },
+        {
+          "key": "C",
+          "text": "क्षेत्राणि"
+        },
+        {
+          "key": "D",
+          "text": "पुष्पाणि"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘क्षेत्राणि सस्यपूर्णानि सर्वदा’ — खेत फ़सल से भरे रहते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900027",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘श्रमेण का सरसा जाता?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "नदी"
+        },
+        {
+          "key": "B",
+          "text": "वायुः"
+        },
+        {
+          "key": "C",
+          "text": "वृष्टिः"
+        },
+        {
+          "key": "D",
+          "text": "धरित्री"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘धरित्री सरसा जाता’ — श्रम से धरती हरी-भरी हो गई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900028",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘केषां कर्मवीरत्वं न नश्यति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कृषिकाणाम्"
+        },
+        {
+          "key": "B",
+          "text": "गृहाणाम्"
+        },
+        {
+          "key": "C",
+          "text": "वर्षाणाम्"
+        },
+        {
+          "key": "D",
+          "text": "जनानाम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘कर्मवीरत्वं कृषिकाणां न नश्यति’ — किसानों की कर्मवीरता नष्ट नहीं होती।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900029",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘किं वृष्टिं वारयितुं न क्षमम्?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "धरित्री"
+        },
+        {
+          "key": "B",
+          "text": "जीर्णं गृहम्"
+        },
+        {
+          "key": "C",
+          "text": "क्षेत्रम्"
+        },
+        {
+          "key": "D",
+          "text": "कृषकः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘गृहं जीर्णं न वर्षासु वृष्टिं वारयितुं क्षमम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900030",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धरित्री’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नदी"
+        },
+        {
+          "key": "B",
+          "text": "आकाश"
+        },
+        {
+          "key": "C",
+          "text": "पृथ्वी"
+        },
+        {
+          "key": "D",
+          "text": "वृक्ष"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "धरित्री = धारण करने वाली = पृथ्वी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-long-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "सही (आम्) या गलत (न) लिखिए: (१) भारतदेशः प्रायद्वीपः इति कथ्यते। (२) आकाशे शृगालः बकः च निवसतः। (३) काकः कृष्णः न भवति। (४) कृषकाः सर्वेभ्यः शाकम् अन्नं फलं च यच्छन्ति।",
+      "correct_answer": "(१) आम्; (२) न; (३) न; (४) आम्",
+      "explanation": "भारत की तीन दिशाओं में समुद्र है, इसलिए प्रायद्वीप; सियार और बगुला आकाश में नहीं रहते; कौआ काला होता है; किसान सबको अन्न-फल-सब्ज़ी देते हैं।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900031",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘सूर्यस्तपतु मेघा वा ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "फलं भवति दुःखदम्"
+        },
+        {
+          "key": "B",
+          "text": "वर्षन्तु विपुलं जलम्"
+        },
+        {
+          "key": "C",
+          "text": "पदमेकं न गच्छति"
+        },
+        {
+          "key": "D",
+          "text": "कार्याणि न मनोरथैः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सूर्य तपे या मेघ प्रचुर जल बरसाएँ — (किसान कर्म नहीं छोड़ता)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900032",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘आत्मदुर्व्यवहारस्य ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "वर्षन्तु विपुलं जलम्"
+        },
+        {
+          "key": "B",
+          "text": "पदमेकं न गच्छति"
+        },
+        {
+          "key": "C",
+          "text": "फलं भवति दुःखदम्"
+        },
+        {
+          "key": "D",
+          "text": "कार्याणि न मनोरथैः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अपने बुरे व्यवहार का फल दुःख देने वाला होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900033",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘अगच्छन् वैनतेयोऽपि ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "फलं भवति दुःखदम्"
+        },
+        {
+          "key": "B",
+          "text": "वर्षन्तु विपुलं जलम्"
+        },
+        {
+          "key": "C",
+          "text": "कार्याणि न मनोरथैः"
+        },
+        {
+          "key": "D",
+          "text": "पदमेकं न गच्छति"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अगच्छन् वैनतेयोऽपि पदमेकं न गच्छति — न चलने वाला गरुड़ भी एक पग नहीं जाता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900034",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘उद्यमेन हि सिध्यन्ति ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "कार्याणि न मनोरथैः"
+        },
+        {
+          "key": "B",
+          "text": "फलं भवति दुःखदम्"
+        },
+        {
+          "key": "C",
+          "text": "वर्षन्तु विपुलं जलम्"
+        },
+        {
+          "key": "D",
+          "text": "पदमेकं न गच्छति"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900035",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वचने का न कर्तव्या?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रीतिः"
+        },
+        {
+          "key": "B",
+          "text": "दरिद्रता"
+        },
+        {
+          "key": "C",
+          "text": "वाणी"
+        },
+        {
+          "key": "D",
+          "text": "कठोरता"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘वचने का दरिद्रता’ — बोलने में कंजूसी नहीं करनी चाहिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-long-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "सही (आम्) या गलत (न) लिखिए: (१) स्वामी मूर्खः आसीत्। (२) बकः कलशात् क्षीरोदनम् अखादत्। (३) काकः कृष्णः भवति। (४) कृषिकाः कर्मवीराः न सन्ति।",
+      "correct_answer": "(१) न — स्वामी चतुर था; (२) न — बगुला कलश से नहीं खा सका; (३) आम्; (४) न — किसान कर्मवीर हैं",
+      "explanation": "पाठ के अनुसार स्वामी चतुर, बगुला सँकरे मुँह वाले कलश से खाने में असमर्थ, कौआ काला और किसान कर्मवीर हैं।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900036",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘रवेः अविषये कस्य प्रकाशनं ग्रहीतव्यम्?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "चन्द्रस्य"
+        },
+        {
+          "key": "B",
+          "text": "तारायाः"
+        },
+        {
+          "key": "C",
+          "text": "प्रदीपस्य"
+        },
+        {
+          "key": "D",
+          "text": "अग्नेः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘रवेरविषये किं न प्रदीपस्य प्रकाशनम्’ — सूर्य के न होने पर दीपक का प्रकाश लिया जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: बालादपि ग्रहीतव्यं युक्तमुक्तं मनीषिभिः। रवेरविषये किं न प्रदीपस्य प्रकाशनम्॥",
+      "correct_answer": "बुद्धिमान लोगों को चाहिए कि बालक से भी उचित (युक्त) बात ग्रहण करें। सूर्य के अभाव में क्या दीपक का प्रकाश नहीं लिया जाता?",
+      "explanation": "युक्तम् = उचित; मनीषी = बुद्धिमान; प्रदीप = दीपक।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900037",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘बालादपि ग्रहीतव्यं युक्तमुक्तं’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालक की हर बात माननी चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "बालक से डरना चाहिए"
+        },
+        {
+          "key": "C",
+          "text": "बालक को डाँटना चाहिए"
+        },
+        {
+          "key": "D",
+          "text": "उचित बात बालक से भी ग्रहण करनी चाहिए"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अच्छी (युक्त) बात किसी से भी — बालक से भी — ली जा सकती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: पादयोर्न पदत्राणे शरीरे वसनानि नो। निर्धनं जीवनं कष्टं सुखं दूरे हि तिष्ठति॥",
+      "correct_answer": "(किसान के) पैरों में जूते नहीं, शरीर पर कपड़े नहीं। निर्धन का जीवन कष्टमय है; सुख उससे दूर ही रहता है।",
+      "explanation": "पदत्राणम् = जूता; वसनम् = वस्त्र।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: शाकमन्नं फलं दुग्धं दत्त्वा सर्वेभ्य एव तौ। क्षुधातृषाकुलौ नित्यं विचित्रौ जनपालकौ॥",
+      "correct_answer": "वे दोनों (किसान और पशुपालक) सबको सब्ज़ी, अन्न, फल और दूध देकर स्वयं सदा भूख-प्यास से व्याकुल रहते हैं; वे अनोखे जनपालक हैं।",
+      "explanation": "जनपालक = लोगों का पालन करने वाला।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-short-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: ग्रीष्मे शरीरं सस्वेदं शीते कम्पमयं सदा। हलेन च कुदालेन तौ तु क्षेत्राणि कर्षतः॥",
+      "correct_answer": "गर्मी में उनका शरीर पसीने से तर रहता है और सर्दी में सदा काँपता रहता है। वे दोनों हल और कुदाल से खेत जोतते हैं।",
+      "explanation": "सस्वेद = पसीने से भरा; कम्पमय = काँपता हुआ।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900038",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘शरीरं कदा कम्पमयं भवति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ग्रीष्मे"
+        },
+        {
+          "key": "B",
+          "text": "शीते"
+        },
+        {
+          "key": "C",
+          "text": "वर्षासु"
+        },
+        {
+          "key": "D",
+          "text": "वसन्ते"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘शीते कम्पमयं सदा’ — सर्दी में काँपता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900039",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘तौ केन क्षेत्राणि कर्षतः?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अश्वेन"
+        },
+        {
+          "key": "B",
+          "text": "यानेन"
+        },
+        {
+          "key": "C",
+          "text": "हलेन कुदालेन च"
+        },
+        {
+          "key": "D",
+          "text": "कन्दुकेन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘हलेन च कुदालेन तौ तु क्षेत्राणि कर्षतः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900040",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘पादयोः के न स्तः?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वसनानि"
+        },
+        {
+          "key": "B",
+          "text": "अङ्गुल्यः"
+        },
+        {
+          "key": "C",
+          "text": "नखाः"
+        },
+        {
+          "key": "D",
+          "text": "पदत्राणे"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पादयोर्न पदत्राणे’ — पैरों में जूते नहीं हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900041",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कृषकात् किं दूरे तिष्ठति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुखम्"
+        },
+        {
+          "key": "B",
+          "text": "दुःखम्"
+        },
+        {
+          "key": "C",
+          "text": "कष्टम्"
+        },
+        {
+          "key": "D",
+          "text": "धनम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘सुखं दूरे हि तिष्ठति’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900042",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कृषकस्य शरीरे कानि नास्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अङ्गुल्यः"
+        },
+        {
+          "key": "B",
+          "text": "वसनानि"
+        },
+        {
+          "key": "C",
+          "text": "पदत्राणे"
+        },
+        {
+          "key": "D",
+          "text": "फलानि"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘शरीरे वसनानि नो’ — शरीर पर वस्त्र नहीं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-long-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "सही (आम्) या गलत (न) लिखिए: (१) वस्तुतः तत्र नव बालकाः एव आसन्। (२) राघवः माधवः सीता ललिता विमानयानं रचयन्ति। (३) शृगालः कुटिलस्वभावः आसीत्।",
+      "correct_answer": "(१) न — दस थे; (२) आम्; (३) आम्",
+      "explanation": "पथिक ने गिना तो दस बालक थे; शृगाल कपटी स्वभाव का था।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-long-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: उन्नतवृक्षं तुङ्गं भवनं कान्त्वाकाशं खलु याम। कृत्वा हिमवन्तं सोपानं चन्द्रलोकं प्रविशाम॥ शुक्रश्चन्द्रः सूर्यो गुरुरिति ग्रहान् हि सर्वान् गणयाम। विविधाः सुन्दरताराश्चित्वा मौक्तिकहारं रचयाम॥",
+      "correct_answer": "ऊँचे वृक्षों वाले ऊँचे भवन से चलो हम आकाश में चलें; हिमालय को सीढ़ी बनाकर चन्द्रलोक में प्रवेश करें। शुक्र, चन्द्र, सूर्य, गुरु — सब ग्रहों को हम गिनें; अनेक सुन्दर तारे चुनकर मोतियों का हार बनाएँ।",
+      "explanation": "तुङ्ग = ऊँचा; सोपान = सीढ़ी; मौक्तिकहार = मोतियों की माला।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900043",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘तुङ्गं किम् अस्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृक्षः"
+        },
+        {
+          "key": "B",
+          "text": "सोपानम्"
+        },
+        {
+          "key": "C",
+          "text": "भवनम्"
+        },
+        {
+          "key": "D",
+          "text": "आकाशः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘उन्नतवृक्षं तुङ्गं भवनम्’ — ऊँचा भवन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900044",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वयं कुत्र प्रविशाम?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूर्यलोके"
+        },
+        {
+          "key": "B",
+          "text": "पाताले"
+        },
+        {
+          "key": "C",
+          "text": "वने"
+        },
+        {
+          "key": "D",
+          "text": "चन्द्रलोके"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘चन्द्रलोकं प्रविशाम’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900045",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सोपानं कीदृशम् अस्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "हिमवत् (हिमालय से बना)"
+        },
+        {
+          "key": "B",
+          "text": "काष्ठमयम्"
+        },
+        {
+          "key": "C",
+          "text": "स्वर्णमयम्"
+        },
+        {
+          "key": "D",
+          "text": "पाषाणमयम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘कृत्वा हिमवन्तं सोपानम्’ — हिमालय को सीढ़ी बनाकर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900046",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सुन्दरताराश्चित्वा किं रचयाम?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "चित्रम्"
+        },
+        {
+          "key": "B",
+          "text": "मौक्तिकहारम्"
+        },
+        {
+          "key": "C",
+          "text": "गृहम्"
+        },
+        {
+          "key": "D",
+          "text": "नौकाम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘मौक्तिकहारं रचयाम’ — मोतियों की माला बनाएँ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900047",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "श्लोक में कौन-से ग्रह गिनाए गए हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मंगल, बुध, शनि, राहु"
+        },
+        {
+          "key": "B",
+          "text": "पृथ्वी, जल, अग्नि, वायु"
+        },
+        {
+          "key": "C",
+          "text": "शुक्र, चन्द्र, सूर्य, गुरु"
+        },
+        {
+          "key": "D",
+          "text": "सूर्य, तारा, मेघ, वायु"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘शुक्रश्चन्द्रः सूर्यो गुरुरिति ग्रहान्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900048",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘गच्छन् पिपीलको याति ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "योजनानां शतान्यपि"
+        },
+        {
+          "key": "B",
+          "text": "वर्षन्तु विपुलं जलम्"
+        },
+        {
+          "key": "C",
+          "text": "सर्वे तुष्यन्ति मानवाः"
+        },
+        {
+          "key": "D",
+          "text": "कौतुकेन पश्यन्ति वृक्षाः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "गच्छन् पिपीलको याति योजनानां शतान्यपि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900049",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘प्रियवाक्यप्रदानेन ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "वर्षन्तु विपुलं जलम्"
+        },
+        {
+          "key": "B",
+          "text": "योजनानां शतान्यपि"
+        },
+        {
+          "key": "C",
+          "text": "सर्वे तुष्यन्ति मानवाः"
+        },
+        {
+          "key": "D",
+          "text": "कौतुकेन पश्यन्ति वृक्षाः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति मानवाः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900050",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘पयोदर्पणे स्वप्रतिबिम्बम् ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "तैः किमपि कूजन्ति वृक्षाः"
+        },
+        {
+          "key": "B",
+          "text": "योजनानां शतान्यपि"
+        },
+        {
+          "key": "C",
+          "text": "वर्षन्तु विपुलं जलम्"
+        },
+        {
+          "key": "D",
+          "text": "कौतुकेन पश्यन्ति वृक्षाः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पयोदर्पणे स्वप्रतिबिम्बं कौतुकेन पश्यन्ति वृक्षाः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-mcq-900051",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "श्लोक-पंक्ति मिलाइए: ‘शाखादोलासीना विहगाः ...’",
+      "options": [
+        {
+          "key": "A",
+          "text": "तैः किमपि कूजन्ति वृक्षाः"
+        },
+        {
+          "key": "B",
+          "text": "कौतुकेन पश्यन्ति वृक्षाः"
+        },
+        {
+          "key": "C",
+          "text": "सर्वे तुष्यन्ति मानवाः"
+        },
+        {
+          "key": "D",
+          "text": "योजनानां शतान्यपि"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शाखादोलासीना विहगाः। तैः किमपि कूजन्ति वृक्षाः॥",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch26-long-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 26,
+      "chapter_title": "सुभाषितानि और श्लोकाः (Shlokas from school papers)",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "सही (आम्) या गलत (न) लिखिए: (१) गजः बकस्य सर्वं क्षीरोदनम् अभक्षयत्। (२) भारतस्य तिसृषु दिशासु समुद्रतटाः सन्ति। (३) पूरनः द्रष्टुं न शक्नोति।",
+      "correct_answer": "(१) न — भोजन सियार ने खाया था, हाथी ने नहीं; (२) आम्; (३) आम्",
+      "explanation": "बगुले और सियार की कथा में हाथी नहीं है; भारत की तीन दिशाओं में समुद्र है; पूरन देख नहीं सकता।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    }
+  ]
+}

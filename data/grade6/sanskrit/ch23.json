@@ -5,8 +5,8 @@
     "chapter_no": 23,
     "chapter_title": "लिङ्गम् और वचनम्",
     "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 177,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,4264 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पठसि’ का बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पठामः"
+        },
+        {
+          "key": "B",
+          "text": "पठथः"
+        },
+        {
+          "key": "C",
+          "text": "पठथ"
+        },
+        {
+          "key": "D",
+          "text": "पठन्ति"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "लट् लकार में मध्यम पुरुष: पठसि (एकवचन), पठथः (द्विवचन), पठथ (बहुवचन)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बालकाः’ का एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालकौ"
+        },
+        {
+          "key": "B",
+          "text": "बालकः"
+        },
+        {
+          "key": "C",
+          "text": "बालकम्"
+        },
+        {
+          "key": "D",
+          "text": "बालकेन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बालकः (एकवचन), बालकौ (द्विवचन), बालकाः (बहुवचन)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘लता’ का बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लते"
+        },
+        {
+          "key": "B",
+          "text": "लताः"
+        },
+        {
+          "key": "C",
+          "text": "लताम्"
+        },
+        {
+          "key": "D",
+          "text": "लतया"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "लता (एकवचन), लते (द्विवचन), लताः (बहुवचन)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘फलम्’ का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "फलानि"
+        },
+        {
+          "key": "B",
+          "text": "फलौ"
+        },
+        {
+          "key": "C",
+          "text": "फले"
+        },
+        {
+          "key": "D",
+          "text": "फलाः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "नपुंसकलिङ्ग ‘फल’: फलम् (एक), फले (द्वि), फलानि (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘रामः’ का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रामाः"
+        },
+        {
+          "key": "B",
+          "text": "रामौ"
+        },
+        {
+          "key": "C",
+          "text": "रामम्"
+        },
+        {
+          "key": "D",
+          "text": "रामेण"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "रामः (एक), रामौ (द्वि), रामाः (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘हससि’ का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हसथः"
+        },
+        {
+          "key": "B",
+          "text": "हसतः"
+        },
+        {
+          "key": "C",
+          "text": "हसथ"
+        },
+        {
+          "key": "D",
+          "text": "हसामि"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "हससि (एक), हसथः (द्वि), हसथ (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वयम्’ का एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "त्वम्"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "सः"
+        },
+        {
+          "key": "D",
+          "text": "आवाम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "उत्तम पुरुष: अहम् (एक), आवाम् (द्वि), वयम् (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘त्वम्’ का बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "यूयम्"
+        },
+        {
+          "key": "B",
+          "text": "युवाम्"
+        },
+        {
+          "key": "C",
+          "text": "वयम्"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मध्यम पुरुष: त्वम् (एक), युवाम् (द्वि), यूयम् (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गायकः’ का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गायकाः"
+        },
+        {
+          "key": "B",
+          "text": "गायकौ"
+        },
+        {
+          "key": "C",
+          "text": "गायके"
+        },
+        {
+          "key": "D",
+          "text": "गायकम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "गायकः (एक), गायकौ (द्वि), गायकाः (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उमा’ का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उमाः"
+        },
+        {
+          "key": "B",
+          "text": "उमे"
+        },
+        {
+          "key": "C",
+          "text": "उमौ"
+        },
+        {
+          "key": "D",
+          "text": "उमाम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "आकारान्त स्त्रीलिङ्ग: उमा (एक), उमे (द्वि), उमाः (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धावसि’ का बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धावामः"
+        },
+        {
+          "key": "B",
+          "text": "धावथः"
+        },
+        {
+          "key": "C",
+          "text": "धावथ"
+        },
+        {
+          "key": "D",
+          "text": "धावन्ति"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "धावसि (एक), धावथः (द्वि), धावथ (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘यूयम्’ का एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहम्"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "सः"
+        },
+        {
+          "key": "D",
+          "text": "युवाम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "यूयम् मध्यम पुरुष बहुवचन है; एकवचन ‘त्वम्’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तत्’ का बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ते"
+        },
+        {
+          "key": "B",
+          "text": "ताः"
+        },
+        {
+          "key": "C",
+          "text": "तानि"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "नपुंसकलिङ्ग ‘तत्’: तत् (एक), ते (द्वि), तानि (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘शिक्षकः’ का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शिक्षकाः"
+        },
+        {
+          "key": "B",
+          "text": "शिक्षकौ"
+        },
+        {
+          "key": "C",
+          "text": "शिक्षके"
+        },
+        {
+          "key": "D",
+          "text": "शिक्षकम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शिक्षकः (एक), शिक्षकौ (द्वि), शिक्षकाः (बहु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: ते सौचिकाः सीव्यन्ति।",
+      "correct_answer": "सः सौचिकः सीव्यति।",
+      "explanation": "ते → सः; सौचिकाः → सौचिकः; सीव्यन्ति → सीव्यति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: एताः सेविकाः।",
+      "correct_answer": "एषा सेविका।",
+      "explanation": "एताः → एषा; सेविकाः → सेविका।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: एषः बालकः पठिष्यति।",
+      "correct_answer": "एतौ बालकौ पठिष्यतः।",
+      "explanation": "एषः → एतौ; बालकः → बालकौ; पठिष्यति → पठिष्यतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: अहं लिखामि।",
+      "correct_answer": "वयं लिखामः।",
+      "explanation": "अहम् → वयम्; लिखामि → लिखामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: एषा छात्रा लिखति।",
+      "correct_answer": "एते छात्रे लिखतः।",
+      "explanation": "एषा → एते; छात्रा → छात्रे; लिखति → लिखतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: वयं खेलिष्यामः।",
+      "correct_answer": "अहं खेलिष्यामि।",
+      "explanation": "वयम् → अहम्; खेलिष्यामः → खेलिष्यामि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: सः अचलत्।",
+      "correct_answer": "ते अचलन्।",
+      "explanation": "सः → ते; अचलत् → अचलन् (लङ् लकार)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: ते बसयाने स्तः।",
+      "correct_answer": "तत् बसयानम् अस्ति।",
+      "explanation": "ते (नपुंसक द्विवचन) → तत्; बसयाने → बसयानम्; स्तः → अस्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: त्वं भ्रमसि।",
+      "correct_answer": "यूयं भ्रमथ।",
+      "explanation": "त्वम् → यूयम्; भ्रमसि → भ्रमथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: सः जनौ वदतः।",
+      "correct_answer": "तौ जनौ वदतः।",
+      "explanation": "‘जनौ’ द्विवचन है; इसलिए ‘सः’ की जगह द्विवचन ‘तौ’ आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: चटका कूजन्ति।",
+      "correct_answer": "चटकाः कूजन्ति।",
+      "explanation": "‘कूजन्ति’ बहुवचन है; इसलिए कर्ता भी बहुवचन ‘चटकाः’ होगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: तानि उपनेत्रम् सन्ति।",
+      "correct_answer": "तानि उपनेत्राणि सन्ति।",
+      "explanation": "‘तानि’ बहुवचन है; इसलिए ‘उपनेत्राणि’ (बहुवचन) चाहिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: सिंहौ गर्जन्ति।",
+      "correct_answer": "सिंहौ गर्जतः।",
+      "explanation": "‘सिंहौ’ द्विवचन है; क्रिया भी द्विवचन ‘गर्जतः’ होगी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: गायिके गायति।",
+      "correct_answer": "गायिका गायति।",
+      "explanation": "‘गायति’ एकवचन है; इसलिए कर्ता ‘गायिका’ (एकवचन) होगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: सा गायिका गायति।",
+      "correct_answer": "ते गायिके गायतः।",
+      "explanation": "सा → ते; गायिका → गायिके; गायति → गायतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: एते शुनकाः बुक्कन्ति।",
+      "correct_answer": "एषः शुनकः बुक्कति।",
+      "explanation": "एते → एषः; शुनकाः → शुनकः; बुक्कन्ति → बुक्कति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: तत् फलं पतति।",
+      "correct_answer": "तानि फलानि पतन्ति।",
+      "explanation": "तत् → तानि; फलम् → फलानि; पतति → पतन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: एषः लिखति।",
+      "correct_answer": "एतौ लिखतः।",
+      "explanation": "एषः → एतौ; लिखति → लिखतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: बालकौ खेलतः।",
+      "correct_answer": "बालकाः खेलन्ति।",
+      "explanation": "बालकौ → बालकाः; खेलतः → खेलन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: शकुन्तला नृत्यति।",
+      "correct_answer": "शकुन्तलाः नृत्यन्ति।",
+      "explanation": "शकुन्तला → शकुन्तलाः; नृत्यति → नृत्यन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: अस्माकं पुस्तकानि।",
+      "correct_answer": "अस्माकं पुस्तकम्।",
+      "explanation": "पुस्तकानि (बहुवचन) → पुस्तकम् (एकवचन)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900022",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: एषा मक्षिका।",
+      "correct_answer": "एते मक्षिके।",
+      "explanation": "एषा → एते; मक्षिका → मक्षिके।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘युवाम्’ का बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "यूयम्"
+        },
+        {
+          "key": "B",
+          "text": "वयम्"
+        },
+        {
+          "key": "C",
+          "text": "आवाम्"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मध्यम पुरुष: त्वम्, युवाम्, यूयम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चालकः’ का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चालकाः"
+        },
+        {
+          "key": "B",
+          "text": "चालकौ"
+        },
+        {
+          "key": "C",
+          "text": "चालके"
+        },
+        {
+          "key": "D",
+          "text": "चालकम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "चालकः, चालकौ, चालकाः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘एतानि’ का एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषः"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एतत्"
+        },
+        {
+          "key": "D",
+          "text": "एताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "नपुंसकलिङ्ग: एतत्, एते, एतानि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सेविका’ का द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सेविकौ"
+        },
+        {
+          "key": "B",
+          "text": "सेविकाः"
+        },
+        {
+          "key": "C",
+          "text": "सेविकाम्"
+        },
+        {
+          "key": "D",
+          "text": "सेविके"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सेविका, सेविके, सेविकाः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘हसन्ति’ का एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हसति"
+        },
+        {
+          "key": "B",
+          "text": "हसतः"
+        },
+        {
+          "key": "C",
+          "text": "हसामः"
+        },
+        {
+          "key": "D",
+          "text": "हससि"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "हसति, हसतः, हसन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वचन-परिवर्तन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नृत्यामि’ का बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नृत्यावः"
+        },
+        {
+          "key": "B",
+          "text": "नृत्यामः"
+        },
+        {
+          "key": "C",
+          "text": "नृत्यथः"
+        },
+        {
+          "key": "D",
+          "text": "नृत्यन्ति"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "नृत्यामि, नृत्यावः, नृत्यामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-long-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-निर्माण",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "पदों को जोड़कर वाक्य बनाइए: गायकः, सिंहौ, कुक्कुराः, अजा, मक्षिका, पुष्पे ... चरति, उत्पतति, विकसतः, गर्जतः, बुक्कन्ति, गायति",
+      "correct_answer": "गायकः गायति। सिंहौ गर्जतः। कुक्कुराः बुक्कन्ति। अजा चरति। मक्षिका उत्पतति। पुष्पे विकसतः।",
+      "explanation": "कर्ता के वचन के अनुसार क्रिया चुनी जाती है।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900023",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अहं पठामः।",
+      "correct_answer": "अहं पठामि।",
+      "explanation": "‘अहम्’ एकवचन है; क्रिया ‘पठामि’ होगी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900024",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: यूयं चलिष्यसि।",
+      "correct_answer": "यूयं चलिष्यथ।",
+      "explanation": "‘यूयम्’ बहुवचन है; क्रिया ‘चलिष्यथ’ होगी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900025",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एते पुस्तकानि सन्ति।",
+      "correct_answer": "एतानि पुस्तकानि सन्ति।",
+      "explanation": "‘पुस्तकानि’ नपुंसक बहुवचन है; ‘एतानि’ आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900026",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: सः गजौ चलतः।",
+      "correct_answer": "तौ गजौ चलतः।",
+      "explanation": "‘गजौ’ द्विवचन है; ‘सः’ की जगह ‘तौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900027",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: ताः लेखिका लिखन्ति।",
+      "correct_answer": "ताः लेखिकाः लिखन्ति।",
+      "explanation": "‘ताः’ और ‘लिखन्ति’ बहुवचन हैं; इसलिए ‘लेखिकाः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900028",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: वयं क्रीडावः।",
+      "correct_answer": "वयं क्रीडामः।",
+      "explanation": "‘वयम्’ बहुवचन है; क्रिया ‘क्रीडामः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900029",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: एषा बालिका नृत्यति।",
+      "correct_answer": "एते बालिके नृत्यतः।",
+      "explanation": "एषा → एते; बालिका → बालिके; नृत्यति → नृत्यतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900030",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: अहं हसामि।",
+      "correct_answer": "वयं हसामः।",
+      "explanation": "अहम् → वयम्; हसामि → हसामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900031",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: यूयं गमिष्यथ।",
+      "correct_answer": "त्वं गमिष्यसि।",
+      "explanation": "यूयम् → त्वम्; गमिष्यथ → गमिष्यसि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900032",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: तानि पत्राणि पतन्ति।",
+      "correct_answer": "ते पत्रे पततः।",
+      "explanation": "तानि → ते; पत्राणि → पत्रे; पतन्ति → पततः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900033",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एषः पत्रं पतति।",
+      "correct_answer": "एतत् पत्रं पतति।",
+      "explanation": "‘पत्रम्’ नपुंसकलिङ्ग है; ‘एषः’ की जगह ‘एतत्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900034",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एतानि पुष्पे सन्ति।",
+      "correct_answer": "एतानि पुष्पाणि सन्ति।",
+      "explanation": "‘एतानि’ बहुवचन है; इसलिए ‘पुष्पाणि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900035",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: यूयं क्रीडथः।",
+      "correct_answer": "यूयं क्रीडथ।",
+      "explanation": "‘यूयम्’ बहुवचन है; क्रिया ‘क्रीडथ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900036",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: जनाः गच्छतः।",
+      "correct_answer": "जनाः गच्छन्ति।",
+      "explanation": "‘जनाः’ बहुवचन है; क्रिया ‘गच्छन्ति’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: देवः, बालकः, रामः, फलम्",
+      "options": [
+        {
+          "key": "A",
+          "text": "फलम्"
+        },
+        {
+          "key": "B",
+          "text": "देवः"
+        },
+        {
+          "key": "C",
+          "text": "बालकः"
+        },
+        {
+          "key": "D",
+          "text": "रामः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "देव, बालक, राम पुल्लिङ्ग हैं; फल नपुंसकलिङ्ग है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900022",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: लते, रमे, गीते, छत्रे",
+      "options": [
+        {
+          "key": "A",
+          "text": "लते"
+        },
+        {
+          "key": "B",
+          "text": "रमे"
+        },
+        {
+          "key": "C",
+          "text": "गीते"
+        },
+        {
+          "key": "D",
+          "text": "छत्रे"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "लता, रमा, गीता स्त्रीलिङ्ग हैं; छत्र नपुंसकलिङ्ग है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900023",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: खादथ, खेलथ, धावथः, हसथ",
+      "options": [
+        {
+          "key": "A",
+          "text": "धावथः"
+        },
+        {
+          "key": "B",
+          "text": "खादथ"
+        },
+        {
+          "key": "C",
+          "text": "खेलथ"
+        },
+        {
+          "key": "D",
+          "text": "हसथ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बाकी तीनों बहुवचन के रूप हैं; ‘धावथः’ द्विवचन है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900037",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: एषः बालकः पठति।",
+      "correct_answer": "एतौ बालकौ पठतः।",
+      "explanation": "एषः → एतौ; बालकः → बालकौ; पठति → पठतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900038",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: अहं जलं पिबामि।",
+      "correct_answer": "वयं जलं पिबामः।",
+      "explanation": "अहम् → वयम्; पिबामि → पिबामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900039",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: यूयं खादिष्यथ।",
+      "correct_answer": "त्वं खादिष्यसि।",
+      "explanation": "यूयम् → त्वम्; खादिष्यथ → खादिष्यसि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900040",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: भवान् कुत्र गच्छसि?",
+      "correct_answer": "भवान् कुत्र गच्छति?",
+      "explanation": "‘भवान्’ (आप) प्रथम पुरुष की तरह चलता है; इसलिए क्रिया ‘गच्छति’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900041",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: आवां नृत्यामः।",
+      "correct_answer": "आवां नृत्यावः।",
+      "explanation": "‘आवाम्’ द्विवचन है; क्रिया ‘नृत्यावः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900042",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: फलानि मधुराः सन्ति।",
+      "correct_answer": "फलानि मधुराणि सन्ति।",
+      "explanation": "‘फलानि’ नपुंसक बहुवचन है; विशेषण ‘मधुराणि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900043",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: सः मम मित्रः अस्ति।",
+      "correct_answer": "सः मम मित्रम् अस्ति।",
+      "explanation": "यहाँ ‘मित्रम्’ (नपुंसकलिङ्ग) का प्रयोग हुआ है: मित्र (साथी) के लिए ‘मित्रम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900024",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: गजः, देवः, वृक्षः, फलम्",
+      "options": [
+        {
+          "key": "A",
+          "text": "गजः"
+        },
+        {
+          "key": "B",
+          "text": "देवः"
+        },
+        {
+          "key": "C",
+          "text": "फलम्"
+        },
+        {
+          "key": "D",
+          "text": "वृक्षः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पहले तीन पुल्लिङ्ग हैं; ‘फलम्’ नपुंसकलिङ्ग है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900025",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: रामेण, हस्तेन, पत्रेण, पठन्ति",
+      "options": [
+        {
+          "key": "A",
+          "text": "रामेण"
+        },
+        {
+          "key": "B",
+          "text": "हस्तेन"
+        },
+        {
+          "key": "C",
+          "text": "पत्रेण"
+        },
+        {
+          "key": "D",
+          "text": "पठन्ति"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "बाकी तीनों तृतीया विभक्ति के संज्ञा-रूप हैं; ‘पठन्ति’ क्रिया है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900026",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: शिक्षिका, गायकः, चालकः, कृषकः",
+      "options": [
+        {
+          "key": "A",
+          "text": "शिक्षिका"
+        },
+        {
+          "key": "B",
+          "text": "गायकः"
+        },
+        {
+          "key": "C",
+          "text": "चालकः"
+        },
+        {
+          "key": "D",
+          "text": "कृषकः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बाकी तीनों पुल्लिङ्ग हैं; ‘शिक्षिका’ स्त्रीलिङ्ग है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900044",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: चत्वारः उपनेत्राणि सन्ति।",
+      "correct_answer": "चत्वारि उपनेत्राणि सन्ति।",
+      "explanation": "‘उपनेत्राणि’ नपुंसकलिङ्ग है; चार का नपुंसक रूप ‘चत्वारि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900045",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: सः लेखिका अस्ति।",
+      "correct_answer": "सा लेखिका अस्ति।",
+      "explanation": "‘लेखिका’ स्त्रीलिङ्ग है; ‘सः’ की जगह ‘सा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900046",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एतानि व्यजनम् सन्ति।",
+      "correct_answer": "एतानि व्यजनानि सन्ति।",
+      "explanation": "‘एतानि’ बहुवचन है; ‘व्यजनानि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900047",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अहम् उच्चैः वदसि।",
+      "correct_answer": "त्वम् उच्चैः वदसि।",
+      "explanation": "‘वदसि’ मध्यम पुरुष एकवचन है; कर्ता ‘त्वम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900048",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अश्वाः धाविष्यामि।",
+      "correct_answer": "अश्वाः धाविष्यन्ति।",
+      "explanation": "‘अश्वाः’ बहुवचन है; क्रिया ‘धाविष्यन्ति’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900049",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: फलं मधुराणि अस्ति।",
+      "correct_answer": "फलं मधुरम् अस्ति।",
+      "explanation": "‘फलम्’ एकवचन है; विशेषण ‘मधुरम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900050",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: एते गायकाः गायन्ति।",
+      "correct_answer": "एषः गायकः गायति।",
+      "explanation": "एते → एषः; गायकाः → गायकः; गायन्ति → गायति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900051",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: त्वं फलं खादसि।",
+      "correct_answer": "युवां फले खादथः।",
+      "explanation": "त्वम् → युवाम्; फलम् → फले; खादसि → खादथः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900052",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: अहम् अपि चलिष्यामि।",
+      "correct_answer": "वयम् अपि चलिष्यामः।",
+      "explanation": "अहम् → वयम्; चलिष्यामि → चलिष्यामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900053",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: एषः गायकः गायति।",
+      "correct_answer": "एतौ गायकौ गायतः।",
+      "explanation": "एषः → एतौ; गायकः → गायकौ; गायति → गायतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900054",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: बालिकाः गच्छन्ति।",
+      "correct_answer": "बालिका गच्छति।",
+      "explanation": "बालिकाः → बालिका; गच्छन्ति → गच्छति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900055",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: लेखिका अलिखत्।",
+      "correct_answer": "लेखिकाः अलिखन्।",
+      "explanation": "लेखिका → लेखिकाः; अलिखत् → अलिखन्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900056",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: वयं पठिष्यामः।",
+      "correct_answer": "अहं पठिष्यामि।",
+      "explanation": "वयम् → अहम्; पठिष्यामः → पठिष्यामि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900057",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एते कदलीफलम् अस्ति।",
+      "correct_answer": "एतत् कदलीफलम् अस्ति।",
+      "explanation": "‘कदलीफलम्’ नपुंसक एकवचन है; ‘एतत्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900058",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: तौ देवाः स्तः।",
+      "correct_answer": "तौ देवौ स्तः।",
+      "explanation": "‘तौ’ और ‘स्तः’ द्विवचन हैं; इसलिए ‘देवौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900059",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: युवाम् तत्र विहरथ।",
+      "correct_answer": "युवां तत्र विहरथः।",
+      "explanation": "‘युवाम्’ द्विवचन है; क्रिया ‘विहरथः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900060",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अहम् श्लोकम् अलिखः।",
+      "correct_answer": "अहं श्लोकम् अलिखम्।",
+      "explanation": "‘अहम्’ उत्तम पुरुष है; लङ् में रूप ‘अलिखम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900061",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: सः कृषकाः कर्षति।",
+      "correct_answer": "सः कृषकः कर्षति।",
+      "explanation": "‘सः’ और ‘कर्षति’ एकवचन हैं; ‘कृषकः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900062",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: का कूजतः?",
+      "correct_answer": "कौ कूजतः?",
+      "explanation": "‘कूजतः’ द्विवचन है; प्रश्नवाचक भी द्विवचन ‘कौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900027",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: लतया, बालिकायाः, गीतायाः, सीतायाः",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालिकायाः"
+        },
+        {
+          "key": "B",
+          "text": "लतया"
+        },
+        {
+          "key": "C",
+          "text": "गीतायाः"
+        },
+        {
+          "key": "D",
+          "text": "सीतायाः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘लतया’ तृतीया एकवचन है; बाकी षष्ठी/पञ्चमी के रूप हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900063",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: मुनिः तत्र वसति।",
+      "correct_answer": "मुनी तत्र वसतः।",
+      "explanation": "मुनि (द्विवचन) = मुनी; वसति → वसतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900064",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: आवां पाठौ लेखिष्यावः।",
+      "correct_answer": "वयं पाठान् लेखिष्यामः।",
+      "explanation": "आवाम् → वयम्; पाठौ → पाठान्; लेखिष्यावः → लेखिष्यामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900065",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: युवां किमर्थम् अहसतम्?",
+      "correct_answer": "त्वं किमर्थम् अहसः?",
+      "explanation": "युवाम् → त्वम्; अहसतम् → अहसः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900066",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: हर्षः चित्रम् अपश्यत्।",
+      "correct_answer": "हर्षौ चित्रे अपश्यताम्।",
+      "explanation": "हर्षः → हर्षौ; चित्रम् → चित्रे; अपश्यत् → अपश्यताम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900067",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: छात्राः कलमात् लिखन्ति।",
+      "correct_answer": "छात्राः कलमेन लिखन्ति।",
+      "explanation": "‘से’ (साधन) के लिए तृतीया: कलमेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900068",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: वानराः कदलीफलस्य खादन्ति।",
+      "correct_answer": "वानराः कदलीफलानि खादन्ति।",
+      "explanation": "खाने की वस्तु (कर्म) द्वितीया में: कदलीफलानि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900069",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: क्रीडकः खेलतः।",
+      "correct_answer": "क्रीडकौ खेलतः।",
+      "explanation": "‘खेलतः’ द्विवचन है; ‘क्रीडकौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900070",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: त्वं कुत्र अगच्छत्?",
+      "correct_answer": "त्वं कुत्र अगच्छः?",
+      "explanation": "‘त्वम्’ के साथ लङ् में ‘अगच्छः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900071",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अहं कथां लिखावः।",
+      "correct_answer": "अहं कथां लिखामि।",
+      "explanation": "‘अहम्’ एकवचन है; क्रिया ‘लिखामि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900072",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: तौ शिक्षकाः पृच्छतः।",
+      "correct_answer": "तौ शिक्षकौ पृच्छतः।",
+      "explanation": "‘तौ’ और ‘पृच्छतः’ द्विवचन हैं; ‘शिक्षकौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900073",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एतानि सुन्दरं चित्राणि सन्ति।",
+      "correct_answer": "एतानि सुन्दराणि चित्राणि सन्ति।",
+      "explanation": "‘चित्राणि’ नपुंसक बहुवचन है; विशेषण ‘सुन्दराणि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900074",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: वयं वस्त्राणि धारयथः।",
+      "correct_answer": "वयं वस्त्राणि धारयामः।",
+      "explanation": "‘वयम्’ बहुवचन उत्तम पुरुष है; क्रिया ‘धारयामः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900075",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: ते चालिका वाहनं चालयति।",
+      "correct_answer": "सा चालिका वाहनं चालयति।",
+      "explanation": "‘चालिका’ स्त्रीलिङ्ग एकवचन है; ‘ते’ की जगह ‘सा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900076",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: एषः गायकः अगायत्।",
+      "correct_answer": "एतौ गायकौ अगायताम्।",
+      "explanation": "अगायत् → अगायताम् (लङ्, द्विवचन)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900077",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: आवाम् पठिष्यावः।",
+      "correct_answer": "अहं पठिष्यामि।",
+      "explanation": "आवाम् → अहम्; पठिष्यावः → पठिष्यामि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900078",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: त्वं खादसि।",
+      "correct_answer": "यूयं खादथ।",
+      "explanation": "त्वम् → यूयम्; खादसि → खादथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900079",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: भक्ताः पूजयन्ति।",
+      "correct_answer": "भक्तः पूजयति।",
+      "explanation": "भक्ताः → भक्तः; पूजयन्ति → पूजयति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900080",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: सः आम्रम् अखादत्।",
+      "correct_answer": "तौ आम्रे अखादताम्।",
+      "explanation": "सः → तौ; आम्रम् → आम्रे; अखादत् → अखादताम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900081",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: मयूराः नृत्यन्ति।",
+      "correct_answer": "मयूरः नृत्यति।",
+      "explanation": "मयूराः → मयूरः; नृत्यन्ति → नृत्यति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900082",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: त्वम् क्रीडिष्यसि।",
+      "correct_answer": "यूयं क्रीडिष्यथ।",
+      "explanation": "त्वम् → यूयम्; क्रीडिष्यसि → क्रीडिष्यथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900083",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: सिंहौ गर्जतः।",
+      "correct_answer": "सिंहाः गर्जन्ति।",
+      "explanation": "सिंहौ → सिंहाः; गर्जतः → गर्जन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900084",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: त्वं कुत्र पठामि?",
+      "correct_answer": "त्वं कुत्र पठसि?",
+      "explanation": "‘त्वम्’ के साथ ‘पठसि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900085",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: ते पत्राणि पतन्ति।",
+      "correct_answer": "तानि पत्राणि पतन्ति।",
+      "explanation": "‘पत्राणि’ नपुंसक है; ‘ते’ की जगह ‘तानि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900086",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: द्वौ बालिके गायतः।",
+      "correct_answer": "द्वे बालिके गायतः।",
+      "explanation": "स्त्रीलिङ्ग में दो = द्वे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900087",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: शिक्षकाय सह अहं गच्छामि।",
+      "correct_answer": "शिक्षकेन सह अहं गच्छामि।",
+      "explanation": "‘सह’ के साथ तृतीया: शिक्षकेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900088",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: त्वं चित्रं पश्यथः।",
+      "correct_answer": "त्वं चित्रं पश्यसि।",
+      "explanation": "‘त्वम्’ के साथ ‘पश्यसि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900089",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एताः अध्यापिके अलिखन्।",
+      "correct_answer": "एताः अध्यापिकाः अलिखन्।",
+      "explanation": "‘एताः’ और ‘अलिखन्’ बहुवचन हैं; ‘अध्यापिकाः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900090",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: तत् मधुराणि फलम् अस्ति।",
+      "correct_answer": "तत् मधुरं फलम् अस्ति।",
+      "explanation": "‘फलम्’ एकवचन है; विशेषण ‘मधुरम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900091",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: युवां रोटिकां खादावः।",
+      "correct_answer": "युवां रोटिकां खादथः।",
+      "explanation": "‘युवाम्’ के साथ ‘खादथः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900092",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: चत्वारः महिलाः हसिष्यन्ति।",
+      "correct_answer": "चतस्रः महिलाः हसिष्यन्ति।",
+      "explanation": "स्त्रीलिङ्ग में चार = चतस्रः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900093",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: कः गीतं गायतः?",
+      "correct_answer": "कौ गीतं गायतः?",
+      "explanation": "‘गायतः’ द्विवचन है; प्रश्नवाचक ‘कौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900094",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: यूयं पाठान् पठथ।",
+      "correct_answer": "त्वं पाठं पठसि।",
+      "explanation": "यूयम् → त्वम्; पाठान् → पाठम्; पठथ → पठसि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900095",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: सः प्रश्नम् अपृच्छत्।",
+      "correct_answer": "तौ प्रश्नौ अपृच्छताम्।",
+      "explanation": "सः → तौ; प्रश्नम् → प्रश्नौ; अपृच्छत् → अपृच्छताम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900096",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: आवां कार्यं करिष्यावः।",
+      "correct_answer": "वयं कार्याणि करिष्यामः।",
+      "explanation": "आवाम् → वयम्; कार्यम् → कार्याणि; करिष्यावः → करिष्यामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900097",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: चित्रकारः चित्रं रचयति।",
+      "correct_answer": "चित्रकाराः चित्राणि रचयन्ति।",
+      "explanation": "चित्रकारः → चित्रकाराः; चित्रम् → चित्राणि; रचयति → रचयन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900098",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: यूयं चित्राणि अपश्यत।",
+      "correct_answer": "त्वं चित्रम् अपश्यः।",
+      "explanation": "यूयम् → त्वम्; अपश्यत → अपश्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900099",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: अश्वः तत्र धाविष्यति।",
+      "correct_answer": "अश्वौ तत्र धाविष्यतः।",
+      "explanation": "अश्वः → अश्वौ; धाविष्यति → धाविष्यतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900100",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: तौ गायकौ गायतः।",
+      "correct_answer": "ते गायकाः गायन्ति।",
+      "explanation": "तौ → ते; गायकौ → गायकाः; गायतः → गायन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900028",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: साधवे, सीतायाः, रवये, अनुजाय",
+      "options": [
+        {
+          "key": "A",
+          "text": "साधवे"
+        },
+        {
+          "key": "B",
+          "text": "सीतायाः"
+        },
+        {
+          "key": "C",
+          "text": "रवये"
+        },
+        {
+          "key": "D",
+          "text": "अनुजाय"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बाकी तीनों चतुर्थी एकवचन हैं; ‘सीतायाः’ षष्ठी/पञ्चमी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900101",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: यूयम् अगच्छत।",
+      "correct_answer": "त्वम् अगच्छः।",
+      "explanation": "यूयम् → त्वम्; अगच्छत → अगच्छः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900102",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: बालकः कूर्दति।",
+      "correct_answer": "बालकौ कूर्दतः।",
+      "explanation": "बालकः → बालकौ; कूर्दति → कूर्दतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900103",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: मयूरः नृत्यतु।",
+      "correct_answer": "मयूराः नृत्यन्तु।",
+      "explanation": "नृत्यतु → नृत्यन्तु (लोट्, प्रथम पुरुष बहुवचन)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900104",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: वयं चलिष्यामः।",
+      "correct_answer": "आवां चलिष्यावः।",
+      "explanation": "वयम् → आवाम्; चलिष्यामः → चलिष्यावः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900105",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: उमा चित्रं रचयति।",
+      "correct_answer": "उमाः चित्राणि रचयन्ति।",
+      "explanation": "उमा → उमाः; चित्रम् → चित्राणि; रचयति → रचयन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900106",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एतानि पुष्पव्यजनम् सन्ति।",
+      "correct_answer": "एतानि पुष्पव्यजनानि सन्ति।",
+      "explanation": "‘एतानि’ बहुवचन है; ‘पुष्पव्यजनानि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900107",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: धाविकाः अधावन्।",
+      "correct_answer": "धाविका अधावत्।",
+      "explanation": "धाविकाः → धाविका; अधावन् → अधावत्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900108",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: अहं चित्रं रचयामि।",
+      "correct_answer": "आवां चित्रं रचयावः।",
+      "explanation": "अहम् → आवाम्; रचयामि → रचयावः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900109",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: शूनकः बुक्कति।",
+      "correct_answer": "शूनकाः बुक्कन्ति।",
+      "explanation": "शूनकः → शूनकाः; बुक्कति → बुक्कन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900110",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अहं कथां कथयावः।",
+      "correct_answer": "अहं कथां कथयामि।",
+      "explanation": "‘अहम्’ एकवचन है; ‘कथयामि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900111",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: त्रीणि चटकाः कूजन्ति।",
+      "correct_answer": "तिस्रः चटकाः कूजन्ति।",
+      "explanation": "‘चटका’ स्त्रीलिङ्ग है; तीन = तिस्रः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900112",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: वयं चित्राणि रचयामः।",
+      "correct_answer": "अहं चित्रं रचयामि।",
+      "explanation": "वयम् → अहम्; चित्राणि → चित्रम्; रचयामः → रचयामि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900113",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: का जलम् अपिबत्?",
+      "correct_answer": "कौ जलम् अपिबताम्?",
+      "explanation": "का → कौ; अपिबत् → अपिबताम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900114",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: त्वं तत्र गमिष्यसि।",
+      "correct_answer": "यूयं तत्र गमिष्यथ।",
+      "explanation": "त्वम् → यूयम्; गमिष्यसि → गमिष्यथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900115",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एतानि करवस्त्रम् अस्ति।",
+      "correct_answer": "एतत् करवस्त्रम् अस्ति।",
+      "explanation": "‘करवस्त्रम्’ एकवचन नपुंसक है; ‘एतत्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900116",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: सः गायका गायति।",
+      "correct_answer": "सः गायकः गायति।",
+      "explanation": "‘सः’ पुल्लिङ्ग एकवचन है; ‘गायकः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900117",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अहम् अपि धाविष्यसि।",
+      "correct_answer": "अहम् अपि धाविष्यामि।",
+      "explanation": "‘अहम्’ के साथ ‘धाविष्यामि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900118",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: वयं चित्रं पश्यथ।",
+      "correct_answer": "वयं चित्रं पश्यामः।",
+      "explanation": "‘वयम्’ के साथ ‘पश्यामः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900119",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अनुजा किं रचयतः?",
+      "correct_answer": "अनुजौ किं रचयतः?",
+      "explanation": "‘रचयतः’ द्विवचन है; ‘अनुजौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900120",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: युवां आम्रे अखादतम्।",
+      "correct_answer": "त्वम् आम्रम् अखादः।",
+      "explanation": "युवाम् → त्वम्; आम्रे → आम्रम्; अखादतम् → अखादः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900121",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: अहं चित्रं पश्यामि।",
+      "correct_answer": "वयं चित्राणि पश्यामः।",
+      "explanation": "अहम् → वयम्; चित्रम् → चित्राणि; पश्यामि → पश्यामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900122",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: अहं पत्रं पठिष्यामः।",
+      "correct_answer": "अहं पत्रं पठिष्यामि।",
+      "explanation": "‘अहम्’ एकवचन; ‘पठिष्यामि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900123",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: ते अजाः तृणं खादन्ति।",
+      "correct_answer": "ताः अजाः तृणं खादन्ति।",
+      "explanation": "‘अजाः’ स्त्रीलिङ्ग बहुवचन; ‘ताः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900124",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: इदं गृहं सुन्दरः अस्ति।",
+      "correct_answer": "इदं गृहं सुन्दरम् अस्ति।",
+      "explanation": "‘गृहम्’ नपुंसक; विशेषण ‘सुन्दरम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900125",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: युवां चित्राणि अरचयत।",
+      "correct_answer": "युवां चित्राणि अरचयतम्।",
+      "explanation": "‘युवाम्’ के साथ लङ् में ‘अरचयतम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900126",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: यूयं लेखान् लिखथ।",
+      "correct_answer": "त्वं लेखं लिखसि।",
+      "explanation": "यूयम् → त्वम्; लेखान् → लेखम्; लिखथ → लिखसि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900127",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: तत्र के धावन्ति?",
+      "correct_answer": "तत्र कौ धावतः?",
+      "explanation": "के → कौ; धावन्ति → धावतः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900128",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: मीनः जले तरति।",
+      "correct_answer": "मीनाः जले तरन्ति।",
+      "explanation": "मीनः → मीनाः; तरति → तरन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900129",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: चालकौ कारयाने चालयतः।",
+      "correct_answer": "चालकः कारयानं चालयति।",
+      "explanation": "चालकौ → चालकः; चालयतः → चालयति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900029",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: नौकया, यमुनया, गीतायाः, लतया",
+      "options": [
+        {
+          "key": "A",
+          "text": "नौकया"
+        },
+        {
+          "key": "B",
+          "text": "गीतायाः"
+        },
+        {
+          "key": "C",
+          "text": "यमुनया"
+        },
+        {
+          "key": "D",
+          "text": "लतया"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बाकी तीनों तृतीया एकवचन हैं; ‘गीतायाः’ षष्ठी/पञ्चमी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-mcq-900030",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "भिन्न पद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "भिन्न प्रकृति का पद चुनिए: हस्तेभ्यः, बालिकाभिः, मुनिभिः, भानुभिः",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालिकाभिः"
+        },
+        {
+          "key": "B",
+          "text": "हस्तेभ्यः"
+        },
+        {
+          "key": "C",
+          "text": "मुनिभिः"
+        },
+        {
+          "key": "D",
+          "text": "भानुभिः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बाकी तीनों तृतीया बहुवचन हैं; ‘हस्तेभ्यः’ चतुर्थी/पञ्चमी बहुवचन है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900130",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "एकवचन में बदलिए: अश्वाः धावन्तु।",
+      "correct_answer": "अश्वः धावतु।",
+      "explanation": "अश्वाः → अश्वः; धावन्तु → धावतु।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900131",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: त्वं चलिष्यसि।",
+      "correct_answer": "युवां चलिष्यथः।",
+      "explanation": "त्वम् → युवाम्; चलिष्यसि → चलिष्यथः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900132",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "द्विवचन में बदलिए: बालिका अखेलत्।",
+      "correct_answer": "बालिके अखेलताम्।",
+      "explanation": "बालिका → बालिके; अखेलत् → अखेलताम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900133",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-वचन परिवर्तन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "बहुवचन में बदलिए: सा चित्रं रचयति।",
+      "correct_answer": "ताः चित्राणि रचयन्ति।",
+      "explanation": "सा → ताः; चित्रम् → चित्राणि; रचयति → रचयन्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900134",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: तिस्रः फलानि सन्ति।",
+      "correct_answer": "त्रीणि फलानि सन्ति।",
+      "explanation": "‘फलानि’ नपुंसक है; तीन = त्रीणि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900135",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: ते बालिका धावतः।",
+      "correct_answer": "ते बालिके धावतः।",
+      "explanation": "‘ते’ और ‘धावतः’ द्विवचन हैं; ‘बालिके’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900136",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: एतानि पुस्तकम् प्रेमस्य अस्ति।",
+      "correct_answer": "एतत् पुस्तकं प्रेमस्य अस्ति।",
+      "explanation": "‘पुस्तकम्’ एकवचन है; ‘एतत्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900137",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: युवां जलं पिबावः।",
+      "correct_answer": "युवां जलं पिबथः।",
+      "explanation": "‘युवाम्’ के साथ ‘पिबथः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch23-short-900138",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 23,
+      "chapter_title": "लिङ्गम् और वचनम्",
+      "sub_topic": "वाक्य-संशोधन",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "वाक्य शुद्ध करके लिखिए: तत् आम्रम् पतसि।",
+      "correct_answer": "तत् आम्रं पतति।",
+      "explanation": "‘तत्’ के साथ प्रथम पुरुष एकवचन ‘पतति’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

@@ -5,8 +5,8 @@
     "chapter_no": 19,
     "chapter_title": "सर्वनामशब्दाः",
     "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 201,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,7654 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: ______ बालिके। (एता / एते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एता"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एताः"
+        },
+        {
+          "key": "D",
+          "text": "एतत्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘बालिके’ स्त्रीलिङ्ग द्विवचन है; उसके साथ ‘एते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: ______ पुस्तकम्। (एतत् / एतानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषः"
+        },
+        {
+          "key": "B",
+          "text": "एतत्"
+        },
+        {
+          "key": "C",
+          "text": "एताः"
+        },
+        {
+          "key": "D",
+          "text": "एतौ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पुस्तकम्’ नपुंसकलिङ्ग एकवचन है; उसके साथ ‘एतत्’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: ______ शिक्षकः। (सा / सः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "तत्"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "सः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘शिक्षकः’ पुल्लिङ्ग एकवचन है; उसके साथ ‘सः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: ______ छात्रौ। (तौ / ते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ते"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "ताः"
+        },
+        {
+          "key": "D",
+          "text": "सः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘छात्रौ’ पुल्लिङ्ग द्विवचन है; उसके साथ ‘तौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: ______ वृक्षाः फलन्ति। (एते / ताः / सा)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "ताः"
+        },
+        {
+          "key": "C",
+          "text": "एते"
+        },
+        {
+          "key": "D",
+          "text": "एषः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘वृक्षाः’ पुल्लिङ्ग बहुवचन है; उसके साथ ‘एते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: बलीवर्दौ चलतः। ______ चलतः। (सा / ते / तौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "ते"
+        },
+        {
+          "key": "C",
+          "text": "ताः"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘बलीवर्दौ’ पुल्लिङ्ग द्विवचन है; उसके लिए ‘तौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: मयूरः नृत्यति। ______ नृत्यति। (एतानि / एते / एषः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एतानि"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एताः"
+        },
+        {
+          "key": "D",
+          "text": "एषः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘मयूरः’ पुल्लिङ्ग एकवचन है; उसके साथ ‘एषः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: अश्वौ धावतः। ______ धावतः। (तौ / एताः / ते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ताः"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "एताः"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘अश्वौ’ पुल्लिङ्ग द्विवचन है; उसके लिए ‘तौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-long-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "सर्वनाम-तालिकां रचयत। (सः / तौ / ते आदि)",
+      "correct_answer": "तद् (पुल्लिङ्ग): सः, तौ, ते; तद् (स्त्रीलिङ्ग): सा, ते, ताः; तद् (नपुंसक): तत्, ते, तानि। एतद् (पुं.): एषः, एतौ, एते; एतद् (स्त्री.): एषा, एते, एताः; एतद् (नपुं.): एतत्, एते, एतानि। अस्मद्: अहम्, आवाम्, वयम्। युष्मद्: त्वम्, युवाम्, यूयम्।",
+      "explanation": "प्रत्येक सर्वनाम के एकवचन, द्विवचन और बहुवचन के तीन-तीन रूप होते हैं।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तत्’ किस लिङ्ग का सर्वनाम रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुल्लिङ्ग"
+        },
+        {
+          "key": "B",
+          "text": "स्त्रीलिङ्ग"
+        },
+        {
+          "key": "C",
+          "text": "नपुंसकलिङ्ग"
+        },
+        {
+          "key": "D",
+          "text": "तीनों"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "तत् (वह) नपुंसकलिङ्ग एकवचन है; पुल्लिङ्ग में ‘सः’ और स्त्रीलिङ्ग में ‘सा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: धाविका धावति – ______ धावति। (एते / एताः / एषा)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "एताः"
+        },
+        {
+          "key": "C",
+          "text": "एषा"
+        },
+        {
+          "key": "D",
+          "text": "एषः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘धाविका’ स्त्रीलिङ्ग एकवचन है; उसके साथ ‘एषा’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित प्रश्नवाचक पद चुनिए: महिलाः गच्छन्ति – ______ गच्छन्ति? (के / काः / किम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "के"
+        },
+        {
+          "key": "B",
+          "text": "किम्"
+        },
+        {
+          "key": "C",
+          "text": "कः"
+        },
+        {
+          "key": "D",
+          "text": "काः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘महिलाः’ स्त्रीलिङ्ग बहुवचन है; प्रश्न में ‘काः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: शुनकौ बुक्कतः – ______ बुक्कतः। (सः / ताः / तौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "तौ"
+        },
+        {
+          "key": "B",
+          "text": "सः"
+        },
+        {
+          "key": "C",
+          "text": "ताः"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘शुनकौ’ पुल्लिङ्ग द्विवचन है; उसके लिए ‘तौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: नर्तकः नृत्यति – ______ नृत्यति। (एषः / एतत् / एषा)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एतत्"
+        },
+        {
+          "key": "B",
+          "text": "एषः"
+        },
+        {
+          "key": "C",
+          "text": "एषा"
+        },
+        {
+          "key": "D",
+          "text": "एते"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘नर्तकः’ पुल्लिङ्ग एकवचन है; उसके साथ ‘एषः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ चलतः। (युवाम् / घटिका / अध्यापकाः / गजौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "गजौ"
+        },
+        {
+          "key": "B",
+          "text": "युवाम्"
+        },
+        {
+          "key": "C",
+          "text": "घटिका"
+        },
+        {
+          "key": "D",
+          "text": "अध्यापकाः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘चलतः’ प्रथम पुरुष द्विवचन है; ‘गजौ’ (दो हाथी) उसका कर्ता होगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ वदथः। (युवाम् / घटिका / गजौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "घटिका"
+        },
+        {
+          "key": "B",
+          "text": "युवाम्"
+        },
+        {
+          "key": "C",
+          "text": "गजौ"
+        },
+        {
+          "key": "D",
+          "text": "अध्यापकाः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘वदथः’ मध्यम पुरुष द्विवचन है; कर्ता ‘युवाम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ समयं सूचयति। (घटिका / गजौ / अध्यापकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "गजौ"
+        },
+        {
+          "key": "B",
+          "text": "अध्यापकाः"
+        },
+        {
+          "key": "C",
+          "text": "घटिका"
+        },
+        {
+          "key": "D",
+          "text": "युवाम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘घटिका’ (घड़ी) समय बताती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पाठयन्ति। (अध्यापकाः / घटिका / गजौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "घटिका"
+        },
+        {
+          "key": "B",
+          "text": "गजौ"
+        },
+        {
+          "key": "C",
+          "text": "युवाम्"
+        },
+        {
+          "key": "D",
+          "text": "अध्यापकाः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पाठयन्ति’ बहुवचन है; ‘अध्यापकाः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पठतः। (अहम् / बालकौ / पुष्पाणि / ताः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालकौ"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "पुष्पाणि"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘पठतः’ द्विवचन है; ‘बालकौ’ (दो बालक) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ क्रीडिष्यामि। (अहम् / बालकौ / पुष्पाणि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालकौ"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "पुष्पाणि"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘क्रीडिष्यामि’ उत्तम पुरुष एकवचन है; कर्ता ‘अहम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ विकसन्ति। (पुष्पाणि / अहम् / बालकौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहम्"
+        },
+        {
+          "key": "B",
+          "text": "बालकौ"
+        },
+        {
+          "key": "C",
+          "text": "पुष्पाणि"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "फूल खिलते हैं: ‘पुष्पाणि विकसन्ति’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ धावन्ति। (ताः / अहम् / बालकौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहम्"
+        },
+        {
+          "key": "B",
+          "text": "बालकौ"
+        },
+        {
+          "key": "C",
+          "text": "पुष्पाणि"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘धावन्ति’ बहुवचन है; ‘ताः’ (वे स्त्रियाँ) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900022",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ कूर्दतः। (त्वं / वानरौ / शुनकाः / चटका / आवाम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वानरौ"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "शुनकाः"
+        },
+        {
+          "key": "D",
+          "text": "चटका"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘कूर्दतः’ प्रथम पुरुष द्विवचन है; ‘वानरौ’ (दो बन्दर) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900023",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ खेलसि। (त्वं / वानरौ / शुनकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वानरौ"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "शुनकाः"
+        },
+        {
+          "key": "D",
+          "text": "आवाम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘खेलसि’ मध्यम पुरुष एकवचन है; कर्ता ‘त्वम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900024",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पठावः। (आवाम् / चटका / शुनकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "चटका"
+        },
+        {
+          "key": "B",
+          "text": "शुनकाः"
+        },
+        {
+          "key": "C",
+          "text": "आवाम्"
+        },
+        {
+          "key": "D",
+          "text": "वानरौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘पठावः’ उत्तम पुरुष द्विवचन है; कर्ता ‘आवाम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900025",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ बुक्कन्ति। (शुनकाः / चटका / त्वम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "चटका"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "आवाम्"
+        },
+        {
+          "key": "D",
+          "text": "शुनकाः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘बुक्कन्ति’ बहुवचन है; ‘शुनकाः’ (कुत्ते) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900026",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ उत्पतति। (चटका / वानरौ / शुनकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "चटका"
+        },
+        {
+          "key": "B",
+          "text": "वानरौ"
+        },
+        {
+          "key": "C",
+          "text": "शुनकाः"
+        },
+        {
+          "key": "D",
+          "text": "आवाम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘उत्पतति’ एकवचन है; ‘चटका’ (चिड़िया) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900027",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: लता हसति – ______ हसति। (एते / ताः / सा)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "सा"
+        },
+        {
+          "key": "C",
+          "text": "ताः"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘लता’ स्त्रीलिङ्ग एकवचन है; ‘सा’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900028",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: द्विचक्रिके चलतः – ______ चलतः। (सा / ते / तौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘द्विचक्रिके’ स्त्रीलिङ्ग द्विवचन है; उसके लिए ‘ते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900029",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: उपनेत्राणि सन्ति – ______ सन्ति। (एतानि / एते / एषः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "एषः"
+        },
+        {
+          "key": "C",
+          "text": "एताः"
+        },
+        {
+          "key": "D",
+          "text": "एतानि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘उपनेत्राणि’ नपुंसकलिङ्ग बहुवचन है; ‘एतानि’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900030",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: लेखकाः लिखन्ति – ______ लिखन्ति। (ताः / तत् / ते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ते"
+        },
+        {
+          "key": "B",
+          "text": "ताः"
+        },
+        {
+          "key": "C",
+          "text": "तत्"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘लेखकाः’ पुल्लिङ्ग बहुवचन है; ‘ते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900031",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: नारिकेलं पतति – ______ पतति। (तौ / एताः / तत्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "तौ"
+        },
+        {
+          "key": "B",
+          "text": "तत्"
+        },
+        {
+          "key": "C",
+          "text": "एताः"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘नारिकेलम्’ नपुंसकलिङ्ग एकवचन है; ‘तत्’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900032",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: बालकाः धावन्ति – ______ धावन्ति। (एताः / एते / एतानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "एताः"
+        },
+        {
+          "key": "C",
+          "text": "एतानि"
+        },
+        {
+          "key": "D",
+          "text": "एषः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘बालकाः’ पुल्लिङ्ग बहुवचन है; ‘एते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900033",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: बालिका पिबति – ______ पिबति। (सा / ते / ताः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ते"
+        },
+        {
+          "key": "B",
+          "text": "सा"
+        },
+        {
+          "key": "C",
+          "text": "ताः"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘बालिका’ स्त्रीलिङ्ग एकवचन है; ‘सा’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900034",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: गजः चलति – ______ चलति। (सः / सा / तौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "सः"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘गजः’ पुल्लिङ्ग एकवचन है; ‘सः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900035",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "प्रश्नवाचक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित प्रश्नवाचक पद चुनिए: पिपीलिकाः चलन्ति – ______ चलन्ति? (काः / का / कानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "का"
+        },
+        {
+          "key": "B",
+          "text": "कानि"
+        },
+        {
+          "key": "C",
+          "text": "कः"
+        },
+        {
+          "key": "D",
+          "text": "काः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पिपीलिकाः’ स्त्रीलिङ्ग बहुवचन है; प्रश्न में ‘काः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900036",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ विद्यालयं गच्छसि। (त्वं / वयं / सैनिकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "त्वम्"
+        },
+        {
+          "key": "B",
+          "text": "वयम्"
+        },
+        {
+          "key": "C",
+          "text": "सैनिकाः"
+        },
+        {
+          "key": "D",
+          "text": "छात्रौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘गच्छसि’ मध्यम पुरुष एकवचन है; कर्ता ‘त्वम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900037",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ उच्चैः गर्जतः। (सिंहौ / वयम् / सैनिकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वयम्"
+        },
+        {
+          "key": "B",
+          "text": "सिंहौ"
+        },
+        {
+          "key": "C",
+          "text": "सैनिकाः"
+        },
+        {
+          "key": "D",
+          "text": "त्वम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘गर्जतः’ द्विवचन है; कर्ता ‘सिंहौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900038",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ देशं रक्षन्ति। (सैनिकाः / छात्रौ / त्वम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "छात्रौ"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "सैनिकाः"
+        },
+        {
+          "key": "D",
+          "text": "सिंहौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘रक्षन्ति’ बहुवचन है; सैनिक देश की रक्षा करते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900039",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पठतः। (छात्रौ / वयम् / सैनिकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वयम्"
+        },
+        {
+          "key": "B",
+          "text": "सैनिकाः"
+        },
+        {
+          "key": "C",
+          "text": "सिंहौ"
+        },
+        {
+          "key": "D",
+          "text": "छात्रौ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पठतः’ द्विवचन है; कर्ता ‘छात्रौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900040",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ नृत्यामः। (वयं / त्वं / सिंहौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वयम्"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "सिंहौ"
+        },
+        {
+          "key": "D",
+          "text": "छात्रौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘नृत्यामः’ उत्तम पुरुष बहुवचन है; कर्ता ‘वयम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900041",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ गच्छथः। (आवाम् / युवाम् / सः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "युवाम्"
+        },
+        {
+          "key": "B",
+          "text": "आवाम्"
+        },
+        {
+          "key": "C",
+          "text": "सः"
+        },
+        {
+          "key": "D",
+          "text": "कुक्कुरौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘गच्छथः’ मध्यम पुरुष द्विवचन है; कर्ता ‘युवाम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900042",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पठिष्यावः। (आवाम् / युवाम् / पत्राणि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "युवाम्"
+        },
+        {
+          "key": "B",
+          "text": "आवाम्"
+        },
+        {
+          "key": "C",
+          "text": "पत्राणि"
+        },
+        {
+          "key": "D",
+          "text": "सः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पठिष्यावः’ उत्तम पुरुष द्विवचन है; कर्ता ‘आवाम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900043",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ खादति। (सः / कुक्कुरौ / पत्राणि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कुक्कुरौ"
+        },
+        {
+          "key": "B",
+          "text": "पत्राणि"
+        },
+        {
+          "key": "C",
+          "text": "सः"
+        },
+        {
+          "key": "D",
+          "text": "आवाम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘खादति’ प्रथम पुरुष एकवचन है; कर्ता ‘सः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900044",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पतन्ति। (पत्राणि / सः / कुक्कुरौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "कुक्कुरौ"
+        },
+        {
+          "key": "C",
+          "text": "युवाम्"
+        },
+        {
+          "key": "D",
+          "text": "पत्राणि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पतन्ति’ बहुवचन है; ‘पत्राणि’ (पत्ते) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900045",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ बुक्कतः। (कुक्कुरौ / सः / पत्राणि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कुक्कुरौ"
+        },
+        {
+          "key": "B",
+          "text": "सः"
+        },
+        {
+          "key": "C",
+          "text": "पत्राणि"
+        },
+        {
+          "key": "D",
+          "text": "आवाम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘बुक्कतः’ द्विवचन है; ‘कुक्कुरौ’ (दो कुत्ते)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900046",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ मधुरम् अस्ति। (नारिकेलम् / कुक्कुरौ / आवाम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कुक्कुरौ"
+        },
+        {
+          "key": "B",
+          "text": "नारिकेलम्"
+        },
+        {
+          "key": "C",
+          "text": "आवाम्"
+        },
+        {
+          "key": "D",
+          "text": "युवाम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘अस्ति’ एकवचन है; ‘नारिकेलम्’ (नपुंसक) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900047",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: मयूरः नृत्यति – ______ नृत्यति। (एषः / एतौ / एते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एतौ"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एषः"
+        },
+        {
+          "key": "D",
+          "text": "एषा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘मयूरः’ पुल्लिङ्ग एकवचन है; ‘एषः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900048",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: गीता वदति – ______ वदति। (सः / सा / तत्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "तत्"
+        },
+        {
+          "key": "C",
+          "text": "तौ"
+        },
+        {
+          "key": "D",
+          "text": "सा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘गीता’ स्त्रीलिङ्ग एकवचन है; ‘सा’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900049",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: यन्त्राणि सन्ति – ______ सन्ति। (एते / एतत् / एतानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एतानि"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एतत्"
+        },
+        {
+          "key": "D",
+          "text": "एताः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘यन्त्राणि’ नपुंसकलिङ्ग बहुवचन है; ‘एतानि’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900050",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: छात्रे पठतः – ______ पठतः। (सः / ते / तानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "ते"
+        },
+        {
+          "key": "C",
+          "text": "तानि"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘छात्रे’ स्त्रीलिङ्ग द्विवचन है; ‘ते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900051",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: चित्रकौ धावतः – ______ धावतः। (सा / ते / तौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "ते"
+        },
+        {
+          "key": "C",
+          "text": "तौ"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘चित्रकौ’ पुल्लिङ्ग द्विवचन है; ‘तौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900052",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "प्रश्नवाचक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित प्रश्नवाचक पद चुनिए: पुष्पं विकसति – ______ विकसति? (किम् / के / कानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "के"
+        },
+        {
+          "key": "B",
+          "text": "कानि"
+        },
+        {
+          "key": "C",
+          "text": "कः"
+        },
+        {
+          "key": "D",
+          "text": "किम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पुष्पम्’ नपुंसकलिङ्ग एकवचन है; प्रश्न में ‘किम्’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900053",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "इस वाक्य में कर्ता कौन-सा है? ‘सौचिकः वस्त्रं सीव्यति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "वस्त्रम्"
+        },
+        {
+          "key": "B",
+          "text": "सीव्यति"
+        },
+        {
+          "key": "C",
+          "text": "सः"
+        },
+        {
+          "key": "D",
+          "text": "सौचिकः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "दर्ज़ी (सौचिकः) कपड़ा सिलता है; कार्य करने वाला कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900054",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "इस वाक्य में कर्ता कौन-सा है? ‘प्रियंवदा गीतं गायति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रियंवदा"
+        },
+        {
+          "key": "B",
+          "text": "गीतम्"
+        },
+        {
+          "key": "C",
+          "text": "गायति"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "गीत गाने वाली ‘प्रियंवदा’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900055",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: एतत् ______ फलम् अस्ति। (मम / माम् / अहम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "माम्"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "मया"
+        },
+        {
+          "key": "D",
+          "text": "मम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘मेरा फल’ = ‘मम फलम्’ (षष्ठी विभक्ति)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900056",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: एषः ______ विद्यालयः। (त्वाम् / त्वं / युष्माकम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "युष्माकम्"
+        },
+        {
+          "key": "B",
+          "text": "त्वाम्"
+        },
+        {
+          "key": "C",
+          "text": "त्वम्"
+        },
+        {
+          "key": "D",
+          "text": "मम"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘तुम्हारा विद्यालय’ = ‘युष्माकं विद्यालयः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900057",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: वयं ______ पिबामः। (जलम् / जल / जलेन)",
+      "options": [
+        {
+          "key": "A",
+          "text": "जल"
+        },
+        {
+          "key": "B",
+          "text": "जलम्"
+        },
+        {
+          "key": "C",
+          "text": "जलेन"
+        },
+        {
+          "key": "D",
+          "text": "जलाय"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पिब्’ के कर्म में द्वितीया विभक्ति: जलम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900058",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: राधिका ______ पश्यति। (चित्रः / चित्रं / चित्रेण)",
+      "options": [
+        {
+          "key": "A",
+          "text": "चित्रः"
+        },
+        {
+          "key": "B",
+          "text": "चित्रेण"
+        },
+        {
+          "key": "C",
+          "text": "चित्रम्"
+        },
+        {
+          "key": "D",
+          "text": "चित्राय"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘देखती है’ का कर्म द्वितीया में: चित्रम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900059",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रिक्त स्थान भरिए: ______ नाम प्रीतिः। (सा / त्वम् / तव)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "अहम्"
+        },
+        {
+          "key": "D",
+          "text": "तव"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘तुम्हारा नाम प्रीति’ = ‘तव नाम प्रीतिः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-long-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "पद-परिचय",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "पद-परिचय लिखिए (लिङ्ग, विभक्ति, वचन): अनुजेन, महिलानाम्, पुष्पाणि",
+      "correct_answer": "अनुजेन – पुल्लिङ्ग, तृतीया, एकवचन; महिलानाम् – स्त्रीलिङ्ग, षष्ठी, बहुवचन; पुष्पाणि – नपुंसकलिङ्ग, प्रथमा/द्वितीया, बहुवचन।",
+      "explanation": "अनुज (पुं.) का तृतीया एकवचन ‘अनुजेन’; महिला का षष्ठी बहुवचन ‘महिलानाम्’; पुष्प का प्रथमा-द्वितीया बहुवचन ‘पुष्पाणि’।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-long-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "अस्मद् शब्द",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘अस्मद्’ शब्द की प्रथमा, द्वितीया और षष्ठी विभक्तियाँ अर्थ सहित लिखिए।",
+      "correct_answer": "प्रथमा: अहम् (मैं), आवाम् (हम दोनों), वयम् (हम सब); द्वितीया: माम्/मा (मुझे), आवाम्/नौ (हम दोनों को), अस्मान्/नः (हम सबको); षष्ठी: मम/मे (मेरा), आवयोः/नौ (हम दोनों का), अस्माकम्/नः (हमारा)।",
+      "explanation": "अस्मद् सर्वनाम उत्तम पुरुष का है और तीनों लिङ्गों में एक-सा चलता है।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900060",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "अस्मद् शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अस्मद्’ शब्द का षष्ठी विभक्ति एकवचन रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "माम्"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "मया"
+        },
+        {
+          "key": "D",
+          "text": "मम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अस्मद् (षष्ठी): मम/मे, आवयोः/नौ, अस्माकम्/नः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900061",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "अस्मद् शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "‘माम्’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वितीया, एकवचन"
+        },
+        {
+          "key": "B",
+          "text": "प्रथमा, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "षष्ठी, एकवचन"
+        },
+        {
+          "key": "D",
+          "text": "द्वितीया, बहुवचन"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अस्मद् (द्वितीया एकवचन): माम्/मा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900062",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: वानराः कूर्दन्ति – ______ कूर्दन्ति। (एताः / एते / एतानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एताः"
+        },
+        {
+          "key": "B",
+          "text": "एतानि"
+        },
+        {
+          "key": "C",
+          "text": "एषः"
+        },
+        {
+          "key": "D",
+          "text": "एते"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘वानराः’ पुल्लिङ्ग बहुवचन है; ‘एते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900063",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: चटका विहरति – ______ विहरति। (सा / ते / ताः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "ते"
+        },
+        {
+          "key": "C",
+          "text": "ताः"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘चटका’ स्त्रीलिङ्ग एकवचन है; ‘सा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900064",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: अश्वः धावति – ______ धावति। (सः / सा / तौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "सः"
+        },
+        {
+          "key": "C",
+          "text": "तौ"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘अश्वः’ पुल्लिङ्ग एकवचन है; ‘सः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900065",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: बालिका गायति – ______ गायति। (एषः / एतत् / एषा)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषः"
+        },
+        {
+          "key": "B",
+          "text": "एतत्"
+        },
+        {
+          "key": "C",
+          "text": "एषा"
+        },
+        {
+          "key": "D",
+          "text": "एते"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘बालिका’ स्त्रीलिङ्ग एकवचन है; ‘एषा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900066",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: सिंहौ गर्जतः – ______ गर्जतः। (एषः / एतौ / एते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषः"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एषा"
+        },
+        {
+          "key": "D",
+          "text": "एतौ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘सिंहौ’ पुल्लिङ्ग द्विवचन है; ‘एतौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900067",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ देशं रक्षन्ति। (सैनिकाः / कृषकः / व्याघ्रौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सैनिकाः"
+        },
+        {
+          "key": "B",
+          "text": "कृषकः"
+        },
+        {
+          "key": "C",
+          "text": "व्याघ्रौ"
+        },
+        {
+          "key": "D",
+          "text": "मूषिके"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘रक्षन्ति’ बहुवचन है; सैनिक देश की रक्षा करते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900068",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ धावतः। (मूषिके / कृषकः / वयम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कृषकः"
+        },
+        {
+          "key": "B",
+          "text": "मूषिके"
+        },
+        {
+          "key": "C",
+          "text": "वयम्"
+        },
+        {
+          "key": "D",
+          "text": "पुष्पाणि"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘धावतः’ द्विवचन है; ‘मूषिके’ (दो चुहियाँ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900069",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ क्षेत्रं कर्षति। (कृषकः / सैनिकाः / व्याघ्रौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सैनिकाः"
+        },
+        {
+          "key": "B",
+          "text": "व्याघ्रौ"
+        },
+        {
+          "key": "C",
+          "text": "कृषकः"
+        },
+        {
+          "key": "D",
+          "text": "मूषिके"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "किसान खेत जोतता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900070",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ उच्चैः गर्जतः। (व्याघ्रौ / कृषकः / वयम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कृषकः"
+        },
+        {
+          "key": "B",
+          "text": "वयम्"
+        },
+        {
+          "key": "C",
+          "text": "पुष्पाणि"
+        },
+        {
+          "key": "D",
+          "text": "व्याघ्रौ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘गर्जतः’ द्विवचन है; ‘व्याघ्रौ’ (दो बाघ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900071",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ विकसन्ति। (पुष्पाणि / वयम् / कृषकः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुष्पाणि"
+        },
+        {
+          "key": "B",
+          "text": "वयम्"
+        },
+        {
+          "key": "C",
+          "text": "कृषकः"
+        },
+        {
+          "key": "D",
+          "text": "सैनिकाः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "फूल खिलते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900072",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अहं कलमेन लिखामि।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कलमेन"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "लिखामि"
+        },
+        {
+          "key": "D",
+          "text": "अस्ति"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "लिखने वाला ‘अहम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900073",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उद्याने पुष्पाणि सन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उद्याने"
+        },
+        {
+          "key": "B",
+          "text": "सन्ति"
+        },
+        {
+          "key": "C",
+          "text": "पुष्पाणि"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘सन्ति’ का कर्ता ‘पुष्पाणि’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900074",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘खगाः आकाशे उत्पतन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकाशे"
+        },
+        {
+          "key": "B",
+          "text": "उत्पतन्ति"
+        },
+        {
+          "key": "C",
+          "text": "तत्र"
+        },
+        {
+          "key": "D",
+          "text": "खगाः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उड़ने वाले ‘खगाः’ (पक्षी) कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-long-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "युष्मद् शब्द",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘युष्मद्’ शब्द की प्रथमा, द्वितीया और षष्ठी विभक्तियाँ अर्थ सहित लिखिए।",
+      "correct_answer": "प्रथमा: त्वम् (तुम), युवाम् (तुम दोनों), यूयम् (तुम सब); द्वितीया: त्वाम्/त्वा (तुम्हें), युवाम्/वाम् (तुम दोनों को), युष्मान्/वः (तुम सबको); षष्ठी: तव/ते (तुम्हारा), युवयोः/वाम् (तुम दोनों का), युष्माकम्/वः (तुम सबका)।",
+      "explanation": "युष्मद् मध्यम पुरुष का सर्वनाम है।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900075",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "युष्मद् शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘युष्मद्’ शब्द का षष्ठी विभक्ति एकवचन रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "त्वम्"
+        },
+        {
+          "key": "B",
+          "text": "त्वाम्"
+        },
+        {
+          "key": "C",
+          "text": "तव"
+        },
+        {
+          "key": "D",
+          "text": "त्वया"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "युष्मद् (षष्ठी): तव/ते, युवयोः/वाम्, युष्माकम्/वः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900076",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "युष्मद् शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "‘त्वाम्’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रथमा, एकवचन"
+        },
+        {
+          "key": "B",
+          "text": "षष्ठी, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "द्वितीया, बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "द्वितीया, एकवचन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "युष्मद् (द्वितीया एकवचन): त्वाम्/त्वा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900077",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: मयूराः नृत्यन्ति – ______ नृत्यन्ति। (एताः / एते / एतानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एताः"
+        },
+        {
+          "key": "B",
+          "text": "एतानि"
+        },
+        {
+          "key": "C",
+          "text": "एषः"
+        },
+        {
+          "key": "D",
+          "text": "एते"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘मयूराः’ पुल्लिङ्ग बहुवचन है; ‘एते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900078",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: चटके विहरतः – ______ विहरतः। (सा / ते / ताः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ते"
+        },
+        {
+          "key": "B",
+          "text": "सा"
+        },
+        {
+          "key": "C",
+          "text": "ताः"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘चटके’ स्त्रीलिङ्ग द्विवचन है; ‘ते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900079",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: सिंहौ धावतः – ______ धावतः। (सः / सा / तौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "सा"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘सिंहौ’ पुल्लिङ्ग द्विवचन है; ‘तौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900080",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "प्रश्नवाचक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित प्रश्नवाचक पद चुनिए: मेघाः गर्जन्ति – ______ गर्जन्ति? (काः / के / कानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "काः"
+        },
+        {
+          "key": "B",
+          "text": "कानि"
+        },
+        {
+          "key": "C",
+          "text": "के"
+        },
+        {
+          "key": "D",
+          "text": "कः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘मेघाः’ पुल्लिङ्ग बहुवचन है; प्रश्न में ‘के’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900081",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: नर्तकः नृत्यति – ______ नृत्यति। (एषः / एतौ / एते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एतौ"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एषा"
+        },
+        {
+          "key": "D",
+          "text": "एषः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘नर्तकः’ पुल्लिङ्ग एकवचन है; ‘एषः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900082",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ धाविका अस्मि। (अहम् / वयम् / मूषिके)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहम्"
+        },
+        {
+          "key": "B",
+          "text": "वयम्"
+        },
+        {
+          "key": "C",
+          "text": "मूषिके"
+        },
+        {
+          "key": "D",
+          "text": "एतानि"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘अस्मि’ उत्तम पुरुष एकवचन है; कर्ता ‘अहम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900083",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पुस्तकानि सन्ति। (एतानि / अहम् / तन्त्रज्ञः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहम्"
+        },
+        {
+          "key": "B",
+          "text": "एतानि"
+        },
+        {
+          "key": "C",
+          "text": "तन्त्रज्ञः"
+        },
+        {
+          "key": "D",
+          "text": "वयम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पुस्तकानि’ के साथ ‘एतानि’ (ये) आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900084",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ सङ्गणकस्य कार्यं करोति। (तन्त्रज्ञः / वयम् / मूषिके)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वयम्"
+        },
+        {
+          "key": "B",
+          "text": "मूषिके"
+        },
+        {
+          "key": "C",
+          "text": "तन्त्रज्ञः"
+        },
+        {
+          "key": "D",
+          "text": "पुष्पाणि"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कम्प्यूटर का काम तकनीक जानने वाला (तन्त्रज्ञः) करता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900085",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आवां पाचकौ स्तः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाचकौ"
+        },
+        {
+          "key": "B",
+          "text": "स्तः"
+        },
+        {
+          "key": "C",
+          "text": "अत्र"
+        },
+        {
+          "key": "D",
+          "text": "आवाम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘आवाम्’ (हम दोनों) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900086",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘परमेश्वरः सर्वत्र अस्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "परमेश्वरः"
+        },
+        {
+          "key": "B",
+          "text": "सर्वत्र"
+        },
+        {
+          "key": "C",
+          "text": "अस्ति"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘परमेश्वरः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900087",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तौ क्रीडकौ क्रीडतः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्रीडतः"
+        },
+        {
+          "key": "B",
+          "text": "तौ क्रीडकौ"
+        },
+        {
+          "key": "C",
+          "text": "केवलम् तौ"
+        },
+        {
+          "key": "D",
+          "text": "क्रीडा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘तौ क्रीडकौ’ (वे दोनों खिलाड़ी) कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900088",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वृक्षेषु खगाः कूजन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खगाः"
+        },
+        {
+          "key": "B",
+          "text": "वृक्षेषु"
+        },
+        {
+          "key": "C",
+          "text": "कूजन्ति"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कूजने वाले ‘खगाः’ (पक्षी) कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900089",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सरोवरे कच्छपः अस्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सरोवरे"
+        },
+        {
+          "key": "B",
+          "text": "कच्छपः"
+        },
+        {
+          "key": "C",
+          "text": "अस्ति"
+        },
+        {
+          "key": "D",
+          "text": "अत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘कच्छपः’ (कछुआ) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900090",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हस्तेन हरीशः चित्रं रचयति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हस्तेन"
+        },
+        {
+          "key": "B",
+          "text": "चित्रम्"
+        },
+        {
+          "key": "C",
+          "text": "हरीशः"
+        },
+        {
+          "key": "D",
+          "text": "रचयति"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "चित्र बनाने वाला ‘हरीशः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900091",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जनाः कथां कथयन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कथाम्"
+        },
+        {
+          "key": "B",
+          "text": "कथयन्ति"
+        },
+        {
+          "key": "C",
+          "text": "तत्र"
+        },
+        {
+          "key": "D",
+          "text": "जनाः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कथा कहने वाले ‘जनाः’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900092",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ चरतः। (अजे / सिंहः / मत्स्याः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सिंहः"
+        },
+        {
+          "key": "B",
+          "text": "मत्स्याः"
+        },
+        {
+          "key": "C",
+          "text": "यानानि"
+        },
+        {
+          "key": "D",
+          "text": "अजे"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘चरतः’ द्विवचन है; ‘अजे’ (दो बकरियाँ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900093",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ गर्जति। (सिंहः / अजे / बालकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सिंहः"
+        },
+        {
+          "key": "B",
+          "text": "अजे"
+        },
+        {
+          "key": "C",
+          "text": "बालकाः"
+        },
+        {
+          "key": "D",
+          "text": "शिक्षकौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘गर्जति’ एकवचन है; ‘सिंहः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900094",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ क्रीडन्ति। (बालकाः / अजे / शिक्षकौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अजे"
+        },
+        {
+          "key": "B",
+          "text": "बालकाः"
+        },
+        {
+          "key": "C",
+          "text": "शिक्षकौ"
+        },
+        {
+          "key": "D",
+          "text": "सिंहः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘क्रीडन्ति’ बहुवचन है; ‘बालकाः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900095",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ तरन्ति। (मत्स्याः / सिंहः / अजे)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सिंहः"
+        },
+        {
+          "key": "B",
+          "text": "अजे"
+        },
+        {
+          "key": "C",
+          "text": "मत्स्याः"
+        },
+        {
+          "key": "D",
+          "text": "शिक्षकौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "मछलियाँ तैरती हैं: ‘मत्स्याः तरन्ति’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900096",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पाठयतः। (शिक्षकौ / बालकाः / यानानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालकाः"
+        },
+        {
+          "key": "B",
+          "text": "यानानि"
+        },
+        {
+          "key": "C",
+          "text": "सिंहः"
+        },
+        {
+          "key": "D",
+          "text": "शिक्षकौ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पाठयतः’ द्विवचन है; ‘शिक्षकौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900097",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ चलन्ति। (यानानि / सिंहः / शिक्षकौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "यानानि"
+        },
+        {
+          "key": "B",
+          "text": "सिंहः"
+        },
+        {
+          "key": "C",
+          "text": "शिक्षकौ"
+        },
+        {
+          "key": "D",
+          "text": "अजे"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘चलन्ति’ बहुवचन है; ‘यानानि’ (वाहन)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900098",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: मयूरः नृत्यति – ______ नृत्यति। (सा / सः / ते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "ते"
+        },
+        {
+          "key": "C",
+          "text": "सः"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘मयूरः’ पुल्लिङ्ग एकवचन है; ‘सः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900099",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: बालिकाः गायन्ति – ______ गायन्ति। (एतौ / एते / एताः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एतौ"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एषा"
+        },
+        {
+          "key": "D",
+          "text": "एताः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘बालिकाः’ स्त्रीलिङ्ग बहुवचन है; ‘एताः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900100",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: छात्रौ पठतः – ______ पठतः। (सः / तौ / तानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "तौ"
+        },
+        {
+          "key": "B",
+          "text": "सः"
+        },
+        {
+          "key": "C",
+          "text": "तानि"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘छात्रौ’ पुल्लिङ्ग द्विवचन है; ‘तौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900101",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: पुष्पाणि विकसन्ति – ______ विकसन्ति। (एते / एतानि / एतत्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "एतानि"
+        },
+        {
+          "key": "C",
+          "text": "एतत्"
+        },
+        {
+          "key": "D",
+          "text": "एताः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पुष्पाणि’ नपुंसक बहुवचन है; ‘एतानि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900102",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: फले पततः – ______ पततः। (तौ / तत् / ते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "तौ"
+        },
+        {
+          "key": "B",
+          "text": "तत्"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘फले’ नपुंसक द्विवचन है; ‘ते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900103",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: गजाः सन्ति – ______ सन्ति। (एषा / एतानि / एते)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषा"
+        },
+        {
+          "key": "B",
+          "text": "एतानि"
+        },
+        {
+          "key": "C",
+          "text": "एषः"
+        },
+        {
+          "key": "D",
+          "text": "एते"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘गजाः’ पुल्लिङ्ग बहुवचन है; ‘एते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900104",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: कोकिला कूजति – ______ कूजति। (सः / सा / तत्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "सः"
+        },
+        {
+          "key": "C",
+          "text": "तत्"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘कोकिला’ स्त्रीलिङ्ग एकवचन है; ‘सा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900105",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "प्रश्नवाचक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित प्रश्नवाचक पद चुनिए: चालिकाः चालयन्ति – ______ चालयन्ति? (काः / का / कानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "का"
+        },
+        {
+          "key": "B",
+          "text": "काः"
+        },
+        {
+          "key": "C",
+          "text": "कानि"
+        },
+        {
+          "key": "D",
+          "text": "कः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘चालिकाः’ स्त्रीलिङ्ग बहुवचन है; ‘काः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900106",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: व्याघ्रः गर्जति – ______ गर्जति। (एषा / एतत् / एषः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषा"
+        },
+        {
+          "key": "B",
+          "text": "एतत्"
+        },
+        {
+          "key": "C",
+          "text": "एषः"
+        },
+        {
+          "key": "D",
+          "text": "एते"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘व्याघ्रः’ पुल्लिङ्ग एकवचन है; ‘एषः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900107",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "प्रश्नवाचक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित प्रश्नवाचक पद चुनिए: पत्राणि पतन्ति – ______ पतन्ति? (के / कानि / कौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "के"
+        },
+        {
+          "key": "B",
+          "text": "कौ"
+        },
+        {
+          "key": "C",
+          "text": "काः"
+        },
+        {
+          "key": "D",
+          "text": "कानि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पत्राणि’ नपुंसक बहुवचन है; ‘कानि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900108",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ पाठयन्ति। (अध्यापकाः / पवनः / अहम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पवनः"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "अध्यापकाः"
+        },
+        {
+          "key": "D",
+          "text": "मक्षिके"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘पाठयन्ति’ बहुवचन है; ‘अध्यापकाः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900109",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ कुत्र गच्छथः? (युवाम् / अहम् / पवनः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहम्"
+        },
+        {
+          "key": "B",
+          "text": "पवनः"
+        },
+        {
+          "key": "C",
+          "text": "मक्षिके"
+        },
+        {
+          "key": "D",
+          "text": "युवाम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘गच्छथः’ मध्यम पुरुष द्विवचन है; ‘युवाम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900110",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ वहति। (पवनः / अहम् / पुष्पाणि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पवनः"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "पुष्पाणि"
+        },
+        {
+          "key": "D",
+          "text": "युवाम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘वहति’ एकवचन है; हवा बहती है: ‘पवनः वहति’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900111",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ वदिष्यामि। (अहम् / युवाम् / पवनः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "युवाम्"
+        },
+        {
+          "key": "B",
+          "text": "अहम्"
+        },
+        {
+          "key": "C",
+          "text": "पवनः"
+        },
+        {
+          "key": "D",
+          "text": "मक्षिके"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘वदिष्यामि’ उत्तम पुरुष एकवचन है; ‘अहम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900112",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘त्वम् अत्र अपठः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अत्र"
+        },
+        {
+          "key": "B",
+          "text": "अपठः"
+        },
+        {
+          "key": "C",
+          "text": "त्वम्"
+        },
+        {
+          "key": "D",
+          "text": "पाठः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पढ़ने वाला ‘त्वम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900113",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उद्याने वृक्षाः फलन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उद्याने"
+        },
+        {
+          "key": "B",
+          "text": "फलन्ति"
+        },
+        {
+          "key": "C",
+          "text": "फलम्"
+        },
+        {
+          "key": "D",
+          "text": "वृक्षाः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "फलने वाले ‘वृक्षाः’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900114",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वयं रोटिकां खादामः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वयम्"
+        },
+        {
+          "key": "B",
+          "text": "रोटिकाम्"
+        },
+        {
+          "key": "C",
+          "text": "खादामः"
+        },
+        {
+          "key": "D",
+          "text": "अत्र"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "खाने वाले ‘वयम्’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900115",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पुष्पेषु भ्रमराः अपि उत्पतन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुष्पेषु"
+        },
+        {
+          "key": "B",
+          "text": "अपि"
+        },
+        {
+          "key": "C",
+          "text": "उत्पतन्ति"
+        },
+        {
+          "key": "D",
+          "text": "भ्रमराः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उड़ने वाले ‘भ्रमराः’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900116",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: गजाः चलन्ति – ______ चलन्ति। (एताः / एते / एतानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एताः"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एतानि"
+        },
+        {
+          "key": "D",
+          "text": "एषः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘गजाः’ पुल्लिङ्ग बहुवचन है; ‘एते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900117",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: बालिका विहरति – ______ विहरति। (सा / ते / ताः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ते"
+        },
+        {
+          "key": "B",
+          "text": "ताः"
+        },
+        {
+          "key": "C",
+          "text": "सा"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘बालिका’ स्त्रीलिङ्ग एकवचन है; ‘सा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900118",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वानराः वृक्षात् कूर्दन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वानराः"
+        },
+        {
+          "key": "B",
+          "text": "वृक्षात्"
+        },
+        {
+          "key": "C",
+          "text": "कूर्दन्ति"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कूदने वाले ‘वानराः’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900119",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ते विद्यालयं गमिष्यन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विद्यालयम्"
+        },
+        {
+          "key": "B",
+          "text": "ते"
+        },
+        {
+          "key": "C",
+          "text": "गमिष्यन्ति"
+        },
+        {
+          "key": "D",
+          "text": "अत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जाने वाले ‘ते’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900120",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वृक्षात् पत्राणि पतन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृक्षात्"
+        },
+        {
+          "key": "B",
+          "text": "पत्राणि"
+        },
+        {
+          "key": "C",
+          "text": "पतन्ति"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "गिरने वाले ‘पत्राणि’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900121",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वने सिंहाः गर्जन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वने"
+        },
+        {
+          "key": "B",
+          "text": "गर्जन्ति"
+        },
+        {
+          "key": "C",
+          "text": "सिंहाः"
+        },
+        {
+          "key": "D",
+          "text": "अत्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "गर्जने वाले ‘सिंहाः’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900122",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बालकः सायंकाले क्रीडति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सायंकाले"
+        },
+        {
+          "key": "B",
+          "text": "क्रीडति"
+        },
+        {
+          "key": "C",
+          "text": "तत्र"
+        },
+        {
+          "key": "D",
+          "text": "बालकः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "खेलने वाला ‘बालकः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900123",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित पद के स्थान पर उचित सर्वनाम चुनिए: ‘उपनेत्रम् अस्ति।’ — प्रश्न में (कः / कानि / किम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कः"
+        },
+        {
+          "key": "B",
+          "text": "किम्"
+        },
+        {
+          "key": "C",
+          "text": "कानि"
+        },
+        {
+          "key": "D",
+          "text": "के"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘उपनेत्रम्’ नपुंसकलिङ्ग एकवचन है; प्रश्न में ‘किम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900124",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित पद के स्थान पर उचित सर्वनाम चुनिए: ‘कुक्कुराः उच्चैः बुक्कन्ति।’ — (एते / एषः / एतौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषः"
+        },
+        {
+          "key": "B",
+          "text": "एतौ"
+        },
+        {
+          "key": "C",
+          "text": "एते"
+        },
+        {
+          "key": "D",
+          "text": "एताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘कुक्कुराः’ पुल्लिङ्ग बहुवचन है; ‘एते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900125",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित पद के स्थान पर उचित सर्वनाम चुनिए: ‘लेखिके लेखम् अलिखताम्।’ — (ताः / ते / तानि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ताः"
+        },
+        {
+          "key": "B",
+          "text": "तानि"
+        },
+        {
+          "key": "C",
+          "text": "तौ"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘लेखिके’ स्त्रीलिङ्ग द्विवचन है; ‘ते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900126",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित पद के स्थान पर उचित प्रश्नवाचक चुनिए: ‘रविः विमानयानं चालयति।’ — (कौ / कः / काः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कः"
+        },
+        {
+          "key": "B",
+          "text": "कौ"
+        },
+        {
+          "key": "C",
+          "text": "काः"
+        },
+        {
+          "key": "D",
+          "text": "का"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘रविः’ पुल्लिङ्ग एकवचन है; प्रश्न में ‘कः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900127",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित पद के स्थान पर उचित सर्वनाम चुनिए: ‘गुरवः उपदेशं यच्छन्ति।’ — (एते / एषः / एतत्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषः"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एतत्"
+        },
+        {
+          "key": "D",
+          "text": "एतौ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘गुरवः’ पुल्लिङ्ग बहुवचन है; ‘एते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900128",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित पद के स्थान पर उचित सर्वनाम चुनिए: ‘नर्तकी मञ्चे नृत्यति।’ — (सः / तत् / सा)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "तत्"
+        },
+        {
+          "key": "C",
+          "text": "सा"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘नर्तकी’ स्त्रीलिङ्ग एकवचन है; ‘सा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900129",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘रात्रौ सः न खादति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रात्रौ"
+        },
+        {
+          "key": "B",
+          "text": "न"
+        },
+        {
+          "key": "C",
+          "text": "खादति"
+        },
+        {
+          "key": "D",
+          "text": "सः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘सः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900130",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नगरे पञ्च जनाः निवसन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पञ्च जनाः"
+        },
+        {
+          "key": "B",
+          "text": "नगरे"
+        },
+        {
+          "key": "C",
+          "text": "निवसन्ति"
+        },
+        {
+          "key": "D",
+          "text": "पञ्च"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्रिया करने वाला ‘पञ्च जनाः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900131",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रातः वयम् उद्याने भ्रमामः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रातः"
+        },
+        {
+          "key": "B",
+          "text": "वयम्"
+        },
+        {
+          "key": "C",
+          "text": "उद्याने"
+        },
+        {
+          "key": "D",
+          "text": "भ्रमामः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क्रिया करने वाला ‘वयम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900132",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘एषा बालिका स्वकार्यं करोति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "स्वकार्यम्"
+        },
+        {
+          "key": "B",
+          "text": "करोति"
+        },
+        {
+          "key": "C",
+          "text": "एषा बालिका"
+        },
+        {
+          "key": "D",
+          "text": "स्वकार्यं करोति"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "क्रिया करने वाला ‘एषा बालिका’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900133",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तत्र वृक्षे वानरः कूर्दति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृक्षे"
+        },
+        {
+          "key": "B",
+          "text": "कूर्दति"
+        },
+        {
+          "key": "C",
+          "text": "तत्र"
+        },
+        {
+          "key": "D",
+          "text": "वानरः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘वानरः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900134",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘यूयं किं विचारयथ?’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "यूयम्"
+        },
+        {
+          "key": "B",
+          "text": "किम्"
+        },
+        {
+          "key": "C",
+          "text": "विचारयथ"
+        },
+        {
+          "key": "D",
+          "text": "कथम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्रिया करने वाला ‘यूयम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900135",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अश्वात् नृपः पतति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अश्वात्"
+        },
+        {
+          "key": "B",
+          "text": "पतति"
+        },
+        {
+          "key": "C",
+          "text": "तत्र"
+        },
+        {
+          "key": "D",
+          "text": "नृपः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "गिरने वाला ‘नृपः’ (राजा) कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900136",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सः मृगः शीघ्रं चलति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः मृगः"
+        },
+        {
+          "key": "B",
+          "text": "शीघ्रम्"
+        },
+        {
+          "key": "C",
+          "text": "चलति"
+        },
+        {
+          "key": "D",
+          "text": "मृगम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "चलने वाला ‘सः मृगः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900137",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अन्यत्र त्वम् गच्छसि।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अन्यत्र"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "गच्छसि"
+        },
+        {
+          "key": "D",
+          "text": "अत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जाने वाला ‘त्वम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900138",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आवां भोजनं करिष्यावः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भोजनम्"
+        },
+        {
+          "key": "B",
+          "text": "करिष्यावः"
+        },
+        {
+          "key": "C",
+          "text": "आवाम्"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "करने वाले ‘आवाम्’ कर्ता हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900139",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘घटिका समयं सूचयति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "समयम्"
+        },
+        {
+          "key": "B",
+          "text": "सूचयति"
+        },
+        {
+          "key": "C",
+          "text": "अत्र"
+        },
+        {
+          "key": "D",
+          "text": "घटिका"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘घटिका’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900140",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वने शृगालः निवसति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शृगालः"
+        },
+        {
+          "key": "B",
+          "text": "वने"
+        },
+        {
+          "key": "C",
+          "text": "निवसति"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्रिया करने वाला ‘शृगालः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900141",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अहर्निशं सेवां जनाः कुर्वन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सेवाम्"
+        },
+        {
+          "key": "B",
+          "text": "जनाः"
+        },
+        {
+          "key": "C",
+          "text": "कुर्वन्ति"
+        },
+        {
+          "key": "D",
+          "text": "अहर्निशम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क्रिया करने वाला ‘जनाः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900142",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आकाशे खगाः उत्पतन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकाशे"
+        },
+        {
+          "key": "B",
+          "text": "उत्पतन्ति"
+        },
+        {
+          "key": "C",
+          "text": "खगाः"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "क्रिया करने वाला ‘खगाः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900143",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘एका एव बालिका लिखति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लिखति"
+        },
+        {
+          "key": "B",
+          "text": "एका"
+        },
+        {
+          "key": "C",
+          "text": "एव"
+        },
+        {
+          "key": "D",
+          "text": "एका एव बालिका"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘एका एव बालिका’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900144",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘व्याघ्राः वने उच्चैः गर्जन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "व्याघ्राः"
+        },
+        {
+          "key": "B",
+          "text": "वने"
+        },
+        {
+          "key": "C",
+          "text": "उच्चैः"
+        },
+        {
+          "key": "D",
+          "text": "गर्जन्ति"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्रिया करने वाला ‘व्याघ्राः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900145",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘कङ्कतानि सन्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "कः"
+        },
+        {
+          "key": "B",
+          "text": "कानि"
+        },
+        {
+          "key": "C",
+          "text": "किम्"
+        },
+        {
+          "key": "D",
+          "text": "काः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘कानि’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900146",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘कुक्कुरौ उच्चैः बुक्कतः।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "एषः"
+        },
+        {
+          "key": "C",
+          "text": "एतौ"
+        },
+        {
+          "key": "D",
+          "text": "एताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘एतौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900147",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘सिंहाः वने गर्जन्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "ताः"
+        },
+        {
+          "key": "B",
+          "text": "तानि"
+        },
+        {
+          "key": "C",
+          "text": "तौ"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘ते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900148",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘सीते यानं रचयतः।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "के"
+        },
+        {
+          "key": "B",
+          "text": "कौ"
+        },
+        {
+          "key": "C",
+          "text": "का"
+        },
+        {
+          "key": "D",
+          "text": "काः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘के’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900149",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘कवी काव्यं लिखतः।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "के"
+        },
+        {
+          "key": "B",
+          "text": "कौ"
+        },
+        {
+          "key": "C",
+          "text": "का"
+        },
+        {
+          "key": "D",
+          "text": "काः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘कौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900150",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘साधवः ज्ञानं यच्छन्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "ताः"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘ते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900151",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सर्वदा रमेशः मधुरं गायति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रमेशः"
+        },
+        {
+          "key": "B",
+          "text": "सर्वदा"
+        },
+        {
+          "key": "C",
+          "text": "मधुरम्"
+        },
+        {
+          "key": "D",
+          "text": "गायति"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्रिया करने वाला ‘रमेशः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900152",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘त्वं कुत्र अगच्छः?’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कुत्र"
+        },
+        {
+          "key": "B",
+          "text": "त्वम्"
+        },
+        {
+          "key": "C",
+          "text": "अगच्छः"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क्रिया करने वाला ‘त्वम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900153",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वयम् अपि तत्र खेलामः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपि"
+        },
+        {
+          "key": "B",
+          "text": "तत्र"
+        },
+        {
+          "key": "C",
+          "text": "वयम्"
+        },
+        {
+          "key": "D",
+          "text": "खेलामः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "क्रिया करने वाला ‘वयम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900154",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अधुना छात्रौ लिखतः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अधुना"
+        },
+        {
+          "key": "B",
+          "text": "लिखतः"
+        },
+        {
+          "key": "C",
+          "text": "अत्र"
+        },
+        {
+          "key": "D",
+          "text": "छात्रौ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘छात्रौ’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900155",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: ______ गायिका गायति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "एतत्"
+        },
+        {
+          "key": "B",
+          "text": "तानि"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "सा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘गायिका’ स्त्रीलिङ्ग एकवचन है; ‘सा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900156",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: ______ चटके कूजतः।",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "एतानि"
+        },
+        {
+          "key": "C",
+          "text": "एषः"
+        },
+        {
+          "key": "D",
+          "text": "एषा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘चटके’ स्त्रीलिङ्ग द्विवचन; ‘एते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900157",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: ______ सौचिकाः सीव्यन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषः"
+        },
+        {
+          "key": "B",
+          "text": "एते"
+        },
+        {
+          "key": "C",
+          "text": "एतम्"
+        },
+        {
+          "key": "D",
+          "text": "एताः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘सौचिकाः’ पुल्लिङ्ग बहुवचन; ‘एते’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900158",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: ______ बसयानम् अस्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "सा"
+        },
+        {
+          "key": "C",
+          "text": "एतत्"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘बसयानम्’ नपुंसक एकवचन; ‘एतत्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900159",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित सर्वनाम चुनिए: ______ आम्राणि सन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "ते"
+        },
+        {
+          "key": "B",
+          "text": "ताः"
+        },
+        {
+          "key": "C",
+          "text": "तौ"
+        },
+        {
+          "key": "D",
+          "text": "तानि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘आम्राणि’ नपुंसक बहुवचन; ‘तानि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900160",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ उत्पतति। (खगः / खगौ / खगाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "खगः"
+        },
+        {
+          "key": "B",
+          "text": "खगौ"
+        },
+        {
+          "key": "C",
+          "text": "खगाः"
+        },
+        {
+          "key": "D",
+          "text": "खगम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘उत्पतति’ एकवचन; ‘खगः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900161",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ चलति। (नौका / नौके / नौकाः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "नौके"
+        },
+        {
+          "key": "B",
+          "text": "नौका"
+        },
+        {
+          "key": "C",
+          "text": "नौकाः"
+        },
+        {
+          "key": "D",
+          "text": "नौकाम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘चलति’ एकवचन; ‘नौका’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900162",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ क्रीडिष्यतः। (बालिके / बालिकाः / बालिकाम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालिकाः"
+        },
+        {
+          "key": "B",
+          "text": "बालिकाम्"
+        },
+        {
+          "key": "C",
+          "text": "बालिके"
+        },
+        {
+          "key": "D",
+          "text": "बालिका"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘क्रीडिष्यतः’ द्विवचन; ‘बालिके’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900163",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ लेखिष्यावः। (तत् / आवां / तौ)",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "युवाम्"
+        },
+        {
+          "key": "D",
+          "text": "आवाम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘लेखिष्यावः’ उत्तम पुरुष द्विवचन; ‘आवाम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900164",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित कर्ता चुनिए: ______ वदसि। (युवां / ते / त्वम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "त्वम्"
+        },
+        {
+          "key": "B",
+          "text": "युवाम्"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "अहम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘वदसि’ मध्यम पुरुष एकवचन; ‘त्वम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900165",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अनुजः कुत्र अगच्छत्?’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कुत्र"
+        },
+        {
+          "key": "B",
+          "text": "अगच्छत्"
+        },
+        {
+          "key": "C",
+          "text": "तत्र"
+        },
+        {
+          "key": "D",
+          "text": "अनुजः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘अनुजः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900166",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सरोवरे मत्स्याः तरन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सरोवरे"
+        },
+        {
+          "key": "B",
+          "text": "मत्स्याः"
+        },
+        {
+          "key": "C",
+          "text": "तरन्ति"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क्रिया करने वाला ‘मत्स्याः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900167",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सैनिकाः देशं रक्षन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "देशम्"
+        },
+        {
+          "key": "B",
+          "text": "रक्षन्ति"
+        },
+        {
+          "key": "C",
+          "text": "सैनिकाः"
+        },
+        {
+          "key": "D",
+          "text": "तत्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "क्रिया करने वाला ‘सैनिकाः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900168",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उद्याने मयूरः नृत्यति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उद्याने"
+        },
+        {
+          "key": "B",
+          "text": "नृत्यति"
+        },
+        {
+          "key": "C",
+          "text": "तत्र"
+        },
+        {
+          "key": "D",
+          "text": "मयूरः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘मयूरः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900169",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘मन्दिरं सुन्दरम् अस्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "कः"
+        },
+        {
+          "key": "B",
+          "text": "किम्"
+        },
+        {
+          "key": "C",
+          "text": "कौ"
+        },
+        {
+          "key": "D",
+          "text": "काः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘किम्’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900170",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘कृषकः क्षेत्रं कर्षति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "एषा"
+        },
+        {
+          "key": "B",
+          "text": "एतत्"
+        },
+        {
+          "key": "C",
+          "text": "एषः"
+        },
+        {
+          "key": "D",
+          "text": "एते"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘एषः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900171",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘फलानि पतन्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "ताः"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "तानि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘तानि’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900172",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘घटिके स्तः।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "के"
+        },
+        {
+          "key": "B",
+          "text": "कः"
+        },
+        {
+          "key": "C",
+          "text": "काः"
+        },
+        {
+          "key": "D",
+          "text": "कौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘के’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900173",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘मुनिः कथयति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "एषः"
+        },
+        {
+          "key": "C",
+          "text": "एतौ"
+        },
+        {
+          "key": "D",
+          "text": "एतत्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘एषः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900174",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘गुरवः शिक्षयन्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "ताः"
+        },
+        {
+          "key": "B",
+          "text": "तानि"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘ते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900175",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘शिक्षकौ ज्ञानं यच्छतः।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "ते"
+        },
+        {
+          "key": "D",
+          "text": "ताः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘तौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900176",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘बालिकाः पुष्पहारं रचयन्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "का"
+        },
+        {
+          "key": "B",
+          "text": "के"
+        },
+        {
+          "key": "C",
+          "text": "काः"
+        },
+        {
+          "key": "D",
+          "text": "कौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘काः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900177",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘व्याघ्रौ उच्चैः गर्जतः।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "एते"
+        },
+        {
+          "key": "B",
+          "text": "एषः"
+        },
+        {
+          "key": "C",
+          "text": "एताः"
+        },
+        {
+          "key": "D",
+          "text": "एतौ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘एतौ’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900178",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘पुस्तकानि सन्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "कानि"
+        },
+        {
+          "key": "B",
+          "text": "किम्"
+        },
+        {
+          "key": "C",
+          "text": "काः"
+        },
+        {
+          "key": "D",
+          "text": "के"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘कानि’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900179",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘कृषकाः क्षेत्राणि कर्षन्ति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "ताः"
+        },
+        {
+          "key": "B",
+          "text": "ते"
+        },
+        {
+          "key": "C",
+          "text": "तानि"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘ते’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900180",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रेखांकित (पहले) पद के स्थान पर उचित सर्वनाम/प्रश्नवाचक चुनिए: ‘अश्वः धावति।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "सा"
+        },
+        {
+          "key": "B",
+          "text": "तौ"
+        },
+        {
+          "key": "C",
+          "text": "सः"
+        },
+        {
+          "key": "D",
+          "text": "ते"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पद के लिङ्ग-वचन के अनुसार ‘सः’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900181",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सर्वे बालकाः तत्र परस्परं वार्तालापं कुर्वन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वार्तालापम्"
+        },
+        {
+          "key": "B",
+          "text": "कुर्वन्ति"
+        },
+        {
+          "key": "C",
+          "text": "सर्वे बालकाः"
+        },
+        {
+          "key": "D",
+          "text": "परस्परम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "क्रिया करने वाला ‘सर्वे बालकाः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900182",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ते मुनयः तपस्यां कुर्वन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तपस्याम्"
+        },
+        {
+          "key": "B",
+          "text": "कुर्वन्ति"
+        },
+        {
+          "key": "C",
+          "text": "मुनयः (अकेला)"
+        },
+        {
+          "key": "D",
+          "text": "ते मुनयः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘ते मुनयः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900183",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अद्य वयं देवालयं गमिष्यामः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वयम्"
+        },
+        {
+          "key": "B",
+          "text": "अद्य"
+        },
+        {
+          "key": "C",
+          "text": "देवालयम्"
+        },
+        {
+          "key": "D",
+          "text": "गमिष्यामः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्रिया करने वाला ‘वयम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900184",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘विद्यालये अध्यापकाः अध्यापिकाः च पाठयन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विद्यालये"
+        },
+        {
+          "key": "B",
+          "text": "अध्यापकाः अध्यापिकाः च"
+        },
+        {
+          "key": "C",
+          "text": "पाठयन्ति"
+        },
+        {
+          "key": "D",
+          "text": "च"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क्रिया करने वाला ‘अध्यापकाः अध्यापिकाः च’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900185",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘द्वौ सिंहौ उच्चैः गर्जतः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उच्चैः"
+        },
+        {
+          "key": "B",
+          "text": "गर्जतः"
+        },
+        {
+          "key": "C",
+          "text": "द्वौ सिंहौ"
+        },
+        {
+          "key": "D",
+          "text": "द्वौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "क्रिया करने वाला ‘द्वौ सिंहौ’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900186",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वने मयूराः नृत्यन्ति।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वने"
+        },
+        {
+          "key": "B",
+          "text": "नृत्यन्ति"
+        },
+        {
+          "key": "C",
+          "text": "तत्र"
+        },
+        {
+          "key": "D",
+          "text": "मयूराः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रिया करने वाला ‘मयूराः’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900187",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अधुना त्वं जलं पिबसि।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "त्वम्"
+        },
+        {
+          "key": "B",
+          "text": "अधुना"
+        },
+        {
+          "key": "C",
+          "text": "जलम्"
+        },
+        {
+          "key": "D",
+          "text": "पिबसि"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्रिया करने वाला ‘त्वम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900188",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आवां श्लोकं लिखावः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्लोकम्"
+        },
+        {
+          "key": "B",
+          "text": "आवाम्"
+        },
+        {
+          "key": "C",
+          "text": "लिखावः"
+        },
+        {
+          "key": "D",
+          "text": "अत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क्रिया करने वाला ‘आवाम्’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch19-mcq-900189",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 19,
+      "chapter_title": "सर्वनामशब्दाः",
+      "sub_topic": "कर्ता",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तौ छात्रौ गृहं गमिष्यतः।’ वाक्य में कर्ता कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गृहम्"
+        },
+        {
+          "key": "B",
+          "text": "गमिष्यतः"
+        },
+        {
+          "key": "C",
+          "text": "तौ छात्रौ"
+        },
+        {
+          "key": "D",
+          "text": "तौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "क्रिया करने वाला ‘तौ छात्रौ’ कर्ता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

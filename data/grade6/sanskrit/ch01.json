@@ -5,8 +5,8 @@
     "chapter_no": 1,
     "chapter_title": "वयं वर्णमालां पठामः",
     "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 45,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,1022 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch01-short-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "पुरुष और वचन",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति पुरुषाः सन्ति? ते के?",
+      "correct_answer": "तीन पुरुष हैं: प्रथम पुरुष, मध्यम पुरुष और उत्तम पुरुष।",
+      "explanation": "संस्कृत में तीन पुरुष होते हैं: प्रथम (सः, तौ, ते), मध्यम (त्वम्, युवाम्, यूयम्) और उत्तम (अहम्, आवाम्, वयम्)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "पुरुष और वचन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति वचनानि सन्ति?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दो: एकवचन और बहुवचन"
+        },
+        {
+          "key": "B",
+          "text": "तीन: एकवचन, द्विवचन और बहुवचन"
+        },
+        {
+          "key": "C",
+          "text": "चार: एक, द्वि, त्रि और बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "पाँच: एक, द्वि, त्रि, चतुर् और बहुवचन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "संस्कृत में तीन वचन हैं: एकवचन, द्विवचन और बहुवचन। हिन्दी में केवल दो वचन होते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "उच्चारण-स्थान",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘प’ वर्ण का उच्चारण-स्थान क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कण्ठ"
+        },
+        {
+          "key": "B",
+          "text": "तालु"
+        },
+        {
+          "key": "C",
+          "text": "ओष्ठ"
+        },
+        {
+          "key": "D",
+          "text": "दन्त"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "प, फ, ब, भ, म पवर्ग के वर्ण हैं और उनका उच्चारण-स्थान ओष्ठ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "अनुनासिक वर्ण",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘च’ वर्ग का अनुनासिक वर्ण कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ङ्"
+        },
+        {
+          "key": "B",
+          "text": "ञ्"
+        },
+        {
+          "key": "C",
+          "text": "ण्"
+        },
+        {
+          "key": "D",
+          "text": "न्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "च वर्ग (च, छ, ज, झ, ञ) का पाँचवाँ वर्ण ‘ञ्’ अनुनासिक है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "वर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति वर्गाः सन्ति?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तीन"
+        },
+        {
+          "key": "B",
+          "text": "चार"
+        },
+        {
+          "key": "C",
+          "text": "पाँच"
+        },
+        {
+          "key": "D",
+          "text": "छह"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "स्पर्श व्यञ्जनों के पाँच वर्ग हैं: कवर्ग, चवर्ग, टवर्ग, तवर्ग और पवर्ग।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "उच्चारण-स्थान",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘सारिका’ पद में कौन-सा वर्ण दन्त्य है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "र्"
+        },
+        {
+          "key": "B",
+          "text": "क्"
+        },
+        {
+          "key": "C",
+          "text": "स्"
+        },
+        {
+          "key": "D",
+          "text": "इ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘स्’ का उच्चारण-स्थान दन्त है; इसलिए वह दन्त्य है। र् मूर्धन्य, क् कण्ठ्य और इ तालव्य है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-short-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "व्यञ्जन",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति व्यञ्जनानि सन्ति? तानि व्यञ्जनानि लिखत।",
+      "correct_answer": "संस्कृत में 33 व्यञ्जन हैं: क ख ग घ ङ; च छ ज झ ञ; ट ठ ड ढ ण; त थ द ध न; प फ ब भ म; य र ल व; श ष स ह।",
+      "explanation": "स्पर्श वर्ण 25 + अन्तःस्थ 4 (य, र, ल, व) + ऊष्म 4 (श, ष, स, ह) = 33।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति स्वराः सन्ति?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दस"
+        },
+        {
+          "key": "B",
+          "text": "ग्यारह"
+        },
+        {
+          "key": "C",
+          "text": "तेरह"
+        },
+        {
+          "key": "D",
+          "text": "पन्द्रह"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "संस्कृत के स्वर तेरह हैं: अ आ इ ई उ ऊ ऋ ॠ ऌ ए ऐ ओ औ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-short-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "स्वर",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति स्वराः सन्ति? ते के? लिखत।",
+      "correct_answer": "तेरह स्वर हैं: अ, आ, इ, ई, उ, ऊ, ऋ, ॠ, ऌ, ए, ऐ, ओ, औ।",
+      "explanation": "इनमें अ, इ, उ, ऋ, ऌ ह्रस्व; आ, ई, ऊ, ॠ दीर्घ तथा ए, ऐ, ओ, औ संयुक्त स्वर हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "अनुनासिक वर्ण",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति अनुनासिकवर्णाः सन्ति?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तीन"
+        },
+        {
+          "key": "B",
+          "text": "चार"
+        },
+        {
+          "key": "C",
+          "text": "पाँच"
+        },
+        {
+          "key": "D",
+          "text": "छह"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पाँचों वर्गों का अन्तिम वर्ण अनुनासिक है: ङ्, ञ्, ण्, न्, म्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "अनुनासिक वर्ण",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ङ्’ किस वर्ग का अनुनासिक वर्ण है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कवर्ग"
+        },
+        {
+          "key": "B",
+          "text": "चवर्ग"
+        },
+        {
+          "key": "C",
+          "text": "टवर्ग"
+        },
+        {
+          "key": "D",
+          "text": "तवर्ग"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कवर्ग (क, ख, ग, घ, ङ) का पाँचवाँ वर्ण ‘ङ्’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "अनुनासिक वर्ण",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘प’ वर्ग का अनुनासिक वर्ण कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "म्"
+        },
+        {
+          "key": "B",
+          "text": "न्"
+        },
+        {
+          "key": "C",
+          "text": "ण्"
+        },
+        {
+          "key": "D",
+          "text": "ञ्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पवर्ग (प, फ, ब, भ, म) का अनुनासिक ‘म्’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-short-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "उच्चारण-स्थान",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "निम्नलिखित वर्णों के उच्चारण-स्थान लिखिए: च, ब, ड, त।",
+      "correct_answer": "च – तालु; ब – ओष्ठ; ड – मूर्धा; त – दन्त।",
+      "explanation": "च वर्ग तालव्य, प वर्ग ओष्ठ्य, ट वर्ग मूर्धन्य और त वर्ग दन्त्य है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-short-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "वर्ग",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्यञ्जनवर्णाः केषु वर्गेषु विभक्ताः सन्ति? नामानि लिखत।",
+      "correct_answer": "पाँच वर्गों में: कवर्ग, चवर्ग, टवर्ग, तवर्ग और पवर्ग (इनके अतिरिक्त अन्तःस्थ और ऊष्म वर्ण हैं)।",
+      "explanation": "क-वर्ग, च-वर्ग, ट-वर्ग, त-वर्ग और प-वर्ग स्पर्श व्यञ्जन हैं।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "उच्चारण-स्थान",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "कौन-सा वर्ग कण्ठ्य कहलाता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चवर्ग"
+        },
+        {
+          "key": "B",
+          "text": "कवर्ग"
+        },
+        {
+          "key": "C",
+          "text": "टवर्ग"
+        },
+        {
+          "key": "D",
+          "text": "पवर्ग"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क, ख, ग, घ, ङ का उच्चारण-स्थान कण्ठ है; इसलिए कवर्ग कण्ठ्य है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "उच्चारण-स्थान",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘ट’ वर्ण का उच्चारण-स्थान क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कण्ठ"
+        },
+        {
+          "key": "B",
+          "text": "तालु"
+        },
+        {
+          "key": "C",
+          "text": "मूर्धा"
+        },
+        {
+          "key": "D",
+          "text": "दन्त"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "टवर्ग (ट, ठ, ड, ढ, ण) मूर्धन्य है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-short-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "संयुक्त व्यञ्जन",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "तीन संयुक्त व्यञ्जन लिखिए।",
+      "correct_answer": "क्ष (क्+ष), त्र (त्+र), ज्ञ (ज्+ञ)",
+      "explanation": "दो या अधिक व्यञ्जन मिलकर संयुक्त व्यञ्जन बनाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "संयुक्त व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘ज्ञ’ किन वर्णों से मिलकर बना है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क् + ष"
+        },
+        {
+          "key": "B",
+          "text": "त् + र"
+        },
+        {
+          "key": "C",
+          "text": "श् + र"
+        },
+        {
+          "key": "D",
+          "text": "ज् + ञ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "ज्ञ = ज्+ञ; क्ष = क्+ष; त्र = त्+र; श्र = श्+र।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "संयुक्त व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘क्ष’ किन वर्णों से मिलकर बना है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क् + ष"
+        },
+        {
+          "key": "B",
+          "text": "ज् + ञ"
+        },
+        {
+          "key": "C",
+          "text": "त् + र"
+        },
+        {
+          "key": "D",
+          "text": "क् + स"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्ष = क्+ष।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "वर्ण-भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "संस्कृत में ‘मूल स्वर’ कितने हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तीन"
+        },
+        {
+          "key": "B",
+          "text": "आठ"
+        },
+        {
+          "key": "C",
+          "text": "तेरह"
+        },
+        {
+          "key": "D",
+          "text": "पाँच"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "मूल स्वर (ह्रस्व): अ, इ, उ, ऋ, ऌ — कुल पाँच।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-short-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "वर्ण-भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति मूलस्वराः सन्ति? ते के? लिखत।",
+      "correct_answer": "पाँच मूल स्वर हैं: अ, इ, उ, ऋ, ऌ।",
+      "explanation": "ये ह्रस्व स्वर कहलाते हैं; इन्हें ‘मूल स्वर’ भी कहते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "वर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "कौन-सा वर्ग ओष्ठ्य (ओष्ठ से बोला जाने वाला) है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पवर्ग"
+        },
+        {
+          "key": "B",
+          "text": "कवर्ग"
+        },
+        {
+          "key": "C",
+          "text": "चवर्ग"
+        },
+        {
+          "key": "D",
+          "text": "तवर्ग"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "प, फ, ब, भ, म का उच्चारण-स्थान ओष्ठ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "लिङ्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति लिङ्गानि सन्ति?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दो"
+        },
+        {
+          "key": "B",
+          "text": "तीन"
+        },
+        {
+          "key": "C",
+          "text": "चार"
+        },
+        {
+          "key": "D",
+          "text": "पाँच"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पुल्लिङ्ग, स्त्रीलिङ्ग और नपुंसकलिङ्ग।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-short-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "लिङ्ग",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति लिङ्गानि सन्ति? तानि लिखत।",
+      "correct_answer": "तीन लिङ्ग हैं: पुल्लिङ्ग, स्त्रीलिङ्ग और नपुंसकलिङ्ग।",
+      "explanation": "हिन्दी में दो लिङ्ग होते हैं; संस्कृत में तीन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "उच्चारण-स्थान",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘क’ वर्ण का उच्चारण-स्थान क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तालु"
+        },
+        {
+          "key": "B",
+          "text": "ओष्ठ"
+        },
+        {
+          "key": "C",
+          "text": "कण्ठ"
+        },
+        {
+          "key": "D",
+          "text": "दन्त"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कवर्ग कण्ठ्य है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "व्यञ्जन",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति व्यञ्जनानि सन्ति?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तैंतीस (33)"
+        },
+        {
+          "key": "B",
+          "text": "पच्चीस (25)"
+        },
+        {
+          "key": "C",
+          "text": "इकतीस (31)"
+        },
+        {
+          "key": "D",
+          "text": "पैंतीस (35)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "स्पर्श 25 + अन्तःस्थ 4 + ऊष्म 4 = 33 व्यञ्जन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "अनुनासिक वर्ण",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ट’ वर्ग का अनुनासिक वर्ण कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ङ्"
+        },
+        {
+          "key": "B",
+          "text": "ण्"
+        },
+        {
+          "key": "C",
+          "text": "ञ्"
+        },
+        {
+          "key": "D",
+          "text": "न्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "टवर्ग (ट, ठ, ड, ढ, ण) का अनुनासिक ‘ण्’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "ह्रस्व स्वर",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संस्कृतभाषायां कति ह्रस्व-स्वराः सन्ति?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तीन"
+        },
+        {
+          "key": "B",
+          "text": "चार"
+        },
+        {
+          "key": "C",
+          "text": "पाँच"
+        },
+        {
+          "key": "D",
+          "text": "सात"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "ह्रस्व स्वर: अ, इ, उ, ऋ, ऌ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch01-mcq-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 1,
+      "chapter_title": "वयं वर्णमालां पठामः",
+      "sub_topic": "अनुनासिक वर्ण",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ञ’ किस वर्ग का अनुनासिक वर्ण है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कवर्ग"
+        },
+        {
+          "key": "B",
+          "text": "टवर्ग"
+        },
+        {
+          "key": "C",
+          "text": "तवर्ग"
+        },
+        {
+          "key": "D",
+          "text": "चवर्ग"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "चवर्ग (च, छ, ज, झ, ञ) का पाँचवाँ वर्ण ‘ञ्’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

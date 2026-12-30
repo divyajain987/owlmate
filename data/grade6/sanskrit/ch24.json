@@ -5,8 +5,8 @@
     "chapter_no": 24,
     "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
     "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 55,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,1886 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: गीता ______ गृहम् अगच्छत्।",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रातः"
+        },
+        {
+          "key": "B",
+          "text": "कदा"
+        },
+        {
+          "key": "C",
+          "text": "च"
+        },
+        {
+          "key": "D",
+          "text": "ह्यः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘अगच्छत्’ भूतकाल है; ‘ह्यः’ (कल) अव्यय आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: लतिका, व्योमः राधिका ______ चित्रं रचयन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "च"
+        },
+        {
+          "key": "B",
+          "text": "एकदा"
+        },
+        {
+          "key": "C",
+          "text": "ह्यः"
+        },
+        {
+          "key": "D",
+          "text": "कदा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘च’ (और) शब्दों को जोड़ने वाला अव्यय है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: ______ आदर्शः व्यायामं करोति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "ह्यः"
+        },
+        {
+          "key": "B",
+          "text": "प्रातः"
+        },
+        {
+          "key": "C",
+          "text": "कदा"
+        },
+        {
+          "key": "D",
+          "text": "च"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘प्रातः’ (सुबह) समयवाचक अव्यय है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: त्वं ______ मम कार्यं करिष्यसि?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एकदा"
+        },
+        {
+          "key": "B",
+          "text": "प्रातः"
+        },
+        {
+          "key": "C",
+          "text": "कदा"
+        },
+        {
+          "key": "D",
+          "text": "ह्यः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘कदा’ = कब (प्रश्नवाचक अव्यय)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: ______ एकः नृपः आसीत्।",
+      "options": [
+        {
+          "key": "A",
+          "text": "कदा"
+        },
+        {
+          "key": "B",
+          "text": "ह्यः"
+        },
+        {
+          "key": "C",
+          "text": "च"
+        },
+        {
+          "key": "D",
+          "text": "एकदा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘एकदा’ = एक बार/कभी (कथा का आरम्भ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘ह्यः’ अव्यय का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बीता हुआ कल"
+        },
+        {
+          "key": "B",
+          "text": "आने वाला कल"
+        },
+        {
+          "key": "C",
+          "text": "आज"
+        },
+        {
+          "key": "D",
+          "text": "परसों"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ह्यः = कल (बीता हुआ); श्वः = कल (आने वाला)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कदा’ अव्यय का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कहाँ"
+        },
+        {
+          "key": "B",
+          "text": "कब"
+        },
+        {
+          "key": "C",
+          "text": "क्यों"
+        },
+        {
+          "key": "D",
+          "text": "कैसे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कदा = कब; कुत्र = कहाँ; कथम् = कैसे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘एकदा’ अव्यय का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रतिदिन"
+        },
+        {
+          "key": "B",
+          "text": "कभी नहीं"
+        },
+        {
+          "key": "C",
+          "text": "एक बार"
+        },
+        {
+          "key": "D",
+          "text": "बार-बार"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "एकदा = एक बार, किसी समय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "‘सः तत्र संस्कृतम् अपि पठति।’ — इस वाक्य में अव्यय पद कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सः"
+        },
+        {
+          "key": "B",
+          "text": "पठति"
+        },
+        {
+          "key": "C",
+          "text": "संस्कृतम्"
+        },
+        {
+          "key": "D",
+          "text": "अपि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘अपि’ (भी) अव्यय है; इसके रूप नहीं बदलते।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय अर्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘इतस्ततः’ अव्यय का हिन्दी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऊपर-नीचे"
+        },
+        {
+          "key": "B",
+          "text": "पास-दूर"
+        },
+        {
+          "key": "C",
+          "text": "इधर-उधर"
+        },
+        {
+          "key": "D",
+          "text": "आगे-पीछे"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘इतस्ततः’ = इधर-उधर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय अर्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सद्यः’ अव्यय का हिन्दी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कल"
+        },
+        {
+          "key": "B",
+          "text": "बहुत देर बाद"
+        },
+        {
+          "key": "C",
+          "text": "कभी नहीं"
+        },
+        {
+          "key": "D",
+          "text": "तुरन्त"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘सद्यः’ = तुरन्त।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय अर्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सर्वत्र’ अव्यय का हिन्दी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सब जगह"
+        },
+        {
+          "key": "B",
+          "text": "कहीं नहीं"
+        },
+        {
+          "key": "C",
+          "text": "यहाँ"
+        },
+        {
+          "key": "D",
+          "text": "वहाँ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘सर्वत्र’ = सब जगह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय अर्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘यदा’ अव्यय का हिन्दी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तब"
+        },
+        {
+          "key": "B",
+          "text": "जब"
+        },
+        {
+          "key": "C",
+          "text": "कब"
+        },
+        {
+          "key": "D",
+          "text": "कहाँ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘यदा’ = जब।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: गान्धी महोदयः ______ सत्यम् अवदत्।",
+      "options": [
+        {
+          "key": "A",
+          "text": "एकदा"
+        },
+        {
+          "key": "B",
+          "text": "उच्चैः"
+        },
+        {
+          "key": "C",
+          "text": "इतस्ततः"
+        },
+        {
+          "key": "D",
+          "text": "सदा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘सदा’ = हमेशा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: अजीजः ______ परिभ्रमति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "इतस्ततः"
+        },
+        {
+          "key": "B",
+          "text": "सदा"
+        },
+        {
+          "key": "C",
+          "text": "एकदा"
+        },
+        {
+          "key": "D",
+          "text": "उच्चैः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘इतस्ततः’ = इधर-उधर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: गजाः ______ चलन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "उच्चैः"
+        },
+        {
+          "key": "B",
+          "text": "शनैः शनैः"
+        },
+        {
+          "key": "C",
+          "text": "एकदा"
+        },
+        {
+          "key": "D",
+          "text": "सदा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "हाथी धीरे-धीरे चलते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: बालाः ______ श्लोकं गायन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सदा"
+        },
+        {
+          "key": "B",
+          "text": "एकदा"
+        },
+        {
+          "key": "C",
+          "text": "उच्चैः"
+        },
+        {
+          "key": "D",
+          "text": "इतस्ततः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘उच्चैः’ = ऊँचे स्वर से।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: स्वामी ______ पेटिकाम् उद्घाटयति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सायम्"
+        },
+        {
+          "key": "B",
+          "text": "सर्वत्र"
+        },
+        {
+          "key": "C",
+          "text": "शनैः शनैः"
+        },
+        {
+          "key": "D",
+          "text": "कदा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘शनैः शनैः’ = धीरे-धीरे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: अहं ______ क्रीडामि।",
+      "options": [
+        {
+          "key": "A",
+          "text": "शनैः शनैः"
+        },
+        {
+          "key": "B",
+          "text": "सर्वत्र"
+        },
+        {
+          "key": "C",
+          "text": "तथा"
+        },
+        {
+          "key": "D",
+          "text": "सायम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘सायम्’ = शाम को।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: सूर्यप्रकाशः ______ अस्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सर्वत्र"
+        },
+        {
+          "key": "B",
+          "text": "सायम्"
+        },
+        {
+          "key": "C",
+          "text": "कदा"
+        },
+        {
+          "key": "D",
+          "text": "तथा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘सर्वत्र’ = सब जगह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: त्वं विद्यालयं ______ गच्छसि?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सायम्"
+        },
+        {
+          "key": "B",
+          "text": "कदा"
+        },
+        {
+          "key": "C",
+          "text": "तथा"
+        },
+        {
+          "key": "D",
+          "text": "सर्वत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘कदा’ = कब।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900022",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: रमेशः ______ सुरेशः श्लोकं गायतः।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सायम्"
+        },
+        {
+          "key": "B",
+          "text": "कदा"
+        },
+        {
+          "key": "C",
+          "text": "तथा"
+        },
+        {
+          "key": "D",
+          "text": "शनैः शनैः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘तथा’ = और/तथा (दो नामों को जोड़ता है)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900023",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: सेवकाः ______ वृद्धानां सेवां कुर्वन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "उपरि"
+        },
+        {
+          "key": "B",
+          "text": "सर्वत्र"
+        },
+        {
+          "key": "C",
+          "text": "सह"
+        },
+        {
+          "key": "D",
+          "text": "अहर्निशम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘अहर्निशम्’ = दिन-रात।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900024",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: ईश्वरः तु ______ अस्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सर्वत्र"
+        },
+        {
+          "key": "B",
+          "text": "उपरि"
+        },
+        {
+          "key": "C",
+          "text": "सह"
+        },
+        {
+          "key": "D",
+          "text": "च"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘सर्वत्र’ = सब जगह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900025",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: वृक्षस्य ______ खगः वसति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सह"
+        },
+        {
+          "key": "B",
+          "text": "उपरि"
+        },
+        {
+          "key": "C",
+          "text": "च"
+        },
+        {
+          "key": "D",
+          "text": "अहर्निशम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘उपरि’ = ऊपर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900026",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: छात्राः शिक्षकैः ______ खेलन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "उपरि"
+        },
+        {
+          "key": "B",
+          "text": "च"
+        },
+        {
+          "key": "C",
+          "text": "सह"
+        },
+        {
+          "key": "D",
+          "text": "सर्वत्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘सह’ = साथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900027",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: अजीजः सरलः परिश्रमी ______ आसीत्।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सह"
+        },
+        {
+          "key": "B",
+          "text": "उपरि"
+        },
+        {
+          "key": "C",
+          "text": "सर्वत्र"
+        },
+        {
+          "key": "D",
+          "text": "च"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘च’ = और। (संस्कृत व्याकरण)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900028",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उपरि’ अव्यय का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऊपर"
+        },
+        {
+          "key": "B",
+          "text": "नीचे"
+        },
+        {
+          "key": "C",
+          "text": "पास"
+        },
+        {
+          "key": "D",
+          "text": "दूर"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "उपरि = ऊपर; अधः = नीचे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900029",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सह’ अव्यय का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिना"
+        },
+        {
+          "key": "B",
+          "text": "साथ"
+        },
+        {
+          "key": "C",
+          "text": "पहले"
+        },
+        {
+          "key": "D",
+          "text": "बाद में"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सह = साथ (तृतीया विभक्ति के साथ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900030",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: रमेशः मित्रेण ______ गच्छति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "अद्य"
+        },
+        {
+          "key": "B",
+          "text": "सह"
+        },
+        {
+          "key": "C",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "D",
+          "text": "कुत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘सह’ = साथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900031",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: ______ सोमवासरः अस्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सह"
+        },
+        {
+          "key": "B",
+          "text": "प्रातः"
+        },
+        {
+          "key": "C",
+          "text": "अद्य"
+        },
+        {
+          "key": "D",
+          "text": "कुत्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘अद्य’ = आज।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900032",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: त्वम् ______ गच्छसि?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अद्य"
+        },
+        {
+          "key": "B",
+          "text": "सह"
+        },
+        {
+          "key": "C",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "D",
+          "text": "कुत्र"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘कुत्र’ = कहाँ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900033",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: बालकाः ______ तिष्ठन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "B",
+          "text": "अद्य"
+        },
+        {
+          "key": "C",
+          "text": "प्रातः"
+        },
+        {
+          "key": "D",
+          "text": "कुत्र"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘तूष्णीम्’ = चुपचाप।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900034",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: ______ सूर्योदयः भवति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "अद्य"
+        },
+        {
+          "key": "B",
+          "text": "प्रातः"
+        },
+        {
+          "key": "C",
+          "text": "सह"
+        },
+        {
+          "key": "D",
+          "text": "कुत्र"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘प्रातः’ = सुबह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900035",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘तूष्णीम्’ अव्यय का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जोर से"
+        },
+        {
+          "key": "B",
+          "text": "जल्दी"
+        },
+        {
+          "key": "C",
+          "text": "चुपचाप"
+        },
+        {
+          "key": "D",
+          "text": "साथ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "तूष्णीम् = मौन/चुपचाप।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900036",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: ते गजाः ______ चलन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्वः"
+        },
+        {
+          "key": "B",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "C",
+          "text": "उच्चैः"
+        },
+        {
+          "key": "D",
+          "text": "मन्दं मन्दम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘मन्दं मन्दम्’ = धीरे-धीरे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900037",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: परीक्षाकाले छात्राः ______ एव उपविशन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "B",
+          "text": "श्वः"
+        },
+        {
+          "key": "C",
+          "text": "उच्चैः"
+        },
+        {
+          "key": "D",
+          "text": "सर्वदा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "परीक्षा में छात्र चुपचाप बैठते हैं: ‘तूष्णीम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900038",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: सारिका ______ सत्यं वदति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्वः"
+        },
+        {
+          "key": "B",
+          "text": "सर्वदा"
+        },
+        {
+          "key": "C",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "D",
+          "text": "मन्दं मन्दम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘सर्वदा’ = हमेशा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900039",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: ______ वयं संस्कृतं पठिष्यामः।",
+      "options": [
+        {
+          "key": "A",
+          "text": "सर्वदा"
+        },
+        {
+          "key": "B",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "C",
+          "text": "श्वः"
+        },
+        {
+          "key": "D",
+          "text": "उच्चैः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘पठिष्यामः’ (भविष्य) के साथ ‘श्वः’ (आने वाला कल)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900040",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: रात्रौ कुक्कुराः ______ बुक्कन्ति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "B",
+          "text": "श्वः"
+        },
+        {
+          "key": "C",
+          "text": "मन्दं मन्दम्"
+        },
+        {
+          "key": "D",
+          "text": "उच्चैः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘उच्चैः’ = ऊँचे स्वर से।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900041",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: सः छात्रः ______ विद्यालयम् अगच्छत्।",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपि"
+        },
+        {
+          "key": "B",
+          "text": "श्वः"
+        },
+        {
+          "key": "C",
+          "text": "तूष्णीम्"
+        },
+        {
+          "key": "D",
+          "text": "सर्वदा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘अपि’ = भी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900042",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: श्यामः पठति, अहम् ______ पठामि।",
+      "options": [
+        {
+          "key": "A",
+          "text": "परश्वः"
+        },
+        {
+          "key": "B",
+          "text": "कदा"
+        },
+        {
+          "key": "C",
+          "text": "तथा"
+        },
+        {
+          "key": "D",
+          "text": "अपि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘अपि’ = भी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900043",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: ______ रविवासरः भविष्यति।",
+      "options": [
+        {
+          "key": "A",
+          "text": "परश्वः"
+        },
+        {
+          "key": "B",
+          "text": "अपि"
+        },
+        {
+          "key": "C",
+          "text": "तथा"
+        },
+        {
+          "key": "D",
+          "text": "सर्वत्र"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘परश्वः’ = परसों।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900044",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: युवां ______ उद्यानं गच्छथः?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपि"
+        },
+        {
+          "key": "B",
+          "text": "कदा"
+        },
+        {
+          "key": "C",
+          "text": "तथा"
+        },
+        {
+          "key": "D",
+          "text": "परश्वः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘कदा’ = कब।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900045",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अव्यय चुनिए: यथा अहं कथयामि ______ कुरुत।",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपि"
+        },
+        {
+          "key": "B",
+          "text": "कदा"
+        },
+        {
+          "key": "C",
+          "text": "तथा"
+        },
+        {
+          "key": "D",
+          "text": "सर्वत्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘यथा … तथा’ = जैसा … वैसा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900046",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘परश्वः’ अव्यय का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "परसों"
+        },
+        {
+          "key": "B",
+          "text": "कल"
+        },
+        {
+          "key": "C",
+          "text": "आज"
+        },
+        {
+          "key": "D",
+          "text": "अब"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "परश्वः = परसों (आने वाले कल के बाद)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch24-mcq-900047",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 24,
+      "chapter_title": "अव्ययानि और प्रश्नवाचकशब्दाः",
+      "sub_topic": "अव्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘तथा’ अव्यय का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कहाँ"
+        },
+        {
+          "key": "B",
+          "text": "और/वैसे"
+        },
+        {
+          "key": "C",
+          "text": "कब"
+        },
+        {
+          "key": "D",
+          "text": "नहीं"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "तथा = और; ‘यथा … तथा’ = जैसा … वैसा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

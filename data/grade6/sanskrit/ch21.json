@@ -5,8 +5,8 @@
     "chapter_no": 21,
     "chapter_title": "विभक्तयः",
     "textbook": "Grade 6 Sanskrit grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 158,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,5142 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘देव’ शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "देवाः"
+        },
+        {
+          "key": "B",
+          "text": "देवौ"
+        },
+        {
+          "key": "C",
+          "text": "देवः"
+        },
+        {
+          "key": "D",
+          "text": "देवान्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "देव (पुल्लिङ्ग): देवः, देवौ, देवाः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘देव’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "देवम्"
+        },
+        {
+          "key": "B",
+          "text": "देवेन"
+        },
+        {
+          "key": "C",
+          "text": "देवाय"
+        },
+        {
+          "key": "D",
+          "text": "देवात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "देव: तृतीया – देवेन, देवाभ्याम्, देवैः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘देव’ शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "देवेन"
+        },
+        {
+          "key": "B",
+          "text": "देवौ"
+        },
+        {
+          "key": "C",
+          "text": "देवम्"
+        },
+        {
+          "key": "D",
+          "text": "देवस्य"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "देव: द्वितीया – देवम्, देवौ, देवान्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बालिका’ शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालिके"
+        },
+        {
+          "key": "B",
+          "text": "बालिकाः"
+        },
+        {
+          "key": "C",
+          "text": "बालिकाम्"
+        },
+        {
+          "key": "D",
+          "text": "बालिकौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बालिका (आकारान्त स्त्रीलिङ्ग): बालिका, बालिके, बालिकाः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बालिका’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालिकया"
+        },
+        {
+          "key": "B",
+          "text": "बालिकायै"
+        },
+        {
+          "key": "C",
+          "text": "बालिकायाः"
+        },
+        {
+          "key": "D",
+          "text": "बालिकाम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बालिका: तृतीया – बालिकया, बालिकाभ्याम्, बालिकाभिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘देव’ शब्द के रूप (सातों विभक्तियों में) लिखिए।",
+      "correct_answer": "प्रथमा: देवः, देवौ, देवाः; द्वितीया: देवम्, देवौ, देवान्; तृतीया: देवेन, देवाभ्याम्, देवैः; चतुर्थी: देवाय, देवाभ्याम्, देवेभ्यः; पञ्चमी: देवात्, देवाभ्याम्, देवेभ्यः; षष्ठी: देवस्य, देवयोः, देवानाम्; सप्तमी: देवे, देवयोः, देवेषु; सम्बोधन: हे देव!, हे देवौ!, हे देवाः!",
+      "explanation": "प्रत्येक विभक्ति में तीन वचन; कुल सात विभक्तियाँ और सम्बोधन।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘बालिका’ शब्द के रूप (सातों विभक्तियों में) लिखिए।",
+      "correct_answer": "प्रथमा: बालिका, बालिके, बालिकाः; द्वितीया: बालिकाम्, बालिके, बालिकाः; तृतीया: बालिकया, बालिकाभ्याम्, बालिकाभिः; चतुर्थी: बालिकायै, बालिकाभ्याम्, बालिकाभ्यः; पञ्चमी: बालिकायाः, बालिकाभ्याम्, बालिकाभ्यः; षष्ठी: बालिकायाः, बालिकयोः, बालिकानाम्; सप्तमी: बालिकायाम्, बालिकयोः, बालिकासु; सम्बोधन: हे बालिके!, हे बालिके!, हे बालिकाः!",
+      "explanation": "आकारान्त स्त्रीलिङ्ग शब्दों के रूप ‘लता’ के समान चलते हैं।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3981",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘मूषक’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: मूषकः, मूषकौ, मूषकाः; द्वितीया: मूषकम्, मूषकौ, मूषकान्; तृतीया: मूषकेन, मूषकाभ्याम्, मूषकैः; चतुर्थी: मूषकाय, मूषकाभ्याम्, मूषकेभ्यः; पञ्चमी: मूषकात्, मूषकाभ्याम्, मूषकेभ्यः; षष्ठी: मूषकस्य, मूषकयोः, मूषकानाम्; सप्तमी: मूषके, मूषकयोः, मूषकेषु; सम्बोधन: हे मूषक!, हे मूषकौ!, हे मूषकाः!",
+      "explanation": "‘देव’ शब्द की तरह चलता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘सूचिका’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: सूचिका, सूचिके, सूचिकाः; द्वितीया: सूचिकाम्, सूचिके, सूचिकाः; तृतीया: सूचिकया, सूचिकाभ्याम्, सूचिकाभिः; चतुर्थी: सूचिकायै, सूचिकाभ्याम्, सूचिकाभ्यः; पञ्चमी: सूचिकायाः, सूचिकाभ्याम्, सूचिकाभ्यः; षष्ठी: सूचिकायाः, सूचिकयोः, सूचिकानाम्; सप्तमी: सूचिकायाम्, सूचिकयोः, सूचिकासु; सम्बोधन: हे सूचिके!, हे सूचिके!, हे सूचिकाः!",
+      "explanation": "‘लता’ या ‘बालिका’ की तरह चलता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त नपुंसकलिङ्ग ‘कमल’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: कमलम्, कमले, कमलानि; द्वितीया: कमलम्, कमले, कमलानि; तृतीया: कमलेन, कमलाभ्याम्, कमलैः; चतुर्थी: कमलाय, कमलाभ्याम्, कमलेभ्यः; पञ्चमी: कमलात्, कमलाभ्याम्, कमलेभ्यः; षष्ठी: कमलस्य, कमलयोः, कमलानाम्; सप्तमी: कमले, कमलयोः, कमलेषु; सम्बोधन: हे कमल!, हे कमले!, हे कमलानि!",
+      "explanation": "नपुंसकलिङ्ग में प्रथमा और द्वितीया के रूप समान होते हैं।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘लेखिका’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: लेखिका, लेखिके, लेखिकाः; द्वितीया: लेखिकाम्, लेखिके, लेखिकाः; तृतीया: लेखिकया, लेखिकाभ्याम्, लेखिकाभिः; चतुर्थी: लेखिकायै, लेखिकाभ्याम्, लेखिकाभ्यः; पञ्चमी: लेखिकायाः, लेखिकाभ्याम्, लेखिकाभ्यः; षष्ठी: लेखिकायाः, लेखिकयोः, लेखिकानाम्; सप्तमी: लेखिकायाम्, लेखिकयोः, लेखिकासु; सम्बोधन: हे लेखिके!, हे लेखिके!, हे लेखिकाः!",
+      "explanation": "‘बालिका’ की तरह चलता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कमल’ (नपुंसकलिङ्ग) शब्द का प्रथमा बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कमलाः"
+        },
+        {
+          "key": "B",
+          "text": "कमले"
+        },
+        {
+          "key": "C",
+          "text": "कमलानि"
+        },
+        {
+          "key": "D",
+          "text": "कमलम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "नपुंसकलिङ्ग: कमलम्, कमले, कमलानि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कमल’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कमलाय"
+        },
+        {
+          "key": "B",
+          "text": "कमलात्"
+        },
+        {
+          "key": "C",
+          "text": "कमलैः"
+        },
+        {
+          "key": "D",
+          "text": "कमलेन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कमल (तृतीया): कमलेन, कमलाभ्याम्, कमलैः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘लेखिका’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लेखिकया"
+        },
+        {
+          "key": "B",
+          "text": "लेखिकायाः"
+        },
+        {
+          "key": "C",
+          "text": "लेखिकाम्"
+        },
+        {
+          "key": "D",
+          "text": "लेखिकायै"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "लेखिका (तृतीया): लेखिकया, लेखिकाभ्याम्, लेखिकाभिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मूषक’ शब्द का प्रथमा द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मूषकाः"
+        },
+        {
+          "key": "B",
+          "text": "मूषकौ"
+        },
+        {
+          "key": "C",
+          "text": "मूषकम्"
+        },
+        {
+          "key": "D",
+          "text": "मूषके"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "मूषकः, मूषकौ, मूषकाः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3988",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त नपुंसकलिङ्ग ‘फल’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: फलम्, फले, फलानि; द्वितीया: फलम्, फले, फलानि; तृतीया: फलेन, फलाभ्याम्, फलैः; चतुर्थी: फलाय, फलाभ्याम्, फलेभ्यः; पञ्चमी: फलात्, फलाभ्याम्, फलेभ्यः; षष्ठी: फलस्य, फलयोः, फलानाम्; सप्तमी: फले, फलयोः, फलेषु; सम्बोधन: हे फल!, हे फले!, हे फलानि!",
+      "explanation": "नपुंसकलिङ्ग ‘कमल’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘लता’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: लता, लते, लताः; द्वितीया: लताम्, लते, लताः; तृतीया: लतया, लताभ्याम्, लताभिः; चतुर्थी: लतायै, लताभ्याम्, लताभ्यः; पञ्चमी: लतायाः, लताभ्याम्, लताभ्यः; षष्ठी: लतायाः, लतयोः, लतानाम्; सप्तमी: लतायाम्, लतयोः, लतासु; सम्बोधन: हे लते!, हे लते!, हे लताः!",
+      "explanation": "आकारान्त स्त्रीलिङ्ग का आदर्श रूप ‘लता’ है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘छात्रा’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: छात्रा, छात्रे, छात्राः; द्वितीया: छात्राम्, छात्रे, छात्राः; तृतीया: छात्रया, छात्राभ्याम्, छात्राभिः; चतुर्थी: छात्रायै, छात्राभ्याम्, छात्राभ्यः; पञ्चमी: छात्रायाः, छात्राभ्याम्, छात्राभ्यः; षष्ठी: छात्रायाः, छात्रयोः, छात्राणाम्; सप्तमी: छात्रायाम्, छात्रयोः, छात्रासु; सम्बोधन: हे छात्रे!, हे छात्रे!, हे छात्राः!",
+      "explanation": "‘छात्रा’ में षष्ठी बहुवचन ‘छात्राणाम्’ होता है, क्योंकि र् के बाद ‘न’ का ‘ण’ हो जाता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘मानव’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: मानवः, मानवौ, मानवाः; द्वितीया: मानवम्, मानवौ, मानवान्; तृतीया: मानवेन, मानवाभ्याम्, मानवैः; चतुर्थी: मानवाय, मानवाभ्याम्, मानवेभ्यः; पञ्चमी: मानवात्, मानवाभ्याम्, मानवेभ्यः; षष्ठी: मानवस्य, मानवयोः, मानवानाम्; सप्तमी: मानवे, मानवयोः, मानवेषु; सम्बोधन: हे मानव!, हे मानवौ!, हे मानवाः!",
+      "explanation": "‘देव’ शब्द के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘छात्रा’ शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "छात्रानाम्"
+        },
+        {
+          "key": "B",
+          "text": "छात्राणाम्"
+        },
+        {
+          "key": "C",
+          "text": "छात्राभ्यः"
+        },
+        {
+          "key": "D",
+          "text": "छात्रासु"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘र’ के बाद ‘न’ का ‘ण’ हो जाता है: छात्राणाम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मानव’ शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मानवेन"
+        },
+        {
+          "key": "B",
+          "text": "मानवेभ्यः"
+        },
+        {
+          "key": "C",
+          "text": "मानवैः"
+        },
+        {
+          "key": "D",
+          "text": "मानवेषु"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "मानव (तृतीया): मानवेन, मानवाभ्याम्, मानवैः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "‘अनुजेन’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वितीया, एकवचन"
+        },
+        {
+          "key": "B",
+          "text": "तृतीया, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "षष्ठी, एकवचन"
+        },
+        {
+          "key": "D",
+          "text": "तृतीया, बहुवचन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अनुज: तृतीया – अनुजेन, अनुजाभ्याम्, अनुजैः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "‘महिलानाम्’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चतुर्थी, बहुवचन"
+        },
+        {
+          "key": "B",
+          "text": "षष्ठी, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "षष्ठी, बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "सप्तमी, बहुवचन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "महिला: षष्ठी – महिलायाः, महिलयोः, महिलानाम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘राकेश’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: राकेशः, राकेशौ, राकेशाः; द्वितीया: राकेशम्, राकेशौ, राकेशान्; तृतीया: राकेशेन, राकेशाभ्याम्, राकेशैः; चतुर्थी: राकेशाय, राकेशाभ्याम्, राकेशेभ्यः; पञ्चमी: राकेशात्, राकेशाभ्याम्, राकेशेभ्यः; षष्ठी: राकेशस्य, राकेशयोः, राकेशानाम्; सप्तमी: राकेशे, राकेशयोः, राकेशेषु; सम्बोधन: हे राकेश!, हे राकेशौ!, हे राकेशाः!",
+      "explanation": "‘देव’ की तरह चलता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘उमा’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: उमा, उमे, उमाः; द्वितीया: उमाम्, उमे, उमाः; तृतीया: उमया, उमाभ्याम्, उमाभिः; चतुर्थी: उमायै, उमाभ्याम्, उमाभ्यः; पञ्चमी: उमायाः, उमाभ्याम्, उमाभ्यः; षष्ठी: उमायाः, उमयोः, उमानाम्; सप्तमी: उमायाम्, उमयोः, उमासु; सम्बोधन: हे उमे!, हे उमे!, हे उमाः!",
+      "explanation": "‘लता’ की तरह चलता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘फल’ (नपुंसकलिङ्ग) शब्द के द्वितीया और तृतीया विभक्ति के रूप लिखिए।",
+      "correct_answer": "द्वितीया: फलम्, फले, फलानि; तृतीया: फलेन, फलाभ्याम्, फलैः।",
+      "explanation": "नपुंसकलिङ्ग में प्रथमा और द्वितीया समान होती हैं।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘लता’ शब्द के चतुर्थी और पञ्चमी विभक्ति के रूप लिखिए।",
+      "correct_answer": "चतुर्थी: लतायै, लताभ्याम्, लताभ्यः; पञ्चमी: लतायाः, लताभ्याम्, लताभ्यः।",
+      "explanation": "आकारान्त स्त्रीलिङ्ग का आदर्श रूप ‘लता’।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘मुकेश’ शब्द के षष्ठी और सप्तमी विभक्ति के रूप लिखिए।",
+      "correct_answer": "षष्ठी: मुकेशस्य, मुकेशयोः, मुकेशानाम्; सप्तमी: मुकेशे, मुकेशयोः, मुकेशेषु।",
+      "explanation": "अकारान्त पुल्लिङ्ग ‘देव’ की तरह।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘बालिका’ शब्द के सप्तमी और सम्बोधन विभक्ति के रूप लिखिए।",
+      "correct_answer": "सप्तमी: बालिकायाम्, बालिकयोः, बालिकासु; सम्बोधन: हे बालिके!, हे बालिके!, हे बालिकाः!",
+      "explanation": "आकारान्त स्त्रीलिङ्ग ‘लता’ की तरह।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘लता’ शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लतायै"
+        },
+        {
+          "key": "B",
+          "text": "लतायाः"
+        },
+        {
+          "key": "C",
+          "text": "लताम्"
+        },
+        {
+          "key": "D",
+          "text": "लतया"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "लता (चतुर्थी): लतायै, लताभ्याम्, लताभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बालिका’ शब्द का सम्बोधन एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हे बालिका!"
+        },
+        {
+          "key": "B",
+          "text": "हे बालिके!"
+        },
+        {
+          "key": "C",
+          "text": "हे बालिकाः!"
+        },
+        {
+          "key": "D",
+          "text": "हे बालिकाम्!"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सम्बोधन: हे बालिके!, हे बालिके!, हे बालिकाः!",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मुकेश’ शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मुकेशेन"
+        },
+        {
+          "key": "B",
+          "text": "मुकेशस्य"
+        },
+        {
+          "key": "C",
+          "text": "मुकेशे"
+        },
+        {
+          "key": "D",
+          "text": "मुकेशात्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "मुकेश (सप्तमी): मुकेशे, मुकेशयोः, मुकेशेषु।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘वानर’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: वानरः, वानरौ, वानराः; द्वितीया: वानरम्, वानरौ, वानरान्; तृतीया: वानरेण, वानराभ्याम्, वानरैः; चतुर्थी: वानराय, वानराभ्याम्, वानरेभ्यः; पञ्चमी: वानरात्, वानराभ्याम्, वानरेभ्यः; षष्ठी: वानरस्य, वानरयोः, वानराणाम्; सप्तमी: वानरे, वानरयोः, वानरेषु; सम्बोधन: हे वानर!, हे वानरौ!, हे वानराः!",
+      "explanation": "र् के बाद ‘न’ का ‘ण’ हो जाता है: वानरेण, वानराणाम्।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त नपुंसकलिङ्ग ‘पुस्तक’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: पुस्तकम्, पुस्तके, पुस्तकानि; द्वितीया: पुस्तकम्, पुस्तके, पुस्तकानि; तृतीया: पुस्तकेन, पुस्तकाभ्याम्, पुस्तकैः; चतुर्थी: पुस्तकाय, पुस्तकाभ्याम्, पुस्तकेभ्यः; पञ्चमी: पुस्तकात्, पुस्तकाभ्याम्, पुस्तकेभ्यः; षष्ठी: पुस्तकस्य, पुस्तकयोः, पुस्तकानाम्; सप्तमी: पुस्तके, पुस्तकयोः, पुस्तकेषु; सम्बोधन: हे पुस्तक!, हे पुस्तके!, हे पुस्तकानि!",
+      "explanation": "नपुंसकलिङ्ग में प्रथमा और द्वितीया समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘कलिका’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: कलिका, कलिके, कलिकाः; द्वितीया: कलिकाम्, कलिके, कलिकाः; तृतीया: कलिकया, कलिकाभ्याम्, कलिकाभिः; चतुर्थी: कलिकायै, कलिकाभ्याम्, कलिकाभ्यः; पञ्चमी: कलिकायाः, कलिकाभ्याम्, कलिकाभ्यः; षष्ठी: कलिकायाः, कलिकयोः, कलिकानाम्; सप्तमी: कलिकायाम्, कलिकयोः, कलिकासु; सम्बोधन: हे कलिके!, हे कलिके!, हे कलिकाः!",
+      "explanation": "‘लता’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘माला’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: माला, माले, मालाः; द्वितीया: मालाम्, माले, मालाः; तृतीया: मालया, मालाभ्याम्, मालाभिः; चतुर्थी: मालायै, मालाभ्याम्, मालाभ्यः; पञ्चमी: मालायाः, मालाभ्याम्, मालाभ्यः; षष्ठी: मालायाः, मालयोः, मालानाम्; सप्तमी: मालायाम्, मालयोः, मालासु; सम्बोधन: हे माले!, हे माले!, हे मालाः!",
+      "explanation": "‘लता’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘वानर’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वानरेण"
+        },
+        {
+          "key": "B",
+          "text": "वानरेन"
+        },
+        {
+          "key": "C",
+          "text": "वानराय"
+        },
+        {
+          "key": "D",
+          "text": "वानरैः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "र् के बाद ‘न’ का ‘ण’ होता है: वानरेण।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘वानर’ शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वानरानाम्"
+        },
+        {
+          "key": "B",
+          "text": "वानराणाम्"
+        },
+        {
+          "key": "C",
+          "text": "वानरेषु"
+        },
+        {
+          "key": "D",
+          "text": "वानरेभ्यः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "वानर (षष्ठी): वानरस्य, वानरयोः, वानराणाम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पुस्तक’ शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुस्तकाः"
+        },
+        {
+          "key": "B",
+          "text": "पुस्तके"
+        },
+        {
+          "key": "C",
+          "text": "पुस्तकानि"
+        },
+        {
+          "key": "D",
+          "text": "पुस्तकम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "नपुंसकलिङ्ग: पुस्तकम्, पुस्तके, पुस्तकानि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘माला’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मालायै"
+        },
+        {
+          "key": "B",
+          "text": "मालायाः"
+        },
+        {
+          "key": "C",
+          "text": "मालाम्"
+        },
+        {
+          "key": "D",
+          "text": "मालया"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "माला (तृतीया): मालया, मालाभ्याम्, मालाभिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘छात्र’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: छात्रः, छात्रौ, छात्राः; द्वितीया: छात्रम्, छात्रौ, छात्रान्; तृतीया: छात्रेण, छात्राभ्याम्, छात्रैः; चतुर्थी: छात्राय, छात्राभ्याम्, छात्रेभ्यः; पञ्चमी: छात्रात्, छात्राभ्याम्, छात्रेभ्यः; षष्ठी: छात्रस्य, छात्रयोः, छात्राणाम्; सप्तमी: छात्रे, छात्रयोः, छात्रेषु; सम्बोधन: हे छात्र!, हे छात्रौ!, हे छात्राः!",
+      "explanation": "‘र’ के बाद ‘न’ का ‘ण’ हो जाता है: छात्रेण, छात्राणाम्।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900022",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘शिक्षिका’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: शिक्षिका, शिक्षिके, शिक्षिकाः; द्वितीया: शिक्षिकाम्, शिक्षिके, शिक्षिकाः; तृतीया: शिक्षिकया, शिक्षिकाभ्याम्, शिक्षिकाभिः; चतुर्थी: शिक्षिकायै, शिक्षिकाभ्याम्, शिक्षिकाभ्यः; पञ्चमी: शिक्षिकायाः, शिक्षिकाभ्याम्, शिक्षिकाभ्यः; षष्ठी: शिक्षिकायाः, शिक्षिकयोः, शिक्षिकानाम्; सप्तमी: शिक्षिकायाम्, शिक्षिकयोः, शिक्षिकासु; सम्बोधन: हे शिक्षिके!, हे शिक्षिके!, हे शिक्षिकाः!",
+      "explanation": "‘लता’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900023",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "इकारान्त पुल्लिङ्ग ‘कवि’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: कविः, कवी, कवयः; द्वितीया: कविम्, कवी, कवीन्; तृतीया: कविना, कविभ्याम्, कविभिः; चतुर्थी: कवये, कविभ्याम्, कविभ्यः; पञ्चमी: कवेः, कविभ्याम्, कविभ्यः; षष्ठी: कवेः, कव्योः, कवीनाम्; सप्तमी: कवौ, कव्योः, कविषु; सम्बोधन: हे कवे!, हे कवी!, हे कवयः!",
+      "explanation": "इकारान्त पुल्लिङ्ग शब्द ‘हरि’ के समान चलता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900024",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘गीता’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: गीता, गीते, गीताः; द्वितीया: गीताम्, गीते, गीताः; तृतीया: गीतया, गीताभ्याम्, गीताभिः; चतुर्थी: गीतायै, गीताभ्याम्, गीताभ्यः; पञ्चमी: गीतायाः, गीताभ्याम्, गीताभ्यः; षष्ठी: गीतायाः, गीतयोः, गीतानाम्; सप्तमी: गीतायाम्, गीतयोः, गीतासु; सम्बोधन: हे गीते!, हे गीते!, हे गीताः!",
+      "explanation": "‘लता’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900025",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘पण्डित’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: पण्डितः, पण्डितौ, पण्डिताः; द्वितीया: पण्डितम्, पण्डितौ, पण्डितान्; तृतीया: पण्डितेन, पण्डिताभ्याम्, पण्डितैः; चतुर्थी: पण्डिताय, पण्डिताभ्याम्, पण्डितेभ्यः; पञ्चमी: पण्डितात्, पण्डिताभ्याम्, पण्डितेभ्यः; षष्ठी: पण्डितस्य, पण्डितयोः, पण्डितानाम्; सप्तमी: पण्डिते, पण्डितयोः, पण्डितेषु; सम्बोधन: हे पण्डित!, हे पण्डितौ!, हे पण्डिताः!",
+      "explanation": "‘देव’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘कवि’ शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कवयः"
+        },
+        {
+          "key": "B",
+          "text": "कवी"
+        },
+        {
+          "key": "C",
+          "text": "कवीन्"
+        },
+        {
+          "key": "D",
+          "text": "कविः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कवि: कविः, कवी, कवयः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900022",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘कवि’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कविम्"
+        },
+        {
+          "key": "B",
+          "text": "कविना"
+        },
+        {
+          "key": "C",
+          "text": "कवये"
+        },
+        {
+          "key": "D",
+          "text": "कवेः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कवि (तृतीया): कविना, कविभ्याम्, कविभिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900023",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘कवि’ शब्द का सम्बोधन एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हे कविः!"
+        },
+        {
+          "key": "B",
+          "text": "हे कवि!"
+        },
+        {
+          "key": "C",
+          "text": "हे कवे!"
+        },
+        {
+          "key": "D",
+          "text": "हे कवयः!"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "इकारान्त शब्दों में सम्बोधन एकवचन ‘ए’ पर समाप्त होता है: हे कवे!",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900024",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ जलं पिबति। (रामः / रामम् / रामाय)",
+      "options": [
+        {
+          "key": "A",
+          "text": "रामम्"
+        },
+        {
+          "key": "B",
+          "text": "रामः"
+        },
+        {
+          "key": "C",
+          "text": "रामाय"
+        },
+        {
+          "key": "D",
+          "text": "रामेण"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कर्ता प्रथमा विभक्ति में आता है: रामः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900025",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ते ______ पश्यन्ति। (चित्रम् / चित्रेण / चित्राय)",
+      "options": [
+        {
+          "key": "A",
+          "text": "चित्रेण"
+        },
+        {
+          "key": "B",
+          "text": "चित्राय"
+        },
+        {
+          "key": "C",
+          "text": "चित्रम्"
+        },
+        {
+          "key": "D",
+          "text": "चित्रात्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कर्म द्वितीया विभक्ति में आता है: चित्रम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900026",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: शिक्षकः ______ पाठयति। (पाठः / पाठम् / पाठस्य)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाठः"
+        },
+        {
+          "key": "B",
+          "text": "पाठस्य"
+        },
+        {
+          "key": "C",
+          "text": "पाठाय"
+        },
+        {
+          "key": "D",
+          "text": "पाठम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पाठ’ कर्म है; द्वितीया में ‘पाठम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900027",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: वृक्षाः ______ पिबन्ति। (पवनः / पवनौ / पवनम्)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पवनम्"
+        },
+        {
+          "key": "B",
+          "text": "पवनः"
+        },
+        {
+          "key": "C",
+          "text": "पवनौ"
+        },
+        {
+          "key": "D",
+          "text": "पवनेन"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘पवन’ कर्म है; द्वितीया एकवचन ‘पवनम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900028",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ तरन्ति। (मत्स्यौ / मत्स्यः / मत्स्याः)",
+      "options": [
+        {
+          "key": "A",
+          "text": "मत्स्यौ"
+        },
+        {
+          "key": "B",
+          "text": "मत्स्याः"
+        },
+        {
+          "key": "C",
+          "text": "मत्स्यः"
+        },
+        {
+          "key": "D",
+          "text": "मत्स्यान्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘तरन्ति’ बहुवचन है; कर्ता बहुवचन ‘मत्स्याः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900026",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "पद-परिचय लिखिए (लिङ्ग, विभक्ति, वचन): कन्यायै, वृक्षयोः, सिंहानाम्",
+      "correct_answer": "कन्यायै – स्त्रीलिङ्ग, चतुर्थी, एकवचन; वृक्षयोः – पुल्लिङ्ग, षष्ठी/सप्तमी, द्विवचन; सिंहानाम् – पुल्लिङ्ग, षष्ठी, बहुवचन।",
+      "explanation": "कन्या (चतुर्थी एकवचन) = कन्यायै; वृक्ष (षष्ठी/सप्तमी द्विवचन) = वृक्षयोः; सिंह (षष्ठी बहुवचन) = सिंहानाम्।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900029",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "‘कन्यायै’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पञ्चमी, एकवचन"
+        },
+        {
+          "key": "B",
+          "text": "चतुर्थी, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "तृतीया, एकवचन"
+        },
+        {
+          "key": "D",
+          "text": "चतुर्थी, द्विवचन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कन्या (चतुर्थी): कन्यायै, कन्याभ्याम्, कन्याभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900030",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "‘सिंहानाम्’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चतुर्थी, बहुवचन"
+        },
+        {
+          "key": "B",
+          "text": "षष्ठी, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "षष्ठी, बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "सप्तमी, बहुवचन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "सिंह (षष्ठी): सिंहस्य, सिंहयोः, सिंहानाम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900027",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘दीपक’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: दीपकः, दीपकौ, दीपकाः; द्वितीया: दीपकम्, दीपकौ, दीपकान्; तृतीया: दीपकेन, दीपकाभ्याम्, दीपकैः; चतुर्थी: दीपकाय, दीपकाभ्याम्, दीपकेभ्यः; पञ्चमी: दीपकात्, दीपकाभ्याम्, दीपकेभ्यः; षष्ठी: दीपकस्य, दीपकयोः, दीपकानाम्; सप्तमी: दीपके, दीपकयोः, दीपकेषु; सम्बोधन: हे दीपक!, हे दीपकौ!, हे दीपकाः!",
+      "explanation": "‘देव’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900028",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त नपुंसकलिङ्ग ‘भवन’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: भवनम्, भवने, भवनानि; द्वितीया: भवनम्, भवने, भवनानि; तृतीया: भवनेन, भवनाभ्याम्, भवनैः; चतुर्थी: भवनाय, भवनाभ्याम्, भवनेभ्यः; पञ्चमी: भवनात्, भवनाभ्याम्, भवनेभ्यः; षष्ठी: भवनस्य, भवनयोः, भवनानाम्; सप्तमी: भवने, भवनयोः, भवनेषु; सम्बोधन: हे भवन!, हे भवने!, हे भवनानि!",
+      "explanation": "‘फल’ के समान; न → ण का परिवर्तन ‘भवनेन’ में नहीं होता क्योंकि ‘न’ के पहले ‘र’ या ‘ष’ नहीं है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900029",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘सेविका’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: सेविका, सेविके, सेविकाः; द्वितीया: सेविकाम्, सेविके, सेविकाः; तृतीया: सेविकया, सेविकाभ्याम्, सेविकाभिः; चतुर्थी: सेविकायै, सेविकाभ्याम्, सेविकाभ्यः; पञ्चमी: सेविकायाः, सेविकाभ्याम्, सेविकाभ्यः; षष्ठी: सेविकायाः, सेविकयोः, सेविकानाम्; सप्तमी: सेविकायाम्, सेविकयोः, सेविकासु; सम्बोधन: हे सेविके!, हे सेविके!, हे सेविकाः!",
+      "explanation": "‘लता’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900031",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: जनाः ______ यात्रां कुर्वन्ति। (वायुयान)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वायुयानेन"
+        },
+        {
+          "key": "B",
+          "text": "वायुयानम्"
+        },
+        {
+          "key": "C",
+          "text": "वायुयानाय"
+        },
+        {
+          "key": "D",
+          "text": "वायुयानस्य"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘से’ (साधन) के लिए तृतीया विभक्ति: वायुयानेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900032",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: माता ______ पचति। (भोजन)",
+      "options": [
+        {
+          "key": "A",
+          "text": "भोजनेन"
+        },
+        {
+          "key": "B",
+          "text": "भोजनम्"
+        },
+        {
+          "key": "C",
+          "text": "भोजनाय"
+        },
+        {
+          "key": "D",
+          "text": "भोजनात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पचति’ का कर्म द्वितीया में: भोजनम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900033",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ मन्दं मन्दं चलतः। (पिपीलिका)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पिपीलिका"
+        },
+        {
+          "key": "B",
+          "text": "पिपीलिकाः"
+        },
+        {
+          "key": "C",
+          "text": "पिपीलिके"
+        },
+        {
+          "key": "D",
+          "text": "पिपीलिकाम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘चलतः’ द्विवचन है; कर्ता द्विवचन ‘पिपीलिके’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900034",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: कृषकः ______ क्षेत्रं कर्षति। (हल)",
+      "options": [
+        {
+          "key": "A",
+          "text": "हलम्"
+        },
+        {
+          "key": "B",
+          "text": "हलाय"
+        },
+        {
+          "key": "C",
+          "text": "हले"
+        },
+        {
+          "key": "D",
+          "text": "हलेन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘से’ (साधन) के लिए तृतीया: हलेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900030",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "उकारान्त पुल्लिङ्ग ‘साधु’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: साधुः, साधू, साधवः; द्वितीया: साधुम्, साधू, साधून्; तृतीया: साधुना, साधुभ्याम्, साधुभिः; चतुर्थी: साधवे, साधुभ्याम्, साधुभ्यः; पञ्चमी: साधोः, साधुभ्याम्, साधुभ्यः; षष्ठी: साधोः, साध्वोः, साधूनाम्; सप्तमी: साधौ, साध्वोः, साधुषु; सम्बोधन: हे साधो!, हे साधू!, हे साधवः!",
+      "explanation": "उकारान्त पुल्लिङ्ग शब्द ‘भानु’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900031",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "इकारान्त पुल्लिङ्ग ‘हरि’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: हरिः, हरी, हरयः; द्वितीया: हरिम्, हरी, हरीन्; तृतीया: हरिणा, हरिभ्याम्, हरिभिः; चतुर्थी: हरये, हरिभ्याम्, हरिभ्यः; पञ्चमी: हरेः, हरिभ्याम्, हरिभ्यः; षष्ठी: हरेः, हर्योः, हरीणाम्; सप्तमी: हरौ, हर्योः, हरिषु; सम्बोधन: हे हरे!, हे हरी!, हे हरयः!",
+      "explanation": "र् के बाद ‘न’ का ‘ण’: हरिणा, हरीणाम्।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900035",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘साधु’ शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साधवः"
+        },
+        {
+          "key": "B",
+          "text": "साधू"
+        },
+        {
+          "key": "C",
+          "text": "साधुः"
+        },
+        {
+          "key": "D",
+          "text": "साधून्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "साधुः, साधू, साधवः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900036",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘साधु’ शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साधोः"
+        },
+        {
+          "key": "B",
+          "text": "साधवे"
+        },
+        {
+          "key": "C",
+          "text": "साधुना"
+        },
+        {
+          "key": "D",
+          "text": "साधौ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "साधु (चतुर्थी): साधवे, साधुभ्याम्, साधुभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900037",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘हरि’ शब्द का षष्ठी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हरिः"
+        },
+        {
+          "key": "B",
+          "text": "हरिणा"
+        },
+        {
+          "key": "C",
+          "text": "हरेः"
+        },
+        {
+          "key": "D",
+          "text": "हरये"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "हरि (षष्ठी): हरेः, हर्योः, हरीणाम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900038",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘हरि’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हरिना"
+        },
+        {
+          "key": "B",
+          "text": "हरिम्"
+        },
+        {
+          "key": "C",
+          "text": "हरौ"
+        },
+        {
+          "key": "D",
+          "text": "हरिणा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "र् के बाद ‘न’ का ‘ण’ हो जाता है: हरिणा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900032",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "इकारान्त पुल्लिङ्ग ‘रवि’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: रविः, रवी, रवयः; द्वितीया: रविम्, रवी, रवीन्; तृतीया: रविणा, रविभ्याम्, रविभिः; चतुर्थी: रवये, रविभ्याम्, रविभ्यः; पञ्चमी: रवेः, रविभ्याम्, रविभ्यः; षष्ठी: रवेः, रव्योः, रवीणाम्; सप्तमी: रवौ, रव्योः, रविषु; सम्बोधन: हे रवे!, हे रवी!, हे रवयः!",
+      "explanation": "‘हरि’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900033",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘कविता’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: कविता, कविते, कविताः; द्वितीया: कविताम्, कविते, कविताः; तृतीया: कवितया, कविताभ्याम्, कविताभिः; चतुर्थी: कवितायै, कविताभ्याम्, कविताभ्यः; पञ्चमी: कवितायाः, कविताभ्याम्, कविताभ्यः; षष्ठी: कवितायाः, कवितयोः, कवितानाम्; सप्तमी: कवितायाम्, कवितयोः, कवितासु; सम्बोधन: हे कविते!, हे कविते!, हे कविताः!",
+      "explanation": "‘लता’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900039",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘रवि’ शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रवी"
+        },
+        {
+          "key": "B",
+          "text": "रविः"
+        },
+        {
+          "key": "C",
+          "text": "रवीन्"
+        },
+        {
+          "key": "D",
+          "text": "रवयः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "रविः, रवी, रवयः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900040",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘रवि’ शब्द का सम्बोधन एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हे रवे!"
+        },
+        {
+          "key": "B",
+          "text": "हे रविः!"
+        },
+        {
+          "key": "C",
+          "text": "हे रवि!"
+        },
+        {
+          "key": "D",
+          "text": "हे रवयः!"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "इकारान्त शब्दों का सम्बोधन एकवचन ‘ए’ में बदल जाता है: हे रवे!",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900041",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: चिन्मयः ______ सह खेलति। (अनुज)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनुजेन"
+        },
+        {
+          "key": "B",
+          "text": "अनुजम्"
+        },
+        {
+          "key": "C",
+          "text": "अनुजाय"
+        },
+        {
+          "key": "D",
+          "text": "अनुजस्य"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘सह’ के साथ तृतीया विभक्ति: अनुजेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900042",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ नमः। (गुरु)",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुरुः"
+        },
+        {
+          "key": "B",
+          "text": "गुरवे"
+        },
+        {
+          "key": "C",
+          "text": "गुरुम्"
+        },
+        {
+          "key": "D",
+          "text": "गुरोः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘नमः’ के साथ चतुर्थी विभक्ति: गुरवे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900043",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: सैनिकः ______ पतति। (अश्व)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अश्वम्"
+        },
+        {
+          "key": "B",
+          "text": "अश्वाय"
+        },
+        {
+          "key": "C",
+          "text": "अश्वात्"
+        },
+        {
+          "key": "D",
+          "text": "अश्वेन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘से (गिरना)’ अपादान: पञ्चमी — अश्वात्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900044",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ नमः। (मुनि)",
+      "options": [
+        {
+          "key": "A",
+          "text": "मुनिभिः"
+        },
+        {
+          "key": "B",
+          "text": "मुनिम्"
+        },
+        {
+          "key": "C",
+          "text": "मुनिः"
+        },
+        {
+          "key": "D",
+          "text": "मुनये"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘नमः’ के साथ चतुर्थी: मुनये।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900045",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: जनाः ______ जलविहारं कुर्वन्ति। (नौका)",
+      "options": [
+        {
+          "key": "A",
+          "text": "नौकाभिः"
+        },
+        {
+          "key": "B",
+          "text": "नौकायै"
+        },
+        {
+          "key": "C",
+          "text": "नौकाम्"
+        },
+        {
+          "key": "D",
+          "text": "नौकायाः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘से’ (साधन), बहुवचन: नौकाभिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900046",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: पिता ______ फलं यच्छति। (गीता)",
+      "options": [
+        {
+          "key": "A",
+          "text": "गीताम्"
+        },
+        {
+          "key": "B",
+          "text": "गीतायै"
+        },
+        {
+          "key": "C",
+          "text": "गीतया"
+        },
+        {
+          "key": "D",
+          "text": "गीतायाः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘को देता है’: चतुर्थी — गीतायै।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900047",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: राकेशः ______ गच्छति। (विद्यालय)",
+      "options": [
+        {
+          "key": "A",
+          "text": "विद्यालयेन"
+        },
+        {
+          "key": "B",
+          "text": "विद्यालयाय"
+        },
+        {
+          "key": "C",
+          "text": "विद्यालयम्"
+        },
+        {
+          "key": "D",
+          "text": "विद्यालयात्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘जाता है’ का स्थान द्वितीया में: विद्यालयम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900034",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "उकारान्त पुल्लिङ्ग ‘शिशु’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: शिशुः, शिशू, शिशवः; द्वितीया: शिशुम्, शिशू, शिशून्; तृतीया: शिशुना, शिशुभ्याम्, शिशुभिः; चतुर्थी: शिशवे, शिशुभ्याम्, शिशुभ्यः; पञ्चमी: शिशोः, शिशुभ्याम्, शिशुभ्यः; षष्ठी: शिशोः, शिश्वोः, शिशूनाम्; सप्तमी: शिशौ, शिश्वोः, शिशुषु; सम्बोधन: हे शिशो!, हे शिशू!, हे शिशवः!",
+      "explanation": "‘साधु’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900048",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: छात्रः ______ विद्यालयं गच्छति। (बसयान)",
+      "options": [
+        {
+          "key": "A",
+          "text": "बसयानम्"
+        },
+        {
+          "key": "B",
+          "text": "बसयानेन"
+        },
+        {
+          "key": "C",
+          "text": "बसयानाय"
+        },
+        {
+          "key": "D",
+          "text": "बसयानात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘से’ (साधन): तृतीया — बसयानेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900049",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: बालिका ______ पठति। (पुस्तक)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुस्तकेन"
+        },
+        {
+          "key": "B",
+          "text": "पुस्तकाय"
+        },
+        {
+          "key": "C",
+          "text": "पुस्तकम्"
+        },
+        {
+          "key": "D",
+          "text": "पुस्तकात्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पढ़ने की वस्तु (कर्म): द्वितीया — पुस्तकम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900050",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ पत्राणि पतन्ति। (वृक्ष)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृक्षम्"
+        },
+        {
+          "key": "B",
+          "text": "वृक्षाय"
+        },
+        {
+          "key": "C",
+          "text": "वृक्षेण"
+        },
+        {
+          "key": "D",
+          "text": "वृक्षात्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘से (गिरना)’ अपादान: पञ्चमी — वृक्षात्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900051",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: सा ______ माता अस्ति। (मोहन)",
+      "options": [
+        {
+          "key": "A",
+          "text": "मोहनस्य"
+        },
+        {
+          "key": "B",
+          "text": "मोहनम्"
+        },
+        {
+          "key": "C",
+          "text": "मोहनेन"
+        },
+        {
+          "key": "D",
+          "text": "मोहनाय"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘का/की’ सम्बन्ध: षष्ठी — मोहनस्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900035",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "निम्नलिखित शब्द-रूप लिखिए: ‘गीता’ का द्वितीया, ‘अश्व’ का तृतीया, ‘रवि’ का पञ्चमी, ‘गुरु’ का चतुर्थी, ‘उपनेत्र’ का प्रथमा, ‘मुनि’ का सप्तमी विभक्ति।",
+      "correct_answer": "गीता (द्वितीया): गीताम्, गीते, गीताः; अश्व (तृतीया): अश्वेन, अश्वाभ्याम्, अश्वैः; रवि (पञ्चमी): रवेः, रविभ्याम्, रविभ्यः; गुरु (चतुर्थी): गुरवे, गुरुभ्याम्, गुरुभ्यः; उपनेत्र (प्रथमा): उपनेत्रम्, उपनेत्रे, उपनेत्राणि; मुनि (सप्तमी): मुनौ, मुन्योः, मुनिषु।",
+      "explanation": "प्रत्येक शब्द अपने अन्त्य स्वर वाले आदर्श शब्द की तरह चलता है।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900052",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘गुरु’ शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुरोः"
+        },
+        {
+          "key": "B",
+          "text": "गुरुणा"
+        },
+        {
+          "key": "C",
+          "text": "गुरवे"
+        },
+        {
+          "key": "D",
+          "text": "गुरौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "गुरु (चतुर्थी): गुरवे, गुरुभ्याम्, गुरुभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900053",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘मुनि’ शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मुनेः"
+        },
+        {
+          "key": "B",
+          "text": "मुनये"
+        },
+        {
+          "key": "C",
+          "text": "मुनिना"
+        },
+        {
+          "key": "D",
+          "text": "मुनौ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "मुनि (सप्तमी): मुनौ, मुन्योः, मुनिषु।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900054",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘रवि’ शब्द का पञ्चमी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रवेः"
+        },
+        {
+          "key": "B",
+          "text": "रविणा"
+        },
+        {
+          "key": "C",
+          "text": "रवये"
+        },
+        {
+          "key": "D",
+          "text": "रवौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "रवि (पञ्चमी): रवेः, रविभ्याम्, रविभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900055",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अश्व’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अश्वम्"
+        },
+        {
+          "key": "B",
+          "text": "अश्वेन"
+        },
+        {
+          "key": "C",
+          "text": "अश्वाय"
+        },
+        {
+          "key": "D",
+          "text": "अश्वात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अश्व (तृतीया): अश्वेन, अश्वाभ्याम्, अश्वैः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900056",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘कपि’ शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कपेः"
+        },
+        {
+          "key": "B",
+          "text": "कपिना"
+        },
+        {
+          "key": "C",
+          "text": "कपये"
+        },
+        {
+          "key": "D",
+          "text": "कपौ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कपि (चतुर्थी): कपये, कपिभ्याम्, कपिभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900057",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘साधु’ शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साधवे"
+        },
+        {
+          "key": "B",
+          "text": "साधोः"
+        },
+        {
+          "key": "C",
+          "text": "साधुम्"
+        },
+        {
+          "key": "D",
+          "text": "साधुना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "साधु (तृतीया): साधुना, साधुभ्याम्, साधुभिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900036",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "पद-परिचय लिखिए (लिङ्ग, विभक्ति, वचन): फलानाम्, गुरुम्",
+      "correct_answer": "फलानाम् – नपुंसकलिङ्ग, षष्ठी, बहुवचन; गुरुम् – पुल्लिङ्ग, द्वितीया, एकवचन।",
+      "explanation": "फल (षष्ठी बहुवचन) = फलानाम्; गुरु (द्वितीया एकवचन) = गुरुम्।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900058",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: यूयं ______ गमिष्यथ। (विद्यालय)",
+      "options": [
+        {
+          "key": "A",
+          "text": "विद्यालयेन"
+        },
+        {
+          "key": "B",
+          "text": "विद्यालयम्"
+        },
+        {
+          "key": "C",
+          "text": "विद्यालयाय"
+        },
+        {
+          "key": "D",
+          "text": "विद्यालयात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘जाने’ का स्थान द्वितीया: विद्यालयम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900059",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: महिमा ______ सह खेलति। (देव)",
+      "options": [
+        {
+          "key": "A",
+          "text": "देवम्"
+        },
+        {
+          "key": "B",
+          "text": "देवाय"
+        },
+        {
+          "key": "C",
+          "text": "देवेन"
+        },
+        {
+          "key": "D",
+          "text": "देवस्य"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘सह’ के साथ तृतीया: देवेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900060",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ जलम् अपिबन्। (बालिका)",
+      "options": [
+        {
+          "key": "A",
+          "text": "बालिका"
+        },
+        {
+          "key": "B",
+          "text": "बालिकाम्"
+        },
+        {
+          "key": "C",
+          "text": "बालिकायै"
+        },
+        {
+          "key": "D",
+          "text": "बालिकाः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘अपिबन्’ बहुवचन है; कर्ता ‘बालिकाः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900037",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "निम्नलिखित शब्द-रूप लिखिए: ‘साधु’ का तृतीया, ‘कपि’ का चतुर्थी, ‘गीता’ का पञ्चमी विभक्ति।",
+      "correct_answer": "साधु (तृतीया): साधुना, साधुभ्याम्, साधुभिः; कपि (चतुर्थी): कपये, कपिभ्याम्, कपिभ्यः; गीता (पञ्चमी): गीतायाः, गीताभ्याम्, गीताभ्यः।",
+      "explanation": "उकारान्त ‘साधु’, इकारान्त ‘कपि’, आकारान्त ‘गीता’ के आदर्श रूप।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4033",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900061",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "‘गायिकाभिः’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तृतीया, एकवचन"
+        },
+        {
+          "key": "B",
+          "text": "चतुर्थी, बहुवचन"
+        },
+        {
+          "key": "C",
+          "text": "पञ्चमी, बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "तृतीया, बहुवचन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "गायिका (तृतीया): गायिकया, गायिकाभ्याम्, गायिकाभिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900038",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "इकारान्त पुल्लिङ्ग ‘कपि’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: कपिः, कपी, कपयः; द्वितीया: कपिम्, कपी, कपीन्; तृतीया: कपिना, कपिभ्याम्, कपिभिः; चतुर्थी: कपये, कपिभ्याम्, कपिभ्यः; पञ्चमी: कपेः, कपिभ्याम्, कपिभ्यः; षष्ठी: कपेः, कप्योः, कपीनाम्; सप्तमी: कपौ, कप्योः, कपिषु; सम्बोधन: हे कपे!, हे कपी!, हे कपयः!",
+      "explanation": "‘हरि’ के समान; ‘कपिना’ में ‘न’ का ‘ण’ नहीं होता।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900039",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "उकारान्त पुल्लिङ्ग ‘गुरु’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: गुरुः, गुरू, गुरवः; द्वितीया: गुरुम्, गुरू, गुरून्; तृतीया: गुरुणा, गुरुभ्याम्, गुरुभिः; चतुर्थी: गुरवे, गुरुभ्याम्, गुरुभ्यः; पञ्चमी: गुरोः, गुरुभ्याम्, गुरुभ्यः; षष्ठी: गुरोः, गुर्वोः, गुरूणाम्; सप्तमी: गुरौ, गुर्वोः, गुरुषु; सम्बोधन: हे गुरो!, हे गुरू!, हे गुरवः!",
+      "explanation": "‘साधु’ के समान; र् के बाद ‘न’ का ‘ण’: गुरुणा, गुरूणाम्।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900040",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "उकारान्त पुल्लिङ्ग ‘साधु’ शब्द के सप्तमी और सम्बोधन के रूप लिखिए।",
+      "correct_answer": "सप्तमी: साधौ, साध्वोः, साधुषु; सम्बोधन: हे साधो!, हे साधू!, हे साधवः!",
+      "explanation": "उकारान्त पुल्लिङ्ग का सम्बोधन ‘ओ’ पर समाप्त होता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900062",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘साधु’ शब्द का सम्बोधन एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हे साधु!"
+        },
+        {
+          "key": "B",
+          "text": "हे साधुः!"
+        },
+        {
+          "key": "C",
+          "text": "हे साधवः!"
+        },
+        {
+          "key": "D",
+          "text": "हे साधो!"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उकारान्त शब्दों का सम्बोधन एकवचन ‘ओ’: हे साधो!",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900063",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘मुनि’ शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मुनी"
+        },
+        {
+          "key": "B",
+          "text": "मुनयः"
+        },
+        {
+          "key": "C",
+          "text": "मुनिः"
+        },
+        {
+          "key": "D",
+          "text": "मुनौ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मुनिः, मुनी, मुनयः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900064",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘शिशु’ शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शिशू"
+        },
+        {
+          "key": "B",
+          "text": "शिशवः"
+        },
+        {
+          "key": "C",
+          "text": "शिशुः"
+        },
+        {
+          "key": "D",
+          "text": "शिशून्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शिशुः, शिशू, शिशवः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900065",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "‘विद्यालयात्’ पद में कौन-सी विभक्ति है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रथमा"
+        },
+        {
+          "key": "B",
+          "text": "पञ्चमी"
+        },
+        {
+          "key": "C",
+          "text": "चतुर्थी"
+        },
+        {
+          "key": "D",
+          "text": "सम्बोधन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘विद्यालय से (आता है)’ — पञ्चमी (अपादान) विभक्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900041",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "पद-परिचय लिखिए (लिङ्ग, विभक्ति, वचन): छुरिकायै, शिश्वोः, उपनेत्रेण",
+      "correct_answer": "छुरिकायै – स्त्रीलिङ्ग, चतुर्थी, एकवचन; शिश्वोः – पुल्लिङ्ग, षष्ठी/सप्तमी, द्विवचन; उपनेत्रेण – नपुंसकलिङ्ग, तृतीया, एकवचन।",
+      "explanation": "छुरिका (चतुर्थी एकवचन) = छुरिकायै; शिशु (षष्ठी/सप्तमी द्विवचन) = शिश्वोः; उपनेत्र (तृतीया एकवचन) = उपनेत्रेण।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900042",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘विमल’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: विमलः, विमलौ, विमलाः; द्वितीया: विमलम्, विमलौ, विमलान्; तृतीया: विमलेन, विमलाभ्याम्, विमलैः; चतुर्थी: विमलाय, विमलाभ्याम्, विमलेभ्यः; पञ्चमी: विमलात्, विमलाभ्याम्, विमलेभ्यः; षष्ठी: विमलस्य, विमलयोः, विमलानाम्; सप्तमी: विमले, विमलयोः, विमलेषु; सम्बोधन: हे विमल!, हे विमलौ!, हे विमलाः!",
+      "explanation": "‘देव’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900066",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "कारक-विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ बालकाः क्रीडन्ति। (कन्दुक)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कन्दुकम्"
+        },
+        {
+          "key": "B",
+          "text": "कन्दुकाय"
+        },
+        {
+          "key": "C",
+          "text": "कन्दुके"
+        },
+        {
+          "key": "D",
+          "text": "कन्दुकेन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘से (साधन)’: तृतीया — कन्दुकेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900067",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "कारक-विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ खगाः उत्पतन्ति। (आकाश)",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकाशे"
+        },
+        {
+          "key": "B",
+          "text": "आकाशम्"
+        },
+        {
+          "key": "C",
+          "text": "आकाशेन"
+        },
+        {
+          "key": "D",
+          "text": "आकाशात्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘में (स्थान)’: सप्तमी — आकाशे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900068",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "कारक-विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ फलानि पतन्ति। (वृक्ष)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृक्षम्"
+        },
+        {
+          "key": "B",
+          "text": "वृक्षात्"
+        },
+        {
+          "key": "C",
+          "text": "वृक्षाय"
+        },
+        {
+          "key": "D",
+          "text": "वृक्षे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘से (गिरना)’: पञ्चमी — वृक्षात्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900069",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "कारक-विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ व्याघ्राः गर्जन्ति। (वन)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वनम्"
+        },
+        {
+          "key": "B",
+          "text": "वनेन"
+        },
+        {
+          "key": "C",
+          "text": "वने"
+        },
+        {
+          "key": "D",
+          "text": "वनात्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘में (स्थान)’: सप्तमी — वने।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900070",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "कारक-विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: गोवातटः ______ प्रसिद्धः अस्ति। (पर्यटन)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पर्यटनम्"
+        },
+        {
+          "key": "B",
+          "text": "पर्यटनेन"
+        },
+        {
+          "key": "C",
+          "text": "पर्यटने"
+        },
+        {
+          "key": "D",
+          "text": "पर्यटनाय"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘के लिए’: चतुर्थी — पर्यटनाय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900071",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘कवि’ शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कविभिः"
+        },
+        {
+          "key": "B",
+          "text": "कविना"
+        },
+        {
+          "key": "C",
+          "text": "कविभ्याम्"
+        },
+        {
+          "key": "D",
+          "text": "कविषु"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कवि (तृतीया): कविना, कविभ्याम्, कविभिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900072",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘विष्णु’ शब्द का चतुर्थी विभक्ति द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विष्णवे"
+        },
+        {
+          "key": "B",
+          "text": "विष्णुभ्याम्"
+        },
+        {
+          "key": "C",
+          "text": "विष्णुभ्यः"
+        },
+        {
+          "key": "D",
+          "text": "विष्ण्वोः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "विष्णु (चतुर्थी): विष्णवे, विष्णुभ्याम्, विष्णुभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900073",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘देव’ शब्द का पञ्चमी विभक्ति बहुवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "देवात्"
+        },
+        {
+          "key": "B",
+          "text": "देवाभ्याम्"
+        },
+        {
+          "key": "C",
+          "text": "देवेभ्यः"
+        },
+        {
+          "key": "D",
+          "text": "देवानाम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "देव (पञ्चमी): देवात्, देवाभ्याम्, देवेभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900074",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘फल’ शब्द का षष्ठी विभक्ति द्विवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "फलस्य"
+        },
+        {
+          "key": "B",
+          "text": "फलानाम्"
+        },
+        {
+          "key": "C",
+          "text": "फलाभ्याम्"
+        },
+        {
+          "key": "D",
+          "text": "फलयोः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "फल (षष्ठी): फलस्य, फलयोः, फलानाम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900075",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘रमा’ शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रमायाम्"
+        },
+        {
+          "key": "B",
+          "text": "रमायाः"
+        },
+        {
+          "key": "C",
+          "text": "रमया"
+        },
+        {
+          "key": "D",
+          "text": "रमासु"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "रमा (सप्तमी): रमायाम्, रमयोः, रमासु।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900043",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘कवि’ का तृतीया, ‘विष्णु’ का चतुर्थी, ‘देव’ का पञ्चमी, ‘फल’ का षष्ठी, ‘रमा’ का सप्तमी विभक्ति रूप (तीनों वचन) लिखिए।",
+      "correct_answer": "कवि (तृतीया): कविना, कविभ्याम्, कविभिः; विष्णु (चतुर्थी): विष्णवे, विष्णुभ्याम्, विष्णुभ्यः; देव (पञ्चमी): देवात्, देवाभ्याम्, देवेभ्यः; फल (षष्ठी): फलस्य, फलयोः, फलानाम्; रमा (सप्तमी): रमायाम्, रमयोः, रमासु।",
+      "explanation": "हर शब्द अपने अन्त्य स्वर वाले आदर्श शब्द की तरह चलता है।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4054",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900076",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: राकेशः ______ गच्छति। (बसयान)",
+      "options": [
+        {
+          "key": "A",
+          "text": "बसयानम्"
+        },
+        {
+          "key": "B",
+          "text": "बसयानेन"
+        },
+        {
+          "key": "C",
+          "text": "बसयानाय"
+        },
+        {
+          "key": "D",
+          "text": "बसयाने"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘से (साधन)’: तृतीया — बसयानेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900077",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ वर्षा भवति। (आकाश)",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकाशे"
+        },
+        {
+          "key": "B",
+          "text": "आकाशम्"
+        },
+        {
+          "key": "C",
+          "text": "आकाशात्"
+        },
+        {
+          "key": "D",
+          "text": "आकाशाय"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘से’ (अपादान): पञ्चमी — आकाशात्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900078",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: छात्राः ______ पठन्ति। (कक्षा)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कक्षायै"
+        },
+        {
+          "key": "B",
+          "text": "कक्षया"
+        },
+        {
+          "key": "C",
+          "text": "कक्षायाः"
+        },
+        {
+          "key": "D",
+          "text": "कक्षायाम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘में’ (स्थान): सप्तमी — कक्षायाम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900079",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ पिता दशरथः। (राम)",
+      "options": [
+        {
+          "key": "A",
+          "text": "रामस्य"
+        },
+        {
+          "key": "B",
+          "text": "रामेण"
+        },
+        {
+          "key": "C",
+          "text": "रामाय"
+        },
+        {
+          "key": "D",
+          "text": "रामम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘का’ सम्बन्ध: षष्ठी — रामस्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900080",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: वयं ______ खादिष्यामः। (फल)",
+      "options": [
+        {
+          "key": "A",
+          "text": "फलेन"
+        },
+        {
+          "key": "B",
+          "text": "फलम्"
+        },
+        {
+          "key": "C",
+          "text": "फलाय"
+        },
+        {
+          "key": "D",
+          "text": "फलात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "खाने की वस्तु (कर्म): द्वितीया — फलम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900081",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "‘बलीवर्दान्’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "षष्ठी, द्विवचन"
+        },
+        {
+          "key": "B",
+          "text": "द्वितीया, बहुवचन"
+        },
+        {
+          "key": "C",
+          "text": "पञ्चमी, बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "तृतीया, बहुवचन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बलीवर्द (द्वितीया): बलीवर्दम्, बलीवर्दौ, बलीवर्दान्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900082",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ क्षेत्रं कर्षन्ति। (कृषक)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कृषकम्"
+        },
+        {
+          "key": "B",
+          "text": "कृषकाः"
+        },
+        {
+          "key": "C",
+          "text": "कृषकेन"
+        },
+        {
+          "key": "D",
+          "text": "कृषकाय"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘कर्षन्ति’ बहुवचन; कर्ता ‘कृषकाः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900083",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: जनाः ______ खादन्ति। (आम्र)",
+      "options": [
+        {
+          "key": "A",
+          "text": "आम्रम्"
+        },
+        {
+          "key": "B",
+          "text": "आम्रेण"
+        },
+        {
+          "key": "C",
+          "text": "आम्राणि"
+        },
+        {
+          "key": "D",
+          "text": "आम्रे"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "खाने की वस्तु बहुवचन में: आम्राणि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900084",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: बकः ______ मित्रम् आसीत्। (शृगाल)",
+      "options": [
+        {
+          "key": "A",
+          "text": "शृगालेन"
+        },
+        {
+          "key": "B",
+          "text": "शृगालम्"
+        },
+        {
+          "key": "C",
+          "text": "शृगालात्"
+        },
+        {
+          "key": "D",
+          "text": "शृगालस्य"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘का मित्र’: षष्ठी — शृगालस्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900085",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ सह देवेशः खेलति। (अनुज)",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनुजेन"
+        },
+        {
+          "key": "B",
+          "text": "अनुजम्"
+        },
+        {
+          "key": "C",
+          "text": "अनुजाय"
+        },
+        {
+          "key": "D",
+          "text": "अनुजस्य"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘सह’ के साथ तृतीया: अनुजेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900086",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: धनिकः ______ धनं यच्छति। (लता)",
+      "options": [
+        {
+          "key": "A",
+          "text": "लताम्"
+        },
+        {
+          "key": "B",
+          "text": "लतायै"
+        },
+        {
+          "key": "C",
+          "text": "लतया"
+        },
+        {
+          "key": "D",
+          "text": "लतायाः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘को देता है’: चतुर्थी — लतायै।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900087",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ फलं पतति। (वृक्ष)",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृक्षम्"
+        },
+        {
+          "key": "B",
+          "text": "वृक्षाय"
+        },
+        {
+          "key": "C",
+          "text": "वृक्षात्"
+        },
+        {
+          "key": "D",
+          "text": "वृक्षेण"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘से (गिरना)’: पञ्चमी — वृक्षात्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4064",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900088",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "‘भागे’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "षष्ठी, द्विवचन"
+        },
+        {
+          "key": "B",
+          "text": "सप्तमी, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "पञ्चमी, बहुवचन"
+        },
+        {
+          "key": "D",
+          "text": "तृतीया, बहुवचन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "भाग (सप्तमी): भागे, भागयोः, भागेषु।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900089",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ नमः। (दुर्गा)",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्गाम्"
+        },
+        {
+          "key": "B",
+          "text": "दुर्गया"
+        },
+        {
+          "key": "C",
+          "text": "दुर्गायाः"
+        },
+        {
+          "key": "D",
+          "text": "दुर्गायै"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘नमः’ के साथ चतुर्थी: दुर्गायै।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900090",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: वयं ______ गच्छामः। (नगर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "नगरम्"
+        },
+        {
+          "key": "B",
+          "text": "नगरेण"
+        },
+        {
+          "key": "C",
+          "text": "नगराय"
+        },
+        {
+          "key": "D",
+          "text": "नगरात्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘जाने’ का स्थान द्वितीया: नगरम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900091",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: तौ ______ खेलतः। (कन्दुक)",
+      "options": [
+        {
+          "key": "A",
+          "text": "कन्दुकम्"
+        },
+        {
+          "key": "B",
+          "text": "कन्दुकेन"
+        },
+        {
+          "key": "C",
+          "text": "कन्दुकाय"
+        },
+        {
+          "key": "D",
+          "text": "कन्दुकात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘से’ (साधन): तृतीया — कन्दुकेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900092",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: शिक्षकः ______ ज्ञानं यच्छति। (छात्र)",
+      "options": [
+        {
+          "key": "A",
+          "text": "छात्रम्"
+        },
+        {
+          "key": "B",
+          "text": "छात्रेण"
+        },
+        {
+          "key": "C",
+          "text": "छात्राय"
+        },
+        {
+          "key": "D",
+          "text": "छात्रात्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘को देता है’: चतुर्थी — छात्राय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900093",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ मत्स्याः तरन्ति। (सरोवर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सरोवरम्"
+        },
+        {
+          "key": "B",
+          "text": "सरोवरेण"
+        },
+        {
+          "key": "C",
+          "text": "सरोवरात्"
+        },
+        {
+          "key": "D",
+          "text": "सरोवरे"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘में’ (स्थान): सप्तमी — सरोवरे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900044",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "पद-परिचय लिखिए (मूल शब्द, लिङ्ग, विभक्ति, वचन): वसुन्धराभिः, भानूनाम्, चन्द्राय",
+      "correct_answer": "वसुन्धराभिः – वसुन्धरा, स्त्रीलिङ्ग, तृतीया, बहुवचन; भानूनाम् – भानु, पुल्लिङ्ग, षष्ठी, बहुवचन; चन्द्राय – चन्द्र, पुल्लिङ्ग, चतुर्थी, एकवचन।",
+      "explanation": "वसुन्धरा (तृतीया बहुवचन) = वसुन्धराभिः; भानु (षष्ठी बहुवचन) = भानूनाम्; चन्द्र (चतुर्थी एकवचन) = चन्द्राय।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900094",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "‘बालात्’ किस विभक्ति और वचन का रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पञ्चमी, एकवचन"
+        },
+        {
+          "key": "B",
+          "text": "चतुर्थी, एकवचन"
+        },
+        {
+          "key": "C",
+          "text": "तृतीया, एकवचन"
+        },
+        {
+          "key": "D",
+          "text": "षष्ठी, एकवचन"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बाल (पञ्चमी): बालात्, बालाभ्याम्, बालेभ्यः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900095",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: बालकः ______ पश्यति। (चित्र)",
+      "options": [
+        {
+          "key": "A",
+          "text": "चित्रेण"
+        },
+        {
+          "key": "B",
+          "text": "चित्राय"
+        },
+        {
+          "key": "C",
+          "text": "चित्रम्"
+        },
+        {
+          "key": "D",
+          "text": "चित्रात्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "देखने की वस्तु (कर्म): द्वितीया — चित्रम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900096",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: वयं ______ खादामः। (भोजन)",
+      "options": [
+        {
+          "key": "A",
+          "text": "भोजनेन"
+        },
+        {
+          "key": "B",
+          "text": "भोजनाय"
+        },
+        {
+          "key": "C",
+          "text": "भोजनात्"
+        },
+        {
+          "key": "D",
+          "text": "भोजनम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "खाने की वस्तु: द्वितीया — भोजनम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900097",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: इदं ______ चित्रम् अस्ति। (राम)",
+      "options": [
+        {
+          "key": "A",
+          "text": "रामस्य"
+        },
+        {
+          "key": "B",
+          "text": "रामम्"
+        },
+        {
+          "key": "C",
+          "text": "रामेण"
+        },
+        {
+          "key": "D",
+          "text": "रामाय"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘का’ सम्बन्ध: षष्ठी — रामस्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900098",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: अध्यापकः ______ लिखति। (हस्त)",
+      "options": [
+        {
+          "key": "A",
+          "text": "हस्तम्"
+        },
+        {
+          "key": "B",
+          "text": "हस्तेन"
+        },
+        {
+          "key": "C",
+          "text": "हस्ताय"
+        },
+        {
+          "key": "D",
+          "text": "हस्तात्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘से’ (साधन): तृतीया — हस्तेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900099",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: ______ अनेके मीनाः सन्ति। (सरोवर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सरोवरम्"
+        },
+        {
+          "key": "B",
+          "text": "सरोवरेण"
+        },
+        {
+          "key": "C",
+          "text": "सरोवरे"
+        },
+        {
+          "key": "D",
+          "text": "सरोवरात्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘में’ (स्थान): सप्तमी — सरोवरे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900045",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "पद-परिचय",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "पद-परिचय लिखिए (मूल शब्द, लिङ्ग, विभक्ति, वचन): मनोरथैः, साधुषु, बलीवर्दौ",
+      "correct_answer": "मनोरथैः – मनोरथ, पुल्लिङ्ग, तृतीया, बहुवचन; साधुषु – साधु, पुल्लिङ्ग, सप्तमी, बहुवचन; बलीवर्दौ – बलीवर्द, पुल्लिङ्ग, प्रथमा/द्वितीया, द्विवचन।",
+      "explanation": "मनोरथ (तृतीया बहुवचन) = मनोरथैः; साधु (सप्तमी बहुवचन) = साधुषु; बलीवर्द (प्रथमा-द्वितीया द्विवचन) = बलीवर्दौ।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900046",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "आकारान्त स्त्रीलिङ्ग ‘लतिका’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: लतिका, लतिके, लतिकाः; द्वितीया: लतिकाम्, लतिके, लतिकाः; तृतीया: लतिकया, लतिकाभ्याम्, लतिकाभिः; चतुर्थी: लतिकायै, लतिकाभ्याम्, लतिकाभ्यः; पञ्चमी: लतिकायाः, लतिकाभ्याम्, लतिकाभ्यः; षष्ठी: लतिकायाः, लतिकयोः, लतिकानाम्; सप्तमी: लतिकायाम्, लतिकयोः, लतिकासु; सम्बोधन: हे लतिके!, हे लतिके!, हे लतिकाः!",
+      "explanation": "‘लता’ के समान।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900047",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "अकारान्त पुल्लिङ्ग ‘नृप’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: नृपः, नृपौ, नृपाः; द्वितीया: नृपम्, नृपौ, नृपान्; तृतीया: नृपेण, नृपाभ्याम्, नृपैः; चतुर्थी: नृपाय, नृपाभ्याम्, नृपेभ्यः; पञ्चमी: नृपात्, नृपाभ्याम्, नृपेभ्यः; षष्ठी: नृपस्य, नृपयोः, नृपाणाम्; सप्तमी: नृपे, नृपयोः, नृपेषु; सम्बोधन: हे नृप!, हे नृपौ!, हे नृपाः!",
+      "explanation": "‘देव’ के समान; ‘ऋ’ की तरह ‘प’ से पहले ‘र’ वाला शब्द होने से ‘नृपेण’, ‘नृपाणाम्’ में ‘ण’ होता है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-long-900048",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "शब्दरूप",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "उकारान्त पुल्लिङ्ग ‘भानु’ शब्द के रूप लिखिए।",
+      "correct_answer": "प्रथमा: भानुः, भानू, भानवः; द्वितीया: भानुम्, भानू, भानून्; तृतीया: भानुना, भानुभ्याम्, भानुभिः; चतुर्थी: भानवे, भानुभ्याम्, भानुभ्यः; पञ्चमी: भानोः, भानुभ्याम्, भानुभ्यः; षष्ठी: भानोः, भान्वोः, भानूनाम्; सप्तमी: भानौ, भान्वोः, भानुषु; सम्बोधन: हे भानो!, हे भानू!, हे भानवः!",
+      "explanation": "उकारान्त पुल्लिङ्ग का आदर्श शब्द ‘भानु’ है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900100",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: त्वं ______ गृहं गच्छसि। (बसयान)",
+      "options": [
+        {
+          "key": "A",
+          "text": "बसयानम्"
+        },
+        {
+          "key": "B",
+          "text": "बसयानाय"
+        },
+        {
+          "key": "C",
+          "text": "बसयानात्"
+        },
+        {
+          "key": "D",
+          "text": "बसयानेन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘से’ (साधन): तृतीया — बसयानेन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900101",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: सीता ______ पुत्री आसीत्। (जनक)",
+      "options": [
+        {
+          "key": "A",
+          "text": "जनकस्य"
+        },
+        {
+          "key": "B",
+          "text": "जनकम्"
+        },
+        {
+          "key": "C",
+          "text": "जनकेन"
+        },
+        {
+          "key": "D",
+          "text": "जनकाय"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘की पुत्री’: षष्ठी — जनकस्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch21-mcq-900102",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 21,
+      "chapter_title": "विभक्तयः",
+      "sub_topic": "विभक्ति",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "उचित रूप चुनिए: बालकाः ______ विद्यालयं गच्छन्ति। (पठन)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पठनम्"
+        },
+        {
+          "key": "B",
+          "text": "पठनाय"
+        },
+        {
+          "key": "C",
+          "text": "पठनेन"
+        },
+        {
+          "key": "D",
+          "text": "पठने"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘के लिए’: चतुर्थी — पठनाय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4085",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

@@ -5,8 +5,8 @@
     "chapter_no": 16,
     "chapter_title": "वृक्षाः सत्पुरुषाः इव",
     "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
-    "total_questions": 15,
-    "last_updated": "2026-12-24",
+    "total_questions": 33,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -503,6 +503,654 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch16-long-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्लोक का हिन्दी में अनुवाद कीजिए: वने वने निवसन्तो वृक्षाः। वनं वनं रचयन्ति वृक्षाः॥ स्पृशन्ति पादैः पातालं च। नभः शिरस्सु वहन्ति वृक्षाः॥ पयोदर्पणे स्वप्रतिबिम्बम्। कौतुकेन पश्यन्ति वृक्षाः॥",
+      "correct_answer": "वन-वन में रहते हुए वृक्ष, वन पर वन बनाते हैं। वे पैरों (जड़ों) से पाताल को छूते हैं और सिरों (शाखाओं) पर आकाश को उठाए रहते हैं। जल रूपी दर्पण में अपना प्रतिबिम्ब वे कौतूहल से देखते हैं।",
+      "explanation": "पैर = जड़ें; सिर = शाखाएँ; पयोदर्पण = जल का दर्पण (तालाब)।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वृक्षाः किं रचयन्ति?’ (श्लोक के आधार पर) एक शब्द में उत्तर दीजिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "पातालम्"
+        },
+        {
+          "key": "B",
+          "text": "नभः"
+        },
+        {
+          "key": "C",
+          "text": "प्रतिबिम्बम्"
+        },
+        {
+          "key": "D",
+          "text": "वनम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "श्लोक की दूसरी पंक्ति: ‘वनं वनं रचयन्ति वृक्षाः’ — वृक्ष वन बनाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वृक्षाः कुत्र निवसन्ति?’ (श्लोक के आधार पर) एक शब्द में उत्तर दीजिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "वने"
+        },
+        {
+          "key": "B",
+          "text": "नभसि"
+        },
+        {
+          "key": "C",
+          "text": "पाताले"
+        },
+        {
+          "key": "D",
+          "text": "दर्पणे"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पहली पंक्ति: ‘वने वने निवसन्तो वृक्षाः’ — वृक्ष वन में रहते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वृक्षाः पादैः किं स्पृशन्ति?’ (श्लोक के आधार पर) एक शब्द में उत्तर दीजिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "नभः"
+        },
+        {
+          "key": "B",
+          "text": "पातालम्"
+        },
+        {
+          "key": "C",
+          "text": "वनम्"
+        },
+        {
+          "key": "D",
+          "text": "शिरः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘स्पृशन्ति पादैः पातालं च’ — वृक्ष पैरों (जड़ों) से पाताल को छूते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कौतुकेन वृक्षाः किं पश्यन्ति?’ (श्लोक के आधार पर) एक शब्द में उत्तर दीजिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "नभः"
+        },
+        {
+          "key": "B",
+          "text": "पातालम्"
+        },
+        {
+          "key": "C",
+          "text": "स्वप्रतिबिम्बम्"
+        },
+        {
+          "key": "D",
+          "text": "पयोदः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘पयोदर्पणे स्वप्रतिबिम्बम् कौतुकेन पश्यन्ति वृक्षाः’ — वे जल-दर्पण में अपना प्रतिबिम्ब देखते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4001",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-long-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: वने वने निवसन्तो वृक्षाः। वनं वनं रचयन्ति वृक्षाः। पिबन्ति पवनं जलं सन्ततम्। साधुजनाः इव सर्वे वृक्षाः। पयोदर्पणे स्वप्रतिबिम्बम्। कौतुकेन पश्यन्ति वृक्षाः॥",
+      "correct_answer": "वन-वन में रहते हुए वृक्ष वन पर वन बनाते हैं। वे सदा हवा और जल पीते हैं। सभी वृक्ष साधु-जनों के समान हैं। जल रूपी दर्पण में अपना प्रतिबिम्ब वे कौतूहल से देखते हैं।",
+      "explanation": "पवनम् = वायु; सन्ततम् = लगातार; साधुजन = सज्जन।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वृक्षाः किं पिबन्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "पवनं जलं च"
+        },
+        {
+          "key": "B",
+          "text": "दुग्धम्"
+        },
+        {
+          "key": "C",
+          "text": "रसम्"
+        },
+        {
+          "key": "D",
+          "text": "तैलम्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘पिबन्ति पवनं जलं सन्ततम्’ — वृक्ष हवा और जल पीते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘के साधुजनाः इव सन्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "सर्वे जनाः"
+        },
+        {
+          "key": "B",
+          "text": "सर्वे वृक्षाः"
+        },
+        {
+          "key": "C",
+          "text": "सर्वे खगाः"
+        },
+        {
+          "key": "D",
+          "text": "सर्वे मेघाः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘साधुजनाः इव सर्वे वृक्षाः’ — सभी वृक्ष साधु-जनों की तरह हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-long-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "श्लोक का हिन्दी में अनुवाद कीजिए: वने वने निवसन्तो वृक्षाः। वनं वनं रचयन्ति वृक्षाः॥ पिबन्ति पवनं जलं सन्ततम्। साधुजनाः इव सर्वे वृक्षाः॥ शाखादोलासीना विहगाः। तैः किमपि कूजन्ति वृक्षाः॥",
+      "correct_answer": "वन-वन में रहने वाले वृक्ष वन पर वन बनाते हैं। वे सदा हवा और जल पीते हैं। सभी वृक्ष सज्जनों के समान हैं। शाखाओं के झूलों पर बैठे पक्षियों के साथ वृक्ष मानो कुछ कूजते (बोलते) हैं।",
+      "explanation": "शाखादोला = डाल रूपी झूला; आसीन = बैठे हुए; विहग = पक्षी।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘विहगाः कुत्र आसीनाः?’ (श्लोक के आधार पर) एक शब्द में उत्तर दीजिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाताले"
+        },
+        {
+          "key": "B",
+          "text": "शाखादोलासु"
+        },
+        {
+          "key": "C",
+          "text": "पयोदर्पणे"
+        },
+        {
+          "key": "D",
+          "text": "वने"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘शाखादोलासीना विहगाः’ — पक्षी शाखा रूपी झूलों पर बैठे हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘विहगाः’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृक्ष"
+        },
+        {
+          "key": "B",
+          "text": "पशु"
+        },
+        {
+          "key": "C",
+          "text": "पक्षी"
+        },
+        {
+          "key": "D",
+          "text": "बादल"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘विहग’ = आकाश में चलने वाला = पक्षी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘शाखादोला’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जड़ें"
+        },
+        {
+          "key": "B",
+          "text": "पत्तों का ढेर"
+        },
+        {
+          "key": "C",
+          "text": "फूलों की माला"
+        },
+        {
+          "key": "D",
+          "text": "डाल रूपी झूला"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "शाखा (डाल) + दोला (झूला)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4017a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वृक्षाः कथं पश्यन्ति?’ (श्लोक के आधार पर) एक शब्द में उत्तर दीजिए।",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्रोधेन"
+        },
+        {
+          "key": "B",
+          "text": "भयेन"
+        },
+        {
+          "key": "C",
+          "text": "कौतुकेन"
+        },
+        {
+          "key": "D",
+          "text": "दुःखेन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘कौतुकेन पश्यन्ति वृक्षाः’ — वृक्ष कौतूहल से देखते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वृक्षाः कस्मिन् स्वप्रतिबिम्बं पश्यन्ति?’ (श्लोक के आधार पर)",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकाशे"
+        },
+        {
+          "key": "B",
+          "text": "पाताले"
+        },
+        {
+          "key": "C",
+          "text": "वने"
+        },
+        {
+          "key": "D",
+          "text": "पयोदर्पणे"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पयोदर्पणे स्वप्रतिबिम्बम्’ — जल रूपी दर्पण में अपना प्रतिबिम्ब।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘नभः शिरस्सु वहन्ति वृक्षाः’ में ‘शिरस्सु’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सिरों पर"
+        },
+        {
+          "key": "B",
+          "text": "पैरों में"
+        },
+        {
+          "key": "C",
+          "text": "हाथों में"
+        },
+        {
+          "key": "D",
+          "text": "आँखों में"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शिरस् = सिर; शिरस्सु = सिरों पर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वहन्ति’ का हिन्दी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बैठते हैं"
+        },
+        {
+          "key": "B",
+          "text": "धारण करते/ढोते हैं"
+        },
+        {
+          "key": "C",
+          "text": "रहते हैं"
+        },
+        {
+          "key": "D",
+          "text": "छूते हैं"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "वह् धातु = ढोना/धारण करना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-mcq-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सत्कारम्’ का हिन्दी अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तिरस्कार"
+        },
+        {
+          "key": "B",
+          "text": "उपकार"
+        },
+        {
+          "key": "C",
+          "text": "अलंकार"
+        },
+        {
+          "key": "D",
+          "text": "आदर-सत्कार"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सत्कार = आदर के साथ स्वागत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch16-short-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 16,
+      "chapter_title": "वृक्षाः सत्पुरुषाः इव",
+      "sub_topic": "श्लोक",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "हिन्दी में अनुवाद कीजिए: स्पृशन्ति पादैः पातालं च। नभः शिरस्सु वहन्ति वृक्षाः॥",
+      "correct_answer": "वृक्ष अपने पैरों (जड़ों) से पाताल को छूते हैं और अपने सिरों (शाखाओं) पर आकाश को धारण करते हैं।",
+      "explanation": "वृक्ष की जड़ें नीचे गहराई तक और शाखाएँ ऊपर आकाश तक फैली रहती हैं।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }
