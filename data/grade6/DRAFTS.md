@@ -55,3 +55,7 @@ A question that was never read has not been checked against the textbook: the li
 Approved questions go live straight away. When you are happy with a whole chapter, you can change
 `"source": "pending_review"` to `"source": "curated"` in its file to make them permanent in git
 (keeping them in the app either way). Ask for help if you want that done in bulk.
+
+## Science questions read from school papers (29 December 2026)
+
+1,036 Science questions were written from scanned school papers (27 PDFs). They were marked reviewed and approved (`curated`) on 29 December in `data/grade6/science/ch01.json` to `ch12.json`, plus the new chapter 13. The scans themselves are not in git. Please spot-check the answers, especially the multiple-choice 'incorrect statement' items and the arithmetic ones.

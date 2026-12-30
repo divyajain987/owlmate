@@ -5,8 +5,8 @@
     "chapter_no": 11,
     "chapter_title": "Nature's Treasures",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 22,
-    "last_updated": "2026-12-27",
+    "total_questions": 113,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -740,6 +740,2270 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural resources",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What fuel is commonly used in a chulha?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Electricity"
+        },
+        {
+          "key": "B",
+          "text": "Solar power"
+        },
+        {
+          "key": "C",
+          "text": "Gas"
+        },
+        {
+          "key": "D",
+          "text": "Wood or charcoal"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A traditional chulha burns wood, charcoal or dried dung.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water conservation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "One farmer pumps groundwater all the time; another collects rainwater in a pond and lets some seep into the ground. Which farmer helps keep groundwater for the future? Give a reason.",
+      "correct_answer": "The second farmer, because the seeping rainwater refills the groundwater.",
+      "explanation": "Rainwater harvesting recharges groundwater.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural hazards",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention the effects of (a) drought and (b) flood.",
+      "correct_answer": "(a) Drought: crops fail, water and food run short and animals suffer. (b) Flood: houses and crops are damaged, people lose homes and diseases spread.",
+      "explanation": "Both are caused by too little or too much water.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Write the main causes and effects of air pollution. Why should one not keep plants in the bedroom?",
+      "correct_answer": "Causes: smoke from vehicles and factories and burning of waste. Effects: breathing problems and smog. At night plants take in oxygen and give out carbon dioxide, so the bedroom air gets less fresh.",
+      "explanation": "Plants breathe too.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Conservation",
+      "type": "long",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is rainwater harvesting? Explain its uses and how it can be done.",
+      "correct_answer": "It is collecting and storing rainwater. Uses: saves water, refills groundwater and reduces flooding. It can be done by collecting rain from roofs in tanks or by making pits so water soaks into the ground.",
+      "explanation": "It is a way to save water.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Food",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do you understand by food miles?",
+      "correct_answer": "The distance food travels from where it is grown to where it is eaten.",
+      "explanation": "Food from far away has more food miles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Health",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "As a health officer, what steps would you take to spread awareness about mosquito-borne disease?",
+      "correct_answer": "Tell people to cover water containers, not to let water stand, clear stagnant water, use nets and repellents, and visit the doctor for fever.",
+      "explanation": "Preventing breeding stops the spread.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are baolis (stepwells)? Name one principle used in their construction.",
+      "correct_answer": "Baolis are deep wells with steps going down to the water, built to store water in dry areas. The steps let people reach the water as its level changes, and the depth keeps the water cool.",
+      "explanation": "They were built to store water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "How do concrete surfaces increase water scarcity in cities?",
+      "correct_answer": "Rainwater cannot soak through concrete, so it runs off and the groundwater is not refilled.",
+      "explanation": "Less water seeps into the ground.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural resources",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Compare renewable and non-renewable resources with examples.",
+      "correct_answer": "Renewable resources are not used up or can be replaced (solar energy, wind). Non-renewable resources take millions of years to form and can run out (coal, petroleum).",
+      "explanation": "Fossil fuels are non-renewable.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural resources",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give a scientific reason: the Sun is the main source of energy on Earth.",
+      "correct_answer": "The Sun gives light and heat that plants use for food, and it drives winds and the water cycle.",
+      "explanation": "Almost all our energy comes from the Sun.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Forests",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give a scientific reason: forests are one of the most valuable resources for us.",
+      "correct_answer": "They give oxygen, wood and food, keep the soil from washing away and are homes for animals.",
+      "explanation": "Forests help the whole environment.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural resources",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give a scientific reason: rocks and soil are important natural resources.",
+      "correct_answer": "Soil grows our crops and rocks give building materials and minerals.",
+      "explanation": "We depend on them.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Forests",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Discuss the reasons for the decline of forest cover. What can you do to reduce the damage to forests?",
+      "correct_answer": "Forests are cut for farms, buildings, roads and wood, and burnt by fires. We can plant trees, save paper and wood, and not waste forest products.",
+      "explanation": "Planting and protecting trees helps forests recover.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Saving water",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Why is groundwater important? Explain two methods to reduce the wastage of water.",
+      "correct_answer": "Groundwater supplies wells and tubewells and keeps rivers and plants alive. We can fix leaking taps and reuse water, for example using bath water for plants.",
+      "explanation": "Saving water saves groundwater.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Saving water",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write a short note on rainwater harvesting: meaning, methods, benefits, and how it reduces water scarcity.",
+      "correct_answer": "Rainwater harvesting is collecting and storing rainwater. Methods: collecting from roofs into tanks and making pits to let it soak into the ground. Benefits: saves water, refills groundwater and reduces flooding. It reduces scarcity by giving a supply when other sources dry up.",
+      "explanation": "It is an old method that is again in use.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Renewable resources",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write a short note on the windmill: what it is, how it works, why wind energy is renewable, and its advantages.",
+      "correct_answer": "A windmill has blades that the wind turns to run a pump or generate electricity. Wind never runs out, so it is renewable. It does not pollute and it is free.",
+      "explanation": "Wind energy is clean.",
+      "marks": 4,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How are fossil fuels formed according to the article about coal, petroleum and natural gas?",
+      "correct_answer": "The remains of dead plants and animals buried under the Earth were changed over millions of years by heat and pressure.",
+      "explanation": "Fossil fuels take millions of years to form.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are fossil fuels important in our daily lives? Give two reasons.",
+      "correct_answer": "They run vehicles and are used for cooking gas and for making electricity in industries.",
+      "explanation": "Coal, petrol and gas are everyday fuels.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why should we use fossil fuels carefully?",
+      "correct_answer": "They take millions of years to form and are being used up quickly, and burning them causes pollution and global warming.",
+      "explanation": "They will not last for ever.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Suggest two ways in which we can conserve fossil fuels.",
+      "correct_answer": "Use public transport or share vehicles, and switch off lights and appliances when not needed.",
+      "explanation": "Using less fuel saves it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The liquid waste generated by domestic activities is known as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sewage"
+        },
+        {
+          "key": "B",
+          "text": "Compost"
+        },
+        {
+          "key": "C",
+          "text": "Fertiliser"
+        },
+        {
+          "key": "D",
+          "text": "Briquette"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sewage is liquid household waste.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call the disposal of waste in a pit dug in the ground?",
+      "correct_answer": "Landfill",
+      "explanation": "Waste is covered with soil in a landfill.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define hazardous waste with an example.",
+      "correct_answer": "Waste that is dangerous to living things or the environment, for example used batteries or medical waste.",
+      "explanation": "It needs careful handling.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define biodegradable waste with examples.",
+      "correct_answer": "Waste that bacteria and fungi can break down, such as vegetable peels and paper.",
+      "explanation": "Plastic is not biodegradable.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is vermicomposting?",
+      "correct_answer": "Making compost from kitchen and garden waste with the help of earthworms.",
+      "explanation": "Earthworms turn waste into rich manure.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Incineration is kept as the last resort and is used mainly for infectious waste. Why?",
+      "correct_answer": "Burning causes air pollution and releases harmful gases, but it kills the germs in infectious waste.",
+      "explanation": "Incineration is costly and polluting.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How is biogas produced? Where can it be used?",
+      "correct_answer": "Biogas is made when animal dung and kitchen waste decompose without oxygen in a biogas plant. It is used as a cooking fuel and for lighting.",
+      "explanation": "Anaerobic decomposition gives methane.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "What is a sanitary landfill? How is it different from a normal landfill?",
+      "correct_answer": "A sanitary landfill is an engineered landfill with a lining and daily soil cover, and it collects the liquid and gases; a normal landfill is an open dump. Its problems are the cost, bad smell and possible leaks.",
+      "explanation": "Design reduces pollution.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is anaerobic decomposition? How is it advantageous?",
+      "correct_answer": "It is the breakdown of waste by microbes without oxygen. It gives biogas for fuel and manure for crops.",
+      "explanation": "It is used in biogas plants.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The percentage of carbon dioxide in the air is about:",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.03%"
+        },
+        {
+          "key": "B",
+          "text": "0.003%"
+        },
+        {
+          "key": "C",
+          "text": "0.3%"
+        },
+        {
+          "key": "D",
+          "text": "3%"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Carbon dioxide makes up only a very small part of the air.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Which pair of terms are NOT opposite of each other?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Evaporation and condensation"
+        },
+        {
+          "key": "B",
+          "text": "Drought and flood"
+        },
+        {
+          "key": "C",
+          "text": "Photosynthesis and respiration"
+        },
+        {
+          "key": "D",
+          "text": "Transpiration and evaporation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Transpiration is a type of evaporation from plants, so the two are not opposites.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call a long period when there is little or no rain?",
+      "correct_answer": "Drought",
+      "explanation": "A drought causes a shortage of water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the gas that is used to prepare fertilisers.",
+      "correct_answer": "Nitrogen",
+      "explanation": "Plants need nitrogen compounds to grow.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name two diseases that spread during floods.",
+      "correct_answer": "Cholera and typhoid (also malaria and dengue).",
+      "explanation": "Flood water is dirty and spreads germs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define rainwater harvesting.",
+      "correct_answer": "Collecting and storing rainwater for later use or letting it seep into the ground.",
+      "explanation": "It saves water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Pollution",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define pollution.",
+      "correct_answer": "The addition of harmful substances to air, water or soil that makes it unfit for living things.",
+      "explanation": "Smoke, waste and chemicals pollute.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How is the level of oxygen maintained in the air?",
+      "correct_answer": "Plants release oxygen in photosynthesis, which balances the oxygen used in respiration and burning.",
+      "explanation": "Photosynthesis and respiration balance each other.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is drought? Why is it necessary to conserve water?",
+      "correct_answer": "A drought is a long period of little or no rain. Water is limited, so saving it keeps supplies for dry times.",
+      "explanation": "Conserving water prepares for droughts.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the layers of the atmosphere from the Earth upwards.",
+      "correct_answer": "Troposphere, stratosphere, mesosphere, thermosphere and exosphere.",
+      "explanation": "Weather happens in the troposphere.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Why is it difficult to recycle plastics?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is very hard"
+        },
+        {
+          "key": "B",
+          "text": "It comes in different sizes"
+        },
+        {
+          "key": "C",
+          "text": "It is adhesive"
+        },
+        {
+          "key": "D",
+          "text": "It contains different types of polymer resins"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Different plastics have different resins and cannot be recycled together.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The process of burning municipal solid waste at a suitable temperature in a special furnace is called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Landfill"
+        },
+        {
+          "key": "B",
+          "text": "Incineration"
+        },
+        {
+          "key": "C",
+          "text": "Recycling"
+        },
+        {
+          "key": "D",
+          "text": "Vermicomposting"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Burning waste in a controlled furnace is incineration.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which statement is true about zero waste management?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Separate collection of each kind of waste"
+        },
+        {
+          "key": "B",
+          "text": "Segregation of garbage at the source"
+        },
+        {
+          "key": "C",
+          "text": "Community involvement"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Zero waste needs separation at the source, collection by type and public involvement.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-tf-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The most sustainable solution for the problem of waste disposal is to reduce waste generation.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Producing less waste is better than managing it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Justify: the burning of solid waste is not recommended.",
+      "correct_answer": "Burning gives out smoke and harmful gases that pollute the air.",
+      "explanation": "Burning causes air pollution.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural resources",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two natural resources that can generate electricity.",
+      "correct_answer": "Flowing water and wind (also sunlight, coal).",
+      "explanation": "Water turns turbines in dams.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Soil",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "______ is the process in which huge pieces of rock are broken into smaller pieces by wind, water and the Sun's heat.",
+      "correct_answer": "Weathering",
+      "explanation": "Weathering is the first step in soil formation.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name an instrument used to show the direction of the wind.",
+      "correct_answer": "Wind vane",
+      "explanation": "A wind vane points into the wind.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Forests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "To address which issue is Van Mahotsav celebrated in India, and when? What is the Chipko movement?",
+      "correct_answer": "Van Mahotsav is celebrated in July to plant trees and stop deforestation. The Chipko movement (1973, in the Himalayan hills of Uttarakhand) saw villagers hug trees to stop them being cut.",
+      "explanation": "These are efforts to save forests.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural resources",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give differences with examples between renewable and non-renewable energy sources.",
+      "correct_answer": "Renewable sources do not run out (sunlight, wind). Non-renewable sources are used up and take millions of years to form (coal, petroleum).",
+      "explanation": "Fossil fuels are non-renewable.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Fossil fuels",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are fossil fuels? How is petroleum formed? How is soil formed?",
+      "correct_answer": "Fossil fuels are coal, petroleum and natural gas made from dead plants and animals. Petroleum forms when dead sea organisms were buried under sediments and changed by heat and pressure over millions of years. Soil forms when rocks are broken down by weathering and mix with humus.",
+      "explanation": "They take millions of years to form.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is rainwater harvesting? Describe one method. Mention two benefits. Explain scientifically how concrete roads affect groundwater recharge.",
+      "correct_answer": "Collecting rainwater from roofs into tanks or pits to store it or let it soak into the ground. Benefits: saves water and recharges groundwater. Concrete roads do not let rain soak in, so the groundwater is not refilled.",
+      "explanation": "Water can only seep through soil.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which statement is NOT true about air?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It makes a windmill rotate"
+        },
+        {
+          "key": "B",
+          "text": "It helps aeroplanes move"
+        },
+        {
+          "key": "C",
+          "text": "Birds can fly because of air"
+        },
+        {
+          "key": "D",
+          "text": "It has no role in the water cycle"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Air carries water vapour and helps the water cycle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "'Catch water where it falls' is the basic idea behind:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Recycling of water"
+        },
+        {
+          "key": "B",
+          "text": "Making dams to store water"
+        },
+        {
+          "key": "C",
+          "text": "Rainwater harvesting"
+        },
+        {
+          "key": "D",
+          "text": "Condensation of water vapour"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Rainwater harvesting collects rain where it falls.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900028",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of hazardous waste.",
+      "correct_answer": "Used batteries and medical waste (also paint, pesticides).",
+      "explanation": "Hazardous waste is dangerous to health and the environment.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the coldest layer of the atmosphere?",
+      "correct_answer": "Mesosphere",
+      "explanation": "Temperature falls in the mesosphere.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name an animal waste that can be converted into a combustible gas.",
+      "correct_answer": "Cow dung (gives biogas)",
+      "explanation": "Biogas plants use dung.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do we call the process of rotting and converting kitchen and agricultural waste into manure?",
+      "correct_answer": "Composting",
+      "explanation": "Compost is natural manure.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the process of removing dissolved salts from sea water called?",
+      "correct_answer": "Desalination",
+      "explanation": "Desalination gives fresh water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900029",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain how biohazardous waste and highly combustible waste are disposed of.",
+      "correct_answer": "Biohazardous waste is burnt in an incinerator. Highly combustible waste can be converted into fuel or burnt safely.",
+      "explanation": "These wastes need special treatment.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900030",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How is the level of oxygen maintained in air?",
+      "correct_answer": "Photosynthesis in plants adds oxygen, which balances the oxygen used by living things and by burning.",
+      "explanation": "Plants keep the balance.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900031",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is a landfill a problem to the environment?",
+      "correct_answer": "It takes up a lot of land, smells, spreads disease and can pollute the soil and groundwater.",
+      "explanation": "Dumped waste causes pollution.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which is the correct order of the quantity of gases in the air?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Carbon dioxide < oxygen = nitrogen"
+        },
+        {
+          "key": "B",
+          "text": "Nitrogen < carbon dioxide < oxygen"
+        },
+        {
+          "key": "C",
+          "text": "Carbon dioxide < nitrogen < oxygen"
+        },
+        {
+          "key": "D",
+          "text": "Carbon dioxide < oxygen < nitrogen"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Air has about 78% nitrogen, 21% oxygen and only a trace of carbon dioxide.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the type of waste that has a high potential for direct damage to people's health.",
+      "correct_answer": "Hazardous (biomedical) waste",
+      "explanation": "Examples are syringes and medical waste.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the conversion of organic waste into manure called?",
+      "correct_answer": "Composting",
+      "explanation": "Compost is natural manure.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900032",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the densest layer of the atmosphere and what happens there? Why is the stratosphere important?",
+      "correct_answer": "The troposphere; weather such as clouds and rain occurs there. The stratosphere has the ozone layer, which absorbs harmful ultraviolet rays from the Sun.",
+      "explanation": "Life depends on the ozone layer.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Three-fourths of the Earth is covered with water, so why is only 0.003% available for human consumption? Describe one method to recharge groundwater. What is the importance of the water cycle? What happens in a flood and what are its effects? Give one simple way to reduce water wastage at home.",
+      "correct_answer": "Most water is salty in oceans or frozen in ice caps, so very little is fresh and easy to reach. Rainwater harvesting pits let water seep into the ground. The water cycle supplies fresh water and keeps the weather going. In a flood water covers the land and damages homes and crops and spreads disease. Switch off taps and fix leaks.",
+      "explanation": "Fresh water is a small share of the total.",
+      "marks": 5,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Waste disposal: (a) What is a landfill and how is it different from an open dump? (b) How do sanitary landfills prevent soil and water pollution? (c) What is anaerobic decomposition and which gas is released? (d) What are the 3Rs and why are they important? (e) What measures can improve waste management in cities?",
+      "correct_answer": "(a) A landfill is a designated pit where waste is buried; an open dump is uncontrolled. (b) They use liners and collect the liquid and gas. (c) Decomposition without oxygen releases methane. (d) Reduce, reuse and recycle; they cut the amount of waste. (e) Separate waste at the source, compost and recycle.",
+      "explanation": "Managing waste protects the environment.",
+      "marks": 5,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which activity does NOT show responsible behaviour with regard to waste disposal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Carrying goods in paper or cloth bags"
+        },
+        {
+          "key": "B",
+          "text": "Collecting waste in polythene bags for disposal"
+        },
+        {
+          "key": "C",
+          "text": "Separating waste into degradable and non-degradable"
+        },
+        {
+          "key": "D",
+          "text": "Making handicrafts from used notebooks"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Polythene bags do not decompose and harm the environment.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "If you dump kitchen waste in a pit, after some time it may:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Convert into compost"
+        },
+        {
+          "key": "B",
+          "text": "Convert into vermicompost"
+        },
+        {
+          "key": "C",
+          "text": "Remain as such"
+        },
+        {
+          "key": "D",
+          "text": "Remain forever in its dried form"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Microbes break down the kitchen waste into compost.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The conversion of organic waste into manure by worms is known as ______.",
+      "correct_answer": "Vermicomposting",
+      "explanation": "Earthworms break the waste down.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the process of contamination of groundwater and soil through landfills called?",
+      "correct_answer": "Leaching",
+      "explanation": "Liquids from the waste seep into the ground.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900033",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How is biomedical waste from hospitals disposed of? What precautions should the waste handlers take?",
+      "correct_answer": "It is burnt in an incinerator at a high temperature. Handlers should wear gloves, masks and protective clothes and wash their hands.",
+      "explanation": "The waste may carry germs.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Pollution",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "A farmer burns dry leaves every day and people in nearby huts get cough and breathing problems. Explain why and suggest an environment-friendly way to dispose of dry leaves.",
+      "correct_answer": "Burning leaves makes smoke and harmful gases that pollute the air and affect the lungs. Dry leaves can be made into compost.",
+      "explanation": "Composting is better than burning.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-long-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Meera crumples and throws papers on the floor and puts them in a polythene bag which she throws on the road. Was she right? What would you have done?",
+      "correct_answer": "No. Waste should not be thrown on the road, and polythene harms the environment. I would collect the paper separately and give it for recycling, and keep polythene out.",
+      "explanation": "Segregate and recycle.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900034",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does a pit of kitchen waste turn into compost?",
+      "correct_answer": "Bacteria and fungi break down the waste into compost over time.",
+      "explanation": "Microorganisms decompose waste.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900035",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural hazards",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are some ways of reducing the loss of life in a flood?",
+      "correct_answer": "Moving to higher ground, warning people early and not walking in flood water.",
+      "explanation": "Early warnings save lives.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which of the following will lead to a reduction in the availability of groundwater?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Afforestation"
+        },
+        {
+          "key": "B",
+          "text": "Rainwater harvesting"
+        },
+        {
+          "key": "C",
+          "text": "Constructing dams and lakes"
+        },
+        {
+          "key": "D",
+          "text": "Building concrete roads"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Concrete stops rain from soaking in and refilling groundwater.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-mcq-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which are good examples of getting the best out of waste?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Compost and throwing"
+        },
+        {
+          "key": "B",
+          "text": "Vermicomposting and burning"
+        },
+        {
+          "key": "C",
+          "text": "Compost and vermicomposting"
+        },
+        {
+          "key": "D",
+          "text": "Burning and throwing"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Compost and vermicompost turn waste into useful manure.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900036",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How can you say that the atmosphere is a blessing? Mention two points.",
+      "correct_answer": "It gives oxygen to breathe and protects us from the Sun's harmful rays (ozone layer); it also keeps the Earth warm and gives rain.",
+      "explanation": "The atmosphere makes life possible.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900037",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How does indiscriminate dumping of waste in open dumps harm our surroundings?",
+      "correct_answer": "It smells, spreads disease through flies and rats, pollutes soil and water and gives off harmful gases.",
+      "explanation": "Open dumps are unhygienic.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900038",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Air",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do you feel suffocation in a closed room where some material is burning?",
+      "correct_answer": "Burning uses up oxygen and fills the room with smoke and carbon dioxide or carbon monoxide.",
+      "explanation": "The air becomes unfit to breathe.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900039",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Pollution",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the function of long chimneys in factories?",
+      "correct_answer": "They release the smoke high up into the air so it spreads away from the ground level and people nearby.",
+      "explanation": "Tall chimneys reduce local pollution.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900040",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Pollution",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What will happen if the atmospheric carbon dioxide level rises?",
+      "correct_answer": "It traps more heat and the Earth warms up (global warming), which melts ice and changes the climate.",
+      "explanation": "Carbon dioxide is a greenhouse gas.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900041",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "At a party, would you prefer a plastic plate or a banana leaf platter? Why?",
+      "correct_answer": "A banana leaf platter, because it is natural and biodegradable, while plastic does not rot and harms the environment.",
+      "explanation": "Plastic stays in the environment for ages.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900042",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do some municipalities provide separate dustbins for two types of garbage?",
+      "correct_answer": "So wet waste can be made into compost and dry waste can be recycled.",
+      "explanation": "Segregation helps manage waste.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900043",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What measures can we take to minimise waste generation and improve waste management?",
+      "correct_answer": "Reduce, reuse and recycle; separate waste at the source; compost kitchen waste; avoid single-use plastic.",
+      "explanation": "The 3Rs reduce waste.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-fill-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Natural hazards",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is a violent storm with strong winds that move in a spiral called?",
+      "correct_answer": "A cyclone (tornado)",
+      "explanation": "The winds whirl round a centre.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900044",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Pollution",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are the main effects of air pollution?",
+      "correct_answer": "Breathing problems and eye irritation, acid rain, damage to plants and monuments, and global warming.",
+      "explanation": "Polluted air harms all living things.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900045",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Water",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is meant by water conservation? Name a way to increase the availability of underground water.",
+      "correct_answer": "Saving water and using it carefully so it lasts. Rainwater harvesting increases groundwater.",
+      "explanation": "Rain seeps into the ground.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch11-short-900046",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 11,
+      "chapter_title": "Nature's Treasures",
+      "sub_topic": "Waste",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Is it essential to sort waste before disposal? Justify. How is biogas produced?",
+      "correct_answer": "Yes, because wet waste can be composted, dry waste recycled and hazardous waste treated separately. Biogas forms when dung and kitchen waste decompose without oxygen.",
+      "explanation": "Segregation makes disposal easy.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

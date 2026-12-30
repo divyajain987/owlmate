@@ -5,8 +5,8 @@
     "chapter_no": 7,
     "chapter_title": "Temperature and its Measurement",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 20,
-    "last_updated": "2026-12-27",
+    "total_questions": 39,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -678,6 +678,478 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Expansion",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A ring of iron is fitted on a wooden handle by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Heating it and then cooling"
+        },
+        {
+          "key": "B",
+          "text": "Cooling it and then heating"
+        },
+        {
+          "key": "C",
+          "text": "Boiling it and then cooling"
+        },
+        {
+          "key": "D",
+          "text": "Freezing it"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The hot ring expands, slips on the handle, and tightens as it cools and contracts.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Expansion",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "When fixing an iron rim on a wooden wheel, the metal rim is made slightly smaller. Why?",
+      "correct_answer": "The rim is heated so it expands and fits on the wheel; as it cools it contracts and grips the wheel tightly.",
+      "explanation": "Metals expand on heating and contract on cooling.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Expansion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Rail tracks have expansion joints. Why?",
+      "correct_answer": "Metals expand on heating; a gap lets the rails expand in summer without bending.",
+      "explanation": "Without gaps the rails would buckle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature scales",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Assertion: A temperature of 100 K is colder than 0 degrees Celsius. Reason: 273 K is equivalent to 0 degrees Celsius.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are true and the reason explains the assertion"
+        },
+        {
+          "key": "B",
+          "text": "Both are true but the reason does not explain the assertion"
+        },
+        {
+          "key": "C",
+          "text": "Assertion is true, reason is false"
+        },
+        {
+          "key": "D",
+          "text": "Assertion is false, reason is true"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "0 degrees C is 273 K, so 100 K is far colder.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature scales",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Convert 77 degrees Fahrenheit into degrees Celsius.",
+      "correct_answer": "25 degrees Celsius",
+      "explanation": "C = (77 - 32) x 5/9 = 25.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature scales",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Convert 70 degrees Celsius into degrees Fahrenheit.",
+      "correct_answer": "158 degrees Fahrenheit",
+      "explanation": "F = 70 x 9/5 + 32 = 158.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature scales",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the SI unit of temperature?",
+      "correct_answer": "Kelvin",
+      "explanation": "The unit is kelvin (K).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Thermometers",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the thermometer used to measure the temperature of air inside a building.",
+      "correct_answer": "A room thermometer (laboratory type thermometer).",
+      "explanation": "It has a larger range than a clinical thermometer.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Sense of touch",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Can you always judge correctly by touching that a person has fever? Give a reason.",
+      "correct_answer": "No. Our sense of touch can be misled, for example by touching cold or hot things before; a thermometer gives a reliable reading.",
+      "explanation": "Touch is not a reliable measure.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Thermometers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How does a digital infrared (non-contact) thermometer work?",
+      "correct_answer": "It measures the infrared heat radiated by the body and shows the temperature on a display without touching.",
+      "explanation": "Warm bodies give out infrared radiation.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Thermometers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What kind of thermometer is used for body temperature and what is its range?",
+      "correct_answer": "A clinical thermometer; its range is about 35 to 42 degrees Celsius.",
+      "explanation": "Body temperature stays within this range.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Thermometers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does a nurse shake a clinical thermometer before using it?",
+      "correct_answer": "The mercury does not fall by itself because of the kink near the bulb, so shaking brings the level below the markings.",
+      "explanation": "The kink keeps the reading until we shake.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Thermometers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention two precautions to take when using a clinical thermometer.",
+      "correct_answer": "Wash it before and after use, hold it by the top end, and do not use it for hot water.",
+      "explanation": "The bulb is fragile and the range is small.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature scales",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "On a summer day the temperature of a city is 40 degrees C. Which value represents this temperature on the Fahrenheit scale?",
+      "options": [
+        {
+          "key": "A",
+          "text": "72 F"
+        },
+        {
+          "key": "B",
+          "text": "86 F"
+        },
+        {
+          "key": "C",
+          "text": "104 F"
+        },
+        {
+          "key": "D",
+          "text": "140 F"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "F = 40 x 9/5 + 32 = 104.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Sense of touch",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Aman says his friend has fever by touching the forehead. Is this a correct method? Give a reason.",
+      "correct_answer": "No, the sense of touch is not reliable; a thermometer should be used.",
+      "explanation": "Touch depends on how warm our own hand is.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Thermometers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the purpose of the slight bend (kink) in the stem of a mercury clinical thermometer? Which is greater, a 1 degree rise on the Celsius scale or a 1 degree rise on the Fahrenheit scale?",
+      "correct_answer": "The kink stops the mercury from falling back so the reading can be taken later. A 1 degree Celsius rise is greater (1 degree C = 1.8 degrees F).",
+      "explanation": "The Celsius degree is a bigger step.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Thermometers",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain how a digital thermometer works and give two reasons why it is preferred over a mercury thermometer.",
+      "correct_answer": "A sensor measures the temperature and shows it as a number. It is preferred because it has no toxic mercury and it gives a quick, easy-to-read value.",
+      "explanation": "Digital thermometers are safer and faster.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Temperature scales",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Convert 68 degrees Fahrenheit into degrees Celsius.",
+      "correct_answer": "20 degrees Celsius",
+      "explanation": "C = (68 - 32) x 5/9 = 20.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch07-short-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 7,
+      "chapter_title": "Temperature and its Measurement",
+      "sub_topic": "Expansion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Why do electric cables sag in summer?",
+      "correct_answer": "Metals expand on heating, so the wires get longer and hang lower in the heat.",
+      "explanation": "They tighten again in winter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

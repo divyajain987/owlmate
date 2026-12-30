@@ -5,8 +5,8 @@
     "chapter_no": 9,
     "chapter_title": "Methods of Separation in Everyday Life",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 21,
-    "last_updated": "2026-12-27",
+    "total_questions": 57,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -713,6 +713,1050 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Mixtures",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What happens when you mix oil and water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They form a homogeneous mixture"
+        },
+        {
+          "key": "B",
+          "text": "They form a solution"
+        },
+        {
+          "key": "C",
+          "text": "They separate into layers"
+        },
+        {
+          "key": "D",
+          "text": "They react chemically"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Oil does not mix with water, so it floats and forms a separate layer.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Magnetic separation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which method would you use to separate iron filings from a mixture of sand and iron filings?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dissolve it in water"
+        },
+        {
+          "key": "B",
+          "text": "Use a magnet"
+        },
+        {
+          "key": "C",
+          "text": "Use filter paper"
+        },
+        {
+          "key": "D",
+          "text": "Melt the iron with heat"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A magnet attracts the iron filings and leaves the sand behind.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Magnetic separation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How would you separate a mixture of sawdust and iron filings?",
+      "correct_answer": "Pass a magnet over it; the iron filings stick to the magnet and the sawdust remains.",
+      "explanation": "Iron is magnetic, sawdust is not.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Magnetic separation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "We can use a magnet to separate:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rubber bands from aluminium foil"
+        },
+        {
+          "key": "B",
+          "text": "Copper wire from glass beads"
+        },
+        {
+          "key": "C",
+          "text": "Wood dust from sand"
+        },
+        {
+          "key": "D",
+          "text": "Iron filings from sand"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Only the iron filings are attracted to the magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Winnowing",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Husk is separated from heavier seeds of grain by ______.",
+      "correct_answer": "Winnowing",
+      "explanation": "The wind blows away the lighter husk.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Magnetic separation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the process used to collect scrap iron from a heap of waste materials.",
+      "correct_answer": "Magnetic separation (using a magnet)",
+      "explanation": "Iron is attracted to the magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Distillation",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Name the process that separates pure water from salt water by boiling and cooling the steam. State its working principle and two uses.",
+      "correct_answer": "Distillation. Principle: liquids have different boiling points, so the water boils off first and the steam is condensed. Uses: making distilled water, and separating liquids in a laboratory.",
+      "explanation": "The salt stays behind in the flask.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Explain how you would separate (a) kerosene from a mixture of kerosene and water, (b) water from a mixture of turmeric (haldi) powder and water.",
+      "correct_answer": "(a) Use a separating funnel, since kerosene floats and does not mix with water. (b) Filter the mixture; the turmeric stays on the filter paper.",
+      "explanation": "Choose the method by the kind of mixture.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Fine sand is separated from coarse sand and pebbles by the method of ______.",
+      "correct_answer": "Sieving",
+      "explanation": "A sieve lets fine particles through.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A separating funnel holds oil and water. (a) What kind of mixture can it separate? (b) Which component comes out first? (c) What is the principle?",
+      "correct_answer": "(a) A mixture of two liquids that do not mix (immiscible). (b) Water, the denser liquid, which settles at the bottom. (c) The two liquids differ in density.",
+      "explanation": "The denser liquid forms the lower layer.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the chemical used in the method of loading (to make the mud particles settle).",
+      "correct_answer": "Alum",
+      "explanation": "Alum makes tiny suspended particles stick together and settle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the process by which petrol is separated from crude oil.",
+      "correct_answer": "Fractional distillation",
+      "explanation": "The parts of crude oil boil at different temperatures.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which statement is true?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tea can be separated from the leaves by distillation"
+        },
+        {
+          "key": "B",
+          "text": "A mixture of pebbles and sand can be separated by sieving"
+        },
+        {
+          "key": "C",
+          "text": "Magnetic separation will separate wheat grains from chaff"
+        },
+        {
+          "key": "D",
+          "text": "Winnowing separates substances due to differences in their size"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sieving separates pebbles from fine sand; winnowing uses a difference in weight.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Why is evaporation considered a separation method?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It changes the colour of substances"
+        },
+        {
+          "key": "B",
+          "text": "It separates substances based on their solubility"
+        },
+        {
+          "key": "C",
+          "text": "It turns a liquid into a gas, leaving the impurities behind"
+        },
+        {
+          "key": "D",
+          "text": "It creates a chemical reaction"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "When water evaporates from salt water, the salt is left behind.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Sublimation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How can you separate a mixture of camphor powder and common salt?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sieve the mixture"
+        },
+        {
+          "key": "B",
+          "text": "Heat it so the camphor sublimes"
+        },
+        {
+          "key": "C",
+          "text": "Use a magnet to attract the camphor"
+        },
+        {
+          "key": "D",
+          "text": "Distil the mixture"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Camphor turns directly into vapour on heating, leaving the salt.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Winnowing",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which method uses the difference in weight to separate substances?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sieving"
+        },
+        {
+          "key": "B",
+          "text": "Hand-picking"
+        },
+        {
+          "key": "C",
+          "text": "Winnowing"
+        },
+        {
+          "key": "D",
+          "text": "Evaporation"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The wind blows away the lighter husk while the heavier grain falls down.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Threshing",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the process of separating grains from their stalks called?",
+      "correct_answer": "Threshing",
+      "explanation": "Threshing is done on the farm after harvest.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Centrifugation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A machine spins a mixture very fast and it separates into layers. What is the scientific name of this method, how does it work, and where is it used?",
+      "correct_answer": "Centrifugation. The spinning pushes heavier parts to the bottom and lighter ones rise to the top. It is used to separate cream from milk and in blood tests.",
+      "explanation": "Spinning separates by weight.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Loading",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is loading done?",
+      "correct_answer": "To make tiny mud particles in water stick together and settle down faster so the water becomes clearer.",
+      "explanation": "Alum is the usual chemical.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Magnetic separation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In a recycling facility, how do workers extract iron nails from a mixture of discarded materials?",
+      "correct_answer": "They pass a magnet over the mixture; the iron nails are attracted to it and are lifted out.",
+      "explanation": "Iron is magnetic.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How will you separate a mixture of salt and sand?",
+      "correct_answer": "Add water and stir so the salt dissolves, then filter to remove the sand, and evaporate the water to get back the salt.",
+      "explanation": "Sand does not dissolve.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which statements are correct? I. Larger solid particles can be separated from smaller ones by filtration. II. Cream can be separated from milk by churning. III. A mixture of mud and water can be separated by loading, sedimentation and decantation. IV. Grains can be separated from stalks by threshing.",
+      "options": [
+        {
+          "key": "A",
+          "text": "I and II only"
+        },
+        {
+          "key": "B",
+          "text": "II and IV only"
+        },
+        {
+          "key": "C",
+          "text": "I, II and III only"
+        },
+        {
+          "key": "D",
+          "text": "II, III and IV only"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Statement I is wrong: sieving, not filtration, separates solids by size.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Filtration",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "In a filtration set-up, the solid left on the filter paper (1) and the clear liquid collected in the beaker (2) are called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sediment and supernatant"
+        },
+        {
+          "key": "B",
+          "text": "Filtrate and residue"
+        },
+        {
+          "key": "C",
+          "text": "Solute and solvent"
+        },
+        {
+          "key": "D",
+          "text": "Residue and filtrate"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The solid that stays on the paper is the residue and the liquid that passes through is the filtrate.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Distillation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Assertion: In a mixture of alcohol and water, alcohol evaporates first during distillation. Reason: Alcohol has a lower boiling point than water.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are true and the reason explains the assertion"
+        },
+        {
+          "key": "B",
+          "text": "Both are true but the reason does not explain the assertion"
+        },
+        {
+          "key": "C",
+          "text": "Assertion is true, reason is false"
+        },
+        {
+          "key": "D",
+          "text": "Assertion is false, reason is true"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The liquid with the lower boiling point vaporises first.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Evaporation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the method used in making milk powder from milk.",
+      "correct_answer": "Evaporation (drying)",
+      "explanation": "The water is evaporated to leave the dry powder.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the apparatus used to separate immiscible liquids from each other.",
+      "correct_answer": "A separating funnel",
+      "explanation": "The denser liquid is drained from the bottom.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Often one method cannot separate a mixture. Give one example where more than one method is needed.",
+      "correct_answer": "To get salt from a mixture of salt and sand: dissolve in water, filter the sand out and evaporate the water.",
+      "explanation": "Use several methods in order.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the principle used in (a) sieving and (b) sedimentation and decantation.",
+      "correct_answer": "(a) Sieving separates by the size of the particles. (b) Heavier particles settle at the bottom, and the clear liquid is poured off.",
+      "explanation": "Different properties allow different separations.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Distillation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Two miscible liquids are separated by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Distillation"
+        },
+        {
+          "key": "B",
+          "text": "Using a separating funnel"
+        },
+        {
+          "key": "C",
+          "text": "Evaporation"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Liquids that mix are separated by distillation because their boiling points differ.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Ashok's sand and salt got mixed. In which order will he use the separation methods?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dissolution, filtration, evaporation"
+        },
+        {
+          "key": "B",
+          "text": "Filtration, evaporation, dissolution"
+        },
+        {
+          "key": "C",
+          "text": "Filtration, dissolution, evaporation"
+        },
+        {
+          "key": "D",
+          "text": "Churning, dissolution, evaporation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Dissolve the salt in water, filter out the sand, and evaporate the water to get the salt.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Name the separation methods used: (a) cleaning rice before cooking, (b) separating blood components, (c) separating grains from the stalk, (d) separating pebbles and stones from sand.",
+      "correct_answer": "(a) Hand-picking. (b) Centrifugation. (c) Threshing. (d) Sieving.",
+      "explanation": "Choose the method to match the mixture.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Sedimentation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is sedimentation? How can it be made faster?",
+      "correct_answer": "Sedimentation is the settling of heavy particles at the bottom of a liquid. Adding alum (loading) makes the particles clump and settle faster.",
+      "explanation": "Loading speeds up sedimentation.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Salt can be separated from its solution in water because:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mixing salt in water is a change that can be reversed by heating and melting the salt"
+        },
+        {
+          "key": "B",
+          "text": "Mixing salt in water cannot be reversed"
+        },
+        {
+          "key": "C",
+          "text": "Mixing salt in water is a permanent change"
+        },
+        {
+          "key": "D",
+          "text": "Mixing salt in water can be reversed by evaporation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Evaporating the water leaves the salt behind.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-fill-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Distillation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the term for decomposition without air that gives methane gas?",
+      "correct_answer": "Anaerobic decomposition",
+      "explanation": "It happens in a biogas plant.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-mcq-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Decantation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which is the correct statement about decantation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is transferring the clear liquid without disturbing the sediment"
+        },
+        {
+          "key": "B",
+          "text": "It is separating an insoluble solid from a liquid using filter paper"
+        },
+        {
+          "key": "C",
+          "text": "It is settling of heavier insoluble particles"
+        },
+        {
+          "key": "D",
+          "text": "It is a solid changing directly to a vapour"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Decantation pours off the clear liquid after the solid has settled.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch09-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 9,
+      "chapter_title": "Methods of Separation in Everyday Life",
+      "sub_topic": "Separating mixtures",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Name the method to separate: (i) water and chalk powder, (ii) sawdust and iron filings, (iii) green chillies from poha, (iv) malai from milk.",
+      "correct_answer": "(i) Decantation or filtration. (ii) Magnetic separation. (iii) Hand-picking. (iv) Filtration (or churning).",
+      "explanation": "Choose by the property that differs.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

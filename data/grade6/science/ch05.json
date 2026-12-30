@@ -5,8 +5,8 @@
     "chapter_no": 5,
     "chapter_title": "Measurement of Length and Motion",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 22,
-    "last_updated": "2026-12-27",
+    "total_questions": 88,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -748,6 +748,1776 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A student's foot is 13 cm long. He walks from A to B in 50 steps, one foot in front of the other. What is the length of the room?",
+      "options": [
+        {
+          "key": "A",
+          "text": "63 cm"
+        },
+        {
+          "key": "B",
+          "text": "650 cm"
+        },
+        {
+          "key": "C",
+          "text": "63 m"
+        },
+        {
+          "key": "D",
+          "text": "650 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The length is 13 cm x 50 = 650 cm (6.5 m).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The motion of the Earth around the Sun is a combination of:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rectilinear and periodic"
+        },
+        {
+          "key": "B",
+          "text": "Oscillatory and rotational"
+        },
+        {
+          "key": "C",
+          "text": "Curvilinear and periodic"
+        },
+        {
+          "key": "D",
+          "text": "Random and translatory"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Earth moves along a curved path that repeats every year.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which kind of motion helps us measure time?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Curvilinear motion"
+        },
+        {
+          "key": "B",
+          "text": "Rotational motion"
+        },
+        {
+          "key": "C",
+          "text": "Random motion"
+        },
+        {
+          "key": "D",
+          "text": "Periodic motion"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A motion that repeats after equal intervals of time, such as a pendulum, can be used as a clock.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give the SI unit for (a) luminous intensity, (b) mass, (c) temperature, (d) amount of substance.",
+      "correct_answer": "(a) Candela. (b) Kilogram. (c) Kelvin. (d) Mole.",
+      "explanation": "These are four of the seven SI base units.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "long",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples each of oscillatory motion, rotational motion and derived units.",
+      "correct_answer": "Oscillatory: a swing and a pendulum. Rotational: a ceiling fan and a spinning top. Derived units: metre per second and square metre.",
+      "explanation": "Derived units are made from base units.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A mother measures her son's height with her eye not in line with the mark on the scale. What type of error is this? How can it be corrected? Give one more rule for measuring correctly.",
+      "correct_answer": "A parallax error from wrong eye position. The eye should be directly in front of the mark. Another rule: the scale should be placed along the length being measured, with the zero mark at one end.",
+      "explanation": "The eye must be right in front of the reading.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Standard units",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name four non-standard units of measurement (foot, forearm, pace, hand span). Why are these units unreliable?",
+      "correct_answer": "Foot, cubit (forearm), pace and hand span. They are unreliable because they differ from person to person.",
+      "explanation": "A standard unit must be the same for everybody.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Convert to the MKS system: 894 cm, 4512 g and 2.5 minutes.",
+      "correct_answer": "894 cm = 8.94 m; 4512 g = 4.512 kg; 2.5 minutes = 150 s.",
+      "explanation": "MKS uses metre, kilogram and second.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Standard units",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the fixed quantity used as a standard in measurement called?",
+      "correct_answer": "Unit (a standard unit)",
+      "explanation": "A unit is a fixed reference for measuring.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring curves",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What can be used to measure a curved line instead of a scale?",
+      "correct_answer": "A piece of thread",
+      "explanation": "Lay the thread along the curve and then measure the thread on a ruler.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-long-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "What is translatory motion? Name its two types. All oscillatory motions are periodic but not all periodic motions are oscillatory. Justify with an example.",
+      "correct_answer": "In translatory motion an object moves from one place to another. Its types are rectilinear and curvilinear. A pendulum is periodic and oscillatory, but the Earth going round the Sun is periodic and not oscillatory.",
+      "explanation": "Periodic means repeating; oscillatory means moving to and fro.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why must we always mention the reference point when defining motion? Define rest and motion.",
+      "correct_answer": "An object may be at rest compared with one thing and moving compared with another, so the reference point must be named. An object is at rest if its position does not change with respect to its surroundings, and in motion if it does.",
+      "explanation": "Rest and motion are relative.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Give one more example showing that rest and motion are relative terms.",
+      "correct_answer": "A passenger sitting in a moving train is at rest compared with the seat but moving compared with the platform.",
+      "explanation": "The answer depends on the reference point.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring time",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these does NOT express a time interval?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A day"
+        },
+        {
+          "key": "B",
+          "text": "A second"
+        },
+        {
+          "key": "C",
+          "text": "A school period"
+        },
+        {
+          "key": "D",
+          "text": "Time of the first bell in the school"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The time of the bell is a moment; a day, a second or a period is a length of time.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A student wants to measure the length of a brick. Which unit should he use?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kilometre"
+        },
+        {
+          "key": "B",
+          "text": "Metre"
+        },
+        {
+          "key": "C",
+          "text": "Centimetre"
+        },
+        {
+          "key": "D",
+          "text": "Handspan"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A brick is a few centimetres to tens of centimetres long, so the centimetre is the sensible standard unit.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Four children measure the length of a table about 1 m long. Who will get the most accurate length?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A with a 2 m measuring tape"
+        },
+        {
+          "key": "B",
+          "text": "B with a 10 cm scale"
+        },
+        {
+          "key": "C",
+          "text": "C with a hand span"
+        },
+        {
+          "key": "D",
+          "text": "D with a 50 cm thread"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A tape that is long enough measures the table in one go without repeated marking.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which of the following is a fundamental quantity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Speed"
+        },
+        {
+          "key": "B",
+          "text": "Density"
+        },
+        {
+          "key": "C",
+          "text": "Mass"
+        },
+        {
+          "key": "D",
+          "text": "Pressure"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Mass is a base quantity; speed, density and pressure are derived from others.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-tf-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The SI unit of length is the kilometre.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The SI unit of length is the metre.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-tf-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Standard units",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A human foot can be used as a standard unit of length.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Feet differ from person to person, so a foot is not standard.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the type of motion of a child on a swing, a guitar string, and a cockroach trying to hide.",
+      "correct_answer": "Swing: oscillatory (periodic). Guitar string: oscillatory. Cockroach: random.",
+      "explanation": "Random motion has no pattern.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which part of a moving cycle undergoes rotatory motion? Define rotatory motion.",
+      "correct_answer": "The wheels. In rotatory motion an object spins around a fixed axis.",
+      "explanation": "The wheel turns about its axle.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which type of motion is NOT shown by the Earth moving around the Sun?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Circular"
+        },
+        {
+          "key": "B",
+          "text": "Rotational"
+        },
+        {
+          "key": "C",
+          "text": "Rectilinear"
+        },
+        {
+          "key": "D",
+          "text": "Periodic"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Earth's path is a curved orbit, not a straight line.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "If 10 oscillations take place in 15 seconds, find the time period of the oscillation.",
+      "correct_answer": "1.5 seconds",
+      "explanation": "Time period = total time / number of oscillations = 15 / 10 = 1.5 s.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Standard units",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Can a hand span be used as a standard unit of length? Give a reason.",
+      "correct_answer": "No, because the size of a hand span is different for different people.",
+      "explanation": "A standard unit must be the same for everyone.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "10 millimetres is equal to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 metre"
+        },
+        {
+          "key": "B",
+          "text": "1 centimetre"
+        },
+        {
+          "key": "C",
+          "text": "1 kilometre"
+        },
+        {
+          "key": "D",
+          "text": "1 cubit"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "1 cm = 10 mm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which types of motion does a football rolling on the ground have? (A) rotational (B) rectilinear (C) periodic (D) circular",
+      "options": [
+        {
+          "key": "A",
+          "text": "A and B"
+        },
+        {
+          "key": "B",
+          "text": "B and C"
+        },
+        {
+          "key": "C",
+          "text": "A and C"
+        },
+        {
+          "key": "D",
+          "text": "A, B and D"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A rolling ball spins and also moves along a line.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "An oscillatory motion is always:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Circular"
+        },
+        {
+          "key": "B",
+          "text": "Curvilinear"
+        },
+        {
+          "key": "C",
+          "text": "Linear"
+        },
+        {
+          "key": "D",
+          "text": "Periodic"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Every oscillation repeats after a fixed time, so it is periodic.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A body moving along a curve is said to be in ______ motion.",
+      "correct_answer": "Curvilinear",
+      "explanation": "A curved path means curvilinear motion.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-tf-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: The motion of a swing is an example of rectilinear motion.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A swing moves to and fro along an arc; it is oscillatory motion.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A simple pendulum completes 30 oscillations in 15 seconds. Calculate its time period.",
+      "correct_answer": "0.5 seconds",
+      "explanation": "Time period = 15 / 30 = 0.5 s.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A 30 cm scale has one end broken and the mark at the broken end is 2.6 cm. When used to measure a stick the reading is 20 cm. What is the actual length of the stick?",
+      "correct_answer": "17.4 cm",
+      "explanation": "The zero is at 2.6 cm, so the length is 20 - 2.6 = 17.4 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of derived units.",
+      "correct_answer": "Metre per second (speed) and square metre (area).",
+      "explanation": "They are made from base units.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The standard unit for the measurement of length is ______.",
+      "correct_answer": "The metre",
+      "explanation": "The SI unit of length is the metre.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Pick the odd one out and give a reason: metre, gram, candela, mole.",
+      "correct_answer": "Gram; the other three are SI base units (the SI unit of mass is the kilogram).",
+      "explanation": "SI base units are the standard ones.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Standard units",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why cannot the hand span be used as a standard unit of length? Name the standard unit used to measure mass and temperature.",
+      "correct_answer": "Hand spans differ from person to person. Mass: kilogram; temperature: kelvin.",
+      "explanation": "A standard unit must be fixed.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Diya lives 1500 m from the park, Kabir 2,50,000 cm, Myra 2,000,000 mm and Rohan 1.8 km. Who lives the farthest and who the closest?",
+      "correct_answer": "Kabir (2500 m) lives the farthest and Diya (1500 m) lives the closest. Myra is 2000 m and Rohan 1800 m.",
+      "explanation": "Convert all to metres.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-long-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give differences with examples between oscillatory and rotational motion.",
+      "correct_answer": "In oscillatory motion an object moves to and fro (a swing); in rotational motion it spins about an axis (a ceiling fan).",
+      "explanation": "The axis is fixed in rotational motion.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A simple pendulum completes 20 oscillations in 5 seconds. Calculate the time period and frequency.",
+      "correct_answer": "Time period = 5/20 = 0.25 s; frequency = 20/5 = 4 per second (4 Hz).",
+      "explanation": "Frequency is the number of oscillations per second.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-long-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is translatory motion? Explain its types with examples and describe the concept of rest and motion with a real-life example.",
+      "correct_answer": "In translatory motion the whole object moves from one place to another. Rectilinear: a car on a straight road. Curvilinear: a ball thrown in the air. Rest and motion are relative: a passenger on a moving bus is at rest relative to the seat but moving relative to the road.",
+      "explanation": "The answer depends on the reference point.",
+      "marks": 5,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A body repeating its motion after a certain interval of time is in ______ motion.",
+      "correct_answer": "Periodic",
+      "explanation": "A pendulum swing is periodic.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What type of motion is shown by dust particles in the air?",
+      "correct_answer": "Random motion",
+      "explanation": "Their path has no fixed pattern.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call one complete to-and-fro motion of a pendulum?",
+      "correct_answer": "One oscillation",
+      "explanation": "It goes from one end to the other end and back.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "If 40 oscillations take place in 10 seconds, find the time period of the oscillation. What is the time period?",
+      "correct_answer": "0.25 seconds. The time period is the time taken for one oscillation.",
+      "explanation": "Time period = 10 / 40 = 0.25 s.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the motion of (a) a lift going up and down in a building and (b) a millstone (chakki) turned by hand.",
+      "correct_answer": "(a) Rectilinear motion. (b) Rotational motion.",
+      "explanation": "Each shows a different kind of movement.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Can we use an elastic measuring tape for accurate measurement of distances? Give a reason.",
+      "correct_answer": "No, because an elastic tape stretches and gives different readings.",
+      "explanation": "A measuring tape must not stretch.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Rohan's foot is 15 cm long. He measures his classroom in 15 steps, one foot in front of the other. What is the length in SI units?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.25 cm"
+        },
+        {
+          "key": "B",
+          "text": "0.625 cm"
+        },
+        {
+          "key": "C",
+          "text": "2.25 m"
+        },
+        {
+          "key": "D",
+          "text": "0.625 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "15 x 15 = 225 cm = 2.25 m.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the SI unit of mass?",
+      "correct_answer": "Kilogram",
+      "explanation": "The SI unit of mass is the kilogram (kg).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the device used by a tailor for measurement.",
+      "correct_answer": "Measuring tape",
+      "explanation": "A flexible tape measures curves.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Identify the type of motion of (a) a car moving on a straight road, (b) the strings of a guitar, (c) the wheels of a moving bicycle.",
+      "correct_answer": "(a) Rectilinear motion. (b) Oscillatory (vibratory) motion. (c) Rotational motion (and the cycle moves in translatory motion).",
+      "explanation": "Each is a different kind of motion.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-long-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is periodic motion? Give two examples. All oscillatory motions are periodic but not all periodic motions are oscillatory. Explain.",
+      "correct_answer": "Motion that repeats after equal intervals of time, such as a pendulum or the Earth going round the Sun. A swing is periodic and oscillatory, but the Earth's orbit is periodic and not oscillatory (not to and fro).",
+      "explanation": "Oscillatory means moving to and fro.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A swing completes 10 full swings in 20 seconds. Calculate the time period.",
+      "correct_answer": "2 seconds",
+      "explanation": "Time period = 20 / 10 = 2 s.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A 15 cm scale from a geometry box is used only once. Which distance can NOT be measured with it?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.1 m"
+        },
+        {
+          "key": "B",
+          "text": "0.15 m"
+        },
+        {
+          "key": "C",
+          "text": "0.2 m"
+        },
+        {
+          "key": "D",
+          "text": "0.05 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "0.2 m is 20 cm, which is longer than the scale.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "One kilometre is equal to ______ centimetres.",
+      "options": [
+        {
+          "key": "A",
+          "text": "1000"
+        },
+        {
+          "key": "B",
+          "text": "100,000"
+        },
+        {
+          "key": "C",
+          "text": "10,000"
+        },
+        {
+          "key": "D",
+          "text": "1,000,000"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "1 km = 1000 m = 100,000 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the terms amplitude and frequency in relation to a pendulum.",
+      "correct_answer": "Amplitude is the largest distance the bob moves from its middle position. Frequency is the number of oscillations in one second.",
+      "explanation": "These describe how a pendulum swings.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "While measuring a knitting needle, the scale reads 4.9 cm at one end and 33.1 cm at the other end. What is the length of the needle?",
+      "correct_answer": "28.2 cm",
+      "explanation": "33.1 - 4.9 = 28.2 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-long-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the type of motion: (i) a swing, (ii) a wheel of a sewing machine, (iii) a moving escalator.",
+      "correct_answer": "(i) Oscillatory. (ii) Rotational. (iii) Translatory (rectilinear).",
+      "explanation": "Each motion has a different pattern.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-long-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the type of motion: (i) soldiers marching in a parade, (ii) the movement of a dog tied to a post, (iii) the wings of a butterfly.",
+      "correct_answer": "(i) Rectilinear. (ii) Circular. (iii) Oscillatory (periodic).",
+      "explanation": "Look at the path of each.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which motion can be seen in the hands of a clock?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Circular"
+        },
+        {
+          "key": "B",
+          "text": "Periodic"
+        },
+        {
+          "key": "C",
+          "text": "Oscillatory"
+        },
+        {
+          "key": "D",
+          "text": "Both circular and periodic"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The hands move in circles and repeat every 12 hours or every hour.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-mcq-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Units",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "One kilometre is equal to ______ millimetres.",
+      "options": [
+        {
+          "key": "A",
+          "text": "1000"
+        },
+        {
+          "key": "B",
+          "text": "100,000"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "1,000,000"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "1 km = 1000 m = 1,000,000 mm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: All translatory motions are periodic motions.",
+      "correct_answer": "Not all translatory motions are periodic; only motions that repeat after equal intervals are periodic.",
+      "explanation": "A car on a road is translatory but not periodic.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Measuring correctly",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "While measuring a knitting needle, the scale reads 3.0 cm at one end and 33.1 cm at the other end. What is the length of the needle?",
+      "correct_answer": "30.1 cm",
+      "explanation": "33.1 - 3.0 = 30.1 cm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write a similarity and a difference between the motion of a bicycle and a ceiling fan that has been switched on.",
+      "correct_answer": "Both show periodic motion. A bicycle wheel rotates and the bicycle also moves along a path (translatory); a fan only rotates about a fixed axis.",
+      "explanation": "The bicycle moves from place to place.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A simple pendulum completes 20 oscillations in 5 seconds. Calculate its time period.",
+      "correct_answer": "0.25 seconds",
+      "explanation": "5 / 20 = 0.25 s.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900028",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two examples of a combination of rectilinear and rotational motion.",
+      "correct_answer": "A rolling ball and the wheel of a moving cycle.",
+      "explanation": "The object spins while moving along a line.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-fill-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Types of motion",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Periodic motion is used to measure ______.",
+      "correct_answer": "Time",
+      "explanation": "A pendulum or a clock keeps time with a periodic motion.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch05-short-900029",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 5,
+      "chapter_title": "Measurement of Length and Motion",
+      "sub_topic": "Motion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Justify with an example: motion is a relative term.",
+      "correct_answer": "A person sitting in a moving bus is at rest with respect to the bus but in motion with respect to the road.",
+      "explanation": "It depends on the reference point.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

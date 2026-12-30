@@ -5,8 +5,8 @@
     "chapter_no": 12,
     "chapter_title": "Beyond Earth",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 23,
-    "last_updated": "2026-12-27",
+    "total_questions": 35,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -783,6 +783,342 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which option best describes the Sun's gravity and the planets?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It pulls the planets so strongly that they stay still"
+        },
+        {
+          "key": "B",
+          "text": "It pushes the planets away so they move in straight lines"
+        },
+        {
+          "key": "C",
+          "text": "It pulls the planets towards it while their motion keeps them moving around it"
+        },
+        {
+          "key": "D",
+          "text": "The Sun has no gravitational effect on planets"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Gravity keeps the planets in orbit around the Sun.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Solar system",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which correctly describes the movement of planets in the Solar System?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They move round the Sun in perfect circles at the same speed"
+        },
+        {
+          "key": "B",
+          "text": "They revolve around the Sun and rotate on their axes at different speeds"
+        },
+        {
+          "key": "C",
+          "text": "They stay still while the Sun moves around them"
+        },
+        {
+          "key": "D",
+          "text": "They move randomly with no path"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planets revolve in orbits and spin on their axes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Planets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does Mercury heat up and cool down so quickly?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It has a thick atmosphere that traps heat"
+        },
+        {
+          "key": "B",
+          "text": "It has almost no atmosphere to hold heat"
+        },
+        {
+          "key": "C",
+          "text": "It is very far from the Sun"
+        },
+        {
+          "key": "D",
+          "text": "It receives very little sunlight"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Without an atmosphere there is nothing to hold the heat, so the temperature changes fast.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Planets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Match: Venus, Mars, Jupiter, Neptune with the hottest planet with thick clouds, the red planet with the largest volcano, the largest planet with a Great Red Spot, the farthest planet with strong winds.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Venus: hottest with thick clouds; Mars: red planet with largest volcano; Jupiter: Great Red Spot; Neptune: farthest with strong winds"
+        },
+        {
+          "key": "B",
+          "text": "Venus: Great Red Spot; Mars: hottest; Jupiter: farthest; Neptune: red planet"
+        },
+        {
+          "key": "C",
+          "text": "Venus: farthest; Mars: Great Red Spot; Jupiter: hottest; Neptune: red planet"
+        },
+        {
+          "key": "D",
+          "text": "Venus: red planet; Mars: farthest; Jupiter: hottest; Neptune: Great Red Spot"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Venus is the hottest planet, Mars is the red planet, Jupiter has the Great Red Spot and Neptune is the farthest.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Sky",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What factors should we keep in mind to enjoy stargazing?",
+      "correct_answer": "A dark place away from city lights, a clear sky, no bright Moon, and patience.",
+      "explanation": "Light pollution hides the stars.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "The Earth",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is life possible on Earth?",
+      "correct_answer": "Earth has water, air with oxygen, and a suitable temperature because of its distance from the Sun.",
+      "explanation": "These are the conditions life needs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Space",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Compare and contrast asteroids and comets with examples.",
+      "correct_answer": "Asteroids are rocky or metal pieces that orbit the Sun, mostly between Mars and Jupiter (Ceres). Comets are icy bodies with a glowing tail near the Sun (Halley's comet).",
+      "explanation": "Comets have tails because the ice melts near the Sun.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Space missions",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the mission through which India became the first country to land near the Moon's south pole.",
+      "correct_answer": "Chandrayaan-3",
+      "explanation": "It landed in August 2023.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "The Milky Way",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A ______ is a huge spiral-shaped group of millions of stars that includes our Solar System.",
+      "correct_answer": "Galaxy (the Milky Way)",
+      "explanation": "Our galaxy is the Milky Way.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Planets",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which is the most noticeable planet in the sky, the third brightest object after the Sun and the Moon?",
+      "correct_answer": "Venus",
+      "explanation": "Venus is very bright because of its thick clouds.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Comets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A picture shows a comet. What type of orbit does it follow, what is it made of, and which comet takes 76 years to orbit the Sun?",
+      "correct_answer": "It follows a long elongated (elliptical) orbit, is made of ice, dust and rock, and Halley's comet takes about 76 years.",
+      "explanation": "A comet's tail points away from the Sun.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch12-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 12,
+      "chapter_title": "Beyond Earth",
+      "sub_topic": "Stars",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "(a) What makes the Sun more important to us than other stars? (b) What is Orion? (c) Why is Mars known as the red planet?",
+      "correct_answer": "(a) It is the nearest star and gives us light and heat. (b) Orion is a constellation that looks like a hunter, with bright stars Betelgeuse (red) and Rigel (blue-white). (c) Its soil has a lot of iron oxide (rust).",
+      "explanation": "The Sun is the star of our Solar System.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

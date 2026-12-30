@@ -5,8 +5,8 @@
     "chapter_no": 6,
     "chapter_title": "Materials Around Us",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 21,
-    "last_updated": "2026-12-27",
+    "total_questions": 138,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -713,6 +713,3084 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Grouping materials",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why do we sort materials into groups?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To reduce waste"
+        },
+        {
+          "key": "B",
+          "text": "To organise materials by their properties"
+        },
+        {
+          "key": "C",
+          "text": "To confuse people"
+        },
+        {
+          "key": "D",
+          "text": "To make their study difficult"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Grouping puts materials with similar properties together, which makes them easier to study and use.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Transparency",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why do we see objects clearly through a glass window?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Glass is opaque"
+        },
+        {
+          "key": "B",
+          "text": "Glass is transparent"
+        },
+        {
+          "key": "C",
+          "text": "Glass is translucent"
+        },
+        {
+          "key": "D",
+          "text": "Glass is reflective"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Transparent materials let almost all light pass, so objects can be seen clearly through them.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "If a material does not conduct electricity, what can it be used for?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To make electrical wires"
+        },
+        {
+          "key": "B",
+          "text": "To make insulators"
+        },
+        {
+          "key": "C",
+          "text": "To make magnets"
+        },
+        {
+          "key": "D",
+          "text": "To make conductors"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Materials that do not conduct electricity are insulators; they cover wires and handles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A wooden block floats in water while an iron rod sinks. Why?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Wood is heavier than iron"
+        },
+        {
+          "key": "B",
+          "text": "Iron has more volume than wood"
+        },
+        {
+          "key": "C",
+          "text": "Wood is less dense than water; iron is denser"
+        },
+        {
+          "key": "D",
+          "text": "Iron is attracted to water"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "An object floats if it is less dense than water and sinks if it is denser.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Why do we use glass instead of plastic for laboratory apparatus?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Plastic is expensive"
+        },
+        {
+          "key": "B",
+          "text": "Glass is transparent, withstands heat and does not react with most chemicals"
+        },
+        {
+          "key": "C",
+          "text": "Plastic melts easily"
+        },
+        {
+          "key": "D",
+          "text": "Glass is heavier"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Glass resists heat and chemicals and is clear, so reactions can be seen.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Why does ice float on water?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ice is heavier than water"
+        },
+        {
+          "key": "B",
+          "text": "Ice is less dense than water"
+        },
+        {
+          "key": "C",
+          "text": "Ice is slippery"
+        },
+        {
+          "key": "D",
+          "text": "Ice repels water"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "When water freezes it takes up more space, so ice is less dense and floats.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why are metals used to make electrical wires?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are good insulators"
+        },
+        {
+          "key": "B",
+          "text": "They are good conductors of heat only"
+        },
+        {
+          "key": "C",
+          "text": "They conduct electricity easily"
+        },
+        {
+          "key": "D",
+          "text": "They are light"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Metals let electric current flow easily, so wires are made of copper or aluminium.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of liquids that are immiscible with water.",
+      "correct_answer": "Coconut oil and mustard oil (also kerosene).",
+      "explanation": "Oils float on water and do not mix with it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of heat conductors.",
+      "correct_answer": "Iron and aluminium (also copper).",
+      "explanation": "Metals conduct heat well.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of electrical insulators.",
+      "correct_answer": "Rubber and wood (also plastic).",
+      "explanation": "Insulators do not let electricity pass.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "A steel ship floats though steel is denser than water. If the ship were broken into solid pieces with no air spaces, what would happen in water? Give a reason based on density.",
+      "correct_answer": "The pieces would sink because solid steel is denser than water; the ship floats since its air spaces make its overall density lower than water.",
+      "explanation": "Floating depends on the overall density.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Priya wants a container for hot water, with iron, copper, plastic and wood to choose from. Which is best for the outer covering? Give two properties.",
+      "correct_answer": "Wood; it is a poor conductor (insulator) of heat so heat does not escape and the hands do not burn; it is also light.",
+      "explanation": "Insulators keep heat in.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these is most likely to float on water because its density is lower?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An iron nail"
+        },
+        {
+          "key": "B",
+          "text": "A large stone"
+        },
+        {
+          "key": "C",
+          "text": "A dry wooden log"
+        },
+        {
+          "key": "D",
+          "text": "A metal coin"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Dry wood is less dense than water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Transparency",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Compare transparent and translucent materials with examples.",
+      "correct_answer": "Transparent materials (clear glass, water) let almost all light pass so we see clearly through them; translucent materials (butter paper, frosted glass) let some light pass so objects look blurred.",
+      "explanation": "The difference is how much light passes.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Compare miscible and immiscible liquids with examples.",
+      "correct_answer": "Miscible liquids mix completely (water and milk); immiscible liquids do not mix and form layers (oil and water).",
+      "explanation": "Oil floats as a separate layer on water.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Grouping materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do we classify materials? Give two benefits.",
+      "correct_answer": "It makes materials easy to find and study, and helps us choose the right material for a job.",
+      "explanation": "Grouping by properties saves time.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which materials in a lab (metallic spatula and forceps; glass test tubes; wooden stand; paper charts) conduct heat or electricity?",
+      "correct_answer": "The spatula and forceps because they are metals.",
+      "explanation": "Metals conduct heat and electricity.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Name any two materials from the lab (glass test tubes, wooden test-tube stand, paper charts) that are insulators.",
+      "correct_answer": "Wood and glass (also paper).",
+      "explanation": "They do not conduct electricity or heat well.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "A student says that all shiny objects are metals. Do you agree? Give a reason and an example.",
+      "correct_answer": "No. Some shiny objects are not metals, for example polished glass or shiny plastic.",
+      "explanation": "Lustre is a property of metals, but not only metals have it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Grouping materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Besides texture and appearance, name one more property that can be tested to classify materials.",
+      "correct_answer": "Solubility in water (or hardness, transparency, floating and sinking, magnetic nature).",
+      "explanation": "Testing different properties lets us group materials in different ways.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Transparency",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Sometimes you can see the Sun or the Moon behind clouds. What does this say about the ability of such clouds to pass light?",
+      "correct_answer": "Such clouds are translucent: they let some light through.",
+      "explanation": "Translucent materials transmit some light but not enough to see clearly.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Transparency",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "How can you change a transparent glass sheet into a translucent sheet? Suggest two ways.",
+      "correct_answer": "Rub it with sandpaper (frosting) or stick a thin sheet of paper or a thin layer of paint on it.",
+      "explanation": "A rough or thin covering scatters light so that only some passes through.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Matter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which property is common to all matter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It takes up space and has no mass"
+        },
+        {
+          "key": "B",
+          "text": "It takes up space and has mass"
+        },
+        {
+          "key": "C",
+          "text": "It can be seen and has some mass"
+        },
+        {
+          "key": "D",
+          "text": "It takes up space and may or may not have mass"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "All matter has mass and occupies space.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Water mixed with mustard oil forms two layers. What conclusion can be drawn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are miscible"
+        },
+        {
+          "key": "B",
+          "text": "Both are immiscible"
+        },
+        {
+          "key": "C",
+          "text": "The density of oil is less than that of water"
+        },
+        {
+          "key": "D",
+          "text": "Both b and c"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The liquids do not mix, and the oil floats because it is less dense than water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the mass per unit volume of an object called?",
+      "correct_answer": "Density",
+      "explanation": "Density = mass divided by volume.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What term is used for the shine of a material?",
+      "correct_answer": "Lustre",
+      "explanation": "Metals have a shiny lustre.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the ability of a substance to dissolve in another substance called?",
+      "correct_answer": "Solubility",
+      "explanation": "Sugar has high solubility in water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of bad conductors of heat.",
+      "correct_answer": "Wood and plastic (also rubber, cloth).",
+      "explanation": "Insulators do not let heat pass easily.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two examples of gases that dissolve in water.",
+      "correct_answer": "Carbon dioxide and ammonia (oxygen dissolves a little).",
+      "explanation": "Fish breathe the oxygen dissolved in water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "An iron nail sinks in water but an iron ship floats. Why?",
+      "correct_answer": "The ship is hollow and its shape holds a lot of air, so its overall density is less than water; the solid nail is denser than water.",
+      "explanation": "Floating depends on overall density.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Woollen clothes keep us warm. Why?",
+      "correct_answer": "Wool is a poor conductor of heat and traps air between its fibres, so it keeps the body heat in.",
+      "explanation": "Trapped air is a good insulator.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the density of an object with a mass of 240 g and a volume of 8 cm cubed.",
+      "correct_answer": "30 g per cm cubed",
+      "explanation": "Density = mass / volume = 240 / 8 = 30 g per cm cubed.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Why should electricians not repair electric wires in the open air during rain?",
+      "correct_answer": "Water conducts electricity, so there is a danger of an electric shock.",
+      "explanation": "Wet hands and wires make shocks more likely.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When sugar dissolves in water, where does it go?",
+      "correct_answer": "It breaks into very tiny particles that spread evenly between the water particles; it is still there and makes the water sweet.",
+      "explanation": "Dissolved sugar is not lost.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which one will show a metallic lustre?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Any surface of a metal"
+        },
+        {
+          "key": "B",
+          "text": "A freshly cut surface of a metal"
+        },
+        {
+          "key": "C",
+          "text": "A freshly cut surface of a non-metal"
+        },
+        {
+          "key": "D",
+          "text": "Surfaces of all materials"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A metal looks shiny when it is freshly cut or polished; the surface can become dull with time.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Grouping materials",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A good example of grouping can be seen in a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Playground"
+        },
+        {
+          "key": "B",
+          "text": "Hospital"
+        },
+        {
+          "key": "C",
+          "text": "Supermarket"
+        },
+        {
+          "key": "D",
+          "text": "Storeroom"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A supermarket places similar items together, for example all the dairy products.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The upthrust on a body in a liquid is equal to the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Weight of the liquid displaced"
+        },
+        {
+          "key": "B",
+          "text": "Weight of the liquid"
+        },
+        {
+          "key": "C",
+          "text": "Density of the liquid"
+        },
+        {
+          "key": "D",
+          "text": "Volume of the liquid"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Archimedes' principle: the upthrust equals the weight of the liquid pushed aside.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name a liquid that is non-miscible with water and floats on it.",
+      "correct_answer": "Oil",
+      "explanation": "Oil is less dense than water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the component of air that is used to make cold drinks fizzy.",
+      "correct_answer": "Carbon dioxide",
+      "explanation": "Carbon dioxide dissolves in the drink under pressure.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Natural and man-made",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name a man-made material that is hard, does not dissolve in water and is transparent.",
+      "correct_answer": "Plastic (also glass)",
+      "explanation": "Plastic and glass are man-made.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "A shrimp boat is made of materials denser than water. How does it stay afloat?",
+      "correct_answer": "Its hollow shape holds air and displaces a lot of water, so the buoyant force (upthrust) balances its weight.",
+      "explanation": "The overall density of the boat is less than that of water.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Why are metals good conductors of electricity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Their molecules vibrate and pass on the electricity"
+        },
+        {
+          "key": "B",
+          "text": "They have free electrons which carry the electricity"
+        },
+        {
+          "key": "C",
+          "text": "They have magnetic domains"
+        },
+        {
+          "key": "D",
+          "text": "They have strong forces between molecules"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Metals have free electrons that carry the current.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "A lemon floats in salt water but sinks in tap water because:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Salt water is denser than the lemon"
+        },
+        {
+          "key": "B",
+          "text": "Tap water is less dense than the lemon"
+        },
+        {
+          "key": "C",
+          "text": "The weight of salt water displaced by the lemon is more than its own weight"
+        },
+        {
+          "key": "D",
+          "text": "Both (a) and (c)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Salt water is denser than the lemon, so the upthrust is more than its weight.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call the ability of an object to float in a liquid?",
+      "correct_answer": "Buoyancy",
+      "explanation": "Buoyancy is the upward push of a liquid.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "How do we classify materials as conductors and insulators of heat? Give one example of each.",
+      "correct_answer": "Materials that let heat pass easily are conductors (iron); those that do not are insulators (wood).",
+      "explanation": "A spoon in hot tea heats up if it is metal.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Find the density of an object with a mass of 500 g that occupies 25 cm cubed.",
+      "correct_answer": "20 g per cm cubed",
+      "explanation": "500 / 25 = 20.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Ravi adds sugar to water and it dissolves, but more sugar later stays at the bottom. (a) Why? (b) What is the term for the amount of a substance that can dissolve in water? Give an important use. (c) How can he dissolve more sugar?",
+      "correct_answer": "(a) The water has become saturated. (b) Solubility; for example oxygen dissolved in water lets fish live. (c) Warm the water or add more water.",
+      "explanation": "Water can hold only so much sugar at a given temperature.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Natural and man-made",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Choose the correct option for rubber:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Living"
+        },
+        {
+          "key": "B",
+          "text": "Non-living but once a part of a living thing"
+        },
+        {
+          "key": "C",
+          "text": "Non-living and never a part of a living thing"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Natural rubber comes from the latex of rubber trees.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Matter",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "______ is the amount of matter that something contains.",
+      "correct_answer": "Mass",
+      "explanation": "Mass is measured in grams and kilograms.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A substance dissolved in another substance is called the ______.",
+      "correct_answer": "Solute",
+      "explanation": "Sugar is the solute when it dissolves in water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of liquids that are immiscible.",
+      "correct_answer": "Oil and water (also oil and vinegar).",
+      "explanation": "They form separate layers.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of substances that have lustre.",
+      "correct_answer": "Gold and silver (also copper, iron).",
+      "explanation": "Metals are shiny.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of materials",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of substances having a rough texture.",
+      "correct_answer": "Sandpaper and jute (also coconut husk).",
+      "explanation": "Rough materials feel coarse.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900028",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention the importance of water as a universal solvent.",
+      "correct_answer": "Many substances dissolve in water, so water carries nutrients and wastes in the body and helps in cooking and cleaning.",
+      "explanation": "Water dissolves more substances than any other liquid.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between insulators and conductors. How do woollen clothes keep us warm?",
+      "correct_answer": "Conductors let heat or electricity flow easily (metals); insulators do not (wood, plastic). Wool traps air, which is a poor conductor, so body heat stays in.",
+      "explanation": "Trapped air is a good insulator.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-long-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "(a) Define density. (b) How is floating or sinking related to density? (c) Why do icebergs float on water?",
+      "correct_answer": "(a) Density is mass per unit volume. (b) A substance floats if it is less dense than the liquid and sinks if denser. (c) Ice is less dense than water.",
+      "explanation": "Icebergs float with most of their mass under water.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900029",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why does solubility increase with an increase in temperature?",
+      "correct_answer": "Heating gives the particles more energy, so the solvent can take up more solute.",
+      "explanation": "Hot water dissolves more sugar.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900030",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give one example of a gas dissolving in water. How is it useful?",
+      "correct_answer": "Oxygen dissolved in water lets fish and other water animals breathe.",
+      "explanation": "Carbon dioxide in cold drinks is another example.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "The temperature of a saturated solution of common salt in water is raised by 10 degrees Celsius. Which statement is true?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The solution will remain saturated"
+        },
+        {
+          "key": "B",
+          "text": "The solution will become unsaturated"
+        },
+        {
+          "key": "C",
+          "text": "Solid salt will form"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Warm water can dissolve more salt, so the solution is no longer saturated.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Reema wrote some properties of copper, aluminium and iron. Which are correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "All are metals"
+        },
+        {
+          "key": "B",
+          "text": "All are good conductors of heat and electricity"
+        },
+        {
+          "key": "C",
+          "text": "All are ductile"
+        },
+        {
+          "key": "D",
+          "text": "All of these are correct"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Copper, aluminium and iron are all metals that conduct heat and electricity and can be drawn into wires.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A ______ can be drawn into a wire.",
+      "correct_answer": "Metal (it is ductile)",
+      "explanation": "Ductility is the property of being drawn into wires.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900031",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Transparency",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Pick the odd one out and give a reason: air, glass, water, tracing paper.",
+      "correct_answer": "Tracing paper; it is translucent while the others are transparent.",
+      "explanation": "Tracing paper lets only some light pass.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900032",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give four examples of solubility of substances in water in our daily life.",
+      "correct_answer": "Sugar in tea, salt in dal, oxygen in water for fish, and carbon dioxide in cold drinks.",
+      "explanation": "Many everyday things dissolve in water.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-long-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixtures",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give three differences between a compound and a mixture.",
+      "correct_answer": "A compound has a fixed composition, a mixture can have any proportion; a compound has properties different from its parts, a mixture keeps the properties of its parts; a compound needs a chemical reaction to be separated, a mixture can be separated by physical methods.",
+      "explanation": "Compounds are made by chemical reactions.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Measurement",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What property of an object does volume measure?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The amount of matter in the object"
+        },
+        {
+          "key": "B",
+          "text": "The space the object occupies"
+        },
+        {
+          "key": "C",
+          "text": "The temperature of the object"
+        },
+        {
+          "key": "D",
+          "text": "The colour of the object"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Volume is the space occupied; mass is the amount of matter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900033",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Grouping materials",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define classification.",
+      "correct_answer": "Sorting things into groups according to their similarities and differences.",
+      "explanation": "Classification makes things easy to find and study.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of materials",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the property that best describes how a material feels when touched?",
+      "correct_answer": "Texture",
+      "explanation": "Texture can be smooth, rough, soft or hard.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900034",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Grouping materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A librarian wants to organise books. Suggest how she can classify them and what benefits this will give.",
+      "correct_answer": "She can group them by subject or type. This makes books easy to find, saves time and helps in keeping count.",
+      "explanation": "Classification makes things easy to find.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-long-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do some liquids form a separate layer when mixed with water, and what is such a liquid called? Give an example of a liquid that mixes with water and one that does not. Why do aquatic animals depend on dissolved gases?",
+      "correct_answer": "Such liquids do not mix with water and are called immiscible, for example oil. A liquid that mixes is miscible, for example alcohol or vinegar. Fish take in the oxygen dissolved in water.",
+      "explanation": "Dissolved oxygen lets aquatic animals breathe.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-long-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of materials",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Sugar is packed in paper, milk in plastic and oil in tin cans. (a) Why is paper not suitable for storing milk? (b) Why are tin cans better for oil? (c) Give one advantage of plastics for packaging.",
+      "correct_answer": "(a) Paper absorbs liquids and would leak or get soggy. (b) Tin is strong, does not leak and does not react with oil. (c) Plastics are light, cheap and do not break easily.",
+      "explanation": "Packaging is chosen by the properties of the material.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-long-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "States of matter",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give reasons: (a) liquids and gases can flow and take the shape of the container while solids have a fixed shape; (b) an ice tray is not filled to the brim; (c) wet clothes dry faster in sunlight than in shade.",
+      "correct_answer": "(a) Liquid and gas particles can move past each other, solid particles are locked in place. (b) Water expands when it freezes. (c) The Sun's heat speeds up evaporation.",
+      "explanation": "The particles of a solid are held tightly.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "We prefer vessels made of metal for cooking on a gas stove because:",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are unbreakable and conduct electricity"
+        },
+        {
+          "key": "B",
+          "text": "They conduct electricity and save fuel"
+        },
+        {
+          "key": "C",
+          "text": "They are good conductors of heat and save fuel"
+        },
+        {
+          "key": "D",
+          "text": "They are shiny, attractive and easy to clean"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Metals conduct heat well, so food cooks quickly and fuel is saved.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Grouping materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which statement about materials is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Objects around us are made of different materials"
+        },
+        {
+          "key": "B",
+          "text": "One material can be used for many objects"
+        },
+        {
+          "key": "C",
+          "text": "We often group materials for our convenience"
+        },
+        {
+          "key": "D",
+          "text": "We usually store things so that objects are easily mixed"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "We store things in groups so they are easy to find, not mixed up.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A solution of copper sulphate in water is a ______ mixture.",
+      "correct_answer": "Homogeneous",
+      "explanation": "The copper sulphate is evenly mixed throughout.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900035",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Electrical pliers have a rubber coating. Support this.",
+      "correct_answer": "Rubber is an insulator, so it does not let electric current pass and protects the user from shocks.",
+      "explanation": "Rubber is a poor conductor of electricity.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900036",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of metals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do metal utensils lose their shine on prolonged use?",
+      "correct_answer": "Metals react slowly with air and moisture and form a dull layer on the surface.",
+      "explanation": "The surface tarnishes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-long-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Two soft-drink cans of the same size and volume are put in water: the regular one sinks and the diet one floats. Why?",
+      "correct_answer": "The regular drink has a lot of sugar packed in the same space, so it is denser than water and sinks; the diet drink uses much less sweetener, so it is less dense than water and floats.",
+      "explanation": "An object floats if it is less dense than water.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900037",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define density. In which unit is it expressed?",
+      "correct_answer": "Density is mass per unit volume; it is expressed in g per cm cubed (or kg per metre cubed).",
+      "explanation": "Density = mass / volume.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900038",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Lemonade is made by mixing sugar and lemon juice in water. Should you add ice before or after dissolving the sugar, and why?",
+      "correct_answer": "After dissolving the sugar. Cold water dissolves less sugar, so more sugar dissolves in warmer water.",
+      "explanation": "Solubility of solids increases with temperature.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900039",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How does the solubility of a substance depend on heating?",
+      "correct_answer": "Heating a solvent usually increases the amount of a solid that can dissolve in it.",
+      "explanation": "Hot water dissolves more sugar than cold water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900040",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixtures",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name a mixture whose components can be easily seen.",
+      "correct_answer": "A heterogeneous mixture, such as sand and water or a salad.",
+      "explanation": "The parts are not evenly mixed.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900041",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define a saturated solution.",
+      "correct_answer": "A solution in which no more solute can dissolve at that temperature.",
+      "explanation": "Extra solute settles at the bottom.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900042",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Changes in materials",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "What happens when electricity is passed through water? Which kind of change is it?",
+      "correct_answer": "Water breaks into hydrogen and oxygen gases; it is a chemical change.",
+      "explanation": "A new substance forms.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900043",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Floating and sinking",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Ice is the solid form of water but floats on water. Why?",
+      "correct_answer": "Ice is less dense than water.",
+      "explanation": "Water expands as it freezes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900044",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of insulators and two of conductors.",
+      "correct_answer": "Insulators: rubber and plastic. Conductors: copper and iron.",
+      "explanation": "Metals conduct; most non-metals insulate.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call liquids that mix well with each other and do not form layers?",
+      "correct_answer": "Miscible liquids",
+      "explanation": "Water and milk are miscible.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Matter",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do we call substances containing atoms of one type only?",
+      "correct_answer": "Elements",
+      "explanation": "Iron and oxygen are elements.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixtures",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What kind of mixture has components that can be easily seen?",
+      "correct_answer": "Heterogeneous mixture",
+      "explanation": "Sand and gravel is an example.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900045",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Define conductor. How would you test whether a given material is a conductor or an insulator?",
+      "correct_answer": "A conductor lets heat or electricity pass through easily. Connect the material in a circuit with a bulb: if the bulb glows it is a conductor; if not, it is an insulator.",
+      "explanation": "Use a circuit with a cell, bulb and the material.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900046",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Is distilled water a conductor of electricity? Why?",
+      "correct_answer": "No. Pure distilled water has no dissolved salts, so it does not conduct electricity.",
+      "explanation": "Ordinary water conducts because of dissolved salts.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Pure substances",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is NOT a characteristic of a pure substance?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is the same throughout (homogeneous)"
+        },
+        {
+          "key": "B",
+          "text": "It has a fixed boiling point or melting point"
+        },
+        {
+          "key": "C",
+          "text": "It is made up of different types of particles"
+        },
+        {
+          "key": "D",
+          "text": "It can be an element or a compound"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A pure substance is made up of one kind of particle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixtures",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Match chalk-water, glucose solution, fizzy drink, smoke, air with a heterogeneous solid-liquid mixture, a homogeneous solid-liquid mixture, a gas-liquid mixture, a solid-gas mixture, a gaseous mixture.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chalk-water: heterogeneous solid-liquid; glucose solution: homogeneous solid-liquid; fizzy drink: gas-liquid; smoke: solid-gas; air: gaseous mixture"
+        },
+        {
+          "key": "B",
+          "text": "Chalk-water: gas-liquid; glucose solution: heterogeneous; fizzy drink: solid-gas; smoke: gaseous; air: homogeneous"
+        },
+        {
+          "key": "C",
+          "text": "Chalk-water: solid-gas; glucose solution: gaseous; fizzy drink: heterogeneous; smoke: gas-liquid; air: homogeneous"
+        },
+        {
+          "key": "D",
+          "text": "Chalk-water: homogeneous; glucose solution: heterogeneous; fizzy drink: solid-gas; smoke: gas-liquid; air: gaseous"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Chalk does not dissolve in water; glucose does; fizzy drink has dissolved gas; smoke is solid in air; air is a mixture of gases.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Properties of materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "X is transparent, smooth and an insulator; Y is yellow, a good conductor and lustrous; Z is man-made, an insulator used for switches and handles. X, Y and Z could be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Water, copper, aluminium"
+        },
+        {
+          "key": "B",
+          "text": "Glass, gold, plastic"
+        },
+        {
+          "key": "C",
+          "text": "Paper, aluminium, copper"
+        },
+        {
+          "key": "D",
+          "text": "Silver, gold, copper"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Glass is transparent and an insulator, gold is yellow and conducts, and plastic is man-made and an insulator.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900047",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixing and dissolving",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Oil floats on water and does not mix. When detergent is added and it is shaken, the oil mixes. (a) Why does the oil float? (b) What role does detergent play?",
+      "correct_answer": "(a) Oil does not mix with water and is less dense. (b) Detergent breaks the oil into tiny droplets that mix with water so it can be washed away.",
+      "explanation": "Detergent works as an emulsifier.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Washing wool fleece to remove dirt, dust and grease is called ______.",
+      "correct_answer": "Scouring",
+      "explanation": "Scouring cleans the wool.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the process of removing cotton seeds from the cotton pod called?",
+      "correct_answer": "Ginning",
+      "explanation": "Ginning separates the fibres from the seeds.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900048",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Jute plants are cut at the flowering stage. Give a reason.",
+      "correct_answer": "At this stage the plant gives the best quality of fibre.",
+      "explanation": "The stem has the most fibre then.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900049",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Jute bags are used as containers for young saplings. Give a reason.",
+      "correct_answer": "Jute is biodegradable, so the bag rots in the soil and does not harm the plant.",
+      "explanation": "Natural fibres decompose.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900050",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Cotton needs a lot of rain to grow, but there should be no rain during harvesting. Why?",
+      "correct_answer": "Dry weather helps the bolls open, and wet conditions cause pests and diseases that spoil the cotton.",
+      "explanation": "The harvest must stay dry.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Cotton is the fruit of the plant. Jute is the ______ of the plant.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stem"
+        },
+        {
+          "key": "B",
+          "text": "Flower"
+        },
+        {
+          "key": "C",
+          "text": "Root"
+        },
+        {
+          "key": "D",
+          "text": "Leaf"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Jute fibre comes from the stem.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900051",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Mixtures",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Classify the following as compounds and mixtures: water, soil, air, sugar.",
+      "correct_answer": "Compounds: water and sugar. Mixtures: soil and air.",
+      "explanation": "Compounds have a fixed composition.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900052",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Conductors and insulators",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define an insulator of electricity.",
+      "correct_answer": "A material that does not allow electric current to pass through it, such as rubber or plastic.",
+      "explanation": "Insulators are used to cover wires.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900053",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "What is sericulture? Why do many people believe it is not right to use silk?",
+      "correct_answer": "Sericulture is rearing silkworms to get silk. Silkworms are boiled or killed to get the thread, so some people think it is cruel.",
+      "explanation": "Silk comes from the cocoon.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900054",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the spinning equipment (charkha) and explain its use. What is weaving and how is it done?",
+      "correct_answer": "The charkha is used for spinning fibres into yarn. Weaving is making fabric by interlacing two sets of yarn at right angles on a loom.",
+      "explanation": "Yarn is made first, then woven into cloth.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "What is the correct sequence to get cloth?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fibre, fabric, yarn"
+        },
+        {
+          "key": "B",
+          "text": "Fibre, yarn, fabric"
+        },
+        {
+          "key": "C",
+          "text": "Fabric, yarn, fibre"
+        },
+        {
+          "key": "D",
+          "text": "Yarn, fibre, fabric"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Fibres are spun into yarn and the yarn is woven or knitted into fabric.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Power looms are related to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ginning"
+        },
+        {
+          "key": "B",
+          "text": "Spinning"
+        },
+        {
+          "key": "C",
+          "text": "Weaving"
+        },
+        {
+          "key": "D",
+          "text": "Knitting"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A loom weaves yarn into fabric.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The rearing of silkworms to produce silk is called ______.",
+      "correct_answer": "Sericulture",
+      "explanation": "Silkworms feed on mulberry leaves.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the process of separating cotton seeds from cotton fibres.",
+      "correct_answer": "Ginning",
+      "explanation": "Ginning is done in a cotton gin.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the scientific name of the silkworm?",
+      "correct_answer": "Bombyx mori",
+      "explanation": "The mulberry silkworm gives most silk.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-fill-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the process of making yarn from fibres called?",
+      "correct_answer": "Spinning",
+      "explanation": "Fibres are twisted into yarn.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900055",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Cotton clothes are more suitable than synthetic clothes in India. Justify.",
+      "correct_answer": "Cotton absorbs sweat and lets air pass, so it is comfortable in hot, humid weather.",
+      "explanation": "Cotton is a natural, breathable fibre.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-mcq-900028",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Varun pulled a yarn from a torn sock and the fabric came completely unravelled. Why?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The sock was made of knitted fabric"
+        },
+        {
+          "key": "B",
+          "text": "The sock was made of woven fabric"
+        },
+        {
+          "key": "C",
+          "text": "The sock was not of good quality"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A knitted fabric is made from one long yarn in interlocking loops, so pulling the yarn undoes it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900056",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is a saturated solution?",
+      "correct_answer": "A solution in which no more solute can dissolve at a given temperature.",
+      "explanation": "Extra solute stays undissolved.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900057",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Describe how silk fibre is obtained.",
+      "correct_answer": "Silkworms spin cocoons of silk threads; the cocoons are boiled in water and the fibres are unwound (reeled) and then spun into yarn.",
+      "explanation": "Silk comes from the cocoon.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900058",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define ginning of cotton.",
+      "correct_answer": "Separating cotton fibres from the seeds.",
+      "explanation": "Ginning prepares cotton for spinning.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900059",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Fibres",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When we burn nylon, why do we not get the smell of burning paper or burning hair? Give two advantages of nylon over cotton.",
+      "correct_answer": "Nylon is a synthetic fibre made from chemicals, not from plants or animals, so it gives off a different smell and melts. Nylon is strong and dries quickly (also does not wrinkle easily).",
+      "explanation": "Paper is from plants and hair from animals.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch06-short-900060",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 6,
+      "chapter_title": "Materials Around Us",
+      "sub_topic": "Solubility",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does the solubility of sugar and other solutes in water increase with temperature?",
+      "correct_answer": "Hot water has more energy, so more solute can dissolve in it.",
+      "explanation": "Heating makes the particles move apart.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

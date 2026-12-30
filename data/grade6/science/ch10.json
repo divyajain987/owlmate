@@ -5,8 +5,8 @@
     "chapter_no": 10,
     "chapter_title": "Living Creatures: Exploring their Characteristics",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 21,
-    "last_updated": "2026-12-27",
+    "total_questions": 62,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -713,6 +713,1070 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch10-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "(a) Name the process by which plants make their own food. (b) Explain it with its chemical equation. (c) What is the by-product?",
+      "correct_answer": "(a) Photosynthesis. (b) Carbon dioxide + water (with sunlight and chlorophyll) gives glucose + oxygen. (c) Oxygen.",
+      "explanation": "Green leaves use sunlight to turn carbon dioxide and water into food; oxygen is released.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Seeds",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Seeds were kept in test tubes with moist cotton at 25 degrees C, dry cotton at 25 degrees C, moist cotton at 0 degrees C, and in water with no oxygen. (a) Which one will germinate? (b) What conditions does a seed need? (c) Seeds in dry cotton do not germinate; what is missing and what does it do?",
+      "correct_answer": "(a) The seeds in moist cotton at 25 degrees C. (b) Water, air (oxygen) and a suitable temperature. (c) Water; it softens the seed coat and lets the baby plant start growing.",
+      "explanation": "Seeds need water, air and a suitable warmth to start to grow.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the pigment present in a green leaf.",
+      "correct_answer": "Chlorophyll",
+      "explanation": "Chlorophyll gives leaves their green colour and traps sunlight for photosynthesis.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the by-product of photosynthesis.",
+      "correct_answer": "Oxygen",
+      "explanation": "Plants release oxygen when they make food.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Living things",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Match: cell, organ, tissue with: several tissues doing a specific job; a group of cells working together; the basic unit of structure and function.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cell: basic unit; organ: several tissues doing a job; tissue: group of cells working together"
+        },
+        {
+          "key": "B",
+          "text": "Cell: group of cells; organ: basic unit; tissue: several tissues"
+        },
+        {
+          "key": "C",
+          "text": "Cell: several tissues; organ: group of cells; tissue: basic unit"
+        },
+        {
+          "key": "D",
+          "text": "Cell: group of cells; organ: several tissues; tissue: basic unit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A cell is the basic unit of life, a tissue is a group of cells, and an organ is made of tissues.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The by-product of photosynthesis is ______.",
+      "correct_answer": "Oxygen",
+      "explanation": "Oxygen is released when a plant makes food.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Environment",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call the non-living parts of the environment such as rocks, water and air?",
+      "correct_answer": "Abiotic components",
+      "explanation": "Living parts are biotic.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Response to stimuli",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the response of a plant to water called?",
+      "correct_answer": "Hydrotropism",
+      "explanation": "Roots grow towards water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Characteristics of living things",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What kinds of waste are excreted by animals? Give examples. Why must waste be removed from the body?",
+      "correct_answer": "Urea in urine, salts in sweat, carbon dioxide while breathing, and undigested food as faeces. Waste is harmful if it builds up.",
+      "explanation": "Excretion keeps the body clean.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-long-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are plants called producers? Give the equation for photosynthesis. Why does a food chain always start with producers?",
+      "correct_answer": "Plants make their own food. Carbon dioxide + water (sunlight, chlorophyll) gives glucose + oxygen. A chain starts with plants because they supply the food energy for all others.",
+      "explanation": "All food energy first comes from plants.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Characteristics of living things",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the process of removal of nitrogenous wastes in animals called?",
+      "correct_answer": "Excretion",
+      "explanation": "Urine carries urea out.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Living things",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the smallest living part of an animal or a plant?",
+      "correct_answer": "Cell",
+      "explanation": "All living things are made of cells.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Environment",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the living component of the earth called?",
+      "correct_answer": "Biosphere (biotic components)",
+      "explanation": "The biosphere includes all living things.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Response to stimuli",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A plant in a box with a light on one side bends towards the light. What are the stimulus and the response? What is this property called?",
+      "correct_answer": "The stimulus is light; the response is bending towards it. This is phototropism.",
+      "explanation": "Plants respond to light.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do plants make their own food? Give the equation.",
+      "correct_answer": "They use sunlight, carbon dioxide and water in their green leaves: carbon dioxide + water gives glucose + oxygen.",
+      "explanation": "This process is photosynthesis.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Seeds",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Boiled seeds fail to sprout because:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Boiling creates a lack of oxygen"
+        },
+        {
+          "key": "B",
+          "text": "Boiling kills germs"
+        },
+        {
+          "key": "C",
+          "text": "Boiling damages certain enzymes"
+        },
+        {
+          "key": "D",
+          "text": "All of these"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Boiling damages the enzymes the seed needs to start growing.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Plants and water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The process of loss of water by a plant through its leaves is called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Photosynthesis"
+        },
+        {
+          "key": "B",
+          "text": "Condensation"
+        },
+        {
+          "key": "C",
+          "text": "Evaporation"
+        },
+        {
+          "key": "D",
+          "text": "Transpiration"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Transpiration is water vapour escaping through tiny pores in leaves.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Characteristics of living things",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which pairs of events in plants and the characteristics of living things are INCORRECTLY matched? (i) Opening and closing of leaves: response to external stimuli (ii) Transport of food from leaves to roots: movement (iii) Formation of seeds: growth (iv) Saplings turning into shrubs: reproduction",
+      "options": [
+        {
+          "key": "A",
+          "text": "i and ii"
+        },
+        {
+          "key": "B",
+          "text": "ii and iii"
+        },
+        {
+          "key": "C",
+          "text": "iii and iv"
+        },
+        {
+          "key": "D",
+          "text": "i and iv"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Formation of seeds is reproduction and saplings becoming shrubs is growth, so pairs iii and iv are mismatched.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Response to stimuli",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the movement of a plant in response to sunlight called?",
+      "correct_answer": "Phototropism",
+      "explanation": "Shoots bend towards the light.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Seeds",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: Sunlight, air, water and soil are necessary for germination of a seed.",
+      "correct_answer": "Air, water and a suitable temperature are needed; a seed can germinate without soil or sunlight.",
+      "explanation": "Cotton wool can replace soil.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-long-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life cycles",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Look at the life cycle of a frog. (a) Name the tadpole and the adult stages. (b) State differences between the tadpole and the adult in habitat, breathing organ and moving organs. (c) How are frog eggs different from other eggs?",
+      "correct_answer": "(a) Tadpole and adult frog. (b) A tadpole lives in water, breathes with gills and swims with a tail; an adult frog lives on land and in water, breathes with lungs and skin, and moves with legs. (c) Frog eggs are soft and jelly-like and laid in water, not hard-shelled.",
+      "explanation": "A tadpole changes into a frog by metamorphosis.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-long-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Respiration",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "(a) Give the equation for respiration. (b) Where does it take place and how does oxygen reach there? (c) Why must carbon dioxide be removed quickly? Give one difference between breathing and respiration.",
+      "correct_answer": "(a) Glucose + oxygen gives carbon dioxide + water + energy. (b) In the cells; the blood carries oxygen from the lungs to the cells. (c) Carbon dioxide is harmful if it builds up. Breathing is taking in air and giving out air; respiration is releasing energy from food in the cells.",
+      "explanation": "Breathing supplies the oxygen for respiration.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-long-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Life cycles",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A village stores water in uncovered buckets; mosquitoes breed and many fall sick with malaria. (a) Name the stages of a mosquito's life cycle and say which grow in water. (b) Why do only female mosquitoes bite humans? What do male mosquitoes feed on?",
+      "correct_answer": "(a) Egg, larva, pupa and adult; the egg, larva and pupa are in water. (b) Females need blood for their eggs; males feed on plant juices and nectar.",
+      "explanation": "Mosquito eggs hatch in stagnant water.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A student places a plant in a beaker of water in sunlight and sees bubbles of gas. What is the most logical inference?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Light is breaking down the air"
+        },
+        {
+          "key": "B",
+          "text": "The plant is respiring so the gas is oxygen"
+        },
+        {
+          "key": "C",
+          "text": "The plant is photosynthesising so the gas is carbon dioxide"
+        },
+        {
+          "key": "D",
+          "text": "The plant is photosynthesising so the gas is oxygen"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "In sunlight, plants make food and release oxygen as a by-product.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Response to stimuli",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the movement of a root towards gravity called?",
+      "correct_answer": "Geotropism",
+      "explanation": "Roots grow downwards.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Characteristics of living things",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Explain: leguminous plants (pea, bean) have nodules on their roots.",
+      "correct_answer": "The nodules hold bacteria that fix nitrogen from the air into compounds the plant can use.",
+      "explanation": "Nitrogen is needed for making proteins.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Response to stimuli",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the downward movement of roots inside the soil called?",
+      "correct_answer": "Geotropism",
+      "explanation": "Roots grow towards gravity.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Characteristics of living things",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Leguminous plants replenish the soil. Justify.",
+      "correct_answer": "Bacteria in their root nodules fix nitrogen from the air into compounds the soil can use.",
+      "explanation": "The soil gets nitrogen back.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Response to stimuli",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which is NOT an example of a response to a stimulus?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Watering in the mouth at the sight of food"
+        },
+        {
+          "key": "B",
+          "text": "Closing of mimosa leaves when touched"
+        },
+        {
+          "key": "C",
+          "text": "Shutting our eyes when an object is thrown at us"
+        },
+        {
+          "key": "D",
+          "text": "A chick hatching out of an egg"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Hatching is growth and development, not a reaction to a stimulus.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Living things",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The cell of which species has a cell wall?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Human"
+        },
+        {
+          "key": "B",
+          "text": "Mosquito"
+        },
+        {
+          "key": "C",
+          "text": "Plant"
+        },
+        {
+          "key": "D",
+          "text": "Fish"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Plant cells have a cell wall; animal cells do not.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Environment",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "An example of an abiotic component is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Animals"
+        },
+        {
+          "key": "B",
+          "text": "Plants"
+        },
+        {
+          "key": "C",
+          "text": "Bacteria"
+        },
+        {
+          "key": "D",
+          "text": "Water"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Abiotic means non-living.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Characteristics of living things",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A ______ is a small group of cells which perform a specific function together.",
+      "correct_answer": "Tissue",
+      "explanation": "Tissues make up organs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Living things",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A single cell can perform all the activities necessary for living. Justify.",
+      "correct_answer": "A single-celled organism such as an amoeba takes in food, breathes, excretes, moves and reproduces using only that one cell.",
+      "explanation": "Amoeba is one cell.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-long-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Plants and water",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A plant's leaves are covered with a polythene bag and the plant is kept in the Sun. (a) What will you observe after a few hours? (b) Which process is shown? (c) When will the results be better, a bright sunny day or a cloudy day? Why?",
+      "correct_answer": "(a) Water droplets form on the inside of the bag. (b) Transpiration. (c) A bright sunny day, because more heat makes the plant lose more water vapour.",
+      "explanation": "Transpiration increases in heat.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which statements are true for photosynthesis? (1) Sunlight, carbon dioxide, chlorophyll and water are necessary. (2) Oxygen is absorbed. (3) Leaves carry out photosynthesis. (4) Proteins are made.",
+      "options": [
+        {
+          "key": "A",
+          "text": "(3) and (4)"
+        },
+        {
+          "key": "B",
+          "text": "(1) and (3)"
+        },
+        {
+          "key": "C",
+          "text": "(2) and (4)"
+        },
+        {
+          "key": "D",
+          "text": "(1) and (2)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Photosynthesis needs sunlight, carbon dioxide, chlorophyll and water and happens in leaves; it releases oxygen and makes carbohydrates.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Living things",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the smallest living part of an organism that is able to function independently?",
+      "correct_answer": "The cell",
+      "explanation": "All living things are made of cells.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Environment",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the living component of the world called?",
+      "correct_answer": "The biosphere",
+      "explanation": "The biosphere includes all living things.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Living things",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call a group of cells working together to perform a specific function?",
+      "correct_answer": "A tissue",
+      "explanation": "Tissues form organs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-fill-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Plants and water",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Loss of water in plants through stomata is called ______.",
+      "correct_answer": "Transpiration",
+      "explanation": "Stomata are tiny pores on leaves.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Excretion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is it necessary to remove waste materials from the body? Name the wastes we excrete from our body.",
+      "correct_answer": "Waste is harmful if it builds up. We excrete urea in urine, salts and water in sweat, and carbon dioxide in the breath.",
+      "explanation": "Excretion keeps the body healthy.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch10-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 10,
+      "chapter_title": "Living Creatures: Exploring their Characteristics",
+      "sub_topic": "Photosynthesis",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Plants are called purifiers of the atmosphere despite releasing carbon dioxide in respiration. Why?",
+      "correct_answer": "In photosynthesis they take in a lot more carbon dioxide than they release and give out oxygen.",
+      "explanation": "Photosynthesis is bigger than respiration.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

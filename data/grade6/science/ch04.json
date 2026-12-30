@@ -5,8 +5,8 @@
     "chapter_no": 4,
     "chapter_title": "Exploring Magnets",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 21,
-    "last_updated": "2026-12-27",
+    "total_questions": 103,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -705,6 +705,2126 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "You have a magnet and a piece of iron that look alike. How can you tell which is the magnet without using any other object?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Heat them up"
+        },
+        {
+          "key": "B",
+          "text": "See which one sticks to a wooden table"
+        },
+        {
+          "key": "C",
+          "text": "Bring them close; they attract each other"
+        },
+        {
+          "key": "D",
+          "text": "See which one sticks to a fridge door"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A magnet sticks to an iron fridge door; an ordinary piece of iron will not.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why do magnets attract only some materials?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only some materials have magnetic properties"
+        },
+        {
+          "key": "B",
+          "text": "Magnets are selective"
+        },
+        {
+          "key": "C",
+          "text": "Magnets are weak"
+        },
+        {
+          "key": "D",
+          "text": "All materials are the same"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Only magnetic materials such as iron, nickel and cobalt are attracted by a magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Why does a magnet lose its magnetism if it is heated?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Heating makes it stronger"
+        },
+        {
+          "key": "B",
+          "text": "Heating disorders its tiny magnetic parts and weakens it"
+        },
+        {
+          "key": "C",
+          "text": "Heating makes it heavier"
+        },
+        {
+          "key": "D",
+          "text": "Heating increases its attraction"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Heat shakes the tiny magnetic regions out of order, so the magnet becomes weaker.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of non-magnetic substances.",
+      "correct_answer": "Wood and paper (also plastic, glass).",
+      "explanation": "Magnets do not attract these.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which substance is magnetic and will be attracted by a magnet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An aluminium foil sheet"
+        },
+        {
+          "key": "B",
+          "text": "A plastic bottle"
+        },
+        {
+          "key": "C",
+          "text": "An iron nail"
+        },
+        {
+          "key": "D",
+          "text": "A decorative glass item"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Iron is a magnetic material.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which property of a magnet makes it useful as a compass?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It pulls only plastic"
+        },
+        {
+          "key": "B",
+          "text": "Like poles repel"
+        },
+        {
+          "key": "C",
+          "text": "A freely hanging magnet lines up in the north-south direction"
+        },
+        {
+          "key": "D",
+          "text": "It heats up in sunlight"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A freely suspended magnet comes to rest pointing north and south.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Which region of a bar magnet has the strongest force?",
+      "correct_answer": "The poles (the two ends).",
+      "explanation": "Iron filings cluster most at the poles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What will happen if a magnet is cut in half?",
+      "correct_answer": "Each piece becomes a magnet with its own north and south pole.",
+      "explanation": "A magnet cannot be split into a single pole.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the function of a compass?",
+      "correct_answer": "It shows direction (north, south, east and west).",
+      "explanation": "The needle is a small magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name one natural magnet and one artificial magnet.",
+      "correct_answer": "Natural: lodestone. Artificial: a bar magnet (or horseshoe magnet).",
+      "explanation": "Lodestone is found in nature.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "What is a magnetic domain? How are the domains arranged in magnetised and unmagnetised materials?",
+      "correct_answer": "A magnetic domain is a tiny magnet inside a material. In a magnetised material they all point the same way; in an unmagnetised one they point in random directions.",
+      "explanation": "Domains lining up make a magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why does a magnet lose its magnetism when it is hammered or heated? Explain scientifically.",
+      "correct_answer": "Hammering or heating shakes the tiny domains so they point in different directions, which cancels the magnetism.",
+      "explanation": "Disordered domains give no overall magnetism.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Poles",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "If the poles are marked on one piece of magnet, how will you identify the poles of other pieces?",
+      "correct_answer": "Bring the other piece near the marked magnet: the end that is attracted to the marked north pole is a south pole, and the end that is repelled is a north pole.",
+      "explanation": "Like poles repel and unlike poles attract.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A bar magnet is dipped into a heap of iron filings and pulled out. The amount of filings sticking to the north pole compared with the south pole is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "About equal"
+        },
+        {
+          "key": "B",
+          "text": "Much more at the north pole"
+        },
+        {
+          "key": "C",
+          "text": "Much less at the north pole"
+        },
+        {
+          "key": "D",
+          "text": "The same all along the magnet"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Both poles of a bar magnet are equally strong.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is an electromagnet? How is it made? Why are electromagnets used more now than permanent magnets?",
+      "correct_answer": "An electromagnet is a magnet that works when an electric current flows. It is made by winding a wire coil around an iron core and passing current through it. It can be made stronger and switched on or off.",
+      "explanation": "Its strength can be changed and it can be turned off.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic separation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How will you test that tea dust is not mixed with iron powder?",
+      "correct_answer": "Move a magnet over the tea dust; if iron powder is present it will stick to the magnet.",
+      "explanation": "Iron is attracted by a magnet.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "A bar magnet is hidden along the length of a toy car. How will you find which pole faces the front using another magnet?",
+      "correct_answer": "Bring the north pole of another magnet near the front of the car: if they attract, the front is a south pole; if they repel, the front is a north pole.",
+      "explanation": "Like poles repel and unlike poles attract.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-tf-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "True or False: A magnet is strongest at its poles.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The strongest pull of a magnet is at its two ends, the poles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "If you break a magnet into two, what will you get?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Two small magnets, each with both poles"
+        },
+        {
+          "key": "B",
+          "text": "A north-pole piece and a south-pole piece"
+        },
+        {
+          "key": "C",
+          "text": "A loss of magnetic power"
+        },
+        {
+          "key": "D",
+          "text": "Both pieces with only a north pole"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A magnet cannot be split into single poles; every piece has a north and a south pole.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call the region around a magnet where its influence is felt?",
+      "correct_answer": "Magnetic field",
+      "explanation": "The pull of a magnet can be felt in its magnetic field.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of magnetic materials.",
+      "correct_answer": "Iron and nickel (also cobalt, steel).",
+      "explanation": "These materials are attracted by a magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A piece of iron can be made into a magnet but a piece of wood cannot. Justify.",
+      "correct_answer": "Iron is a magnetic material and can be magnetised; wood is non-magnetic.",
+      "explanation": "Only magnetic materials can become magnets.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the attraction and repulsion between the poles of magnets.",
+      "correct_answer": "Unlike poles (north and south) attract each other; like poles (north and north, or south and south) repel each other.",
+      "explanation": "The rule of poles.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain how to make an electromagnet and state ways in which its strength can be increased.",
+      "correct_answer": "Wind an insulated copper wire into a coil around an iron nail and connect it to a battery. Its strength increases with more turns of wire, a stronger current, or a soft iron core.",
+      "explanation": "The magnet works only while the current flows.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Attraction is seen between the poles of two bar magnets when:",
+      "options": [
+        {
+          "key": "A",
+          "text": "N-pole meets N-pole"
+        },
+        {
+          "key": "B",
+          "text": "N-pole meets S-pole"
+        },
+        {
+          "key": "C",
+          "text": "S-pole meets S-pole"
+        },
+        {
+          "key": "D",
+          "text": "All of these cases attract"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Unlike poles attract and like poles repel.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which is the most suitable material for making permanent magnets?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Copper"
+        },
+        {
+          "key": "B",
+          "text": "Soft iron"
+        },
+        {
+          "key": "C",
+          "text": "Aluminium"
+        },
+        {
+          "key": "D",
+          "text": "Steel"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Steel keeps its magnetism for a long time; soft iron loses it quickly.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which statement is true about magnetic lines of force?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They always form closed loops"
+        },
+        {
+          "key": "B",
+          "text": "They always cross each other"
+        },
+        {
+          "key": "C",
+          "text": "They crowd far away from the poles"
+        },
+        {
+          "key": "D",
+          "text": "They cannot pass through a vacuum"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Magnetic field lines are closed curves that never cross.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name an iron ore which is a natural magnet.",
+      "correct_answer": "Lodestone (magnetite)",
+      "explanation": "Lodestone was the first magnet known to people.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Making magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What will happen if, while making a magnet, you rub the iron bar anywhere instead of in one direction?",
+      "correct_answer": "The magnetic domains will not line up in one direction, so it will not become a magnet.",
+      "explanation": "Rubbing in one direction aligns the domains.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Poles",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Can we isolate a north pole or a south pole of a magnet? Justify.",
+      "correct_answer": "No. If a magnet is broken, every piece gets both a north and a south pole.",
+      "explanation": "Poles always occur in pairs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does a magnetic compass needle point towards the geographic north?",
+      "correct_answer": "The Earth behaves like a huge bar magnet, so the compass needle lines up with the Earth's magnetic field.",
+      "explanation": "The needle is a small magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A magnet is broken into 3 pieces. How many north and south poles will there be in all? If the poles of only one piece are known, how will you identify the poles of the other pieces?",
+      "correct_answer": "There will be 3 north poles and 3 south poles. Bring each piece near the marked magnet: the end that repels the marked north pole is a north pole, and the end that attracts it is a south pole.",
+      "explanation": "Every piece is a complete magnet.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Looking after magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "State four activities due to which a magnet can lose its magnetism.",
+      "correct_answer": "Heating it, hammering it, dropping it from a height, and keeping it near like poles or without keepers.",
+      "explanation": "These disturb the alignment of the domains.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Looking after magnets",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Two ring magnets X and Y are on a rod and X does not move down any further. (a) What could be the reason? (b) How can X be brought to Y without pushing either?",
+      "correct_answer": "(a) Like poles face each other and repel. (b) Turn X upside down so that unlike poles face each other and attract.",
+      "explanation": "Unlike poles attract.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two uses of electromagnets. How can we increase their strength?",
+      "correct_answer": "Uses: lifting scrap iron in cranes and electric bells. Strength increases with more turns of wire, a stronger current and an iron core.",
+      "explanation": "Electromagnets can be switched on and off.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do very few iron filings stick to the middle of a bar magnet and most to the ends? What are these regions called?",
+      "correct_answer": "The attraction of a magnet is strongest at its ends; these regions are called poles.",
+      "explanation": "The poles are the strongest parts.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are magnetic substances? Give two examples. What changes take place inside a magnetic substance when it is magnetised?",
+      "correct_answer": "Magnetic substances are attracted by magnets, such as iron and nickel. When magnetised, the tiny domains inside line up in one direction.",
+      "explanation": "Domains are lined up in a magnet.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which action is the most effective way to increase the strength of an electromagnet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Increase the length of the wire"
+        },
+        {
+          "key": "B",
+          "text": "Decrease the number of turns of wire"
+        },
+        {
+          "key": "C",
+          "text": "Increase the current through the wire"
+        },
+        {
+          "key": "D",
+          "text": "Use a plastic core instead of an iron core"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A stronger current makes a stronger electromagnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define magnetic substances.",
+      "correct_answer": "Substances which are attracted by a magnet, such as iron, nickel and cobalt.",
+      "explanation": "Non-magnetic substances are not attracted.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does a magnet attract some metals but not others?",
+      "correct_answer": "Only some metals, such as iron, nickel and cobalt, are magnetic; others have no magnetic property.",
+      "explanation": "Magnetism depends on the material.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the difference between a permanent magnet and an electromagnet?",
+      "correct_answer": "A permanent magnet keeps its magnetism all the time; an electromagnet works only while an electric current flows through its coil.",
+      "explanation": "Electromagnets can be switched on and off.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A bar magnet hangs freely from a thread and settles in the north-south direction. (a) Which property is this? (b) Explain it. (c) Give the reason for this behaviour.",
+      "correct_answer": "(a) The directional property of a magnet. (b) A freely suspended magnet always comes to rest with its north pole pointing north. (c) The Earth behaves like a giant magnet.",
+      "explanation": "This is how a compass works.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Looking after magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention two precautions to take while handling magnets.",
+      "correct_answer": "Do not heat or hammer them, and keep bar magnets in pairs with unlike poles together with iron keepers.",
+      "explanation": "Heat or knocks weaken a magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Poles",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are the poles of a magnet? How are they different from the other regions of a magnet?",
+      "correct_answer": "The poles are the two ends of a magnet where its attraction is strongest; the middle region attracts very little.",
+      "explanation": "Iron filings cling mainly at the poles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "In a magnet, the magnetic domains are aligned:",
+      "options": [
+        {
+          "key": "A",
+          "text": "In all directions"
+        },
+        {
+          "key": "B",
+          "text": "In a particular direction"
+        },
+        {
+          "key": "C",
+          "text": "So that the direction changes continuously"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "In a magnet the tiny domains point the same way; in unmagnetised iron they point randomly.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "If a bar magnet is cut into four pieces along its length, how many north and south poles will be formed?",
+      "correct_answer": "Four north poles and four south poles.",
+      "explanation": "Every piece is a complete magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a magnetic compass? How is it used?",
+      "correct_answer": "A magnetic compass is a small box with a magnetic needle that can turn freely. We keep it flat and wait until the needle rests; its north end points north, so we can find other directions.",
+      "explanation": "The needle is a small magnet.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How will you find out whether a material is a magnet or only a magnetic material using a bar magnet?",
+      "correct_answer": "Bring one pole of a bar magnet near each end of the material. If one end is repelled, it is a magnet (only a magnet can repel). If both ends are only attracted, it is just a magnetic material such as iron.",
+      "explanation": "Repulsion is the sure test for a magnet.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "(a) Why does a magnet attract only iron, nickel and cobalt and not wood, plastic or paper? (b) Why do we need to bring two objects closer to see the magnetic effect? (c) Why is the Earth's magnetic pull strongest at the North and South Poles?",
+      "correct_answer": "(a) Only these materials are magnetic. (b) The magnetic field is strongest near the magnet and weak far away. (c) The Earth's magnetic field lines come together at the poles.",
+      "explanation": "Magnetism depends on the material and on the distance.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets and iron",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Bar-1 attracts Bar-2 whichever end is brought near, but repels Bar-3. Which bars are magnets and which is iron?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bar-1 is iron; bars 2 and 3 are magnets"
+        },
+        {
+          "key": "B",
+          "text": "Bar-1 is a magnet; bars 2 and 3 are iron"
+        },
+        {
+          "key": "C",
+          "text": "Bars 1 and 3 are magnets; bar 2 is iron"
+        },
+        {
+          "key": "D",
+          "text": "Bar-1 is iron; bar 2 is a magnet and bar 3 is iron"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Only a magnet can repel another magnet, so bars 1 and 3 are magnets; an iron bar is only attracted.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name a natural magnet.",
+      "correct_answer": "Lodestone",
+      "explanation": "Lodestone is a naturally occurring magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Looking after magnets",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are the pieces of iron used to store magnets called?",
+      "correct_answer": "Keepers",
+      "explanation": "Keepers join the poles of stored magnets.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The magnetic power of a magnet is strongest at its ______.",
+      "correct_answer": "Poles",
+      "explanation": "The poles are the two ends.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900028",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Pick the odd one out and give a reason: iron, cobalt, nickel, copper.",
+      "correct_answer": "Copper; the others are magnetic materials.",
+      "explanation": "Iron, cobalt and nickel are attracted by magnets.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900029",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Making magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain any one method of magnetisation.",
+      "correct_answer": "Single-touch method: stroke an iron bar many times from one end to the other with one pole of a bar magnet, always in the same direction, so the domains line up.",
+      "explanation": "Stroking in one direction aligns the domains.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Looking after magnets",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "(a) What will happen if a magnet is broken into two pieces? (b) Why should a magnet never be heated? (c) Two bar magnets are stored with north next to north and south next to south. Is this correct?",
+      "correct_answer": "(a) Each piece becomes a smaller magnet with two poles. (b) Heat makes the domains point in random directions, so it loses magnetism. (c) No; they should be stored with unlike poles together and keepers at the ends.",
+      "explanation": "Like poles side by side weaken the magnets.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900030",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does a magnet never attract wood, plastic or aluminium?",
+      "correct_answer": "These materials are non-magnetic; only iron, nickel and cobalt (and some alloys) are attracted.",
+      "explanation": "Magnetism depends on the material.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900031",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "You are making a toy car that moves with magnets. How will you align the poles to move it without touching?",
+      "correct_answer": "Fix a magnet on the car and bring another magnet with its like pole facing it, so the car is repelled and moves away; use unlike poles to pull it towards you.",
+      "explanation": "Like poles repel and unlike poles attract.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900032",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A compass needle always points north-south. What is this property of a magnet called and what is the reason?",
+      "correct_answer": "The directional property. The Earth behaves like a big magnet, so a freely turning magnet lines up with its magnetic field.",
+      "explanation": "This is how a compass works.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900033",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are magnets whose magnetism can be turned on and off called? Where are they used?",
+      "correct_answer": "Electromagnets; they are used in cranes to lift scrap iron, in electric bells and in MRI machines.",
+      "explanation": "The current can be switched on and off.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "A magnet A attracts another metal piece B. Then:",
+      "options": [
+        {
+          "key": "A",
+          "text": "B is necessarily a magnet"
+        },
+        {
+          "key": "B",
+          "text": "B is necessarily unmagnetised"
+        },
+        {
+          "key": "C",
+          "text": "B may be an insulator"
+        },
+        {
+          "key": "D",
+          "text": "B may be either a magnet or an unmagnetised iron piece"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A magnet attracts both another magnet (unlike poles) and a magnetic material such as iron.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A natural magnet is made of ______.",
+      "correct_answer": "Magnetite (lodestone)",
+      "explanation": "It is an iron ore.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900034",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Two bar magnets are placed with their north poles facing each other in one case and a north and a south pole facing each other in another. Name what happens in each case.",
+      "correct_answer": "North facing north: repulsion; north facing south: attraction.",
+      "explanation": "Like poles repel and unlike poles attract.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900035",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A freely suspended bar magnet always points towards the north and south poles of the Earth. Why?",
+      "correct_answer": "The Earth behaves like a big magnet, so the suspended magnet lines up with the Earth's magnetic field.",
+      "explanation": "This is the directional property of a magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "If you bring a magnet close to a wooden spoon, it will experience:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Attraction"
+        },
+        {
+          "key": "B",
+          "text": "Repulsion"
+        },
+        {
+          "key": "C",
+          "text": "Both attraction and repulsion"
+        },
+        {
+          "key": "D",
+          "text": "No reaction"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Wood is non-magnetic, so nothing happens.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A bar magnet breaks into two pieces. Predict whether each piece will work as a magnet, and give two uses of magnets.",
+      "correct_answer": "Each piece will be a magnet with its own north and south poles. Uses: compasses, fridge doors and magnetic latches.",
+      "explanation": "Magnets always have two poles.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900036",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A bar magnet is cut in half. Will the two pieces act as individual magnets? Suggest an activity to mark the poles.",
+      "correct_answer": "Yes, each piece is a magnet with two poles. Hang each piece freely: the end that settles pointing north is the north pole.",
+      "explanation": "A freely hanging magnet shows north and south.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900037",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "When a magnetic compass is brought near the north pole of a bar magnet it settles with its south pointer towards the north pole of the bar magnet. Why?",
+      "correct_answer": "Unlike poles attract, so the south pole of the compass needle is attracted to the north pole of the bar magnet.",
+      "explanation": "The compass needle is a small magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "A bar magnet PQ (N at P, S at Q) is cut into two pieces, and the piece PR is cut again at S to give pieces PS and SR. Which is true of SR?",
+      "options": [
+        {
+          "key": "A",
+          "text": "SR will not be a magnet"
+        },
+        {
+          "key": "B",
+          "text": "SR will be a magnet with north poles at S and R"
+        },
+        {
+          "key": "C",
+          "text": "SR will be a magnet with a north pole at S and a south pole at R"
+        },
+        {
+          "key": "D",
+          "text": "SR will be a magnet with a south pole at S and a north pole at R"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Every broken piece becomes a magnet; the cut end next to the north end of PS becomes the new north pole of SR.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900038",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How can you identify the poles of a bar magnet? How can you test whether an object is magnetic or non-magnetic?",
+      "correct_answer": "Hang the bar magnet freely: the end that points north is the north pole. Bring a magnet near the object; if it is attracted, it is magnetic.",
+      "explanation": "Magnets are attracted to magnetic materials.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Compass",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a magnetic compass? Give two modern uses of magnets and two precautions to take when handling magnets.",
+      "correct_answer": "A magnetic compass is a small box with a magnetic needle that shows direction. Uses: electric motors and credit-card strips (also MRI). Precautions: do not heat or hammer them, and keep them away from phones and cards.",
+      "explanation": "A compass needle is a magnet.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900039",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the iron ore with a magnetic property, and a battery used in watches.",
+      "correct_answer": "Magnetite (lodestone); a button (coin) cell.",
+      "explanation": "These are everyday examples.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Electromagnets are formed by passing ______ through them.",
+      "correct_answer": "Electric current",
+      "explanation": "An electromagnet works only while the current flows.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900040",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Three identical iron bars are on a table; two are magnets and in one of these the poles are marked. How will you find which of the other two bars is a magnet and identify its poles?",
+      "correct_answer": "Bring the marked pole of the magnet near each bar. The bar that is repelled is a magnet, and the end repelled is the same pole as the marked end.",
+      "explanation": "Repulsion is the sure test for a magnet.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900041",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What happens if a bar magnet is brought near a compass needle?",
+      "correct_answer": "The needle is deflected: its poles are attracted or repelled by the poles of the bar magnet.",
+      "explanation": "The compass needle is a small magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900042",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two uses of an electromagnet.",
+      "correct_answer": "Electric bells, cranes for lifting scrap iron, headphones or generators.",
+      "explanation": "Electromagnets can be switched on and off.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900043",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Making magnets",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Explain two methods of making an artificial magnet.",
+      "correct_answer": "Single touch: stroke an iron bar from one end to the other with one pole of a magnet, always in the same direction. Electrical method: wind wire on an iron bar and pass an electric current.",
+      "explanation": "These line up the domains.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900044",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Making magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe briefly a method of making a magnet.",
+      "correct_answer": "Place an iron bar on a table and stroke it from one end to the other with one pole of a bar magnet many times, always in the same direction, lifting the magnet at the end of each stroke.",
+      "explanation": "This lines up the domains.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-long-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How will you determine whether a material is a magnet or a magnetic material with the help of a bar magnet? Why are electromagnets commonly used now rather than permanent magnets? Why are permanent magnets kept with soft iron pieces at their ends?",
+      "correct_answer": "Bring each pole of a bar magnet near it: if it is repelled it is a magnet, if it is only attracted it is a magnetic material. Electromagnets can be made strong and switched on and off. Keepers stop the magnets losing their magnetism.",
+      "explanation": "Repulsion is the sure test.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-mcq-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Properties of magnets",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "When a bar magnet is brought near iron dust, most of the dust sticks:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Near the middle"
+        },
+        {
+          "key": "B",
+          "text": "Equally everywhere"
+        },
+        {
+          "key": "C",
+          "text": "Near the two ends"
+        },
+        {
+          "key": "D",
+          "text": "At the middle and the ends"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The poles at the two ends are the strongest parts of the magnet.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900045",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Magnetic materials",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is magnetism? Why does a magnet attract certain materials (iron, nickel, cobalt) and not others such as wood, plastic or paper?",
+      "correct_answer": "Magnetism is the property of attracting magnetic materials. Only iron, nickel and cobalt (and their alloys) are magnetic; wood, plastic and paper are not.",
+      "explanation": "Magnetism depends on the material.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch04-short-900046",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 4,
+      "chapter_title": "Exploring Magnets",
+      "sub_topic": "Making magnets",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How are electromagnets made? How can the strength of an electromagnet be increased? Give two uses of electromagnets.",
+      "correct_answer": "Wind insulated copper wire around an iron core and pass a current. More turns, more current or a soft iron core make it stronger. Uses: electric bells and cranes.",
+      "explanation": "Its strength depends on the current and the coil.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }
