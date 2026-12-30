@@ -144,6 +144,7 @@ export default function LibraryPage() {
                     {it.bytes ? <span>{size(it.bytes)}</span> : null}
                     {it.via === "camera" && <Badge>Camera{it.page_no ? `, page ${it.page_no}` : ""}</Badge>}
                     {it.from_parent && <Badge tone="amber">Shared by {it.from_parent}</Badge>}
+                    {it.make_layout && <Badge tone={it.layout ? "emerald" : "slate"}>{it.layout ? `Layout kept: ${it.layout.total_marks} marks` : "Layout: waiting to be read"}</Badge>}
                   </p>
                   {(it.exam_year || it.exam_name || it.school || it.total_marks || it.has_answer_key !== null) && (
                     <p className="mt-1 text-xs text-slate-600">

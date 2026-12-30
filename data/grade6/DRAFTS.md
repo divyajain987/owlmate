@@ -79,3 +79,22 @@ The Hindi school-paper questions were approved by the user on 30 December 2026 (
 509 Social Science questions were written from the scanned school papers (18 PDFs). They are in `data/grade6/social-science/` (chapter 15 is new; the rest go into chapters 1 to 14) and were approved by the owner on 30 December 2026 (`source: curated`).
 
 Please check these first: the Gupta, Mauryan and Vedic answers (written from general textbook knowledge, not from the scans), the time-zone sums (4 minutes per degree of longitude), the Himalayan range names, and the multiple-choice answer lengths (the correct option is clearly longer than every wrong one in about 15% of them, and most questions are medium difficulty). Questions that depended on a picture (map marking, symbols, station tables) were left out, and handwritten answers on the scans were not copied.
+
+## English questions read from school papers (30 December 2026)
+
+900 English questions were written from the scanned school papers (26 PDFs, 175 pages). They are in `data/grade6/english/` (chapters 24 to 27 are new; the rest go into the grammar chapters 1 to 7) and were approved by the owner on 30 December 2026 (`source: curated`).
+
+The papers ask mostly short answers, fill-in-the-blank, grammar rewrites and writing tasks, so only 19 of the 900 are multiple choice. Please check these first: the model answers for letters, emails, stories, diary entries, dialogues and articles (written fresh, not copied), the answers to the literature questions (only answers I was sure of are included), and the passages, which are short summaries in my own words of the passages printed in the papers. Class 7 papers, Maths pages and questions that depended on a picture were left out, and handwritten answers on the scans were not copied.
+
+## Answer-length fix (30 December 2026)
+
+In 52 multiple-choice questions across all six subjects the correct option was clearly the longest (30% or more longer than every wrong option, and at least 20 characters long). The wrong options were lengthened (the correct option and its letter did not change). The pattern now shows in about 10% of multiple-choice questions if one-word options are counted, and in 3.3% if they are not (it was 12% and 5%). About 100 questions in Hindi, English and Social Science are still 1.3 to 1.5 times longer than the next option; that is within natural variation.
+
+## Hindi grammar topics and unseen passages (31 December 2026)
+
+The Hindi bank was reorganised so every grammar topic is its own chapter (14 to 21 and 24 to 31), with the unseen passages in chapters 32 (prose) and 33 (poems). Questions moved out of chapter 22 keep their ids. 231 new questions were written (approved by the owner on 30 December 2026, `source: curated`): anekarthi shabd (28), lokoktiyan (29), upsarg and pratyay (30), viram-chihn and vakya-shuddhi (31), 12 prose passages of about 163 to 201 words and 3 poems with 7 questions each (32, 33). Each passage question carries the whole passage in its text.
+
+**Held back:** 278 older questions (266 'apthit gadyansh' and 12 'gadyansh-bodh') in chapter 34. They were written from the scanned papers but the passage itself was never saved with them, so they cannot be answered. They are `pending_review` and tagged `passage-missing`. To bring them back, the passages need to be read again from the papers and added to each question.
+
+Please check first: the meanings of the lokoktiyan and anekarthi words, the prefix and suffix splits (for example समाज + इक), and the facts in the passages (Nalanda, Chipko, Dhyan Chand, ISRO dates). Multiple-choice answer lengths were balanced; in about 15% of the new multiple-choice questions the correct option is still 1.3 to 1.4 times the longest wrong one.
+

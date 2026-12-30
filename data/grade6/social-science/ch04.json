@@ -359,11 +359,11 @@
       "options": [
         {
           "key": "A",
-          "text": "13 months and 400 days in each year"
+          "text": "13 months and 400 days in each year, with no leap years"
         },
         {
           "key": "B",
-          "text": "10 months and 300 days in each year"
+          "text": "10 months and 300 days in each year, with a long winter break"
         },
         {
           "key": "C",
@@ -371,7 +371,7 @@
         },
         {
           "key": "D",
-          "text": "12 months and always 360 days"
+          "text": "12 months and always 360 days, with a leap month every year"
         }
       ],
       "correct_answer": "C",
@@ -464,15 +464,15 @@
       "options": [
         {
           "key": "A",
-          "text": "a map showing the villages of a region"
+          "text": "a map showing the villages, rivers and roads of a whole region"
         },
         {
           "key": "B",
-          "text": "a type of coin used by ancient kings"
+          "text": "a type of coin used by ancient kings to pay their soldiers"
         },
         {
           "key": "C",
-          "text": "a list of the kings of a kingdom"
+          "text": "a list of the kings of a kingdom with the years of their rule"
         },
         {
           "key": "D",

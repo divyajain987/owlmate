@@ -1,0 +1,1413 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 25,
+    "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+    "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
+    "total_questions": 35,
+    "last_updated": "2026-12-31"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch22-mcq-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसका कोई शत्रु न हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अज्ञातशत्रु"
+        },
+        {
+          "key": "B",
+          "text": "निःशत्रु"
+        },
+        {
+          "key": "C",
+          "text": "मित्रहीन"
+        },
+        {
+          "key": "D",
+          "text": "अजातशत्रु"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जिसका कोई शत्रु पैदा ही न हुआ हो, वह अजातशत्रु है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसके आने की तिथि निश्चित न हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अतिथि"
+        },
+        {
+          "key": "B",
+          "text": "पथिक"
+        },
+        {
+          "key": "C",
+          "text": "आगंतुक"
+        },
+        {
+          "key": "D",
+          "text": "पाहुना-रहित"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अ + तिथि = अतिथि (जिसके आने की तिथि निश्चित नहीं)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसका वर्णन न किया जा सके’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अवर्णित"
+        },
+        {
+          "key": "B",
+          "text": "अवर्णनीय"
+        },
+        {
+          "key": "C",
+          "text": "अनवरत"
+        },
+        {
+          "key": "D",
+          "text": "अनुपम"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जिसका वर्णन न हो सके: अवर्णनीय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बिना विचारे किया गया विश्वास’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंधविश्वास"
+        },
+        {
+          "key": "B",
+          "text": "विश्वास"
+        },
+        {
+          "key": "C",
+          "text": "आस्था"
+        },
+        {
+          "key": "D",
+          "text": "अविश्वास"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बिना सोचे-समझे किया गया विश्वास अंधविश्वास है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो कभी बूढ़ा न हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अमर"
+        },
+        {
+          "key": "B",
+          "text": "अजर"
+        },
+        {
+          "key": "C",
+          "text": "अमरता"
+        },
+        {
+          "key": "D",
+          "text": "अनश्वर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जो कभी बूढ़ा नहीं होता, वह अजर है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900048",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो कुछ न करता हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "निकम्मा"
+        },
+        {
+          "key": "B",
+          "text": "आलसी-रहित"
+        },
+        {
+          "key": "C",
+          "text": "कर्मठ"
+        },
+        {
+          "key": "D",
+          "text": "अनथक"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जो कोई काम न करे, वह निकम्मा है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900057",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो थोड़ा जानता हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सर्वज्ञ"
+        },
+        {
+          "key": "B",
+          "text": "अज्ञानी"
+        },
+        {
+          "key": "C",
+          "text": "अल्पज्ञ"
+        },
+        {
+          "key": "D",
+          "text": "विद्वान"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "थोड़ा जानने वाला अल्पज्ञ कहलाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900058",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो फिजूलखर्ची करे’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कंजूस"
+        },
+        {
+          "key": "B",
+          "text": "मितव्ययी"
+        },
+        {
+          "key": "C",
+          "text": "दानी"
+        },
+        {
+          "key": "D",
+          "text": "अपव्ययी"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "व्यर्थ खर्च करने वाला अपव्ययी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900070",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बिना वेतन के’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वैतनिक"
+        },
+        {
+          "key": "B",
+          "text": "अवैतनिक"
+        },
+        {
+          "key": "C",
+          "text": "निःशुल्क"
+        },
+        {
+          "key": "D",
+          "text": "अनावश्यक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जिसमें वेतन न मिले, वह कार्य अवैतनिक कहलाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900071",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसका इलाज नहीं हो सकता’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साध्य"
+        },
+        {
+          "key": "B",
+          "text": "अचूक"
+        },
+        {
+          "key": "C",
+          "text": "असाध्य"
+        },
+        {
+          "key": "D",
+          "text": "कठिन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जिसका इलाज न हो सके, वह असाध्य है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900088",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो कठिनाई से मिले’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्लभ"
+        },
+        {
+          "key": "B",
+          "text": "सुलभ"
+        },
+        {
+          "key": "C",
+          "text": "अलभ्य"
+        },
+        {
+          "key": "D",
+          "text": "असाध्य"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जो कठिनाई से मिले, वह दुर्लभ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900099",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिस पर अभियोग (मुकदमा) चलाया गया हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अभियुक्त"
+        },
+        {
+          "key": "B",
+          "text": "अपराधी-रहित"
+        },
+        {
+          "key": "C",
+          "text": "वादी"
+        },
+        {
+          "key": "D",
+          "text": "न्यायाधीश"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जिस पर आरोप लगाया गया हो, वह अभियुक्त है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900153",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो छोड़ा न जा सके’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनिवार्य-रहित"
+        },
+        {
+          "key": "B",
+          "text": "परिहार्य"
+        },
+        {
+          "key": "C",
+          "text": "असाध्य"
+        },
+        {
+          "key": "D",
+          "text": "अपरिहार्य"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जिसे छोड़ा न जा सके, वह अपरिहार्य है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900229",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आस्तिक’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जो ईश्वर को बिलकुल न मानता हो"
+        },
+        {
+          "key": "B",
+          "text": "जो बहुत जल्दी क्रोध करता हो"
+        },
+        {
+          "key": "C",
+          "text": "जो बिना सोचे ज़्यादा बोलता हो"
+        },
+        {
+          "key": "D",
+          "text": "जो ईश्वर में विश्वास रखता हो"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "आस्तिक ↔ नास्तिक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900230",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आकस्मिक’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अचानक होने वाला"
+        },
+        {
+          "key": "B",
+          "text": "धीरे-धीरे होने वाला"
+        },
+        {
+          "key": "C",
+          "text": "रोज़ होने वाला"
+        },
+        {
+          "key": "D",
+          "text": "जो कभी न हो"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "आकस्मिक = अचानक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900231",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वाचाल’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चुप रहने वाला"
+        },
+        {
+          "key": "B",
+          "text": "बहुत बोलने वाला"
+        },
+        {
+          "key": "C",
+          "text": "बहुत खाने वाला"
+        },
+        {
+          "key": "D",
+          "text": "जो न सुने"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "वाचाल = बातूनी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900252",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो इस लोक का न हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लौकिक"
+        },
+        {
+          "key": "B",
+          "text": "अनौपचारिक"
+        },
+        {
+          "key": "C",
+          "text": "अलौकिक"
+        },
+        {
+          "key": "D",
+          "text": "असीम"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "जो इस लोक का न हो वह अलौकिक कहलाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900253",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसका इलाज न हो सके’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साध्य"
+        },
+        {
+          "key": "B",
+          "text": "अपराजेय"
+        },
+        {
+          "key": "C",
+          "text": "अदृश्य"
+        },
+        {
+          "key": "D",
+          "text": "असाध्य"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जिसका उपचार न हो सके वह असाध्य है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900254",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो कुछ न करे’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "निकम्मा"
+        },
+        {
+          "key": "B",
+          "text": "कर्मठ"
+        },
+        {
+          "key": "C",
+          "text": "वीर"
+        },
+        {
+          "key": "D",
+          "text": "साधु"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कुछ न करने वाला निकम्मा कहलाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900264",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जहाँ कोई न रहता हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुनसान-रहित"
+        },
+        {
+          "key": "B",
+          "text": "आवासीय"
+        },
+        {
+          "key": "C",
+          "text": "जनपद"
+        },
+        {
+          "key": "D",
+          "text": "निर्जन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "निर्जन = जहाँ कोई न रहे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900265",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मितभाषी’ का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कम बोलने वाला"
+        },
+        {
+          "key": "B",
+          "text": "बहुत बोलने वाला"
+        },
+        {
+          "key": "C",
+          "text": "मीठा बोलने वाला"
+        },
+        {
+          "key": "D",
+          "text": "जो न बोले"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मित = थोड़ा, भाषी = बोलने वाला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900272",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘देश-विदेश से घूमने आने वाला व्यक्ति’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "यात्री-नहीं"
+        },
+        {
+          "key": "B",
+          "text": "पथिक"
+        },
+        {
+          "key": "C",
+          "text": "आगंतुक"
+        },
+        {
+          "key": "D",
+          "text": "पर्यटक"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "घूमने के उद्देश्य से यात्रा करने वाला पर्यटक कहलाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900287",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बहुत बोलने वाला’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वाचाल"
+        },
+        {
+          "key": "B",
+          "text": "मितभाषी"
+        },
+        {
+          "key": "C",
+          "text": "मौन"
+        },
+        {
+          "key": "D",
+          "text": "वक्ता-नहीं"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "वाचाल = बातूनी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900288",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आँखों के सामने’ (प्रत्यक्ष) — ‘प्रत्यक्ष’ का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जो दिखाई न दे"
+        },
+        {
+          "key": "B",
+          "text": "आँखों के सामने"
+        },
+        {
+          "key": "C",
+          "text": "दूर"
+        },
+        {
+          "key": "D",
+          "text": "पीछे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "प्रत्यक्ष = जो सामने दिखाई दे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900289",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कृतघ्न’ का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उपकार करने वाला व्यक्ति"
+        },
+        {
+          "key": "B",
+          "text": "बहुत अधिक दान देने वाला"
+        },
+        {
+          "key": "C",
+          "text": "किए गए उपकार को न मानने वाला"
+        },
+        {
+          "key": "D",
+          "text": "बहुत सुखी रहने वाला व्यक्ति"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कृतघ्न = एहसान भूलने वाला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900290",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो माँस-मछली आदि न खाता हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मांसाहारी"
+        },
+        {
+          "key": "B",
+          "text": "सर्वाहारी"
+        },
+        {
+          "key": "C",
+          "text": "निराहार"
+        },
+        {
+          "key": "D",
+          "text": "शाकाहारी"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जो मांस-मछली न खाए, वह शाकाहारी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900291",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सौ वर्षों का समूह’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शताब्दी"
+        },
+        {
+          "key": "B",
+          "text": "दशक"
+        },
+        {
+          "key": "C",
+          "text": "सहस्राब्दी"
+        },
+        {
+          "key": "D",
+          "text": "पीढ़ी"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सौ वर्ष = शताब्दी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900311",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दूर की सोचने वाला’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "समदर्शी"
+        },
+        {
+          "key": "B",
+          "text": "प्रत्यक्षदर्शी"
+        },
+        {
+          "key": "C",
+          "text": "दूरदर्शन"
+        },
+        {
+          "key": "D",
+          "text": "दूरदर्शी"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जो आगे की सोचे वह दूरदर्शी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900318",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो सरलता से प्राप्त हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्लभ"
+        },
+        {
+          "key": "B",
+          "text": "कठिन"
+        },
+        {
+          "key": "C",
+          "text": "अलभ्य"
+        },
+        {
+          "key": "D",
+          "text": "सुलभ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सुलभ = आसानी से मिलने वाला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900330",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो आँखों के सामने न हो’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रत्यक्ष"
+        },
+        {
+          "key": "B",
+          "text": "परोक्ष"
+        },
+        {
+          "key": "C",
+          "text": "अदृश्य-नहीं"
+        },
+        {
+          "key": "D",
+          "text": "समक्ष"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "परोक्ष = जो सामने न हो।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900331",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दोपहर के बाद का समय’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पूर्वाह्न"
+        },
+        {
+          "key": "B",
+          "text": "प्रातः"
+        },
+        {
+          "key": "C",
+          "text": "अपराह्न"
+        },
+        {
+          "key": "D",
+          "text": "सायंकाल"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अपराह्न = दोपहर के बाद।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900353",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो भूमि बिल्कुल भी उपजाऊ नहीं होती’ — इसके लिए एक शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उपजाऊ"
+        },
+        {
+          "key": "B",
+          "text": "अनुपजाऊ-नहीं"
+        },
+        {
+          "key": "C",
+          "text": "बंजर"
+        },
+        {
+          "key": "D",
+          "text": "पथरीली"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "बंजर = जिसमें फसल न उगे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900361",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रतिदिन होने वाली घटना’ — इसके लिए सही विकल्प कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अद्वितीय"
+        },
+        {
+          "key": "B",
+          "text": "दैनिक"
+        },
+        {
+          "key": "C",
+          "text": "नित्य-नहीं"
+        },
+        {
+          "key": "D",
+          "text": "मौन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "प्रतिदिन होने वाला = दैनिक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900362",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिस स्थान पर कोई नहीं रहता’ — इसके लिए सही विकल्प कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वासस्थल"
+        },
+        {
+          "key": "B",
+          "text": "सन्नाटा"
+        },
+        {
+          "key": "C",
+          "text": "निर्जन"
+        },
+        {
+          "key": "D",
+          "text": "एकांत"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "निर्जन = सुनसान, आबादी रहित।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900363",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो ईश्वर में विश्वास नहीं करता’ — इसके लिए सही विकल्प कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आस्तिक"
+        },
+        {
+          "key": "B",
+          "text": "स्वस्तिक"
+        },
+        {
+          "key": "C",
+          "text": "निराकार"
+        },
+        {
+          "key": "D",
+          "text": "नास्तिक"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "नास्तिक = ईश्वर को न मानने वाला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    }
+  ]
+}

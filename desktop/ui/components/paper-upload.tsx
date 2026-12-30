@@ -145,6 +145,16 @@ export function PaperUploadForm({
           <SelectField name="has_answer_key" label="Does it include the answers or marking scheme?" optional options={[["yes", "Yes"], ["no", "No"]]} placeholder="Not sure" error={fields.has_answer_key} />
         </div>
       )}
+      {isPaper && (
+        <div className="mb-4 rounded-lg border border-indigo-200 bg-indigo-50 p-3">
+          <label className="flex items-start gap-2 text-sm text-slate-800">
+            <input type="checkbox" name="make_layout" value="yes" className="mt-0.5 h-4 w-4 rounded border-slate-300" />
+            <span><span className="font-medium">Use this paper as a layout for practice tests.</span>{" "}
+              Its sections, counts and marks are kept, so the Practice Test Generator can make a test set out like it (a cyclic test or a term exam).
+              Only the layout is kept for this: the questions follow the usual rules for shared papers.</span>
+          </label>
+        </div>
+      )}
       <TextField name="notes" label="Notes" optional error={fields.notes} />
       {error && <Alert tone="error" className="mb-4">{error}</Alert>}
       {skipped.length > 0 && (

@@ -17,7 +17,7 @@ from fastapi import Depends, FastAPI, HTTPException
 from jsonschema import Draft7Validator
 from pydantic import BaseModel, Field
 
-from . import consent, db, knowledge
+from . import consent, db, knowledge, paper_template
 from .ai import AiClient, AiError
 from .config import Settings
 from .qbank import BOARDS, DEFAULT_BOARD, SUBJECT_NAMES, QuestionBank, chapter_key, load_bank
@@ -239,6 +239,10 @@ def register(
                              c["answer"], json.dumps(c["rubric"]), int(c["answer_from_paper"]), c["explanation"], c["marks"],
                              c["difficulty"], c["difficulty_reason"], c["bloom_level"], c["chapter_no"], c["sub_topic"],
                              int(c["needs_figure"]), c["confidence"]))
+                    if conn.execute("SELECT 1 FROM content_sources WHERE id = ? AND make_layout = 1 AND layout IS NULL", (job["source_id"],)).fetchone():
+                        read_layout = paper_template.from_ai(profile, found)  # keep the paper's layout for practice tests
+                        if read_layout:
+                            conn.execute("UPDATE content_sources SET layout = ? WHERE id = ?", (json.dumps(read_layout), job["source_id"]))
                     conn.execute(
                         "UPDATE ingest_jobs SET status = 'done', step = NULL, found = ?, profile = ?, input_tokens = ?,"
                         " output_tokens = ?, finished_at = ? WHERE id = ?",

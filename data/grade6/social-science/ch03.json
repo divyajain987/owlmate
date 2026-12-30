@@ -499,11 +499,11 @@
       "options": [
         {
           "key": "A",
-          "text": "a very low and wet land near a river"
+          "text": "a very low and wet area of land near the banks of a river"
         },
         {
           "key": "B",
-          "text": "a small piece of land inside the sea"
+          "text": "a small piece of land that is surrounded by the sea on all sides"
         },
         {
           "key": "C",
@@ -511,7 +511,7 @@
         },
         {
           "key": "D",
-          "text": "a long narrow valley between two hills"
+          "text": "a long narrow valley that lies between two tall hills or mountains"
         }
       ],
       "correct_answer": "C",
@@ -1550,11 +1550,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Folding of rocks"
+          "text": "Folding of rocks under the pressure of moving plates"
         },
         {
           "key": "B",
-          "text": "Wind erosion"
+          "text": "Wind erosion carrying sand across the desert"
         },
         {
           "key": "C",
@@ -1562,7 +1562,7 @@
         },
         {
           "key": "D",
-          "text": "Volcanic eruptions"
+          "text": "Volcanic eruptions that spread lava over wide areas"
         }
       ],
       "correct_answer": "C",

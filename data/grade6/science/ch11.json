@@ -324,7 +324,7 @@
       "options": [
         {
           "key": "A",
-          "text": "melt ice on a cold day"
+          "text": "melt ice on a cold day and keep a whole house warm"
         },
         {
           "key": "B",
@@ -332,11 +332,11 @@
         },
         {
           "key": "C",
-          "text": "make rain fall from the clouds"
+          "text": "make rain fall from the clouds during a long dry season"
         },
         {
           "key": "D",
-          "text": "grow crops in the dark"
+          "text": "grow crops in the dark without any sunlight or water"
         }
       ],
       "correct_answer": "B",
@@ -604,11 +604,11 @@
       "options": [
         {
           "key": "A",
-          "text": "It is made in a factory by big machines."
+          "text": "It is made in big factories by machines that crush stones into powder."
         },
         {
           "key": "B",
-          "text": "It falls from the sky along with rain."
+          "text": "It falls from the sky along with rain and settles on the ground."
         },
         {
           "key": "C",
@@ -616,7 +616,7 @@
         },
         {
           "key": "D",
-          "text": "It grows from tiny seeds in the ground."
+          "text": "It grows from tiny seeds that are buried deep in the ground."
         }
       ],
       "correct_answer": "C",

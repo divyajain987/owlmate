@@ -130,7 +130,7 @@
       "options": [
         {
           "key": "A",
-          "text": "cuts it into two unequal parts"
+          "text": "cuts it into two unequal parts at any angle"
         },
         {
           "key": "B",
@@ -138,11 +138,11 @@
         },
         {
           "key": "C",
-          "text": "is parallel to it"
+          "text": "is parallel to it and never touches it"
         },
         {
           "key": "D",
-          "text": "is twice as long as it"
+          "text": "is twice as long as the segment itself"
         }
       ],
       "correct_answer": "B",

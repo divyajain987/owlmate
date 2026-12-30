@@ -1,0 +1,781 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 27,
+    "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+    "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
+    "total_questions": 21,
+    "last_updated": "2026-12-31"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch22-mcq-900045",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘अवध’ शब्द का सही अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "समय की सीमा या अवधि का नाम"
+        },
+        {
+          "key": "B",
+          "text": "अयोध्या नगरी का एक पुराना नाम"
+        },
+        {
+          "key": "C",
+          "text": "लगातार चलते रहने वाली क्रिया"
+        },
+        {
+          "key": "D",
+          "text": "किसी वस्तु के अंत का नाम"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘अवध’ का अर्थ: अयोध्या का एक पुराना नाम।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900046",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘अवधि’ शब्द का सही अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयोध्या का नाम"
+        },
+        {
+          "key": "B",
+          "text": "एक प्रकार की भाषा"
+        },
+        {
+          "key": "C",
+          "text": "समय की सीमा"
+        },
+        {
+          "key": "D",
+          "text": "प्रकाश"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘अवधि’ का अर्थ: समय की सीमा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900047",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘पूर्णिमा ने ______ भाषा निश्चित ______ में सीख ली।’ — रिक्त स्थानों के लिए सही शब्द-युग्म कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अवध, अवधि"
+        },
+        {
+          "key": "B",
+          "text": "अवधि, अवध"
+        },
+        {
+          "key": "C",
+          "text": "अयोध्या, अवधी"
+        },
+        {
+          "key": "D",
+          "text": "अवधी, अवधि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "भाषा के लिए ‘अवधी’ और समय के लिए ‘अवधि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900069",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘स्वामी ने एक निश्चित ______ में ______ सीख ली।’ — सही शब्द-युग्म कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अवधि, अवधी"
+        },
+        {
+          "key": "B",
+          "text": "अवध, अवधी"
+        },
+        {
+          "key": "C",
+          "text": "अवधी, अवधि"
+        },
+        {
+          "key": "D",
+          "text": "अवधि, अवध"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "समय की सीमा = अवधि; भाषा = अवधी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900087",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘उसकी दादी के बनाए आम के ______ और उनके अच्छे ______ की सब प्रशंसा करते हैं।’",
+      "options": [
+        {
+          "key": "A",
+          "text": "आचार, अचार"
+        },
+        {
+          "key": "B",
+          "text": "अच्यार, आच्यार"
+        },
+        {
+          "key": "C",
+          "text": "अचार, आच्यार"
+        },
+        {
+          "key": "D",
+          "text": "अचार, आचार"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अचार = मसाले में डाला फल; आचार = आचरण/व्यवहार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900100",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘परम के ______ विचार बहुत अच्छे हैं।’ — सही शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अचार"
+        },
+        {
+          "key": "B",
+          "text": "आचार"
+        },
+        {
+          "key": "C",
+          "text": "अचर"
+        },
+        {
+          "key": "D",
+          "text": "ओर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "आचार = आचरण/व्यवहार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900101",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘इस ______ का स्वाद अद्भुत है।’ — सही शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आचार"
+        },
+        {
+          "key": "B",
+          "text": "अचर"
+        },
+        {
+          "key": "C",
+          "text": "अचार"
+        },
+        {
+          "key": "D",
+          "text": "ओर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अचार = मसाले में डाला हुआ खाद्य पदार्थ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘अचार’ और ‘आचार’ श्रुतिसम भिन्नार्थक शब्दों का वाक्य में प्रयोग करके अंतर स्पष्ट कीजिए।",
+      "correct_answer": "अचार: माँ ने आम का अचार बनाया। आचार: हमें अच्छा आचार (व्यवहार) रखना चाहिए।",
+      "explanation": "अचार = खाद्य पदार्थ; आचार = आचरण/व्यवहार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900166",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘उस ______ की ______ कैंची से भी तेज़ चलती है।’ — सही शब्द-युग्म कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जवान, जबान"
+        },
+        {
+          "key": "B",
+          "text": "जवान, जवान"
+        },
+        {
+          "key": "C",
+          "text": "जबान, जवान"
+        },
+        {
+          "key": "D",
+          "text": "जावन, जवान"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जवान = युवा; जबान = जीभ। पहले खाली स्थान में ‘जवान’ और दूसरे में ‘जबान’ आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900199",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘सफलता पाने के लिए सही ______ में ______ करना आवश्यक है।’ — सही शब्द-युग्म कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्म, क्रम"
+        },
+        {
+          "key": "B",
+          "text": "करम, क्रम"
+        },
+        {
+          "key": "C",
+          "text": "काम, कर्म"
+        },
+        {
+          "key": "D",
+          "text": "क्रम, कर्म"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "क्रम = सिलसिला; कर्म = काम।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900064",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘परिमाण’ और ‘प्रमाण’ शब्दों का वाक्य में प्रयोग करके अंतर स्पष्ट कीजिए।",
+      "correct_answer": "परिमाण = मात्रा: बारिश का परिमाण कम था। प्रमाण = सबूत: उसने अपनी बात का प्रमाण दिया।",
+      "explanation": "परिमाण = मात्रा/माप; प्रमाण = सबूत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900228",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘उपयुक्त’ और ‘उपर्युक्त’ में से ‘ऊपर लिखा हुआ’ के लिए कौन-सा शब्द है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उपयुक्त"
+        },
+        {
+          "key": "B",
+          "text": "ऊपयुक्त"
+        },
+        {
+          "key": "C",
+          "text": "उपर्युक्त"
+        },
+        {
+          "key": "D",
+          "text": "उपरयुक्त"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "उपर्युक्त = ऊपर कहा गया; उपयुक्त = योग्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900075",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘दिशा’ और ‘दशा’ समोच्चरित भिन्नार्थक शब्दों का वाक्य में प्रयोग करके अंतर स्पष्ट कीजिए।",
+      "correct_answer": "दिशा = ओर: सूरज पूर्व दिशा में उगता है। दशा = हालत: ग़रीब की दशा देखकर सबको दुख हुआ।",
+      "explanation": "दिशा = तरफ़; दशा = स्थिति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900296",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘भगवान ______ का मंदिर बहुत प्रसिद्ध है।’ (श्याम, शाम, साम, श्याम) — सही शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शाम (संध्या)"
+        },
+        {
+          "key": "B",
+          "text": "श्याम (कृष्ण)"
+        },
+        {
+          "key": "C",
+          "text": "साम (वेद)"
+        },
+        {
+          "key": "D",
+          "text": "शयाम"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "श्याम = कृष्ण; शाम = संध्या।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900297",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘______ को सूरज ढलने का दृश्य बहुत सुंदर होता है।’ — सही शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्याम"
+        },
+        {
+          "key": "B",
+          "text": "साम"
+        },
+        {
+          "key": "C",
+          "text": "शाम"
+        },
+        {
+          "key": "D",
+          "text": "शयाम"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "शाम = सूर्यास्त का समय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900298",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘______ की ठंडी हवा में ______ को टहलना बहुत अच्छा लगता है।’ — सही शब्द-युग्म कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्याम, शाम"
+        },
+        {
+          "key": "B",
+          "text": "साम, श्याम"
+        },
+        {
+          "key": "C",
+          "text": "शाम, शाम"
+        },
+        {
+          "key": "D",
+          "text": "शाम, श्याम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पहले खाली स्थान में समय (शाम) और दूसरे में नाम (श्याम) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900082",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘बार-बार’ समरूपी भिन्नार्थक शब्दों में वाक्य प्रयोग द्वारा अंतर स्पष्ट कीजिए।",
+      "correct_answer": "(‘बार’ और ‘वार’): मैं बार-बार दरवाज़ा खटखटाता रहा। उसने तलवार से वार किया।",
+      "explanation": "बार = दफ़ा/समय; वार = प्रहार/दिन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900326",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘राम अपने स्वास्थ्य के लिए प्रतिदिन ______ करता है।’ (योग/योग्य) — सही शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "योग्य"
+        },
+        {
+          "key": "B",
+          "text": "योग"
+        },
+        {
+          "key": "C",
+          "text": "योगी"
+        },
+        {
+          "key": "D",
+          "text": "योगदान"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "योग = कसरत/ध्यान; योग्य = लायक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900327",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘किसान खेत में ______ बोता है।’ (अन्न/अन्य) — सही शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अन्य"
+        },
+        {
+          "key": "B",
+          "text": "अन्न-नहीं"
+        },
+        {
+          "key": "C",
+          "text": "अन्न"
+        },
+        {
+          "key": "D",
+          "text": "अनन्य"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अन्न = अनाज; अन्य = दूसरा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900375",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘किसी भी ______ से नहीं जाते हैं।’ — शोक/शौक में सही शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शौक"
+        },
+        {
+          "key": "B",
+          "text": "शोक"
+        },
+        {
+          "key": "C",
+          "text": "शौक-शोक"
+        },
+        {
+          "key": "D",
+          "text": "सौक"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "शौक = रुचि; शोक = दुख।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900376",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘राजा का ______ सभा में लोग अपने ______ से नहीं जाते हैं।’ — सही शब्द-युग्म कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शोक, शौक"
+        },
+        {
+          "key": "B",
+          "text": "शौक, शोक"
+        },
+        {
+          "key": "C",
+          "text": "शोक, शोक"
+        },
+        {
+          "key": "D",
+          "text": "शौक, शौक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "शौक (रुचि) और शोक (दुख) का अंतर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    }
+  ]
+}

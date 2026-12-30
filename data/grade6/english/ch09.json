@@ -379,15 +379,15 @@
         },
         {
           "key": "B",
-          "text": "He did not know how to make the real potion."
+          "text": "He did not know how to make the real potion for the king."
         },
         {
           "key": "C",
-          "text": "He wanted to test how the banana plants grew."
+          "text": "He wanted to test how fast the banana plants grew."
         },
         {
           "key": "D",
-          "text": "He wanted to keep all the gold for himself."
+          "text": "He wanted to keep all the gold coins for himself."
         }
       ],
       "correct_answer": "A",

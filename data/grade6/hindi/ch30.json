@@ -1,0 +1,1399 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 30,
+    "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+    "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
+    "total_questions": 45,
+    "last_updated": "2026-12-31"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch30-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘असत्य’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सु"
+        },
+        {
+          "key": "B",
+          "text": "अन"
+        },
+        {
+          "key": "C",
+          "text": "कु"
+        },
+        {
+          "key": "D",
+          "text": "अ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "असत्य = अ + सत्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनपढ़’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अन"
+        },
+        {
+          "key": "B",
+          "text": "कु"
+        },
+        {
+          "key": "C",
+          "text": "अ"
+        },
+        {
+          "key": "D",
+          "text": "सु"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अनपढ़ = अन + पढ़।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सुपुत्र’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अन"
+        },
+        {
+          "key": "B",
+          "text": "कु"
+        },
+        {
+          "key": "C",
+          "text": "सु"
+        },
+        {
+          "key": "D",
+          "text": "अ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "सुपुत्र = सु + पुत्र।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कुपुत्र’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अन"
+        },
+        {
+          "key": "B",
+          "text": "सु"
+        },
+        {
+          "key": "C",
+          "text": "अ"
+        },
+        {
+          "key": "D",
+          "text": "कु"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कुपुत्र = कु + पुत्र।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘दुर्जन’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्"
+        },
+        {
+          "key": "B",
+          "text": "अन"
+        },
+        {
+          "key": "C",
+          "text": "अ"
+        },
+        {
+          "key": "D",
+          "text": "सु"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "दुर्जन = दुर् + जन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘निर्धन’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सु"
+        },
+        {
+          "key": "B",
+          "text": "अ"
+        },
+        {
+          "key": "C",
+          "text": "निर्"
+        },
+        {
+          "key": "D",
+          "text": "अन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "निर्धन = निर् + धन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘प्रबल’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अ"
+        },
+        {
+          "key": "B",
+          "text": "अन"
+        },
+        {
+          "key": "C",
+          "text": "प्र"
+        },
+        {
+          "key": "D",
+          "text": "सु"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "प्रबल = प्र + बल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘विदेश’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वि"
+        },
+        {
+          "key": "B",
+          "text": "अ"
+        },
+        {
+          "key": "C",
+          "text": "अन"
+        },
+        {
+          "key": "D",
+          "text": "सु"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "विदेश = वि + देश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनुशासन’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सु"
+        },
+        {
+          "key": "B",
+          "text": "अ"
+        },
+        {
+          "key": "C",
+          "text": "अनु"
+        },
+        {
+          "key": "D",
+          "text": "अन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अनुशासन = अनु + शासन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘प्रतिदिन’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अ"
+        },
+        {
+          "key": "B",
+          "text": "सु"
+        },
+        {
+          "key": "C",
+          "text": "प्रति"
+        },
+        {
+          "key": "D",
+          "text": "अन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "प्रतिदिन = प्रति + दिन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उपकार’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सु"
+        },
+        {
+          "key": "B",
+          "text": "अन"
+        },
+        {
+          "key": "C",
+          "text": "उप"
+        },
+        {
+          "key": "D",
+          "text": "अ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "उपकार = उप + कार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अपमान’ शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सु"
+        },
+        {
+          "key": "B",
+          "text": "अ"
+        },
+        {
+          "key": "C",
+          "text": "अन"
+        },
+        {
+          "key": "D",
+          "text": "अप"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अपमान = अप + मान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘आगमन’ शब्द में उपसर्ग और मूल शब्द अलग-अलग लिखिए।",
+      "correct_answer": "आ + गमन",
+      "explanation": "आगमन = आ + गमन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अभिमान’ शब्द में उपसर्ग और मूल शब्द अलग-अलग लिखिए।",
+      "correct_answer": "अभि + मान",
+      "explanation": "अभिमान = अभि + मान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अवगुण’ शब्द में उपसर्ग और मूल शब्द अलग-अलग लिखिए।",
+      "correct_answer": "अव + गुण",
+      "explanation": "अवगुण = अव + गुण।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘उत्साह’ शब्द में उपसर्ग और मूल शब्द अलग-अलग लिखिए।",
+      "correct_answer": "उत् + साह",
+      "explanation": "उत्साह = उत् + साह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘पराजय’ शब्द में उपसर्ग और मूल शब्द अलग-अलग लिखिए।",
+      "correct_answer": "परा + जय",
+      "explanation": "पराजय = परा + जय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘निडर’ शब्द में उपसर्ग और मूल शब्द अलग-अलग लिखिए।",
+      "correct_answer": "नि + डर",
+      "explanation": "निडर = नि + डर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘सु’ उपसर्ग और ‘फल’ शब्द को जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "सुफल",
+      "explanation": "सु + फल = सुफल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘दुर्’ उपसर्ग और ‘गम’ शब्द को जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "दुर्गम",
+      "explanation": "दुर् + गम = दुर्गम।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘प्रति’ उपसर्ग और ‘क्षण’ शब्द को जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "प्रतिक्षण",
+      "explanation": "प्रति + क्षण = प्रतिक्षण।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अधि’ उपसर्ग और ‘कार’ शब्द को जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "अधिकार",
+      "explanation": "अधि + कार = अधिकार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अति’ उपसर्ग और ‘क्रमण’ शब्द को जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "अतिक्रमण",
+      "explanation": "अति + क्रमण = अतिक्रमण।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-short-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "उपसर्ग किसे कहते हैं? दो उदाहरण दीजिए।",
+      "correct_answer": "जो शब्दांश किसी शब्द के आरंभ में जुड़कर उसका अर्थ बदल देते हैं, उन्हें उपसर्ग कहते हैं; जैसे— अप+मान = अपमान, वि+देश = विदेश।",
+      "explanation": "उपसर्ग शब्द के पहले जुड़ता है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "उपसर्ग",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उपसर्ग’ शब्दांश शब्द में कहाँ जुड़ता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शब्द के बीच में"
+        },
+        {
+          "key": "B",
+          "text": "शब्द के अंत में"
+        },
+        {
+          "key": "C",
+          "text": "अलग-अलग जगह"
+        },
+        {
+          "key": "D",
+          "text": "शब्द के आरंभ में"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उपसर्ग शब्द से पहले आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘मानवता’ शब्द में प्रत्यय कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ता"
+        },
+        {
+          "key": "B",
+          "text": "आवट"
+        },
+        {
+          "key": "C",
+          "text": "आई"
+        },
+        {
+          "key": "D",
+          "text": "पन"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मानवता = मानव + ता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बचपन’ शब्द में प्रत्यय कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पन"
+        },
+        {
+          "key": "B",
+          "text": "आवट"
+        },
+        {
+          "key": "C",
+          "text": "आई"
+        },
+        {
+          "key": "D",
+          "text": "ता"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "बचपन = बच्चा + पन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘लड़ाई’ शब्द में प्रत्यय कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पन"
+        },
+        {
+          "key": "B",
+          "text": "आई"
+        },
+        {
+          "key": "C",
+          "text": "आवट"
+        },
+        {
+          "key": "D",
+          "text": "ता"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "लड़ाई = लड़ + आई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सजावट’ शब्द में प्रत्यय कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आई"
+        },
+        {
+          "key": "B",
+          "text": "ता"
+        },
+        {
+          "key": "C",
+          "text": "पन"
+        },
+        {
+          "key": "D",
+          "text": "आवट"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सजावट = सज + आवट।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सामाजिक’ शब्द में प्रत्यय कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "इक"
+        },
+        {
+          "key": "B",
+          "text": "आई"
+        },
+        {
+          "key": "C",
+          "text": "पन"
+        },
+        {
+          "key": "D",
+          "text": "ता"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सामाजिक = समाज + इक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘धनवान’ शब्द में प्रत्यय कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पन"
+        },
+        {
+          "key": "B",
+          "text": "ता"
+        },
+        {
+          "key": "C",
+          "text": "आई"
+        },
+        {
+          "key": "D",
+          "text": "वान"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "धनवान = धन + वान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बुद्धिमान’ शब्द में प्रत्यय कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पन"
+        },
+        {
+          "key": "B",
+          "text": "मान"
+        },
+        {
+          "key": "C",
+          "text": "ता"
+        },
+        {
+          "key": "D",
+          "text": "आई"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बुद्धिमान = बुद्धि + मान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘दयालु’ शब्द में प्रत्यय कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ता"
+        },
+        {
+          "key": "B",
+          "text": "लु"
+        },
+        {
+          "key": "C",
+          "text": "आई"
+        },
+        {
+          "key": "D",
+          "text": "पन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दयालु = दया + लु।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘शर्मीला’ शब्द में मूल शब्द और प्रत्यय अलग-अलग लिखिए।",
+      "correct_answer": "शर्म + ईला",
+      "explanation": "शर्मीला = शर्म + ईला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘पढ़ाई’ शब्द में मूल शब्द और प्रत्यय अलग-अलग लिखिए।",
+      "correct_answer": "पढ़ + आई",
+      "explanation": "पढ़ाई = पढ़ + आई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘पहाड़ी’ शब्द में मूल शब्द और प्रत्यय अलग-अलग लिखिए।",
+      "correct_answer": "पहाड़ + ई",
+      "explanation": "पहाड़ी = पहाड़ + ई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘चढ़ाई’ शब्द में मूल शब्द और प्रत्यय अलग-अलग लिखिए।",
+      "correct_answer": "चढ़ + आई",
+      "explanation": "चढ़ाई = चढ़ + आई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘सुंदर’ शब्द में ‘ता’ प्रत्यय जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "सुंदरता",
+      "explanation": "सुंदर + ता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘दया’ शब्द में ‘वान’ प्रत्यय जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "दयावान",
+      "explanation": "दया + वान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘बच्चा’ शब्द में ‘पन’ प्रत्यय जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "बचपन",
+      "explanation": "बच्चा + पन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-fill-900019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘लिख’ शब्द में ‘आई’ प्रत्यय जोड़कर नया शब्द बनाइए।",
+      "correct_answer": "लिखाई",
+      "explanation": "‘लिख’ शब्द में ‘आई’ प्रत्यय जुड़कर ‘लिखाई’ बनता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-short-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "प्रत्यय किसे कहते हैं? दो उदाहरण दीजिए।",
+      "correct_answer": "जो शब्दांश शब्द के अंत में जुड़कर उसके अर्थ में विशेषता लाते हैं, उन्हें प्रत्यय कहते हैं; जैसे— धन+वान = धनवान, बच्चा+पन = बचपन।",
+      "explanation": "प्रत्यय शब्द के बाद जुड़ता है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-mcq-900022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रत्यय’ शब्दांश शब्द में कहाँ जुड़ता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शब्द के बीच में"
+        },
+        {
+          "key": "B",
+          "text": "शब्द के आरंभ में"
+        },
+        {
+          "key": "C",
+          "text": "शब्द के अंत में"
+        },
+        {
+          "key": "D",
+          "text": "कहीं नहीं"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "प्रत्यय शब्द के पीछे आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-short-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "नीचे के शब्दों में से उपसर्ग वाले और प्रत्यय वाले शब्द अलग कीजिए: अनपढ़, धनवान, प्रबल, बचपन।",
+      "correct_answer": "उपसर्ग वाले: अनपढ़ (अन+पढ़), प्रबल (प्र+बल)। प्रत्यय वाले: धनवान (धन+वान), बचपन (बच्चा+पन)।",
+      "explanation": "उपसर्ग शुरू में, प्रत्यय अंत में।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch30-short-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 30,
+      "chapter_title": "व्याकरण: उपसर्ग और प्रत्यय",
+      "sub_topic": "प्रत्यय",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "‘सुपुत्र’ और ‘कुपुत्र’ में उपसर्ग बदलने से अर्थ में क्या अंतर आया?",
+      "correct_answer": "‘सु’ उपसर्ग से अच्छा पुत्र और ‘कु’ उपसर्ग से बुरा पुत्र अर्थ बना।",
+      "explanation": "उपसर्ग अर्थ बदल देता है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    }
+  ]
+}

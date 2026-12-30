@@ -5,8 +5,8 @@
     "chapter_no": 20,
     "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 38,
-    "last_updated": "2026-12-29",
+    "total_questions": 39,
+    "last_updated": "2026-12-31",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -1469,6 +1469,46 @@
       "marks": 1,
       "source": "curated",
       "batch": "4222",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900354",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चतुर’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कुशल, शांत"
+        },
+        {
+          "key": "B",
+          "text": "प्रवीण, पावक"
+        },
+        {
+          "key": "C",
+          "text": "साहसी, वीर"
+        },
+        {
+          "key": "D",
+          "text": "दक्ष, पटु"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "चतुर = दक्ष, पटु, होशियार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
       "tags": [
         "from-paper",
         "school-paper"

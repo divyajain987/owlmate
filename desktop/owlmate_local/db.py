@@ -701,6 +701,11 @@ MIGRATIONS = [
     ALTER TABLE submission_marks ADD COLUMN chapter_key TEXT;
     ALTER TABLE submission_marks ADD COLUMN topic TEXT;
     """,
+    # a past paper can be kept as a layout for practice tests: the flag, and the layout that was read from it (JSON)
+    """
+    ALTER TABLE content_sources ADD COLUMN make_layout INTEGER NOT NULL DEFAULT 0;
+    ALTER TABLE content_sources ADD COLUMN layout TEXT;
+    """,
 ]
 
 

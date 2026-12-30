@@ -429,15 +429,15 @@
       "options": [
         {
           "key": "A",
-          "text": "the Mumbai Municipal Corporation, in the west"
+          "text": "the Mumbai Municipal Corporation, set up in the west of India"
         },
         {
           "key": "B",
-          "text": "the Delhi Municipal Corporation, in the north"
+          "text": "the Delhi Municipal Corporation, set up in the north of India"
         },
         {
           "key": "C",
-          "text": "the Kolkata Municipal Corporation, in the east"
+          "text": "the Kolkata Municipal Corporation, set up in the east of India"
         },
         {
           "key": "D",
@@ -733,15 +733,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Municipality"
+          "text": "Municipality (for small towns)"
         },
         {
           "key": "B",
-          "text": "Block Samiti"
+          "text": "Block Samiti (for a group of villages)"
         },
         {
           "key": "C",
-          "text": "Zila Parishad"
+          "text": "Zila Parishad (at the district level)"
         },
         {
           "key": "D",

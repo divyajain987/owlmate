@@ -200,11 +200,11 @@
       "options": [
         {
           "key": "A",
-          "text": "touch the bottom of the beaker"
+          "text": "touch the bottom of the beaker to be exact"
         },
         {
           "key": "B",
-          "text": "be held in your hand while reading"
+          "text": "be held in your hand while reading it"
         },
         {
           "key": "C",
@@ -212,7 +212,7 @@
         },
         {
           "key": "D",
-          "text": "stay outside the water"
+          "text": "stay outside the water and near the flame"
         }
       ],
       "correct_answer": "C",
@@ -394,15 +394,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Mercury is not a liquid at room temperature."
+          "text": "Mercury is not a liquid at room temperature at all."
         },
         {
           "key": "B",
-          "text": "Digital ones are much heavier to carry."
+          "text": "Digital ones are much heavier to carry around."
         },
         {
           "key": "C",
-          "text": "Mercury is very cheap and easy to find."
+          "text": "Mercury is very cheap and easy to find anywhere."
         },
         {
           "key": "D",

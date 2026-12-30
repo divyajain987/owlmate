@@ -1,0 +1,1535 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 24,
+    "chapter_title": "व्याकरण: मुहावरे",
+    "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
+    "total_questions": 43,
+    "last_updated": "2026-12-31"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch22-mcq-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अपना उल्लू सीधा करना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दूसरों की सहायता करना"
+        },
+        {
+          "key": "B",
+          "text": "चुपचाप बैठना"
+        },
+        {
+          "key": "C",
+          "text": "अपना स्वार्थ सिद्ध करना"
+        },
+        {
+          "key": "D",
+          "text": "उल्लू पालना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "दूसरों को इस्तेमाल करके अपना काम निकालना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अपने मुँह मियाँ मिट्ठू बनना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दूसरों की प्रशंसा करना"
+        },
+        {
+          "key": "B",
+          "text": "चुप रहना"
+        },
+        {
+          "key": "C",
+          "text": "मीठा बोलना"
+        },
+        {
+          "key": "D",
+          "text": "अपनी प्रशंसा स्वयं करना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जो अपनी बड़ाई खुद करे, उसके लिए यह मुहावरा प्रयोग होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अंग-अंग ढीला होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत थक जाना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत खुश होना"
+        },
+        {
+          "key": "C",
+          "text": "बीमार पड़ना"
+        },
+        {
+          "key": "D",
+          "text": "तैयार होना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अत्यधिक थकान के लिए ‘अंग-अंग ढीला होना’ कहा जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अपना-सा मुँह लेकर रह जाना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खुश होना"
+        },
+        {
+          "key": "B",
+          "text": "लज्जित/निराश होना"
+        },
+        {
+          "key": "C",
+          "text": "क्रोधित होना"
+        },
+        {
+          "key": "D",
+          "text": "भूखा रहना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जब किसी की बात टल जाए या हार हो जाए, तब वह लज्जित होकर रह जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘अपना-सा मुँह लेकर रह जाना’ मुहावरे का अर्थ लिखकर वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: लज्जित या निराश होना। वाक्य: झूठ पकड़े जाने पर रमेश अपना-सा मुँह लेकर रह गया।",
+      "explanation": "वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘अंग-अंग ढीला होना’ मुहावरे का अर्थ लिखकर वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: बहुत थक जाना। वाक्य: दिनभर खेत में काम करके किसान का अंग-अंग ढीला हो गया।",
+      "explanation": "वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "सही मुहावरे का प्रयोग करके वाक्य फिर से लिखिए: ‘जब सबके सामने प्रमोद की गलती पकड़ी गई तो वह अंग-अंग ढीला हो गया।’",
+      "correct_answer": "जब सबके सामने प्रमोद की गलती पकड़ी गई तो वह पानी-पानी हो गया।",
+      "explanation": "‘पानी-पानी होना’ का अर्थ है बहुत लज्जित होना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "सही मुहावरे का प्रयोग करके वाक्य फिर से लिखिए: ‘अर्पित अध्यापक की अंधे की लाठी होकर परीक्षा में नकल कर रहा था।’",
+      "correct_answer": "अर्पित अध्यापक की आँखों में धूल झोंककर परीक्षा में नकल कर रहा था।",
+      "explanation": "‘आँखों में धूल झोंकना’ का अर्थ है धोखा देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आँखों में धूल झोंकना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आँखें बंद करना"
+        },
+        {
+          "key": "B",
+          "text": "धोखा देना"
+        },
+        {
+          "key": "C",
+          "text": "गुस्सा होना"
+        },
+        {
+          "key": "D",
+          "text": "आँखें साफ़ करना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "आँखों में धूल झोंकना = धोखा देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘आँखों में धूल झोंकना’ मुहावरे को वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "चोर पुलिस की आँखों में धूल झोंककर भाग गया।",
+      "explanation": "वाक्य में मुहावरा सही संदर्भ में होना चाहिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘आकाश-पाताल एक करना’ मुहावरे को वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "मीता ने अपनी खोई हुई किताब ढूँढ़ने के लिए आकाश-पाताल एक कर दिया।",
+      "explanation": "इसका अर्थ है बहुत प्रयत्न करना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘आग में घी डालना’ मुहावरे को वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "झगड़े में बीच में बोलकर रवि ने आग में घी डालने का काम किया।",
+      "explanation": "अर्थ: क्रोध/झगड़े को और बढ़ाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘आँखें खुलना’ मुहावरे को वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "असफलता के बाद ही मोहन की आँखें खुलीं और वह मन लगाकर पढ़ने लगा।",
+      "explanation": "अर्थ: असलियत समझ आ जाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900076",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उन्नीस-बीस का अंतर होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत थोड़ा अंतर होना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत अधिक अंतर होना"
+        },
+        {
+          "key": "C",
+          "text": "बराबर होना"
+        },
+        {
+          "key": "D",
+          "text": "गणित में गलती"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मामूली-सा फ़र्क होना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900077",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आँखें खुलना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नींद से जागना"
+        },
+        {
+          "key": "B",
+          "text": "सच्चाई का पता चलना"
+        },
+        {
+          "key": "C",
+          "text": "आँखें साफ़ होना"
+        },
+        {
+          "key": "D",
+          "text": "क्रोधित होना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "भूल या असलियत समझ में आना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900089",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘खून-पसीना एक करना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "झगड़ा या लड़ाई करना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत कठिन परिश्रम करना"
+        },
+        {
+          "key": "C",
+          "text": "बीमार पड़ जाना"
+        },
+        {
+          "key": "D",
+          "text": "चोट खा जाना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अत्यधिक मेहनत के लिए यह मुहावरा प्रयोग होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900090",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘छक्के छुड़ाना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्रिकेट खेलना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत हँसाना"
+        },
+        {
+          "key": "C",
+          "text": "बुरी तरह हरा देना"
+        },
+        {
+          "key": "D",
+          "text": "चुप कराना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "विरोधी को परास्त कर देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘खून-पसीना एक करना’ और ‘छक्के छुड़ाना’ मुहावरों के अर्थ लिखकर वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "खून-पसीना एक करना = बहुत मेहनत करना: किसानों ने खून-पसीना एक करके फसल उगाई। छक्के छुड़ाना = बुरी तरह हराना: भारतीय टीम ने विपक्षी टीम के छक्के छुड़ा दिए।",
+      "explanation": "वाक्य में मुहावरे का सही प्रयोग होना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900040",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘अपना उल्लू सीधा करना’ और ‘आँख दिखाना’ मुहावरों को वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अपना उल्लू सीधा करना: कुछ लोग दूसरों से मीठा बोलकर अपना उल्लू सीधा करते हैं। आँख दिखाना: गलती करके भी वह बड़ों को आँख दिखाने लगा।",
+      "explanation": "मुहावरे का अर्थ वाक्य के भाव से मेल खाना चाहिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900130",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आड़े हाथों लेना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लज्जित होना"
+        },
+        {
+          "key": "B",
+          "text": "पूरी तरह नष्ट करना"
+        },
+        {
+          "key": "C",
+          "text": "खरी-खरी सुनाना"
+        },
+        {
+          "key": "D",
+          "text": "हाथ में उठाना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "किसी को खरी-खोटी सुनाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900131",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आस्तीन का साँप होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विश्वास करना"
+        },
+        {
+          "key": "B",
+          "text": "आस्तीन में साँप रखना"
+        },
+        {
+          "key": "C",
+          "text": "काम निकालना"
+        },
+        {
+          "key": "D",
+          "text": "विश्वासघाती मित्र"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जो मित्र बनकर धोखा दे, उसे आस्तीन का साँप कहते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900132",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आपे से बाहर होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत क्रोधित होना"
+        },
+        {
+          "key": "B",
+          "text": "घर से बाहर जाना"
+        },
+        {
+          "key": "C",
+          "text": "बहुत खुश होना"
+        },
+        {
+          "key": "D",
+          "text": "बेहोश होना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "क्रोध में अपने वश में न रहना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900154",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कान पर जूँ तक न रेंगना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत डर जाना और काँपने लगना"
+        },
+        {
+          "key": "B",
+          "text": "कान में दर्द होना"
+        },
+        {
+          "key": "C",
+          "text": "चौकन्ना होकर सुनने लगना"
+        },
+        {
+          "key": "D",
+          "text": "कोई असर न होना, बेपरवाह रहना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "किसी बात का ज़रा भी प्रभाव न पड़ना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900155",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दुम दबाकर भाग जाना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "खुशी से भाग जाना"
+        },
+        {
+          "key": "B",
+          "text": "डरकर भाग जाना"
+        },
+        {
+          "key": "C",
+          "text": "जल्दी पहुँचना"
+        },
+        {
+          "key": "D",
+          "text": "पीछा करना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "भय के कारण चुपचाप भाग जाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900156",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दाँतों तले उँगली दबाना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुस्सा होना"
+        },
+        {
+          "key": "B",
+          "text": "चोट लगना"
+        },
+        {
+          "key": "C",
+          "text": "आश्चर्यचकित होना"
+        },
+        {
+          "key": "D",
+          "text": "दुखी होना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "बहुत आश्चर्य होने पर यह मुहावरा प्रयोग होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900165",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "‘उपयुक्त’ शब्द का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऊपर से ढका हुआ"
+        },
+        {
+          "key": "B",
+          "text": "बड़ा"
+        },
+        {
+          "key": "C",
+          "text": "बनावटी"
+        },
+        {
+          "key": "D",
+          "text": "उचित, ठीक"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उपयुक्त = योग्य, उचित।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900220",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आग में घी डालना’ और ‘उन्नीस-बीस का अंतर होना’ के उचित अर्थ क्रमशः क्या हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत थोड़ा अंतर होना; क्रोध को और बढ़ाना"
+        },
+        {
+          "key": "B",
+          "text": "क्रोध को और बढ़ाना; बहुत थोड़ा अंतर होना, असर न होना"
+        },
+        {
+          "key": "C",
+          "text": "क्रोध को और बढ़ाना; बहुत थोड़ा अंतर होना"
+        },
+        {
+          "key": "D",
+          "text": "पूरा ज़ोर लगाना; कोई अंतर न होना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "आग में घी डालना = झगड़ा/गुस्सा बढ़ाना; उन्नीस-बीस = मामूली अंतर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900226",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आग बबूला होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत क्रोधित होना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत खुश होना"
+        },
+        {
+          "key": "C",
+          "text": "बहुत डरना"
+        },
+        {
+          "key": "D",
+          "text": "बीमार पड़ना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अत्यधिक गुस्सा आने पर यह मुहावरा प्रयुक्त होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900227",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आकाश-पाताल का अंतर होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत थोड़ा अंतर होना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत अधिक अंतर होना"
+        },
+        {
+          "key": "C",
+          "text": "आकाश में उड़ना"
+        },
+        {
+          "key": "D",
+          "text": "कठिन परिश्रम करना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दो चीज़ों में बहुत भारी फ़र्क होना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900273",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘टका-सा जवाब देना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साफ़ इनकार कर देना"
+        },
+        {
+          "key": "B",
+          "text": "मीठा जवाब देना"
+        },
+        {
+          "key": "C",
+          "text": "देर से जवाब देना"
+        },
+        {
+          "key": "D",
+          "text": "पैसे देना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "रूखा, सीधा मना कर देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900292",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नौ-दो ग्यारह होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गणित करना"
+        },
+        {
+          "key": "B",
+          "text": "भाग जाना"
+        },
+        {
+          "key": "C",
+          "text": "बहुत धनी होना"
+        },
+        {
+          "key": "D",
+          "text": "आपस में मिलना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "चुपचाप भाग निकलना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900293",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पेट में चूहे कूदना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पेट दर्द होना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत डरना"
+        },
+        {
+          "key": "C",
+          "text": "बहुत भूख लगना"
+        },
+        {
+          "key": "D",
+          "text": "चूहों से खेलना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "भूख के लिए यह मुहावरा प्रयोग होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900294",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चोरी करते हुए पकड़े जाने पर चोर डर गया’ — इस वाक्यांश के लिए उचित मुहावरा कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आग बबूला होना"
+        },
+        {
+          "key": "B",
+          "text": "आसमान सिर पर उठाना"
+        },
+        {
+          "key": "C",
+          "text": "पानी-पानी होना"
+        },
+        {
+          "key": "D",
+          "text": "हवाइयाँ उड़ना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "हवाइयाँ उड़ना = डर के मारे घबरा जाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900295",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सफलता पाकर शशांक बहुत खुश हो रहा था’ — उचित मुहावरा कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "फूले न समाना"
+        },
+        {
+          "key": "B",
+          "text": "आग बबूला होना"
+        },
+        {
+          "key": "C",
+          "text": "नौ-दो ग्यारह होना"
+        },
+        {
+          "key": "D",
+          "text": "पेट में चूहे कूदना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "फूले न समाना = बहुत प्रसन्न होना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900083",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘टका-सा जवाब देना’ मुहावरे का अर्थ लिखकर वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: साफ़ इनकार कर देना। वाक्य: मैंने उधार माँगा तो दुकानदार ने मुझे टका-सा जवाब दे दिया।",
+      "explanation": "वाक्य में मुहावरा सही प्रसंग में हो।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900328",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मुँह में पानी भर आना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत प्यास लगना और गला सूखना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत रोना और आँखें भर आना"
+        },
+        {
+          "key": "C",
+          "text": "बीमार पड़ जाना और कमज़ोर होना"
+        },
+        {
+          "key": "D",
+          "text": "बहुत ललचाना या खाने की इच्छा होना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "स्वादिष्ट भोजन देखकर इच्छा होना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900329",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘लाल-पीला होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत क्रोधित होना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत खुश होना"
+        },
+        {
+          "key": "C",
+          "text": "रंग लगाना"
+        },
+        {
+          "key": "D",
+          "text": "डर जाना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "गुस्से में आ जाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900337",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दाँत खट्टे कर देना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बुरी तरह हरा देना"
+        },
+        {
+          "key": "B",
+          "text": "डरा देना"
+        },
+        {
+          "key": "C",
+          "text": "दाँत दर्द करना"
+        },
+        {
+          "key": "D",
+          "text": "खट्टा खाना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "विरोधी को परास्त कर देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900338",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पीठ दिखाना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पीठ खुजलाना"
+        },
+        {
+          "key": "B",
+          "text": "मुकाबला छोड़कर भाग जाना"
+        },
+        {
+          "key": "C",
+          "text": "पीठ मोड़कर खड़ा होना"
+        },
+        {
+          "key": "D",
+          "text": "आराम करना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पीठ दिखाए बिना = बिना हार माने/भागे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900364",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चोरी करते हुए पकड़े जाने पर चोर ______ कर भाग गया।’ — सही मुहावरा कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नौ-दो ग्यारह"
+        },
+        {
+          "key": "B",
+          "text": "आग बबूला"
+        },
+        {
+          "key": "C",
+          "text": "फूले न समाना"
+        },
+        {
+          "key": "D",
+          "text": "पानी-पानी"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "नौ-दो ग्यारह होना = भाग जाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900372",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हाथ बँटाना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हाथ से बाँटना"
+        },
+        {
+          "key": "B",
+          "text": "काम में मदद करना"
+        },
+        {
+          "key": "C",
+          "text": "कुश्ती लड़ना"
+        },
+        {
+          "key": "D",
+          "text": "हाथ बाँधना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "किसी के काम में सहायता करना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900373",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हवा से बातें करना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बातें हवा में उड़ाना"
+        },
+        {
+          "key": "B",
+          "text": "चुप रहना"
+        },
+        {
+          "key": "C",
+          "text": "बहुत तेज़ चलना/दौड़ना"
+        },
+        {
+          "key": "D",
+          "text": "आराम करना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "तेज़ गति के लिए प्रयुक्त।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900374",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नानी याद आना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नानी के घर चले जाना और वहीं रहना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत अधिक खुश होकर नाचने लगना"
+        },
+        {
+          "key": "C",
+          "text": "नानी से मिलने के लिए जाना"
+        },
+        {
+          "key": "D",
+          "text": "बहुत परेशान होना या मुसीबत में पड़ना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कठिनाई में घबरा जाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    }
+  ]
+}

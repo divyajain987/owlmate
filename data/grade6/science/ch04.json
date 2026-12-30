@@ -608,15 +608,15 @@
         },
         {
           "key": "B",
-          "text": "cardboard is itself a kind of metal"
+          "text": "cardboard is itself a kind of magnetic metal"
         },
         {
           "key": "C",
-          "text": "iron nails are very light in weight"
+          "text": "iron nails are very light in weight and small"
         },
         {
           "key": "D",
-          "text": "cardboard is a magnetic material"
+          "text": "cardboard is a strong magnetic material"
         }
       ],
       "correct_answer": "A",

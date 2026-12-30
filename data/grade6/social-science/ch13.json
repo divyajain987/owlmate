@@ -464,11 +464,11 @@
       "options": [
         {
           "key": "A",
-          "text": "They replace the need for jobs."
+          "text": "They replace the need for jobs and for earning any income."
         },
         {
           "key": "B",
-          "text": "They are meant only for children."
+          "text": "They are meant only for children and elderly people at home."
         },
         {
           "key": "C",
@@ -476,7 +476,7 @@
         },
         {
           "key": "D",
-          "text": "They are a way of making money."
+          "text": "They are a way of making money from the market for the family."
         }
       ],
       "correct_answer": "C",

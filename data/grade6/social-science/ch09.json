@@ -359,11 +359,11 @@
       "options": [
         {
           "key": "A",
-          "text": "teaches the children maths only"
+          "text": "teaches the children maths and science every evening at home"
         },
         {
           "key": "B",
-          "text": "runs a shop in the colony"
+          "text": "runs a shop in the colony and looks after all the money"
         },
         {
           "key": "C",
@@ -371,7 +371,7 @@
         },
         {
           "key": "D",
-          "text": "drives them to the school bus stop"
+          "text": "drives them to the school bus stop every single morning"
         }
       ],
       "correct_answer": "C",
@@ -464,7 +464,7 @@
       "options": [
         {
           "key": "A",
-          "text": "only the schooling of the children"
+          "text": "only the schooling and homework of the children"
         },
         {
           "key": "B",
@@ -472,11 +472,11 @@
         },
         {
           "key": "C",
-          "text": "only marriages in the families"
+          "text": "only marriages and festivals in the families"
         },
         {
           "key": "D",
-          "text": "only sports played in the colony"
+          "text": "only sports and games played in the colony"
         }
       ],
       "correct_answer": "B",

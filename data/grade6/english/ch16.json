@@ -235,11 +235,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Neighbours of the bird should stay away."
+          "text": "Neighbours of the bird should stay far away from it."
         },
         {
           "key": "B",
-          "text": "Grown-ups already know everything about it."
+          "text": "Grown-ups already know everything about the world."
         },
         {
           "key": "C",
@@ -247,7 +247,7 @@
         },
         {
           "key": "D",
-          "text": "The bird became sad and stopped flying."
+          "text": "The bird became sad and stopped flying for ever."
         }
       ],
       "correct_answer": "C",

@@ -1773,7 +1773,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Slaves"
+          "text": "Slaves who worked in the palace of the king"
         },
         {
           "key": "B",
@@ -1781,11 +1781,11 @@
         },
         {
           "key": "C",
-          "text": "Common people"
+          "text": "Common people who lived in the villages"
         },
         {
           "key": "D",
-          "text": "Small farmers"
+          "text": "Small farmers who owned a little land"
         }
       ],
       "correct_answer": "B",
@@ -2771,11 +2771,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Uzhavar"
+          "text": "Uzhavar, the ploughmen farmers"
         },
         {
           "key": "B",
-          "text": "Vellalar"
+          "text": "Vellalar, the large landowners"
         },
         {
           "key": "C",
@@ -2783,7 +2783,7 @@
         },
         {
           "key": "D",
-          "text": "Grama Bhojaka"
+          "text": "Grama Bhojaka, the village headman"
         }
       ],
       "correct_answer": "C",

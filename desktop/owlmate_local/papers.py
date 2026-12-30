@@ -99,7 +99,19 @@ def choose(
         if kind == "bank":
             group = s["group"]
             pool = [q for q in pool_by_group.get(group, []) if q["id"] not in taken]
-            picked, info = pick_section(pool, want, mix, s["marks_each"], avoid, rng)
+            themes = [t for t in s.get("themes", []) if t]
+            if themes:  # an exam-style section asks for certain themes (grammar, literature...): those first, then any others
+                themed = [q for q in pool if any(t in q["sub_topic"] for t in themes)]
+                picked, info = pick_section(themed, want, mix, s["marks_each"], avoid, rng)
+                if len(picked) < want:
+                    rest = [q for q in pool if q["id"] not in {p["id"] for p in picked}]
+                    more, info2 = pick_section(rest, want - len(picked), mix, s["marks_each"], avoid, rng)
+                    warnings.append(f"Only {len(picked)} of {want} questions on the themes for '{title or group}' were found in these chapters; "
+                                    f"{len(more)} other question{'s' if len(more) != 1 else ''} filled the section.")
+                    picked += more
+                    info = {"found": len(picked), "repeated": info["repeated"] + info2["repeated"]}
+            else:
+                picked, info = pick_section(pool, want, mix, s["marks_each"], avoid, rng)
             taken |= {q["id"] for q in picked}
             name = {"objective": "objective question", "short": "short answer question", "long": "long answer question"}[group]
             found, repeated = info["found"], info["repeated"]

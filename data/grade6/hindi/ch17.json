@@ -5,8 +5,8 @@
     "chapter_no": 17,
     "chapter_title": "व्याकरण: क्रिया और काल",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 11,
+    "last_updated": "2026-12-31",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,126 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900151",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 17,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "क्रिया",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सुमन ने कविता सुनाई।’ वाक्य में क्रिया कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुमन"
+        },
+        {
+          "key": "B",
+          "text": "कविता"
+        },
+        {
+          "key": "C",
+          "text": "ने"
+        },
+        {
+          "key": "D",
+          "text": "सुनाई"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "काम का बोध कराने वाला शब्द क्रिया है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900152",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 17,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "क्रिया",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सिद्धार्थ हँसने लगा।’ वाक्य में क्रिया कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हँसने लगा"
+        },
+        {
+          "key": "B",
+          "text": "सिद्धार्थ"
+        },
+        {
+          "key": "C",
+          "text": "हँस"
+        },
+        {
+          "key": "D",
+          "text": "वाक्य"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "हँसने लगा = क्रिया-पद।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900225",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 17,
+      "chapter_title": "व्याकरण: क्रिया और काल",
+      "sub_topic": "क्रिया",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सानिया स्कूल पहुँच गई।’ — कर्म के आधार पर क्रिया का भेद क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सकर्मक क्रिया"
+        },
+        {
+          "key": "B",
+          "text": "संयुक्त क्रिया"
+        },
+        {
+          "key": "C",
+          "text": "प्रेरणार्थक क्रिया"
+        },
+        {
+          "key": "D",
+          "text": "अकर्मक क्रिया"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जिस क्रिया में कर्म नहीं होता, वह अकर्मक कहलाती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

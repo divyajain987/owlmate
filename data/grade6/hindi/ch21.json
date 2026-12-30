@@ -5,8 +5,8 @@
     "chapter_no": 21,
     "chapter_title": "वर्णमाला और मात्राएँ",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 9,
-    "last_updated": "2026-12-29",
+    "total_questions": 40,
+    "last_updated": "2026-12-31",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -289,15 +289,15 @@
       "options": [
         {
           "key": "A",
-          "text": "गलत"
+          "text": "गलत या अनुचित काम"
         },
         {
           "key": "B",
-          "text": "जल्दी"
+          "text": "बहुत जल्दी में किया हुआ"
         },
         {
           "key": "C",
-          "text": "अपरिचित"
+          "text": "जिससे कोई जान-पहचान न हो"
         },
         {
           "key": "D",
@@ -309,6 +309,1084 @@
       "marks": 1,
       "source": "curated",
       "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900055",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "वर्णों के क्रमबद्ध समूह को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शब्द"
+        },
+        {
+          "key": "B",
+          "text": "वाक्य"
+        },
+        {
+          "key": "C",
+          "text": "लिपि"
+        },
+        {
+          "key": "D",
+          "text": "वर्णमाला"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "वर्णों का क्रमबद्ध समूह वर्णमाला कहलाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900056",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "हिन्दी में कुल कितने ह्रस्व स्वर होते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चार (अ, इ, उ, ऋ)"
+        },
+        {
+          "key": "B",
+          "text": "दो"
+        },
+        {
+          "key": "C",
+          "text": "छह"
+        },
+        {
+          "key": "D",
+          "text": "ग्यारह"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ह्रस्व स्वर: अ, इ, उ, ऋ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-विच्छेद कीजिए: सुंदरता और अतिरिक्त।",
+      "correct_answer": "सुंदरता = स् + उ + न् + द् + अ + र् + अ + त् + आ; अतिरिक्त = अ + त् + इ + र् + इ + क् + त् + अ।",
+      "explanation": "वर्ण-विच्छेद में प्रत्येक स्वर और व्यंजन अलग लिखे जाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-संयोजन",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-संयोजन कीजिए: र्+अ+ण्+अ+ध्+ई+र्+अ",
+      "correct_answer": "रणधीर",
+      "explanation": "र+ण+धी+र = रणधीर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-विच्छेद कीजिए: परिश्रमी और आत्मसंतुष्टि।",
+      "correct_answer": "परिश्रमी = प् + अ + र् + इ + श् + र् + अ + म् + ई; आत्मसंतुष्टि = आ + त् + म् + अ + स् + अ + न् + त् + उ + ष् + ट् + इ।",
+      "explanation": "प्रत्येक वर्ण के स्वर और व्यंजन अलग-अलग लिखें।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-विच्छेद कीजिए: परोपकार और रक्षक।",
+      "correct_answer": "परोपकार = प् + अ + र् + ओ + प् + अ + क् + आ + र् + अ; रक्षक = र् + अ + क् + ष् + अ + क् + अ।",
+      "explanation": "क् + ष् संयुक्त व्यंजन ‘क्ष’ बनाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900041",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-विच्छेद कीजिए: अनभिज्ञ और कुशलता।",
+      "correct_answer": "अनभिज्ञ = अ + न् + अ + भ् + इ + ज् + ञ् + अ (भिज्ञ में ज्+ञ् मिलकर ‘ज्ञ’ बनता है); कुशलता = क् + उ + श् + अ + ल् + अ + त् + आ।",
+      "explanation": "संयुक्त व्यंजन ‘ज्ञ’ = ज् + ञ्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900111",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘य, र, ल, व’ को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "संयुक्त व्यंजन"
+        },
+        {
+          "key": "B",
+          "text": "ऊष्म व्यंजन"
+        },
+        {
+          "key": "C",
+          "text": "स्वर"
+        },
+        {
+          "key": "D",
+          "text": "अंतस्थ व्यंजन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "य, र, ल, व अंतस्थ व्यंजन कहलाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900112",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "दो भिन्न व्यंजनों के मेल से बने नए व्यंजन को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "संयुक्त व्यंजन"
+        },
+        {
+          "key": "B",
+          "text": "अंतस्थ व्यंजन"
+        },
+        {
+          "key": "C",
+          "text": "वर्णमाला"
+        },
+        {
+          "key": "D",
+          "text": "ह्रस्व स्वर"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "जैसे क्ष = क् + ष्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900113",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "वर्णों के समूह को क्या कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "संयुक्त व्यंजन"
+        },
+        {
+          "key": "B",
+          "text": "वर्णमाला"
+        },
+        {
+          "key": "C",
+          "text": "अंतस्थ"
+        },
+        {
+          "key": "D",
+          "text": "मात्रा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "वर्णों का क्रमबद्ध समूह वर्णमाला कहलाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900114",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "स्वर के भेद में ‘ह्रस्व’ किसे कहते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जिसके उच्चारण में अधिक समय लगे"
+        },
+        {
+          "key": "B",
+          "text": "जिसमें दो स्वर मिलें"
+        },
+        {
+          "key": "C",
+          "text": "जिसके उच्चारण में कम समय लगे (अ, इ, उ, ऋ)"
+        },
+        {
+          "key": "D",
+          "text": "जिसके साथ व्यंजन जुड़े"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "ह्रस्व स्वर: अ, इ, उ, ऋ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900127",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वह ______ बहुत तेज़ है।’ में श्रुतिसम भिन्नार्थक शब्द-युग्म कौन-सा सही है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जीवन, जबान"
+        },
+        {
+          "key": "B",
+          "text": "जवान, जबान"
+        },
+        {
+          "key": "C",
+          "text": "जबान, जवान"
+        },
+        {
+          "key": "D",
+          "text": "जवान, जवान"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जवान = युवा; जबान = जीभ/भाषा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900128",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्तनी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अचानक होने वाली बात’ के लिए एक शब्द का सही रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकस्मिक"
+        },
+        {
+          "key": "B",
+          "text": "आकास्मिक"
+        },
+        {
+          "key": "C",
+          "text": "आकास्मीक"
+        },
+        {
+          "key": "D",
+          "text": "अकस्मिक"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अचानक होने वाला = आकस्मिक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900129",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्तनी",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिस पर मुकदमा चल रहा हो’ के लिए एक शब्द का सही रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अभीयुक्त"
+        },
+        {
+          "key": "B",
+          "text": "अभियुक्त"
+        },
+        {
+          "key": "C",
+          "text": "अभियूक्त"
+        },
+        {
+          "key": "D",
+          "text": "अभीयूक्त"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "जिस पर अभियोग (मुकदमा) चल रहा हो।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900136",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "हिंदी में ह्रस्व और दीर्घ स्वरों की संख्या क्रमशः क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 और 7"
+        },
+        {
+          "key": "B",
+          "text": "6 और 7"
+        },
+        {
+          "key": "C",
+          "text": "7 और 6"
+        },
+        {
+          "key": "D",
+          "text": "3 और 8"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ह्रस्व: अ, इ, उ, ऋ (4); दीर्घ: आ, ई, ऊ, ए, ऐ, ओ, औ (7)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900137",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘क्ष’ किस प्रकार का व्यंजन है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंतस्थ व्यंजन"
+        },
+        {
+          "key": "B",
+          "text": "संयुक्त व्यंजन"
+        },
+        {
+          "key": "C",
+          "text": "ऊष्म व्यंजन"
+        },
+        {
+          "key": "D",
+          "text": "स्पर्श व्यंजन"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "क्ष = क् + ष्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900157",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "य, र, ल, व किस प्रकार के व्यंजन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क-वर्ग के"
+        },
+        {
+          "key": "B",
+          "text": "ऊष्म व्यंजन"
+        },
+        {
+          "key": "C",
+          "text": "संयुक्त व्यंजन"
+        },
+        {
+          "key": "D",
+          "text": "अंतस्थ व्यंजन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "य, र, ल, व अंतस्थ कहलाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900158",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "जिन वर्णों का उच्चारण किसी दूसरे वर्ण की सहायता के बिना किया जाता है उन्हें ____ कहते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "स्वर"
+        },
+        {
+          "key": "B",
+          "text": "व्यंजन"
+        },
+        {
+          "key": "C",
+          "text": "शब्द"
+        },
+        {
+          "key": "D",
+          "text": "वाक्य"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "स्वर स्वतंत्र रूप से बोले जाते हैं; व्यंजन स्वर की सहायता से।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900159",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "ऊष्म व्यंजन कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "य, र, ल, व"
+        },
+        {
+          "key": "B",
+          "text": "श, ष, स, ह"
+        },
+        {
+          "key": "C",
+          "text": "क, ख, ग, घ"
+        },
+        {
+          "key": "D",
+          "text": "क्ष, त्र, ज्ञ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "श, ष, स, ह ऊष्म व्यंजन हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900160",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "क्ष, त्र, ज्ञ किस प्रकार के व्यंजन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंतस्थ व्यंजन"
+        },
+        {
+          "key": "B",
+          "text": "ऊष्म व्यंजन"
+        },
+        {
+          "key": "C",
+          "text": "संयुक्त व्यंजन"
+        },
+        {
+          "key": "D",
+          "text": "स्वर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "क्ष = क्+ष, त्र = त्+र, ज्ञ = ज्+ञ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900050",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-विच्छेद कीजिए: अंतरिक्ष और साहित्य।",
+      "correct_answer": "अंतरिक्ष = अ + ं + त् + अ + र् + इ + क् + ष् + अ; साहित्य = स् + आ + ह् + इ + त् + य् + अ।",
+      "explanation": "‘क्ष’ और ‘त्य’ संयुक्त वर्ण हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900051",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-विच्छेद कीजिए: विधिवत और मानसिक।",
+      "correct_answer": "विधिवत = व् + इ + ध् + इ + व् + अ + त् + अ; मानसिक = म् + आ + न् + अ + स् + इ + क् + अ।",
+      "explanation": "प्रत्येक स्वर-व्यंजन अलग लिखें।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900196",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "निम्नलिखित में से ह्रस्व स्वर कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अ, इ, उ, ऋ"
+        },
+        {
+          "key": "B",
+          "text": "आ, ई, ऊ, ए"
+        },
+        {
+          "key": "C",
+          "text": "ऐ, ओ, औ"
+        },
+        {
+          "key": "D",
+          "text": "इ, अं, अः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "ह्रस्व = एक मात्रा का स्वर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900197",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "जिन वर्णों का उच्चारण करते समय श्वास वायु नाक से निकलती है उन्हें ____ कहते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "विसर्ग"
+        },
+        {
+          "key": "B",
+          "text": "अनुनासिक"
+        },
+        {
+          "key": "C",
+          "text": "अनुस्वार"
+        },
+        {
+          "key": "D",
+          "text": "आगत"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "चंद्रबिंदु (ँ) अनुनासिक ध्वनि का चिह्न है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900215",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "जिन स्वरों के उच्चारण में ह्रस्व स्वर से दोगुना समय लगता है उन्हें ____ कहते हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्लुत"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ"
+        },
+        {
+          "key": "C",
+          "text": "अनुस्वार"
+        },
+        {
+          "key": "D",
+          "text": "आगत"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दीर्घ स्वर: आ, ई, ऊ, ए, ऐ, ओ, औ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900216",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विचार",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "निम्नलिखित में से ऊष्म व्यंजन कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अ, ई"
+        },
+        {
+          "key": "B",
+          "text": "क, च"
+        },
+        {
+          "key": "C",
+          "text": "श, स"
+        },
+        {
+          "key": "D",
+          "text": "त्र, ज्ञ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "ऊष्म व्यंजन: श, ष, स, ह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900218",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘संपादक’ शब्द का सही वर्ण-विच्छेद कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "स्+अ+म्+प्+आ+द्+अ+क्+अ"
+        },
+        {
+          "key": "B",
+          "text": "स्+अ+म्+प्+आ+द्+अ+क्+आ"
+        },
+        {
+          "key": "C",
+          "text": "स्+म्+प्+आ+द्+अ+क्+अ"
+        },
+        {
+          "key": "D",
+          "text": "स्+अं+प्+आ+द्+अ+क्+अ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सम्पादक = स + म् + प + आ + द + अ + क + अ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900063",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-विच्छेद कीजिए: स्वाभिमान और परंपरा।",
+      "correct_answer": "स्वाभिमान = स् + व् + आ + भ् + इ + म् + आ + न् + अ; परंपरा = प् + अ + र् + अं/म् + प् + अ + र् + आ।",
+      "explanation": "संयुक्त वर्ण ‘स्व’ = स् + व्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900074",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-विच्छेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "वर्ण-विच्छेद कीजिए: खंडहर, सर्वज्ञ, अपनापन, चमत्कार।",
+      "correct_answer": "खंडहर = ख् + अं + ड् + ह् + अ + र् + अ; सर्वज्ञ = स् + अ + र् + व् + अ + ज् + ञ् + अ; अपनापन = अ + प् + न् + आ + प् + अ + न् + अ; चमत्कार = च् + अ + म् + अ + त् + क् + आ + र् + अ।",
+      "explanation": "ज्ञ = ज् + ञ्; त्क = त् + क्।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900248",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-संयोजन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ग् + ऋ + ह् + अ + स् + थ् + अ’ का वर्ण-संयोजन क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ग्रहस्थ"
+        },
+        {
+          "key": "B",
+          "text": "गृहस्त"
+        },
+        {
+          "key": "C",
+          "text": "गृहस्थ"
+        },
+        {
+          "key": "D",
+          "text": "ग्रहस्त"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "ऋ की मात्रा (ृ) गृ बनाती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900249",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "वर्ण-संयोजन",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘भ्+अ+व्+इ+ष्+य्+अ+व्+आ+ण्+ई’ का वर्ण-संयोजन क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भविष्यवाणि"
+        },
+        {
+          "key": "B",
+          "text": "भविश्यवाणी"
+        },
+        {
+          "key": "C",
+          "text": "भाविष्यवाणी"
+        },
+        {
+          "key": "D",
+          "text": "भविष्यवाणी"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "भ + वि + ष्य + वा + णी = भविष्यवाणी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
       "tags": [
         "from-paper",
         "school-paper"

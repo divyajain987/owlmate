@@ -21,7 +21,7 @@ from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import academic, consent, db, reminders, rewards
+from . import academic, consent, db, paper_template, reminders, rewards
 from . import students as st
 from .ai import AiClient, ClaudeClient
 from .config import Settings
@@ -1923,15 +1923,16 @@ def create_app(
         return role, row
 
     @app.get("/api/alerts")
-    def list_alerts(request: Request) -> list[dict[str, Any]]:
+    def list_alerts(request: Request, history: int = 0) -> list[dict[str, Any]]:
         role, row = alert_owner(request)
+        days = 30 if history else None
         with db.session(settings.db_path) as conn:
             approved = approved_ids(conn)
             if role == "parent":
                 reminders.generate_alerts(conn, bank(), approved, today(), parent_id=row["id"])
-                return reminders.visible_alerts(conn, today(), recipient="parent", parent_id=row["id"])
+                return reminders.visible_alerts(conn, today(), recipient="parent", parent_id=row["id"], history_days=days)
             reminders.generate_alerts(conn, bank(), approved, today(), student_id=row["id"])
-            return reminders.visible_alerts(conn, today(), recipient="child", student_id=row["id"])
+            return reminders.visible_alerts(conn, today(), recipient="child", student_id=row["id"], history_days=days)
 
     def own_alert_clause(role: str, row: sqlite3.Row) -> tuple[str, list[Any]]:
         if role == "parent":
@@ -2311,6 +2312,8 @@ def create_app(
             "has_answer_key": None if r["has_answer_key"] is None else bool(r["has_answer_key"]),
             "via": r["via"], "capture_batch": r["capture_batch"], "page_no": r["page_no"],
             "parent_id": r["parent_id"],
+            "make_layout": bool(r["make_layout"]),
+            "layout": json.loads(r["layout"]) if r["layout"] else None,
             "from_parent": (
                 f"{r['parent_first']} {r['parent_last']}".strip() if "parent_first" in r.keys() and r["parent_first"] else None
             ),
@@ -2461,13 +2464,15 @@ def create_app(
         raise HTTPException(403, "Notices are for students, parents and the app owner.")
 
     @app.get("/api/notices")
-    def list_notices(request: Request) -> list[dict[str, Any]]:
+    def list_notices(request: Request, history: int = 0) -> list[dict[str, Any]]:
         clause, arg = notice_scope(request)
+        # history=1: the last 30 days, read ones too, so a notice does not vanish once it has been opened
+        window = ("created_at >= ?", (datetime.now(timezone.utc) - timedelta(days=30)).isoformat(timespec="seconds")) if history else ("read_at IS NULL", None)
         with db.session(settings.db_path) as conn:
             getattr(app.state, "sweep_assignments", lambda c: 0)(conn)  # the bell asks often, so "due soon" and "overdue" appear on time
             rows = conn.execute(
-                f"SELECT * FROM notices WHERE {clause} AND read_at IS NULL ORDER BY id DESC LIMIT 50",
-                () if arg is None else (arg,)).fetchall()
+                f"SELECT * FROM notices WHERE {clause} AND {window[0]} ORDER BY id DESC LIMIT 100",
+                tuple(x for x in (arg, window[1]) if x is not None)).fetchall()
         return [notice_view(r) for r in rows]
 
     @app.post("/api/notices/{notice_id}/read")
@@ -2499,7 +2504,7 @@ def create_app(
 
     def paper_details(
         exam_year: str, exam_name: str, school: str, total_marks: str, has_answer_key: str, via: str,
-        capture_batch: str, page_no: str,
+        capture_batch: str, page_no: str, make_layout: str = "",
     ) -> tuple[dict[str, Any], dict[str, str]]:
         """The extra details of a past paper or worksheet. All optional, but checked if given."""
         errors: dict[str, str] = {}
@@ -2534,6 +2539,7 @@ def create_app(
         if batch and not re.fullmatch(r"[0-9a-f]{8,32}", batch):
             errors["capture_batch"] = "That group id isn't valid."
         vals["capture_batch"] = batch or None
+        vals["make_layout"] = 1 if st.clean(make_layout).lower() in ("yes", "true", "1", "on") else 0
         return vals, errors
 
     def save_upload(
@@ -2593,13 +2599,19 @@ def create_app(
                 "INSERT INTO content_sources (kind, title, grade, subject, chapter_no, file_name, stored_as,"
                 " mime, bytes, sha256, pages, text_chars, status, notes, admin_id, created_at, parent_id,"
                 " consent_version, exam_year, exam_name, school, total_marks, has_answer_key, via, capture_batch,"
-                " page_no) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                " page_no, make_layout) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (kind, vals["title"], vals["grade"], vals["subject"], vals["chapter_no"], original,
                  f"{digest[:2]}/{digest}.{ext}", mime, size, digest, pages, chars, status, vals["notes"],
                  admin_id, db.now(), parent_id, consent_version, paper["exam_year"], paper["exam_name"],
                  paper["school"], paper["total_marks"], paper["has_answer_key"], paper["via"],
-                 paper["capture_batch"], paper["page_no"]),
+                 paper["capture_batch"], paper["page_no"], paper["make_layout"]),
             )
+            if paper["make_layout"] and status == "text_ready":
+                # a paper with real text: its layout can be read now, on this computer (a scan is read when it is read by Claude)
+                text_file = dest if ext == "txt" else dest.with_name(f"{digest}.extracted.txt")
+                found = paper_template.analyse_text(text_file.read_text(encoding="utf-8", errors="replace")) if text_file.is_file() else None
+                if found:
+                    conn.execute("UPDATE content_sources SET layout = ? WHERE id = ?", (json.dumps(found), cur.lastrowid))
             row = conn.execute("SELECT * FROM content_sources WHERE id = ?", (cur.lastrowid,)).fetchone()
         getattr(app.state, "kick_auto", lambda: None)()  # a paper may now be ready to read (see knowledge_routes)
         return row
@@ -2619,6 +2631,7 @@ def create_app(
         school: str = Form(""),
         total_marks: str = Form(""),
         has_answer_key: str = Form(""),
+        make_layout: str = Form(""),
         via: str = Form("upload"),
         capture_batch: str = Form(""),
         page_no: str = Form(""),
@@ -2626,7 +2639,7 @@ def create_app(
     ) -> dict[str, Any]:
         original = clean_filename(file.filename)
         vals, errors = library_form_errors(kind, title or Path(original).stem, grade, subject, chapter_no, notes)
-        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, via, capture_batch, page_no)
+        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, via, capture_batch, page_no, make_layout)
         errors.update(paper_errors)
         if kind not in LIBRARY_KINDS or kind == "link":
             errors["kind"] = "Choose what kind of material this is."
@@ -2732,11 +2745,12 @@ def create_app(
         school: str = Form(""),
         total_marks: str = Form(""),
         has_answer_key: str = Form(""),
+        make_layout: str = Form(""),
         admin: sqlite3.Row = Depends(current_admin),
     ) -> dict[str, Any]:
         """A zip of books, papers or notes: every file in it is added as its own item."""
         vals, errors = library_form_errors(kind, "x", grade, subject, chapter_no, notes)
-        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, "upload", "", "")
+        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, "upload", "", "", make_layout)
         errors.update(paper_errors)
         if kind not in LIBRARY_KINDS or kind == "link":
             errors["kind"] = "Choose what kind of material this is."
@@ -2904,6 +2918,7 @@ def create_app(
         school: str = Form(""),
         total_marks: str = Form(""),
         has_answer_key: str = Form(""),
+        make_layout: str = Form(""),
         via: str = Form("upload"),
         capture_batch: str = Form(""),
         page_no: str = Form(""),
@@ -2918,7 +2933,7 @@ def create_app(
             raise HTTPException(409, f"That is the most that can be added ({PARENT_UPLOAD_COUNT} files).")
         original = clean_filename(file.filename)
         vals, errors = library_form_errors(kind, title or Path(original).stem, grade, subject, "", notes)
-        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, via, capture_batch, page_no)
+        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, via, capture_batch, page_no, make_layout)
         errors.update(paper_errors)
         if kind not in PARENT_KINDS:
             errors["kind"] = "Choose what kind of material this is."
@@ -2948,6 +2963,7 @@ def create_app(
         school: str = Form(""),
         total_marks: str = Form(""),
         has_answer_key: str = Form(""),
+        make_layout: str = Form(""),
         parent: sqlite3.Row = Depends(current_parent),
     ) -> dict[str, Any]:
         with db.session(settings.db_path) as conn:
@@ -2958,7 +2974,7 @@ def create_app(
         if mine >= PARENT_UPLOAD_COUNT:
             raise HTTPException(409, f"That is the most that can be added ({PARENT_UPLOAD_COUNT} files).")
         vals, errors = library_form_errors(kind, "x", grade, subject, "", notes)
-        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, "upload", "", "")
+        paper, paper_errors = paper_details(exam_year, exam_name, school, total_marks, has_answer_key, "upload", "", "", make_layout)
         errors.update(paper_errors)
         if kind not in PARENT_KINDS:
             errors["kind"] = "Choose what kind of material this is."
