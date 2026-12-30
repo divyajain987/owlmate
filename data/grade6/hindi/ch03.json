@@ -5,8 +5,8 @@
     "chapter_no": 3,
     "chapter_title": "पहली बूँद",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,108 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch03-long-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: वह पावस का प्रथम दिवस जब, / पहली बूँद धरा पर आई। / अंकुर फूट पड़ा धरती से, / नव-जीवन की ले अँगड़ाई। / धरती के सूखे अधरों पर, / गिरी बूँद अमृत-सी आकर। / वसुंधरा की रोमावलि-सी, / हरी दूब पुलकी-मुसकाई। / पहली बूँद धरा पर आई॥",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ गोपालकृष्ण कौल की कविता ‘पहली बूँद’ से ली गई हैं। व्याख्या: वर्षा ऋतु के पहले दिन जब पहली बूँद धरती पर गिरी, तब धरती से अंकुर फूट पड़ा, मानो उसने नया जीवन पाकर अँगड़ाई ली। सूखी धरती के होंठों पर गिरी बूँद अमृत के समान थी। हरी दूब पुलकित होकर मुस्कुराई, जैसे धरती के रोम खिल उठे हों।",
+      "explanation": "कविता का भाव: पहली बारिश से धरती में नए जीवन का संचार।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘लगन’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आलस्य"
+        },
+        {
+          "key": "B",
+          "text": "खेल"
+        },
+        {
+          "key": "C",
+          "text": "किसी काम में मन लगाना"
+        },
+        {
+          "key": "D",
+          "text": "डर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "लगन = धुन, रुचि और निरंतर प्रयास।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch03-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 3,
+      "chapter_title": "पहली बूँद",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘निखार’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गंदगी"
+        },
+        {
+          "key": "B",
+          "text": "थकान"
+        },
+        {
+          "key": "C",
+          "text": "हार"
+        },
+        {
+          "key": "D",
+          "text": "सुधार/चमक"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "निखार = सुधार, चमक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

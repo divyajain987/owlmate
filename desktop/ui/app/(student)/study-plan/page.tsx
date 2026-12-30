@@ -6,6 +6,7 @@ import { dayLabel, isoDay } from "@/lib/format";
 import type { CalendarEvent } from "@/lib/types";
 import { EventCard, MonthCalendar, UpcomingList, eventsOn } from "@/components/calendar";
 import { PreparationToggle } from "@/components/preparation";
+import { MyTests } from "@/components/my-tests";
 import { Alert, Badge, Card, Loading, PageHeader, SectionTitle } from "@/components/ui";
 
 /** The student's Study plan: the academic calendar their parent built, read only. */
@@ -22,7 +23,8 @@ export default function StudyPlanPage() {
 
   return (
     <>
-      <PageHeader title="Study plan" description="Your exams and holidays for the year. Your parent keeps this calendar up to date." />
+      <PageHeader title="Study plan" description="Your exams and holidays for the year, and practice tests to complete. Your parent keeps this up to date." />
+      <MyTests />
       {events.length === 0 && (
         <Alert tone="info" className="mb-4">Nothing is in your calendar yet. Ask a parent to add your exam dates in their Study plan page.</Alert>
       )}

@@ -5,8 +5,8 @@
     "chapter_no": 1,
     "chapter_title": "The Wonderful World of Science",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 17,
-    "last_updated": "2026-12-27",
+    "total_questions": 29,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -573,6 +573,324 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch01-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a hypothesis? How is it different from a theory?",
+      "correct_answer": "A hypothesis is a testable guess that tries to explain something. A theory is an explanation that has been tested many times and is supported by a lot of evidence.",
+      "explanation": "A hypothesis is where a test starts; a theory is what many tests have supported.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science and the world",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Science is a way to learn about the world by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Guessing, imagining and assuming"
+        },
+        {
+          "key": "B",
+          "text": "Copying, repeating and memorising"
+        },
+        {
+          "key": "C",
+          "text": "Believing, hoping and predicting blindly"
+        },
+        {
+          "key": "D",
+          "text": "Observing, experimenting and analysing"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Science depends on careful observation, experiments and thinking about the results.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "The leaves of your plant are turning yellow and drooping. Use the scientific method to find out why and describe the steps you would follow.",
+      "correct_answer": "Observe the plant; ask a question; make a hypothesis (too little water, too much water, no light or no nutrients); test one cause at a time and keep others the same; record the results; draw a conclusion.",
+      "explanation": "Change only one thing at a time so the result can be traced to that cause.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific discoveries",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do we call an accidental discovery?",
+      "correct_answer": "Serendipity",
+      "explanation": "Penicillin was found by chance; such a lucky discovery is called serendipity.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Match: curiosity, discovery, scientific method with a way of thinking and observing to understand the world, uncovering new knowledge, a key ingredient for exploration.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Curiosity: key ingredient for exploration; discovery: uncovering new knowledge; scientific method: a way of thinking, observing and doing"
+        },
+        {
+          "key": "B",
+          "text": "Curiosity: uncovering new knowledge; discovery: a way of thinking, observing and doing; scientific method: key ingredient for exploration"
+        },
+        {
+          "key": "C",
+          "text": "Curiosity: a way of thinking, observing and doing; discovery: key ingredient for exploration; scientific method: uncovering new knowledge"
+        },
+        {
+          "key": "D",
+          "text": "Curiosity: uncovering new knowledge; discovery: key ingredient for exploration; scientific method: a way of thinking, observing and doing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Curiosity makes us ask questions, discoveries add new knowledge, and the scientific method is how we investigate.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "You see that a plant grows faster in sunlight than in shade and use the scientific method. Steps: 1 Analyse the growth, 2 Experiment with one plant in sunlight and another in shade, 3 Make a guess that sunlight makes it grow faster, 4 Observe that the plant in sunlight grows faster, 5 Conclude that sunlight helps growth. Which order is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4, 3, 2, 1, 5"
+        },
+        {
+          "key": "B",
+          "text": "3, 4, 2, 1, 5"
+        },
+        {
+          "key": "C",
+          "text": "1, 2, 3, 4, 5"
+        },
+        {
+          "key": "D",
+          "text": "4, 2, 3, 1, 5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "We observe first, then guess (hypothesis), test with an experiment, analyse the results and conclude.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call an educated guess about what will happen in an experiment?",
+      "correct_answer": "Hypothesis",
+      "explanation": "It is tested by an experiment.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Science is a way to learn about the world and universe through observation, ______ and analysis.",
+      "correct_answer": "Experimentation",
+      "explanation": "Science depends on observing, experimenting and analysing.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is observation the first step in a scientific investigation? Give an example from daily life.",
+      "correct_answer": "Observation gives the facts and questions to investigate. For example, noticing a plant wilting led us to check the watering.",
+      "explanation": "We cannot ask good questions without observing.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a hypothesis? Give an example, and say how a hypothesis is different from a theory.",
+      "correct_answer": "A hypothesis is a testable guess, for example plants grow faster in sunlight. A theory is a well-tested explanation backed by a lot of evidence.",
+      "explanation": "Hypotheses are tested; theories are well supported.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Science and the world",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define science in your own words.",
+      "correct_answer": "Science is a way of learning about the world by observing, asking questions, experimenting and analysing.",
+      "explanation": "Science explains why and how things happen.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch01-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 1,
+      "chapter_title": "The Wonderful World of Science",
+      "sub_topic": "Scientific method",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How can you use scientific thinking to find out why your pen is not working?",
+      "correct_answer": "Observe the pen, guess possible causes (no ink, blocked tip), test each cause one at a time, and conclude from the results.",
+      "explanation": "This applies the scientific method to a daily problem.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

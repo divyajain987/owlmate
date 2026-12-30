@@ -5,8 +5,8 @@
     "chapter_no": 4,
     "chapter_title": "Timeline and Sources of History",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 21,
-    "last_updated": "2026-12-27",
+    "total_questions": 88,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -713,6 +713,1716 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which calendar is the most widely used in the world today?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hindu calendar"
+        },
+        {
+          "key": "B",
+          "text": "Jewish calendar"
+        },
+        {
+          "key": "C",
+          "text": "Chinese calendar"
+        },
+        {
+          "key": "D",
+          "text": "Gregorian calendar"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Gregorian calendar is used for civil purposes in most countries.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Time",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How long is a millennium?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2,000 years"
+        },
+        {
+          "key": "B",
+          "text": "10 years"
+        },
+        {
+          "key": "C",
+          "text": "1,000 years"
+        },
+        {
+          "key": "D",
+          "text": "100 years"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A millennium is 1,000 years; a century is 100 years and a decade is 10.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Historians' tools",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A person who studies rocks and the history of the Earth is called a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Archaeologist"
+        },
+        {
+          "key": "B",
+          "text": "Geologist"
+        },
+        {
+          "key": "C",
+          "text": "Historian"
+        },
+        {
+          "key": "D",
+          "text": "Astronomer"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A geologist studies the Earth, its rocks and how it has changed over time.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which of these is a literary source of history?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Coin"
+        },
+        {
+          "key": "B",
+          "text": "Monument"
+        },
+        {
+          "key": "C",
+          "text": "Chronicle"
+        },
+        {
+          "key": "D",
+          "text": "Pottery"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A chronicle is a written record of events, so it is a literary source. Coins, monuments and pottery are archaeological sources.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Vedas, the Ramayana and the Mahabharata are classed as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oral sources only"
+        },
+        {
+          "key": "B",
+          "text": "Secular literary sources"
+        },
+        {
+          "key": "C",
+          "text": "Archaeological sources"
+        },
+        {
+          "key": "D",
+          "text": "Religious literary sources"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "They are religious texts, so they come under religious literary sources; the epics are a part of that group.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-tf-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Coins are an archaeological source of history.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Coins are dug up from the ground and tell us about rulers, trade and the time.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Historians' tools",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define the term 'geologist'.",
+      "correct_answer": "A scientist who studies the Earth, its rocks and the changes that happened to it over time.",
+      "explanation": "Geologists read rocks and layers of the Earth to understand its past.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Historians' tools",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are artefacts? Give two examples. Who studies artefacts?",
+      "correct_answer": "Artefacts are objects made and used by people in the past, such as tools, pots, jewellery and coins. Archaeologists study them.",
+      "explanation": "Artefacts are man-made objects found in digs and they tell us how people lived.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Historians' tools",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why are archaeological sources important for studying the past? Who are archaeologists?",
+      "correct_answer": "They give physical proof of how people lived, such as tools, buildings and coins, even where there is no writing. Archaeologists are people who dig up and study such remains.",
+      "explanation": "Archaeological sources help us know about people who left no written record.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention two points that show the importance of coins in the study of history.",
+      "correct_answer": "Coins show the name or picture of the ruler and the time he ruled; they also tell us about trade, metals used and the wealth of a kingdom.",
+      "explanation": "Coins carry images, scripts and dates, so they are rich sources.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between the pre-historic and the historic period of Indian history.",
+      "correct_answer": "Pre-historic period: before writing was invented, so we know it only from remains such as tools and cave paintings. Historic period: after writing began, so written records are available.",
+      "explanation": "The dividing line between the two periods is the invention and use of writing.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Historians' tools",
+      "type": "long",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is history? Why do we need to study history?",
+      "correct_answer": "History is the study of the past. We study it to know how people lived, to learn from their mistakes and successes, and to understand how the present came to be.",
+      "explanation": "History explains our roots and helps us make better choices today.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are monuments? What do we get to know from them?",
+      "correct_answer": "Monuments are large buildings or structures from the past, such as temples, stupas, forts and tombs. They tell us about the art, building skills, religion and rulers of that time.",
+      "explanation": "Monuments are strong archaeological evidence of the past.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Complete the flow chart of literary sources: Religious sources include (b) ____ and the epics (c) ____ and Ramayana; the other group (a) ____ sources include memoirs, chronicles and (d) ____.",
+      "correct_answer": "(a) Secular, (b) Vedas, (c) Mahabharata, (d) Travelogues (accounts of travellers).",
+      "explanation": "Religious sources are the Vedas and the epics; secular sources are memoirs, chronicles and travellers' accounts.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Dates",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Place the dates 390 CE, 323 BCE, 1800 BCE and 2025 CE in order, earliest first.",
+      "correct_answer": "1800 BCE, 323 BCE, 390 CE, 2025 CE.",
+      "explanation": "BCE years count down toward zero, so the larger BCE number is earlier; CE years count up.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Dates",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do dates help in the study of history?",
+      "correct_answer": "They help us place events in order, find how much time passed between events, and compare events.",
+      "explanation": "Dates let historians build a timeline.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Timeline",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Arrange these events on a timeline, earliest first: Aryans came to India (about 1500 BCE); Second World War (1939 CE); Chandragupta I founded the Gupta empire (320 CE); Beginning of the New Stone Age (about 10,000 BCE).",
+      "correct_answer": "New Stone Age (10,000 BCE), Aryans came to India (1500 BCE), Gupta empire (320 CE), Second World War (1939 CE).",
+      "explanation": "Order them by date, remembering that BCE years run backwards.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Which of these was NOT a food of the Stone Age people?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berries"
+        },
+        {
+          "key": "B",
+          "text": "Cheese"
+        },
+        {
+          "key": "C",
+          "text": "Nuts"
+        },
+        {
+          "key": "D",
+          "text": "Fish"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Stone Age people gathered nuts and berries and caught fish; cheese needs dairy farming, which came much later.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The phase between the Palaeolithic and the Neolithic age, when people began to store food, is called the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chalcolithic age"
+        },
+        {
+          "key": "B",
+          "text": "Mesolithic age"
+        },
+        {
+          "key": "C",
+          "text": "Iron age"
+        },
+        {
+          "key": "D",
+          "text": "Bronze age"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Meso means middle; the Mesolithic is the middle Stone Age between the Palaeolithic and the Neolithic.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "In the Neolithic age, people stopped travelling and began to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hunt only big animals"
+        },
+        {
+          "key": "B",
+          "text": "Live only in caves"
+        },
+        {
+          "key": "C",
+          "text": "Live on boats"
+        },
+        {
+          "key": "D",
+          "text": "Settle in villages"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Farming began in the Neolithic age, so people settled in villages.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why did hunter-gatherers move from place to place? Give two reasons.",
+      "correct_answer": "They moved to find food (animals and wild plants), and to find water or a safer or warmer place when the seasons changed or food ran out.",
+      "explanation": "Hunter-gatherers had no farms, so they followed food and water.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "An early man's stone tool broke. Name one method by which he could make a new tool and explain it.",
+      "correct_answer": "Flaking (percussion): he would strike a stone core with a hammerstone to chip off flakes and give it a sharp edge.",
+      "explanation": "Hitting one stone against another breaks off flakes and makes a sharp edge.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Mention any two uses of stone tools.",
+      "correct_answer": "They were used to cut meat, scrape animal skins, dig roots, cut wood and hunt animals.",
+      "explanation": "Different shapes of tools were used for cutting, scraping, digging and hunting.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900014",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are habitation-cum-factory sites?",
+      "correct_answer": "Places where early humans both lived and made their stone tools.",
+      "explanation": "Archaeologists find waste flakes and unfinished tools at such sites.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900015",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name two methods used by early humans to make stone tools.",
+      "correct_answer": "Percussion (striking one stone with another) and pressure flaking; in the Neolithic age, grinding and polishing were also used.",
+      "explanation": "The methods were hitting, pressing off small flakes, and later polishing.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900016",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are stone tools good evidence for studying the life of early humans?",
+      "correct_answer": "Stone does not rot or break easily like bone or wood, so stone tools last for thousands of years and show how and where early people lived and worked.",
+      "explanation": "Stone tools survive much longer than bones, wood or skin.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900017",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How were the tools made in the Palaeolithic age different from those made in the Neolithic age?",
+      "correct_answer": "Palaeolithic tools were rough, chipped and made only by flaking; Neolithic tools were ground and polished, smoother, and often had handles.",
+      "explanation": "Neolithic people had better skills and made finer tools.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900018",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did historians come to know that early humans were farmers or herders?",
+      "correct_answer": "From remains such as grains, sickles and grinding stones, animal bones of cattle, sheep and goats, and the ash mounds and pottery found at settlements.",
+      "explanation": "These remains show that people grew crops and kept animals.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Bring out the differences between the Palaeolithic and the Neolithic age.",
+      "correct_answer": "Palaeolithic: hunter-gatherers, always on the move, lived in caves, made rough chipped tools, no pottery. Neolithic: farmers and herders, lived in settled villages, made polished tools, made pottery and learnt to use the wheel.",
+      "explanation": "The big change was from wandering for food to growing food.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900019",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write down the importance of the wheel for early man.",
+      "correct_answer": "The wheel made carrying loads easier (carts), made travel and trade faster, and the potter's wheel helped to make pots quickly and evenly.",
+      "explanation": "The wheel was one of the most useful inventions.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Was the discovery of fire an important milestone in the life of early humans? Explain.",
+      "correct_answer": "Yes. Fire gave warmth and light, kept wild animals away, let people cook food, which made it safe and tasty, and later helped them bake clay pots and make metals.",
+      "explanation": "Fire changed how people lived, ate and stayed safe.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why was the discovery of fire an important step towards man's progress? Name two Palaeolithic sites in India.",
+      "correct_answer": "Fire gave warmth, light, protection and cooked food. Two Palaeolithic sites: Bhimbetka and Hunsgi (also Attirampakkam).",
+      "explanation": "These sites in India have tools and paintings from the Stone Age.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did agriculture change the lifestyle of early humans?",
+      "correct_answer": "People settled in villages, had a steady food supply and stored grain, built houses, made pottery, and began to keep animals and trade; the population grew.",
+      "explanation": "Farming ended the need to wander for food.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900020",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "List any two benefits of domestication of animals.",
+      "correct_answer": "Animals gave milk, meat and wool, helped to plough fields, and carried loads.",
+      "explanation": "Domesticated animals gave food and also worked for people.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-2-3-and-term-2022-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900021",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are inscriptions? How do they help us to study the past?",
+      "correct_answer": "Inscriptions are writings carved on hard surfaces such as stone, metal or pillars. They give information about kings, their orders, battles and gifts.",
+      "explanation": "They are lasting, written records of the past.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900022",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are manuscripts?",
+      "correct_answer": "Handwritten records or books, often on palm leaves or birch bark.",
+      "explanation": "Manuscripts were written before printing was known.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900023",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did the early people just grunt instead of greeting?",
+      "correct_answer": "They had not yet developed a spoken language, so they used sounds and gestures.",
+      "explanation": "Language developed slowly over a long time.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900024",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why did early people prefer to live in groups?",
+      "correct_answer": "For safety from wild animals, to hunt together and to share food and work.",
+      "explanation": "There is strength in numbers.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900025",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why did early people settle near a river?",
+      "correct_answer": "For drinking water, for fish, because animals came to drink there, and because the land near rivers is fertile.",
+      "explanation": "Rivers gave food and water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900026",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do you think cave paintings depict?",
+      "correct_answer": "Scenes of hunting, animals, dancing and daily life.",
+      "explanation": "Cave paintings show what mattered to early people.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900027",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "By looking at the cave paintings, what would historians learn about the life of early people?",
+      "correct_answer": "That they hunted animals, lived in groups, believed in rituals and had art skills.",
+      "explanation": "Paintings are a window into early life.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900028",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What were the men on the river bank making? What do we call such places?",
+      "correct_answer": "Making stone tools by sharpening one stone with another. Such places are called factory sites (habitation-cum-factory sites).",
+      "explanation": "Archaeologists find waste flakes at such places.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900029",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did early humans light a fire? Why was fire an important discovery?",
+      "correct_answer": "By striking flint stones together or rubbing wood, to make sparks. Fire gave warmth, light and protection, and let them cook food.",
+      "explanation": "Fire improved life and safety.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The huge stones set up at most burial sites are known as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Megaliths"
+        },
+        {
+          "key": "B",
+          "text": "Rocks"
+        },
+        {
+          "key": "C",
+          "text": "Granite"
+        },
+        {
+          "key": "D",
+          "text": "Flints"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Mega means big and lith means stone; megaliths are huge burial stones.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-tf-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Manuscripts are handwritten records.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Manuscripts are handwritten records on palm leaf, birch bark or paper.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900030",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Look at two sets of tools: A is a rough pointed stone, and B has polished tools like a sickle and axe with handles. Which represents the earliest tools? Give two differences.",
+      "correct_answer": "A (the rough hand axe) is earlier. A is rough, chipped and made by flaking; B is ground and polished and some have handles.",
+      "explanation": "Neolithic tools were smoother and better made.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900031",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name any two archaeological sources used by historians and explain how one has helped in studying the past.",
+      "correct_answer": "Coins, tools, pottery, monuments, seals (any two). Coins show rulers, the metals used and trade.",
+      "explanation": "Archaeologists dig up and study such remains.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did the end of the last Ice Age affect human settlement and agriculture?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The warmer climate led to settled communities, farming and herding near fertile river banks"
+        },
+        {
+          "key": "B",
+          "text": "A harsher climate forced people to migrate far away from the rivers"
+        },
+        {
+          "key": "C",
+          "text": "Humans went on living a wandering life and did not take up farming at all"
+        },
+        {
+          "key": "D",
+          "text": "Melting ice made sea levels fall, so rivers became less fertile and less welcoming"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "As the climate warmed, people settled near fertile rivers and began farming and keeping animals.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Apart from farming, an important invention of the Neolithic age was the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cave painting"
+        },
+        {
+          "key": "B",
+          "text": "Wheel"
+        },
+        {
+          "key": "C",
+          "text": "Discovery of fire"
+        },
+        {
+          "key": "D",
+          "text": "Stone hand axe"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The wheel was invented in the Neolithic age; fire was discovered much earlier in the Palaeolithic age.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900032",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Timeline",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How many years ago was the Buddha born, if we are in 2025 CE and he was born in 560 BCE? Draw a timeline to calculate.",
+      "correct_answer": "2,585 years ago (560 + 2025).",
+      "explanation": "On a timeline the BCE years are added to the CE years, because there is no year 0.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Timeline",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "How does a timeline help you understand a list of events? Arrange on a timeline: Harappan civilisation (2000 BCE), arrival of the Aryans (1000 BCE), rise of Jainism and Buddhism (600 BCE), British rule (1800 CE).",
+      "correct_answer": "A timeline puts events in order and shows how much time passed between them. Order: Harappan civilisation, arrival of the Aryans, rise of Jainism and Buddhism, British rule.",
+      "explanation": "Timelines show sequence and gaps.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "If you find an old coin and a clay pot at an excavation site, what three things could you learn about the people who lived there?",
+      "correct_answer": "The coin shows the ruler and the metals and trade they used; the pot shows their craft skills; both show how they lived, cooked and stored food.",
+      "explanation": "Artefacts act as clues.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did early humans have to keep moving? How did seasonal change influence their movement?",
+      "correct_answer": "They moved to find food and water. In seasons of cold or dryness food ran out, so they followed animal herds to warmer places and went where plants were ripe.",
+      "explanation": "Seasons decided where food was found.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Compare the Palaeolithic age and the Neolithic age in terms of food, shelter and tools.",
+      "correct_answer": "Palaeolithic: hunted and gathered food, lived in caves or tents, used rough chipped tools. Neolithic: grew crops and kept animals, lived in huts in villages, used polished tools.",
+      "explanation": "The Neolithic age brought settled life.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900033",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which age, according to you, brought greater progress to humans, and why?",
+      "correct_answer": "The Neolithic age, because farming gave a steady food supply, settled life, pottery and the wheel.",
+      "explanation": "Farming changed life more than anything before.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900034",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Why was the discovery of fire considered an important revolution in the life of man?",
+      "correct_answer": "Fire gave warmth, light and protection, and allowed cooking, which changed how people lived.",
+      "explanation": "Fire made life safer and easier.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900035",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between archaeological and literary sources of history.",
+      "correct_answer": "Archaeological sources are objects dug up from the ground, such as tools, coins and buildings. Literary sources are written records, such as books, manuscripts and inscriptions.",
+      "explanation": "One is found by digging, the other is read.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900036",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did farming change the life of early humans during the Neolithic age?",
+      "correct_answer": "People settled in villages, had a regular food supply, stored grain, built houses, made pottery and kept animals.",
+      "explanation": "Farming ended the wandering life.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900037",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What did people do to store grains and food items?",
+      "correct_answer": "They stored them in clay pots, pits and granaries.",
+      "explanation": "Pottery was invented to store food.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify an iron pillar standing in an old Delhi complex. Where is it located, who built it and why is it famous?",
+      "correct_answer": "It is the Iron Pillar in the Qutub Minar complex at Mehrauli, Delhi. It was set up in the time of the Gupta king Chandragupta II, and it is famous because it has not rusted in over 1,500 years.",
+      "explanation": "It shows the skill of ancient Indian metalworkers.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-long-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Shyam lived in caves, hunted and moved about; Ramu lived in a mud hut, farmed beside a river and stayed in one place. Identify each person's age and differentiate on occupation, shelter and way of life.",
+      "correct_answer": "Shyam: Palaeolithic age, hunter-gatherer, cave shelter, wandering life. Ramu: Neolithic age, farmer, mud and stone hut, settled life.",
+      "explanation": "The Neolithic age brought farming and settlements.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900038",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Historians' tools",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "State any one reason why we need to study history.",
+      "correct_answer": "To learn how people lived in the past and how the present came to be.",
+      "explanation": "History helps us understand the present.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900039",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A poem and pictures describe cave paintings of animals and hunters. What kind of painting was drawn on the wall? What material was used to make these paintings?",
+      "correct_answer": "Cave (rock) paintings of animals and hunting scenes, made with natural colours from clay, plant juices and charcoal.",
+      "explanation": "Early artists used materials found in nature.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900040",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In which age were small, finely made stone tools (microliths) used? What was special about them?",
+      "correct_answer": "In the Mesolithic age. They were very small and sharp and were fixed in wooden or bone handles to make tools.",
+      "explanation": "Microliths are small blades of stone.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900041",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Early humans",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention any two difficulties that early people might have faced.",
+      "correct_answer": "Wild animals, lack of shelter from cold and rain, scarcity of food, no medicines.",
+      "explanation": "Life was hard and full of danger.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-mcq-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Dates",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Nine hundred years after the birth of Christ is written as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "900 CE (900 AD)"
+        },
+        {
+          "key": "B",
+          "text": "900 BCE"
+        },
+        {
+          "key": "C",
+          "text": "900 BC"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Years after the birth of Christ are written as CE (or AD).",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch04-short-900042",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 4,
+      "chapter_title": "Timeline and Sources of History",
+      "sub_topic": "Sources of history",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do coins help in studying history? What information can you get about a ruler from a coin?",
+      "correct_answer": "Coins show the ruler's name or picture, the metal and the time, and tell us about trade and wealth.",
+      "explanation": "Coins carry images and writing.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

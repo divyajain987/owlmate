@@ -8,7 +8,7 @@ import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 import { pct } from "@/lib/format";
 import type { Chapter, Difficulty, DifficultyChoice, Progress, QGroup, QtypeChoice, RoundStart, TopicMatch } from "@/lib/types";
-import { Alert, Badge, Button, Card, EmptyState, Loading, PageHeader, ProgressBar, SectionTitle } from "@/components/ui";
+import { Alert, Badge, Button, Card, EmptyState, Loading, PageHeader, ProgressBar, ResetSelections, SectionTitle } from "@/components/ui";
 
 const LEVELS: { value: DifficultyChoice; label: string; help: string }[] = [
   { value: "any", label: "Any", help: "A mix of levels, in random order" },
@@ -44,6 +44,7 @@ export default function PracticePage() {
   const [count, setCount] = useState<number | "all">(10);
   const [starting, setStarting] = useState(false);
   const [error, setError] = useState("");
+  const [resetKey, setResetKey] = useState(0); // remounts the topic-list box so its typed text is cleared too
 
   useEffect(() => {
     Promise.all([api.get<Chapter[]>("/chapters"), api.get<Progress>("/progress")])
@@ -76,6 +77,15 @@ export default function PracticePage() {
     setPicked(new Set());
     setLevel("any");
     setQtype("all");
+    setError("");
+  }
+  function resetSelections() {
+    setSubject(null);
+    setPicked(new Set());
+    setLevel("any");
+    setQtype("all");
+    setCount(10);
+    setResetKey((k) => k + 1);
     setError("");
   }
   function toggle(key: string) {
@@ -168,9 +178,11 @@ export default function PracticePage() {
           {allPicked ? "Clear all" : "Select all topics"}
         </Button>
         <span className="text-sm text-slate-600">{chosen.length} of {current.chapters.length} selected</span>
+        <ResetSelections onReset={resetSelections} className="ml-auto" />
       </div>
 
       <TopicList
+        key={resetKey}
         subject={current.subject}
         chapters={current.chapters}
         onSuggest={(keys) => setPicked(new Set(keys))}

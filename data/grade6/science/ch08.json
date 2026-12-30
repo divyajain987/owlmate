@@ -5,8 +5,8 @@
     "chapter_no": 8,
     "chapter_title": "A Journey through States of Water",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 21,
-    "last_updated": "2026-12-27",
+    "total_questions": 72,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -713,6 +713,1398 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Assertion: Evaporation becomes slower when humidity is high. Reason: Humid air already contains a large amount of water vapour.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are true and the reason explains the assertion"
+        },
+        {
+          "key": "B",
+          "text": "Both are true but the reason does not explain the assertion"
+        },
+        {
+          "key": "C",
+          "text": "Assertion is true, reason is false"
+        },
+        {
+          "key": "D",
+          "text": "Assertion is false, reason is true"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Air that is already full of water vapour cannot take up much more, so evaporation slows down.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Assertion: Water in a wide plate evaporates faster than water in a deep bowl. Reason: A larger exposed surface lets more water molecules escape into the air.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are true and the reason explains the assertion"
+        },
+        {
+          "key": "B",
+          "text": "Both are true but the reason does not explain the assertion"
+        },
+        {
+          "key": "C",
+          "text": "Assertion is true, reason is false"
+        },
+        {
+          "key": "D",
+          "text": "Assertion is false, reason is true"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A larger surface area exposes more water molecules to the air.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Condensation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Assertion: Water droplets appear on the outside of a cold glass. Reason: Water vapour in the air cools and changes into liquid water.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are true and the reason explains the assertion"
+        },
+        {
+          "key": "B",
+          "text": "Both are true but the reason does not explain the assertion"
+        },
+        {
+          "key": "C",
+          "text": "Assertion is true, reason is false"
+        },
+        {
+          "key": "D",
+          "text": "Assertion is false, reason is true"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cold glass cools the air near it and the vapour condenses into droplets.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "On a hot day a person feels cooler after sweating even though the sweat is warm. Justify, using evaporation and heat.",
+      "correct_answer": "When sweat evaporates it takes heat from the body to change into water vapour, which cools the body.",
+      "explanation": "Evaporation needs heat and takes it from the skin.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A shopkeeper wants to dry washed vegetables quickly. Suggest two ways to increase the rate of evaporation and explain.",
+      "correct_answer": "Spread them out, because more surface lets more water escape; keep them in moving air (a fan) or in the Sun, because moving air carries the vapour away and heat helps evaporation.",
+      "explanation": "Evaporation is faster with a larger surface, warmth and moving air.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the process in which water vapour cools and forms tiny droplets that make clouds.",
+      "correct_answer": "Condensation",
+      "explanation": "Cooling changes vapour to liquid.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water cycle",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the process by which plants release water vapour through their leaves.",
+      "correct_answer": "Transpiration",
+      "explanation": "Transpiration adds water vapour to the air.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What term describes a large amount of water vapour in the air?",
+      "correct_answer": "Humidity",
+      "explanation": "High humidity slows evaporation.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are the tiny particles that make up all matter called?",
+      "correct_answer": "Atoms and molecules",
+      "explanation": "All matter is made of tiny particles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A rock is a solid. Which is true about its particles?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Very loosely arranged, with low attraction and high energy"
+        },
+        {
+          "key": "B",
+          "text": "Tightly arranged, with high attraction and low kinetic energy"
+        },
+        {
+          "key": "C",
+          "text": "Loosely arranged, with very high kinetic energy and low attraction"
+        },
+        {
+          "key": "D",
+          "text": "Fairly far apart, with medium attraction and medium energy"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "In solids the particles are packed tightly, attract each other strongly and only vibrate.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which of these has a definite volume but no definite shape?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oxygen"
+        },
+        {
+          "key": "B",
+          "text": "Rock"
+        },
+        {
+          "key": "C",
+          "text": "Oil"
+        },
+        {
+          "key": "D",
+          "text": "Paper"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A liquid keeps its volume but takes the shape of its container.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which state of matter has particles that are far apart, with high energy, moving freely and filling the whole container?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A solid like a wooden desk"
+        },
+        {
+          "key": "B",
+          "text": "A liquid like cooking oil"
+        },
+        {
+          "key": "C",
+          "text": "A gas like oxygen"
+        },
+        {
+          "key": "D",
+          "text": "A plasma like lightning"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Gas particles move freely and spread to fill the container.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain how the movement of particles (kinetic energy) is different in solids, liquids and gases.",
+      "correct_answer": "Solid particles vibrate in place (low energy); liquid particles slide past each other (medium); gas particles move very fast in all directions (high energy).",
+      "explanation": "The more energy, the more freely they move.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Condensation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do water droplets form on the sides of a glass filled with cold water?",
+      "correct_answer": "Water vapour in the air touches the cold glass, cools and condenses into droplets.",
+      "explanation": "Cooling changes vapour into liquid.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Why do we store gases such as oxygen or LPG in strong, sealed containers? What might happen if the container is damaged or left open?",
+      "correct_answer": "Gas particles move fast and spread out in all directions, so a strong sealed container is needed to hold them. If damaged or open, the gas leaks out and, for LPG, may cause fire or an explosion.",
+      "explanation": "Gases have no fixed shape or volume.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2-aug-2022-and-aug-2025-and-aug-2026-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Condensation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Spectacles often fog up while sipping hot coffee. This is due to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Evaporation"
+        },
+        {
+          "key": "B",
+          "text": "Transpiration"
+        },
+        {
+          "key": "C",
+          "text": "Precipitation"
+        },
+        {
+          "key": "D",
+          "text": "Condensation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Warm water vapour from the coffee touches the cooler glasses and condenses into tiny droplets.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In which activities does evaporation take place? (A) Tiny drops forming around a cold water bottle (B) Drying of washed clothes (C) Drying of a mopped floor",
+      "options": [
+        {
+          "key": "A",
+          "text": "A only"
+        },
+        {
+          "key": "B",
+          "text": "A and B"
+        },
+        {
+          "key": "C",
+          "text": "B and C"
+        },
+        {
+          "key": "D",
+          "text": "A and C"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Water changing to vapour dries clothes and floors; drops on a cold bottle are condensation.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Condensation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The water seen on the outer surface of a glass containing ice comes from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Evaporation of water from inside the glass"
+        },
+        {
+          "key": "B",
+          "text": "The surrounding air"
+        },
+        {
+          "key": "C",
+          "text": "The water already present"
+        },
+        {
+          "key": "D",
+          "text": "A chemical reaction"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Water vapour in the air condenses on the cold glass.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water cycle",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Oceans supply us with water, yet ocean water is salty and the water that reaches us is not. Which statement explains this?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Some oceans have no salt at all"
+        },
+        {
+          "key": "B",
+          "text": "Rain from the water cycle fills our ponds and lakes"
+        },
+        {
+          "key": "C",
+          "text": "Rivers remove salt from the oceans"
+        },
+        {
+          "key": "D",
+          "text": "The salt is filtered at the water supply centre"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Evaporation leaves the salt behind; the vapour falls as fresh rain.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water cycle",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which statement defines precipitation correctly?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Formation of clouds"
+        },
+        {
+          "key": "B",
+          "text": "Formation of water vapour from liquid water"
+        },
+        {
+          "key": "C",
+          "text": "Falling of water droplets as rain"
+        },
+        {
+          "key": "D",
+          "text": "Storage of rainwater in water bodies"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Precipitation is water falling from clouds as rain, snow or hail.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Equal volumes of water are in three watch glasses: A under the Sun, B in open air, C in a humid place. In which will the water level fall the least?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A and C"
+        },
+        {
+          "key": "B",
+          "text": "A only"
+        },
+        {
+          "key": "C",
+          "text": "B and C"
+        },
+        {
+          "key": "D",
+          "text": "C only"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "In humid air there is already a lot of vapour, so evaporation is slowest.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Freezing point",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Assertion: Water freezes to form ice at 10 degrees Celsius. Reason: Water changes from liquid to solid when its temperature reaches 0 degrees Celsius.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are true and the reason explains the assertion"
+        },
+        {
+          "key": "B",
+          "text": "Both are true but the reason does not explain the assertion"
+        },
+        {
+          "key": "C",
+          "text": "Assertion is true, reason is false"
+        },
+        {
+          "key": "D",
+          "text": "Assertion is false, reason is true"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Water freezes at 0 degrees Celsius, not 10, so the assertion is false and the reason is true.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Water in a glass left on a windowsill on a hot day slowly decreases. What is happening, and why is it faster on hot days?",
+      "correct_answer": "The water is evaporating, changing slowly into vapour that goes into the air. It uses heat from the surroundings, so it is faster on hot days.",
+      "explanation": "Heat gives molecules the energy to escape.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Condensation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Water droplets form on the outside of a cold bottle. What is this process called and why do the droplets form outside and not inside?",
+      "correct_answer": "Condensation. Water vapour from the air around the bottle cools on the cold surface and turns to water; the droplets come from the air, not from the water inside.",
+      "explanation": "The water vapour is in the air outside.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water cycle",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How are evaporation and condensation related? Give an example where both happen together.",
+      "correct_answer": "They are opposite processes: evaporation turns liquid into vapour and condensation turns vapour back into liquid. In the water cycle water evaporates from the sea and then condenses to form clouds.",
+      "explanation": "Both are part of the water cycle.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Why is water stored in earthen pots cooler than water in metal vessels?",
+      "correct_answer": "Earthen pots have tiny pores; water seeps out and evaporates, taking heat from the pot and the water, which cools it.",
+      "explanation": "Evaporation causes cooling.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Freezing point",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Why should we not fill an ice tray to the brim with water before freezing it?",
+      "correct_answer": "Water expands when it freezes into ice, so it needs some room at the top.",
+      "explanation": "Ice takes up more space than water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water cycle",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the four main steps of the water cycle and describe each.",
+      "correct_answer": "Evaporation: water from seas and rivers turns to vapour. Transpiration: plants release water vapour. Condensation: the vapour cools and forms clouds. Precipitation: water falls as rain or snow.",
+      "explanation": "These steps repeat again and again.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-water-worksheet-aug-2025-and-cyclic-2-aug-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The fourth state of matter is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "God's particle"
+        },
+        {
+          "key": "B",
+          "text": "Higgs boson"
+        },
+        {
+          "key": "C",
+          "text": "Plasma"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Plasma, found in stars and lightning, is called the fourth state of matter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Changes of state",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define sublimation.",
+      "correct_answer": "The change of a solid directly into a gas without becoming a liquid, for example camphor or naphthalene.",
+      "explanation": "Camphor shrinks away on its own.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define diffusion.",
+      "correct_answer": "The spreading of particles of one substance into another on their own, for example the smell of food spreading through a room.",
+      "explanation": "Particles move from where they are many to where they are few.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Liquids can be stored in open containers but gases cannot. Why?",
+      "correct_answer": "A liquid has a fixed volume and stays in the container; gas particles move freely and spread out of an open container.",
+      "explanation": "Gases have no fixed volume.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-3-aug-2024-and-essar-cyclic-3-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The process of converting a liquid into vapour is called ______.",
+      "correct_answer": "Evaporation",
+      "explanation": "Water changes to vapour on heating or in the air.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is diffusion? Why do solids have the lowest rate of diffusion?",
+      "correct_answer": "Diffusion is the spreading of particles of one substance into another. Solid particles are packed tightly with strong forces, so they hardly move.",
+      "explanation": "Gases diffuse the fastest.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do liquids take the shape of their container but solids do not? How does heating change the state of a solid? Give an example.",
+      "correct_answer": "Liquid particles can slide past each other, so the liquid flows to the container's shape; solid particles are fixed. Heating can melt a solid into a liquid, such as ice into water.",
+      "explanation": "Heat gives the particles more energy.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the state of matter which has negligible intermolecular force of attraction.",
+      "correct_answer": "Gas",
+      "explanation": "Gas particles are far apart.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Define plasma (as a state of matter).",
+      "correct_answer": "Plasma is a state of matter made of charged particles, found in the Sun, stars and lightning.",
+      "explanation": "It is called the fourth state of matter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Mixing and dissolving",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "When sugar dissolves completely in water, why can we not see it and where does it go?",
+      "correct_answer": "The sugar breaks into tiny particles that spread evenly between the water particles; it is still there but too small to see.",
+      "explanation": "The solution is the same throughout.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is diffusion? Can the spreading of sugar molecules in water be called diffusion?",
+      "correct_answer": "Diffusion is the spreading of particles of one substance into another. Yes, sugar molecules spreading in water is diffusion.",
+      "explanation": "It happens on its own.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-mcq-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Which of these is NOT a use of water in our body?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To control and regulate body temperature"
+        },
+        {
+          "key": "B",
+          "text": "To get rid of waste products"
+        },
+        {
+          "key": "C",
+          "text": "To protect the body against diseases"
+        },
+        {
+          "key": "D",
+          "text": "To help absorb nutrients from food"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Water controls temperature, removes waste and helps digestion and absorption, but it does not protect against diseases.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the scientific process in which the smell of perfume spreads in a room.",
+      "correct_answer": "Diffusion",
+      "explanation": "Particles of perfume spread among the air particles.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Diffusion",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is the rate of diffusion highest in gases?",
+      "correct_answer": "Gas particles are far apart, have very weak forces between them and move fast in all directions.",
+      "explanation": "The freer the particles, the faster the spreading.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Define humidity.",
+      "correct_answer": "The amount of water vapour present in the air.",
+      "explanation": "High humidity slows evaporation.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain how evaporation causes cooling, using sweat on your skin and an earthen pot.",
+      "correct_answer": "Evaporation takes heat from the surface from which it happens. Sweat takes heat from the skin as it dries, so we feel cool; water seeping through an earthen pot evaporates and cools the water inside.",
+      "explanation": "Evaporation needs heat and takes it from the surroundings.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "States of matter",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do the arrangement and movement of particles change with the states of water? Name the processes of change.",
+      "correct_answer": "Ice: particles tightly packed and only vibrate. Water: particles loosely packed and slide past each other. Steam: particles far apart and move freely. Melting and freezing link ice and water; evaporation and condensation link water and steam.",
+      "explanation": "The state changes depend on the energy.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Condensation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A child draws on a fogged window. How does this fog form on the glass, and when does it typically happen?",
+      "correct_answer": "Water vapour in warm air touches the cold glass and condenses into tiny droplets. It happens typically on cold mornings or when the room air is humid and the glass is cold.",
+      "explanation": "Cooling turns vapour into liquid.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Water cycle",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A picture shows clouds with rain. (a) Name this step of the water cycle and its different forms. (b) How are clouds formed? (c) Why can we not drink rainwater although it is a main source of fresh water?",
+      "correct_answer": "(a) Precipitation, in forms such as rain, snow, hail and sleet. (b) Water vapour cools and condenses into tiny droplets that form clouds. (c) Rainwater picks up dust and pollutants from the air and from roofs.",
+      "explanation": "Rainwater is not clean enough to drink without treatment.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Condensation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are water droplets seen on the outer surface of a glass filled with ice-cold water?",
+      "correct_answer": "Water vapour in the air cools on the cold glass and condenses into droplets.",
+      "explanation": "The droplets come from the air.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Freezing point",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Why do some water pipes burst in winter?",
+      "correct_answer": "Water expands when it freezes into ice and the pipe cannot hold the extra volume.",
+      "explanation": "Ice takes up more space than water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Evaporation",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Water kept under the shade of a tree also evaporates. How?",
+      "correct_answer": "The heat from the Sun warms the surrounding air, and the warm air provides heat for the water to evaporate.",
+      "explanation": "Evaporation needs only heat.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch08-short-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 8,
+      "chapter_title": "A Journey through States of Water",
+      "sub_topic": "Condensation",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "State whether each is due to evaporation or condensation: (i) fog on a cold winter morning, (ii) a blackboard drying after wiping.",
+      "correct_answer": "(i) Condensation. (ii) Evaporation.",
+      "explanation": "Fog forms when vapour cools; the board dries as water turns to vapour.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

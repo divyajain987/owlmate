@@ -10,6 +10,7 @@ listed as "not found", and the student picks. Nothing here changes any data.
 from __future__ import annotations
 
 import re
+import unicodedata
 from typing import Any
 
 MAX_TEXT_CHARS = 20_000
@@ -20,12 +21,37 @@ AMBIGUOUS_ABOVE = 3  # a part that fits more chapters than this is too general t
 _STOP = frozenset(
     """a an the of and or in on at to for with from by is are was were be as it its this that these those
     chapter chapters ch lesson lessons unit units topic topics test exam exams paper syllabus portion
-    cover covers covering include includes including all some also etc about into your my our""".split()
+    cover covers covering include includes including all some also etc about into your my our
+    का की के को से में पर और या एवं तथा है हैं था थी थे यह वह ये वे एक भी तो ही कि जो क्या कौन कैसे
+    पाठ पाठः अध्याय इकाई पाठ्यक्रम सहित आदि
+    च अपि तथा अस्ति सन्ति अहम् त्वम् सः सा तत् इदम् किम् पाठः अध्यायः""".split()
 )
-_WORD = re.compile(r"[^\W_]+", re.UNICODE)
+# A word is letters, digits and the marks that belong to them. Devanagari vowel signs and the virama are marks, not letters,
+# so a plain \w split would cut every Hindi and Sanskrit word into single consonants.
+_WORD = re.compile(r"(?:[^\W_]|[\u0300-\u036f\u0900-\u0903\u093a-\u094f\u0951-\u0957\u0962\u0963])+", re.UNICODE)
+_DEVA_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+_DEVA = re.compile(r"[\u0900-\u097f]")
+_LATIN = re.compile(r"[A-Za-z]")
+
+
+def norm(text: str) -> str:
+    """One spelling for the same thing: composed Unicode, no nukta dots, Devanagari digits as 0-9, lower case."""
+    text = unicodedata.normalize("NFC", text).translate(_DEVA_DIGITS).replace("\u093c", "")
+    text = unicodedata.normalize("NFC", text.replace("ँ", "ं"))  # chandrabindu and anusvara are written either way
+    return text.lower()
+
+
+def script_of(text: str) -> str:
+    """"devanagari" when most letters are Devanagari (Hindi or Sanskrit), "latin" when most are Latin, else "mixed"."""
+    d, l = len(_DEVA.findall(text)), len(_LATIN.findall(text))
+    if d and d >= 2 * l:
+        return "devanagari"
+    if l and l >= 2 * d:
+        return "latin"
+    return "mixed"
 _NUMBERING = re.compile(r"^\s*(?:[-*•·>]+|\(?\d{1,2}[.)]|\(?[a-z][.)])\s+", re.IGNORECASE)
 _CHAPTER_REF = re.compile(
-    r"\b(?:chapters?|ch|lessons?|units?)\.?\s*((?:\d{1,2}(?:\s*(?:,|&|and|-|–|—|to|through)\s*)?)+)", re.IGNORECASE
+    r"(?:\b(?:chapters?|ch|lessons?|units?)|पाठ|अध्याय|इकाई)\.?\s*((?:\d{1,2}(?:\s*(?:,|&|and|-|–|—|to|through|से|और|तथा)\s*)?)+)", re.IGNORECASE
 )
 
 
@@ -42,7 +68,7 @@ def stem(word: str) -> str:
 
 def terms(text: str) -> frozenset[str]:
     out = set()
-    for w in _WORD.findall(text.lower()):
+    for w in _WORD.findall(norm(text)):
         if w in _STOP or w.isdigit():
             continue
         out.add(stem(w))
@@ -50,10 +76,10 @@ def terms(text: str) -> frozenset[str]:
 
 
 def chapter_numbers(text: str) -> set[int]:
-    """Chapter numbers named outright: "chapter 7", "ch 3-5", "lessons 1, 2 and 4"."""
+    """Chapter numbers named outright: "chapter 7", "ch 3-5", "lessons 1, 2 and 4", "पाठ 3 से 5"."""
     found: set[int] = set()
-    for m in _CHAPTER_REF.finditer(text):
-        for n in re.finditer(r"(\d{1,2})(?:\s*(?:-|–|—|to|through)\s*(\d{1,2}))?", m.group(1)):
+    for m in _CHAPTER_REF.finditer(norm(text)):
+        for n in re.finditer(r"(\d{1,2})(?:\s*(?:-|–|—|to|through|से)\s*(\d{1,2}))?", m.group(1)):
             first = int(n.group(1))
             last = int(n.group(2)) if n.group(2) else None
             if last is not None and 0 < last - first < 30:
@@ -102,8 +128,9 @@ def _score(seg: frozenset[str], chapter_terms: frozenset[str], sub_topics: list[
     return best, why
 
 
-def match_topics(text: str, chapters: list[dict[str, Any]]) -> dict[str, Any]:
-    """`chapters` are one subject's chapters: {key, chapter_no, title, sub_topics: [str]}."""
+def match_topics(text: str, chapters: list[dict[str, Any]], use_numbers: bool = True) -> dict[str, Any]:
+    """`chapters` are one subject's chapters: {key, chapter_no, title, sub_topics: [str]}. Chapter numbers ("chapters 1
+    to 3") are only meaningful for one known subject, so `use_numbers` is off when the subject isn't known."""
     text = text[:MAX_TEXT_CHARS]
     info = [
         {**c, "t": terms(c["title"]), "subs": [terms(s) for s in c["sub_topics"]]}
@@ -113,12 +140,14 @@ def match_topics(text: str, chapters: list[dict[str, Any]]) -> dict[str, Any]:
     ambiguous: list[dict[str, Any]] = []
     not_found: list[str] = []
 
-    def add(c: dict[str, Any], because: str) -> None:
-        entry = matched.setdefault(c["key"], {"key": c["key"], "chapter_no": c["chapter_no"], "title": c["title"], "because": []})
+    def add(c: dict[str, Any], because: str, score: float = 1.0, via: str = "number") -> None:
+        entry = matched.setdefault(c["key"], {"key": c["key"], "chapter_no": c["chapter_no"], "title": c["title"], "because": [], "score": 0.0, "via": via})
         if because not in entry["because"]:
             entry["because"].append(because)
+        if score > entry["score"]:
+            entry["score"], entry["via"] = score, via
 
-    for n in sorted(chapter_numbers(text)):
+    for n in sorted(chapter_numbers(text) if use_numbers else ()):
         hit = [c for c in info if c["chapter_no"] == n]
         if hit:
             add(hit[0], f"chapter {n}")
@@ -134,8 +163,8 @@ def match_topics(text: str, chapters: list[dict[str, Any]]) -> dict[str, Any]:
             ambiguous.append({"text": label, "candidates": [
                 {"key": c["key"], "chapter_no": c["chapter_no"], "title": c["title"]} for _, _, c in close]})
             return
-        for _, why, c in close:
-            add(c, f"“{label}” ({why})")
+        for sc, why, c in close:
+            add(c, f"“{label}” ({why})", score=sc, via="title" if why == "chapter title" else "sub-topic")
 
     for seg in segments(text):
         g = terms(seg)
@@ -168,3 +197,47 @@ def match_topics(text: str, chapters: list[dict[str, Any]]) -> dict[str, Any]:
         "ambiguous": ambiguous,
         "not_found": not_found[:30],
     }
+
+
+# Hindi and Sanskrit share a script, so words can't tell them apart: the subject must be told, or guessed carefully.
+DEVANAGARI_SUBJECTS = ("hindi", "sanskrit")
+
+
+def match_across(text: str, subjects: dict[str, list[dict[str, Any]]], subject: str | None = None) -> dict[str, Any]:
+    """Match a syllabus to chapters when the subject may not be known.
+
+    With a subject, only that subject's chapters are looked at (and chapter numbers count). Without one, each subject is
+    tried by its words alone, subjects of the wrong script are ruled out, and only the clearly best subject is used: a
+    Hindi syllabus must not bring in Sanskrit chapters. If two subjects fit equally well (Hindi and Sanskrit), nothing is
+    chosen and `subject_unclear` names them so the person can pick. A syllabus that names only chapter numbers needs a subject.
+    """
+    if subject is not None:
+        r = match_topics(text, subjects.get(subject, []))
+        return {**r, "subject": subject, "subject_guess": None, "subject_unclear": [], "needs_subject": False}
+    script = script_of(text)
+    results: dict[str, dict[str, Any]] = {}
+    for subj, chapters in subjects.items():
+        if not chapters:
+            continue
+        if script == "devanagari" and subj not in DEVANAGARI_SUBJECTS:
+            continue
+        r = match_topics(text, chapters, use_numbers=False)
+        if r["matched"] or r["ambiguous"]:
+            results[subj] = r
+    if not results:
+        needs = bool(chapter_numbers(text))
+        return {"matched": [], "ambiguous": [], "not_found": [seg for seg in segments(text) if not chapter_numbers(seg)][:30], "subject": None,
+                "subject_guess": None, "subject_unclear": [], "needs_subject": needs}
+    # a subject is as strong as its best matches: a whole chapter title counts more than a shared sub-topic word
+    weight = {}
+    for subj, r in results.items():
+        strengths = [m["score"] * (1.25 if m["via"] == "title" else 1.0) for m in r["matched"]]
+        # the best single match decides; several weak matches must not beat one clear one
+        weight[subj] = (max(strengths) if strengths else 0.0) + 0.03 * max(len(strengths) - 1, 0) + 0.02 * len(r["ambiguous"])
+    best = max(weight.values())
+    leaders = [s for s, w in weight.items() if w >= best - 1e-9]
+    if len(leaders) > 1:
+        return {"matched": [], "ambiguous": [], "not_found": [], "subject": None, "subject_guess": None,
+                "subject_unclear": sorted(leaders), "needs_subject": False}
+    top = leaders[0]
+    return {**results[top], "subject": top, "subject_guess": top, "subject_unclear": [], "needs_subject": False}

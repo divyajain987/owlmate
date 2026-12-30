@@ -55,3 +55,27 @@ A question that was never read has not been checked against the textbook: the li
 Approved questions go live straight away. When you are happy with a whole chapter, you can change
 `"source": "pending_review"` to `"source": "curated"` in its file to make them permanent in git
 (keeping them in the app either way). Ask for help if you want that done in bulk.
+
+## Science questions read from school papers (29 December 2026)
+
+1,036 Science questions were written from scanned school papers (27 PDFs). They were marked reviewed and approved (`curated`) on 29 December in `data/grade6/science/ch01.json` to `ch12.json`, plus the new chapter 13. The scans themselves are not in git. Please spot-check the answers, especially the multiple-choice 'incorrect statement' items and the arithmetic ones.
+
+## Sanskrit questions read from school papers (30 December 2026)
+
+1,691 Sanskrit questions were written from scanned school papers (17 PDFs, 110 pages) in `data/grade6/sanskrit/ch01.json` to `ch26.json`: 998 multiple choice, 533 short answer and 160 long answer. Chapters 25 (*School paper questions*) and 26 (*Subhashitas and shlokas*) are new. They were marked reviewed and approved (`curated`) on 30 December after the owner asked.
+
+Please check these first: the noun and verb **tables** (every vibhakti and lakara form), the Hindi translations of the passages, stories and shlokas, and the questions about **लोट्, लृट् and the verb पा/पिब्** (for example पास्यति). The correct option is the longest in 44% of the multiple-choice questions (counting ties) and clearly longer in about 3%.
+
+## Hindi questions read from school papers (30 December 2026)
+
+720 Hindi questions were written from the scanned school papers (26 PDFs). They are in `data/grade6/hindi/` (chapters 22 and 23 are new; the rest go into chapters 1 to 21) and are marked `pending_review`, so children do not see them until they are approved.
+
+Please check these first: the answers to lesson-based questions (the lesson texts were not in the scans, so only answers the page supports were written), the model answers for essays, letters and stories, and the multiple-choice answer lengths (rebalanced once: the correct option is clearly longer than every wrong one in 17% of them, down from 32%, and is still the longest or tied for longest in about 57%). Some PDFs were blurred or sideways and only partly readable.
+
+The Hindi school-paper questions were approved by the user on 30 December 2026 (`source: curated`).
+
+## Social Science questions read from school papers (30 December 2026)
+
+509 Social Science questions were written from the scanned school papers (18 PDFs). They are in `data/grade6/social-science/` (chapter 15 is new; the rest go into chapters 1 to 14) and were approved by the owner on 30 December 2026 (`source: curated`).
+
+Please check these first: the Gupta, Mauryan and Vedic answers (written from general textbook knowledge, not from the scans), the time-zone sums (4 minutes per degree of longitude), the Himalayan range names, and the multiple-choice answer lengths (the correct option is clearly longer than every wrong one in about 15% of them, and most questions are medium difficulty). Questions that depended on a picture (map marking, symbols, station tables) were left out, and handwritten answers on the scans were not copied.

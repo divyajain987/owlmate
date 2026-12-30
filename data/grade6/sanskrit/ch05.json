@@ -5,8 +5,8 @@
     "chapter_no": 5,
     "chapter_title": "सङ्ख्यागणना ननु सरला",
     "textbook": "Deepakam, Grade 6 Sanskrit (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 64,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,1710 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-san-ch05-short-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखकर वाक्य पूरा कीजिए: मम ______ मित्रम् अस्ति। (1) / ______ महिले नृत्यतः। (2) / ______ बालकाः क्रीडन्ति। (12) / अत्र ______ पुस्तकानि सन्ति। (3)",
+      "correct_answer": "एकम्; द्वे; द्वादश; त्रीणि",
+      "explanation": "संख्या के रूप लिङ्ग के अनुसार बदलते हैं: नपुंसक में एकम्, त्रीणि; स्त्रीलिङ्ग में द्वे।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मम ______ मित्रम् अस्ति।’ में 1 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एकम्"
+        },
+        {
+          "key": "B",
+          "text": "एकः"
+        },
+        {
+          "key": "C",
+          "text": "एका"
+        },
+        {
+          "key": "D",
+          "text": "द्वे"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘मित्रम्’ नपुंसकलिङ्ग है; इसलिए ‘एकम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ महिले नृत्यतः।’ में 2 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वौ"
+        },
+        {
+          "key": "B",
+          "text": "द्वे"
+        },
+        {
+          "key": "C",
+          "text": "द्वयम्"
+        },
+        {
+          "key": "D",
+          "text": "त्रीणि"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘महिले’ स्त्रीलिङ्ग द्विवचन है; दो का स्त्रीलिङ्ग रूप ‘द्वे’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "12 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दश"
+        },
+        {
+          "key": "B",
+          "text": "एकादश"
+        },
+        {
+          "key": "C",
+          "text": "द्वादश"
+        },
+        {
+          "key": "D",
+          "text": "त्रयोदश"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "11 = एकादश, 12 = द्वादश, 13 = त्रयोदश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अत्र ______ पुस्तकानि सन्ति।’ में 3 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "त्रयः"
+        },
+        {
+          "key": "B",
+          "text": "तिस्रः"
+        },
+        {
+          "key": "C",
+          "text": "त्रि"
+        },
+        {
+          "key": "D",
+          "text": "त्रीणि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पुस्तकानि’ नपुंसकलिङ्ग है; तीन का नपुंसक रूप ‘त्रीणि’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-short-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "remember",
+      "stem": "समय संस्कृत में लिखिए: 12:00, 5:15, 8:30, 9:45",
+      "correct_answer": "द्वादशवादनम्; सपादपञ्चवादनम्; सार्धाष्टवादनम्; पादोनदशवादनम्",
+      "explanation": "सपाद = सवा; सार्ध = साढ़े; पादोन = पौने।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सार्धाष्टवादनम्’ कितने बजे का संस्कृत रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "8:30"
+        },
+        {
+          "key": "B",
+          "text": "8:15"
+        },
+        {
+          "key": "C",
+          "text": "8:45"
+        },
+        {
+          "key": "D",
+          "text": "7:30"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सार्ध = साढ़े; सार्धाष्टवादनम् = साढ़े आठ (8:30)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "9:45 का संस्कृत रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सपादनववादनम्"
+        },
+        {
+          "key": "B",
+          "text": "पादोनदशवादनम्"
+        },
+        {
+          "key": "C",
+          "text": "सार्धनववादनम्"
+        },
+        {
+          "key": "D",
+          "text": "दशवादनम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पादोन = पौने; 9:45 = पौने दस = पादोनदशवादनम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सपादपञ्चवादनम्’ कितने बजे का संस्कृत रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5:30"
+        },
+        {
+          "key": "B",
+          "text": "4:45"
+        },
+        {
+          "key": "C",
+          "text": "5:15"
+        },
+        {
+          "key": "D",
+          "text": "5:45"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "सपाद = सवा; सपादपञ्चवादनम् = सवा पाँच (5:15)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "3994",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-long-900001",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "समय अंकों में लिखिए: पादोन अष्टवादनम्, सपाद षड्वादनम्, सार्ध चतुर्वादनम्, पादोन द्वादशवादनम्, एकादशवादनम्, सपाद नववादनम्",
+      "correct_answer": "7:45; 6:15; 4:30; 11:45; 11:00; 9:15",
+      "explanation": "पादोन = पौने (15 मिनट कम); सपाद = सवा (15 मिनट अधिक); सार्ध = साढ़े (30 मिनट अधिक)।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900008",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पादोन अष्टवादनम्’ कितने बजे का संस्कृत रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "8:15"
+        },
+        {
+          "key": "B",
+          "text": "8:45"
+        },
+        {
+          "key": "C",
+          "text": "7:45"
+        },
+        {
+          "key": "D",
+          "text": "7:15"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पादोन = पौने; पौने आठ = 7:45।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900009",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सार्ध चतुर्वादनम्’ कितने बजे का संस्कृत रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3:30"
+        },
+        {
+          "key": "B",
+          "text": "4:15"
+        },
+        {
+          "key": "C",
+          "text": "4:45"
+        },
+        {
+          "key": "D",
+          "text": "4:30"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सार्ध = साढ़े; साढ़े चार = 4:30।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900010",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सपाद नववादनम्’ कितने बजे का संस्कृत रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "9:15"
+        },
+        {
+          "key": "B",
+          "text": "8:15"
+        },
+        {
+          "key": "C",
+          "text": "9:30"
+        },
+        {
+          "key": "D",
+          "text": "9:45"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "सपाद = सवा; सवा नौ = 9:15।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900011",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पादोन द्वादशवादनम्’ कितने बजे का संस्कृत रूप है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "12:15"
+        },
+        {
+          "key": "B",
+          "text": "11:45"
+        },
+        {
+          "key": "C",
+          "text": "11:15"
+        },
+        {
+          "key": "D",
+          "text": "12:45"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पादोन = पौने; पौने बारह = 11:45।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-long-900002",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखकर वाक्य पूरा कीजिए: अस्माकं विद्यालये ____ शिक्षकाः सन्ति (29); ____ कोकिला कूजति (1); ____ अजे चरतः (2); एकस्मिन् सप्ताहे ____ दिवसाः भवन्ति (7); ____ महिलाः नृत्यन्ति (4)",
+      "correct_answer": "एकोनत्रिंशत्; एका; द्वे; सप्त; चतस्रः",
+      "explanation": "स्त्रीलिङ्ग में: एका, द्वे, तिस्रः, चतस्रः; 29 = एकोनत्रिंशत्; 7 = सप्त।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900012",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "29 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अष्टाविंशतिः"
+        },
+        {
+          "key": "B",
+          "text": "त्रिंशत्"
+        },
+        {
+          "key": "C",
+          "text": "एकोनत्रिंशत्"
+        },
+        {
+          "key": "D",
+          "text": "एकत्रिंशत्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "28 = अष्टाविंशतिः; 29 = एकोनत्रिंशत्; 30 = त्रिंशत्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900013",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ महिलाः नृत्यन्ति।’ में 4 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चत्वारः"
+        },
+        {
+          "key": "B",
+          "text": "चत्वारि"
+        },
+        {
+          "key": "C",
+          "text": "चतुर्"
+        },
+        {
+          "key": "D",
+          "text": "चतस्रः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "स्त्रीलिङ्ग में चार = चतस्रः; पुल्लिङ्ग में चत्वारः; नपुंसक में चत्वारि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900014",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ कोकिला कूजति।’ में 1 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एका"
+        },
+        {
+          "key": "B",
+          "text": "एकः"
+        },
+        {
+          "key": "C",
+          "text": "एकम्"
+        },
+        {
+          "key": "D",
+          "text": "द्वे"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘कोकिला’ स्त्रीलिङ्ग है; इसलिए ‘एका’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900015",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "7 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "षट्"
+        },
+        {
+          "key": "B",
+          "text": "सप्त"
+        },
+        {
+          "key": "C",
+          "text": "अष्ट"
+        },
+        {
+          "key": "D",
+          "text": "नव"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "6 = षट्, 7 = सप्त, 8 = अष्ट।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009a",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-long-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखकर वाक्य पूरा कीजिए: ____ छात्रः लिखति (1); ____ अश्वौ धावतः (2); ____ यन्त्राणि सन्ति (4); ____ बालिकाः खेलन्ति (3); ____ खगाः उत्पतन्ति (10)",
+      "correct_answer": "एकः; द्वौ; चत्वारि; तिस्रः; दश",
+      "explanation": "पुल्लिङ्ग: एकः, द्वौ; नपुंसक: चत्वारि; स्त्रीलिङ्ग: तिस्रः; 10 = दश।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900016",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ यन्त्राणि सन्ति।’ में 4 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चत्वारः"
+        },
+        {
+          "key": "B",
+          "text": "चतस्रः"
+        },
+        {
+          "key": "C",
+          "text": "चतुर्"
+        },
+        {
+          "key": "D",
+          "text": "चत्वारि"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘यन्त्राणि’ नपुंसकलिङ्ग है; चार का रूप ‘चत्वारि’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900017",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ बालिकाः खेलन्ति।’ में 3 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तिस्रः"
+        },
+        {
+          "key": "B",
+          "text": "त्रयः"
+        },
+        {
+          "key": "C",
+          "text": "त्रीणि"
+        },
+        {
+          "key": "D",
+          "text": "त्रि"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘बालिकाः’ स्त्रीलिङ्ग है; तीन का रूप ‘तिस्रः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900018",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘______ खगाः उत्पतन्ति।’ में 10 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नव"
+        },
+        {
+          "key": "B",
+          "text": "दश"
+        },
+        {
+          "key": "C",
+          "text": "अष्ट"
+        },
+        {
+          "key": "D",
+          "text": "एकादश"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "10 = दश। (संस्कृत व्याकरण)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900019",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ अश्वौ धावतः।’ में 2 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वे"
+        },
+        {
+          "key": "B",
+          "text": "द्वयम्"
+        },
+        {
+          "key": "C",
+          "text": "द्वौ"
+        },
+        {
+          "key": "D",
+          "text": "त्रयः"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘अश्वौ’ पुल्लिङ्ग है; दो का पुल्लिङ्ग रूप ‘द्वौ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4009b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-long-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखकर वाक्य पूरा कीजिए: कक्षायां ____ छात्राः सन्ति (28); ____ अध्यापिकाः पाठयन्ति (3); ____ पुस्तकानि मम समीपे सन्ति (16); ____ शृगालौ तत्र निवसतः (2); ____ आम्रं वृक्षे अस्ति (1)",
+      "correct_answer": "अष्टाविंशतिः; तिस्रः; षोडश; द्वौ; एकम्",
+      "explanation": "28 = अष्टाविंशतिः; 16 = षोडश; स्त्रीलिङ्ग तीन = तिस्रः; पुल्लिङ्ग दो = द्वौ; नपुंसक एक = एकम्।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900020",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "28 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अष्टाविंशतिः"
+        },
+        {
+          "key": "B",
+          "text": "सप्तविंशतिः"
+        },
+        {
+          "key": "C",
+          "text": "एकोनत्रिंशत्"
+        },
+        {
+          "key": "D",
+          "text": "षड्विंशतिः"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "27 = सप्तविंशतिः; 28 = अष्टाविंशतिः; 29 = एकोनत्रिंशत्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900021",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "16 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पञ्चदश"
+        },
+        {
+          "key": "B",
+          "text": "षोडश"
+        },
+        {
+          "key": "C",
+          "text": "सप्तदश"
+        },
+        {
+          "key": "D",
+          "text": "दश"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "15 = पञ्चदश; 16 = षोडश; 17 = सप्तदश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900022",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ अध्यापिकाः पाठयन्ति।’ में 3 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "त्रयः"
+        },
+        {
+          "key": "B",
+          "text": "त्रीणि"
+        },
+        {
+          "key": "C",
+          "text": "तिस्रः"
+        },
+        {
+          "key": "D",
+          "text": "त्रि"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘अध्यापिकाः’ स्त्रीलिङ्ग है; तीन का रूप ‘तिस्रः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900023",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ आम्रं वृक्षे अस्ति।’ में 1 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एकः"
+        },
+        {
+          "key": "B",
+          "text": "एका"
+        },
+        {
+          "key": "C",
+          "text": "द्वे"
+        },
+        {
+          "key": "D",
+          "text": "एकम्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘आम्रम्’ नपुंसकलिङ्ग है; ‘एकम्’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-short-900003",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "समय संस्कृत में लिखिए: 06:30, 12:15, 03:45, 11:00",
+      "correct_answer": "सार्धषड्वादनम्; सपाद द्वादशवादनम्; पादोन चतुर्वादनम्; एकादशवादनम्",
+      "explanation": "साढ़े छह = सार्धषड्; सवा बारह = सपाद द्वादश; पौने चार = पादोन चतुः; ग्यारह = एकादश।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900024",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "6:30 का संस्कृत रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सपादषड्वादनम्"
+        },
+        {
+          "key": "B",
+          "text": "सार्धषड्वादनम्"
+        },
+        {
+          "key": "C",
+          "text": "पादोनषड्वादनम्"
+        },
+        {
+          "key": "D",
+          "text": "षड्वादनम्"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सार्ध = साढ़े; साढ़े छह = सार्धषड्वादनम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900025",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "समय",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "3:45 का संस्कृत रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सपाद त्रिवादनम्"
+        },
+        {
+          "key": "B",
+          "text": "सार्ध त्रिवादनम्"
+        },
+        {
+          "key": "C",
+          "text": "पादोन चतुर्वादनम्"
+        },
+        {
+          "key": "D",
+          "text": "त्रिवादनम्"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "पौने चार = पादोन चतुर्वादनम्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900026",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ चटका कूजति।’ में 1 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एका"
+        },
+        {
+          "key": "B",
+          "text": "एकः"
+        },
+        {
+          "key": "C",
+          "text": "एकम्"
+        },
+        {
+          "key": "D",
+          "text": "द्वे"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘चटका’ स्त्रीलिङ्ग है; ‘एका’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900027",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ पुष्पे स्तः।’ में 2 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वौ"
+        },
+        {
+          "key": "B",
+          "text": "द्वे"
+        },
+        {
+          "key": "C",
+          "text": "द्वयम्"
+        },
+        {
+          "key": "D",
+          "text": "तिस्रः"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पुष्पे’ नपुंसक द्विवचन है; दो का रूप ‘द्वे’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900028",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "15 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "षोडश"
+        },
+        {
+          "key": "B",
+          "text": "चतुर्दश"
+        },
+        {
+          "key": "C",
+          "text": "पञ्चदश"
+        },
+        {
+          "key": "D",
+          "text": "दश"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "14 = चतुर्दश; 15 = पञ्चदश; 16 = षोडश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4041",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-short-900004",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखकर वाक्य पूरा कीजिए: ____ फलानि पतन्ति (3); ____ चालकौ वाहनं चालयतः (2); ____ बालकाः अहसन् (8); ____ लेखिकाः लिखन्ति (4)",
+      "correct_answer": "त्रीणि; द्वौ; अष्ट; चतस्रः",
+      "explanation": "फलानि (नपुंसक) = त्रीणि; चालकौ (पुल्लिङ्ग) = द्वौ; बालकाः (पुल्लिङ्ग) = अष्ट; लेखिकाः (स्त्रीलिङ्ग) = चतस्रः।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900029",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "8 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अष्ट"
+        },
+        {
+          "key": "B",
+          "text": "सप्त"
+        },
+        {
+          "key": "C",
+          "text": "नव"
+        },
+        {
+          "key": "D",
+          "text": "षट्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "7 = सप्त, 8 = अष्ट, 9 = नव।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-long-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखिए: कक्षायां ____ छात्राः सन्ति (19); ____ अध्यापिके पाठयतः (2); ____ पुस्तकानि मम समीपे सन्ति (14); ____ शृगालाः तत्र निवसन्ति (3); ____ फलम् पतति (1)",
+      "correct_answer": "एकोनविंशतिः; द्वे; चतुर्दश; त्रयः; एकम्",
+      "explanation": "19 = एकोनविंशतिः; 14 = चतुर्दश; स्त्रीलिङ्ग दो = द्वे; पुल्लिङ्ग तीन = त्रयः; नपुंसक एक = एकम्।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900030",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "19 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अष्टादश"
+        },
+        {
+          "key": "B",
+          "text": "विंशतिः"
+        },
+        {
+          "key": "C",
+          "text": "सप्तदश"
+        },
+        {
+          "key": "D",
+          "text": "एकोनविंशतिः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "18 = अष्टादश; 19 = एकोनविंशतिः; 20 = विंशतिः।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900031",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "14 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चतुर्दश"
+        },
+        {
+          "key": "B",
+          "text": "त्रयोदश"
+        },
+        {
+          "key": "C",
+          "text": "पञ्चदश"
+        },
+        {
+          "key": "D",
+          "text": "द्वादश"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "13 = त्रयोदश; 14 = चतुर्दश; 15 = पञ्चदश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900032",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ शृगालाः तत्र निवसन्ति।’ में 3 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तिस्रः"
+        },
+        {
+          "key": "B",
+          "text": "त्रयः"
+        },
+        {
+          "key": "C",
+          "text": "त्रीणि"
+        },
+        {
+          "key": "D",
+          "text": "त्रि"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘शृगालाः’ पुल्लिङ्ग है; तीन का रूप ‘त्रयः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4043",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-short-900005",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखकर वाक्य पूरा कीजिए: ____ मक्षिका अस्ति (1); ____ वृक्षौ स्तः (2); ____ यन्त्राणि सन्ति (3); ____ कोकिलाः कूजन्ति (4); ____ पुष्पं विकसति (1)",
+      "correct_answer": "एका; द्वौ; त्रीणि; चतस्रः; एकम्",
+      "explanation": "स्त्रीलिङ्ग: एका, चतस्रः; पुल्लिङ्ग: द्वौ; नपुंसक: त्रीणि, एकम्।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4058",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-short-900006",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखिए: ____ चटका कूजति (1); ____ बसयाने स्तः (2); ____ जनाः कार्यं कुर्वन्ति (15); ____ वानराः कूर्दन्ति (4); ____ आम्राणि सन्ति (20)",
+      "correct_answer": "एका; द्वे; पञ्चदश; चत्वारः; विंशतिः",
+      "explanation": "एका (स्त्री.), द्वे (स्त्री./नपुं. द्विवचन), पञ्चदश, चत्वारः (पुं.), विंशतिः (20)।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900033",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "20 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दश"
+        },
+        {
+          "key": "B",
+          "text": "त्रिंशत्"
+        },
+        {
+          "key": "C",
+          "text": "अष्टादश"
+        },
+        {
+          "key": "D",
+          "text": "विंशतिः"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "20 = विंशतिः; 30 = त्रिंशत्।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900034",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ वानराः कूर्दन्ति।’ में 4 का संस्कृत शब्द क्या होगा?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चत्वारः"
+        },
+        {
+          "key": "B",
+          "text": "चतस्रः"
+        },
+        {
+          "key": "C",
+          "text": "चत्वारि"
+        },
+        {
+          "key": "D",
+          "text": "चतुर्"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘वानराः’ पुल्लिङ्ग है; चार का रूप ‘चत्वारः’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4074",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-short-900007",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंकों को संस्कृत शब्दों में लिखिए: मम पार्श्वे ____ कलमानि सन्ति (6); ____ चटकाः विहरन्ति (3); ____ करवस्त्रम् अपतत् (1); ____ जनाः चित्राणि पश्यन्ति (17)",
+      "correct_answer": "षट्; तिस्रः; एकम्; सप्तदश",
+      "explanation": "कलम (नपुंसक) = षट्; चटकाः (स्त्रीलिङ्ग) = तिस्रः; करवस्त्रम् (नपुंसक) = एकम्; 17 = सप्तदश।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900035",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "6 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पञ्च"
+        },
+        {
+          "key": "B",
+          "text": "सप्त"
+        },
+        {
+          "key": "C",
+          "text": "अष्ट"
+        },
+        {
+          "key": "D",
+          "text": "षट्"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "5 = पञ्च, 6 = षट्, 7 = सप्त।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-san-ch05-mcq-900036",
+      "grade": 6,
+      "subject": "sanskrit",
+      "chapter_no": 5,
+      "chapter_title": "सङ्ख्यागणना ननु सरला",
+      "sub_topic": "संख्या",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "17 का संस्कृत शब्द क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सप्तदश"
+        },
+        {
+          "key": "B",
+          "text": "षोडश"
+        },
+        {
+          "key": "C",
+          "text": "अष्टादश"
+        },
+        {
+          "key": "D",
+          "text": "पञ्चदश"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "16 = षोडश; 17 = सप्तदश; 18 = अष्टादश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4080",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

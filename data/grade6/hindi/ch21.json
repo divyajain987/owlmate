@@ -5,8 +5,8 @@
     "chapter_no": 21,
     "chapter_title": "वर्णमाला और मात्राएँ",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 9,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,46 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch21-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 21,
+      "chapter_title": "वर्णमाला और मात्राएँ",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अर्पित’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गलत"
+        },
+        {
+          "key": "B",
+          "text": "जल्दी"
+        },
+        {
+          "key": "C",
+          "text": "अपरिचित"
+        },
+        {
+          "key": "D",
+          "text": "भेंट किया हुआ/समर्पित"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अर्पित = समर्पित, भेंट किया हुआ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

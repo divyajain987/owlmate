@@ -5,8 +5,8 @@
     "chapter_no": 3,
     "chapter_title": "Mindful Eating: A Path to a Healthy Body",
     "textbook": "Curiosity, Grade 6 (NCERT)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 135,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,3376 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Oxygen in the body is carried to the tissues by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Haemoglobin"
+        },
+        {
+          "key": "B",
+          "text": "White blood cells"
+        },
+        {
+          "key": "C",
+          "text": "Thyroid gland"
+        },
+        {
+          "key": "D",
+          "text": "Platelets"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Haemoglobin in the red blood cells carries oxygen around the body.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which nutrient is essential for the proper building of muscles?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fats"
+        },
+        {
+          "key": "B",
+          "text": "Proteins"
+        },
+        {
+          "key": "C",
+          "text": "Carbohydrates"
+        },
+        {
+          "key": "D",
+          "text": "Minerals"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Proteins are body-building nutrients; muscles are made mainly of protein.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "A person whose body is lean and thin, with less muscle and sunken eyes, is suffering from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kwashiorkor"
+        },
+        {
+          "key": "B",
+          "text": "Rickets"
+        },
+        {
+          "key": "C",
+          "text": "Beri-beri"
+        },
+        {
+          "key": "D",
+          "text": "Marasmus"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Marasmus is caused by a lack of all nutrients, especially calories, and makes the body thin and wasted.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name a vitamin that is required for the formation of red blood cells.",
+      "correct_answer": "Vitamin B12",
+      "explanation": "Vitamin B12 (with iron and folic acid) is needed to make red blood cells.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the disease that is caused by protein deficiency in children aged 1 to 3 years.",
+      "correct_answer": "Kwashiorkor",
+      "explanation": "Kwashiorkor is the protein-deficiency disease; it causes swollen belly and thin limbs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which mineral is called the beauty mineral?",
+      "correct_answer": "Zinc",
+      "explanation": "Zinc helps keep skin, hair and nails healthy, so it is called the beauty mineral.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Skin, hair and nails are made up mostly of which nutrient?",
+      "correct_answer": "Protein",
+      "explanation": "Proteins form the structure of skin, hair and nails.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two sources of vitamin K.",
+      "correct_answer": "Spinach, broccoli, cabbage, kiwi or blueberries (any two).",
+      "explanation": "Green leafy vegetables and some fruits such as kiwi and blueberries are rich in vitamin K.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two sources of iodine.",
+      "correct_answer": "Iodised salt and seafood.",
+      "explanation": "Iodised salt and seafood are good sources of iodine, which the thyroid gland needs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of simple sugars.",
+      "correct_answer": "Glucose and fructose.",
+      "explanation": "Glucose and fructose are simple sugars found in fruits and honey.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Dilute copper sulphate and dilute sodium hydroxide solution are added to a food sample and a purple colour appears. Name this test and the nutrient it shows.",
+      "correct_answer": "The biuret test; it shows protein is present.",
+      "explanation": "A purple or violet colour after adding these two solutions confirms protein.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A chocolate bar of 100 g has 6 g protein, 30 g fat and 50 g carbohydrates. Taking 4 kcal per gram for protein and carbohydrates and 9 kcal per gram for fat, how much energy does it give?",
+      "correct_answer": "494 kcal",
+      "explanation": "Protein 6 x 4 = 24; fat 30 x 9 = 270; carbohydrates 50 x 4 = 200. Total 24 + 270 + 200 = 494 kcal.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A boy looks pale, tires quickly and is short of breath. (a) Which nutrient is lacking in his diet? (b) What is the disease called? (c) Which foods should he eat?",
+      "correct_answer": "(a) Iron. (b) Anaemia. (c) Green leafy vegetables, red meat, liver, jaggery.",
+      "explanation": "Iron is needed to make haemoglobin; without enough, the blood carries less oxygen and the person feels weak.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Human beings cannot digest cellulose but grazing animals can. Why?",
+      "correct_answer": "Grazing animals have special stomachs (rumen) with microbes that break down cellulose; humans do not.",
+      "explanation": "Cows and goats have bacteria in a chamber of the stomach that digest cellulose.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two differences between first-class proteins and second-class proteins.",
+      "correct_answer": "First class: from animal sources and contain all essential amino acids. Second class: from plant sources and lack one or more essential amino acids.",
+      "explanation": "Eggs, milk and meat give first-class proteins; most pulses and cereals give second-class proteins.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "List four functions of water in our body.",
+      "correct_answer": "Controls body temperature, removes waste as urine and sweat, helps digestion, carries nutrients (medium of transport).",
+      "explanation": "Water takes part in almost every body process; the four above are the main ones.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food tests",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "How would you test if a substance contains protein?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Use iodine solution"
+        },
+        {
+          "key": "B",
+          "text": "Use biuret solution"
+        },
+        {
+          "key": "C",
+          "text": "Use a magnet"
+        },
+        {
+          "key": "D",
+          "text": "Use water"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Biuret solution (copper sulphate with sodium hydroxide) turns purple with protein; iodine tests for starch.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why are fruits and vegetables important in our diet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They give fibre and vitamins"
+        },
+        {
+          "key": "B",
+          "text": "They are a source of metals"
+        },
+        {
+          "key": "C",
+          "text": "They are high in carbohydrates only"
+        },
+        {
+          "key": "D",
+          "text": "They are a source of amino acids"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Fruits and vegetables supply vitamins, minerals and roughage.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "What is the importance of fat in our diet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It provides vitamins and nothing else"
+        },
+        {
+          "key": "B",
+          "text": "It gives energy and helps absorb vitamins"
+        },
+        {
+          "key": "C",
+          "text": "It forms bones and teeth in the body"
+        },
+        {
+          "key": "D",
+          "text": "It improves eyesight and hearing"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Fats are a concentrated source of energy and help the body absorb vitamins A, D, E and K.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why is it important to have a balanced diet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To eat a larger amount of food each day"
+        },
+        {
+          "key": "B",
+          "text": "To get all the necessary nutrients"
+        },
+        {
+          "key": "C",
+          "text": "To lose weight quickly and easily"
+        },
+        {
+          "key": "D",
+          "text": "To make sure meals are always tasty"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A balanced diet has all nutrients in the right amounts for growth and health.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why do we need minerals in our diet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "For giving taste and flavour to food"
+        },
+        {
+          "key": "B",
+          "text": "For sleep and for rest at night"
+        },
+        {
+          "key": "C",
+          "text": "For strong bones, teeth and body functions"
+        },
+        {
+          "key": "D",
+          "text": "For gaining weight and body size"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Minerals such as calcium and iron build bones, teeth and blood and help the body work.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which vitamin is essential for the formation of blood-clotting proteins?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vitamin A"
+        },
+        {
+          "key": "B",
+          "text": "Vitamin C"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin K"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin D"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Vitamin K helps blood to clot after an injury.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which component of food helps in digestion?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Carbohydrates"
+        },
+        {
+          "key": "B",
+          "text": "Fibre"
+        },
+        {
+          "key": "C",
+          "text": "Fats"
+        },
+        {
+          "key": "D",
+          "text": "Proteins"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Fibre (roughage) adds bulk and helps food move through the gut.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which vitamin is responsible for good eyesight?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vitamin A"
+        },
+        {
+          "key": "B",
+          "text": "Vitamin B"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin C"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin D"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Vitamin A keeps eyes healthy; its lack causes night blindness.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why do we need to eat a variety of foods?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To enjoy a lot of different tastes"
+        },
+        {
+          "key": "B",
+          "text": "To get all the nutrients the body needs"
+        },
+        {
+          "key": "C",
+          "text": "To make meals look colourful"
+        },
+        {
+          "key": "D",
+          "text": "To increase the amount of food eaten"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "No single food has all nutrients, so a variety is needed.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Why do athletes need more carbohydrates in their diet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They taste good and are easy to cook"
+        },
+        {
+          "key": "B",
+          "text": "They give quick energy for intense activity"
+        },
+        {
+          "key": "C",
+          "text": "They build muscles and strengthen bones"
+        },
+        {
+          "key": "D",
+          "text": "They make athletes healthier overall"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Carbohydrates are the body's main quick source of energy.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why do different foods provide different amounts of energy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Their water content is always different"
+        },
+        {
+          "key": "B",
+          "text": "They contain different amounts of nutrients"
+        },
+        {
+          "key": "C",
+          "text": "They are different colours and textures"
+        },
+        {
+          "key": "D",
+          "text": "They are cooked in different ways"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The energy in a food depends on how much carbohydrate, fat and protein it has.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Why do doctors recommend milk for growing children?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It has calcium and proteins for growth"
+        },
+        {
+          "key": "B",
+          "text": "It makes children feel full for a long time"
+        },
+        {
+          "key": "C",
+          "text": "It is sweet and tastes very pleasant"
+        },
+        {
+          "key": "D",
+          "text": "It is easy to digest and quick to drink"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calcium builds strong bones and teeth, and protein helps growth.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jul-2024-and-sep-2024-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food from sprouts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Eating sprouted seeds is better than eating non-sprouted ones because:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sprouted seeds taste better"
+        },
+        {
+          "key": "B",
+          "text": "Sprouted seeds are more nutritious"
+        },
+        {
+          "key": "C",
+          "text": "Sprouted seeds are easier to digest"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sprouting raises the vitamin content, makes the seeds easier to digest and improves the taste.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which of these food ingredients comes from a source other than plants and animals?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Honey"
+        },
+        {
+          "key": "B",
+          "text": "Salt"
+        },
+        {
+          "key": "C",
+          "text": "Pepper"
+        },
+        {
+          "key": "D",
+          "text": "Oregano"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Salt is a mineral that comes from sea water or rocks; honey is from bees, pepper and oregano from plants.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of oilseeds.",
+      "correct_answer": "Groundnut and mustard (also sesame, sunflower, soybean).",
+      "explanation": "Oil is pressed out of these seeds.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Cereals such as wheat and rice are rich in which nutrient?",
+      "correct_answer": "Carbohydrates",
+      "explanation": "Cereals are the main source of carbohydrates, which give energy.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A boy has stomach ache and constipation. (a) What kinds of food should he eat? (b) How does fibre keep the digestive system healthy?",
+      "correct_answer": "(a) Whole grains, fruits, vegetables, pulses and salad. (b) Fibre adds bulk to food and helps it move through the gut, so waste leaves easily.",
+      "explanation": "Fibre cannot be digested, so it keeps the food moving and prevents constipation.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food preservation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Biscuits do not rot at room temperature for a long time but bread does. Why?",
+      "correct_answer": "Biscuits are dry and have very little water, so microbes cannot grow; bread has moisture so moulds and bacteria grow on it.",
+      "explanation": "Microbes need water to grow, so dry foods keep longer.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the role of iodine in our body?",
+      "correct_answer": "It is needed by the thyroid gland to make thyroid hormone; lack of iodine causes goitre.",
+      "explanation": "Iodised salt prevents iodine deficiency.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which people need more proteins in their diet and why?",
+      "correct_answer": "Growing children, pregnant and nursing women, people recovering from illness and athletes; they need more protein to grow and repair the body.",
+      "explanation": "Protein builds and repairs body tissues.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Too much fat is bad for the body, but very little fat is not healthy either. Give four functions of fat.",
+      "correct_answer": "Gives energy; keeps the body warm; protects organs; helps absorb vitamins A, D, E and K.",
+      "explanation": "Fat is a stored form of energy and a cushion for organs.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why is a banana recommended as a snack before exercise but not a candy bar?",
+      "correct_answer": "A banana gives steady energy with fibre, vitamins and minerals; a candy bar has sugar that gives a quick high and then a drop, and no other nutrients.",
+      "explanation": "Natural foods release energy more slowly than sugary sweets.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Match each vitamin with its function: B1, B12, K, D.",
+      "options": [
+        {
+          "key": "A",
+          "text": "B1: brain and heart; B12: red blood cells; K: blood clotting; D: calcium absorption"
+        },
+        {
+          "key": "B",
+          "text": "B1: blood clotting; B12: brain and heart; K: calcium absorption; D: red blood cells"
+        },
+        {
+          "key": "C",
+          "text": "B1: red blood cells; B12: brain and heart; K: calcium absorption; D: blood clotting"
+        },
+        {
+          "key": "D",
+          "text": "B1: calcium absorption; B12: blood clotting; K: red blood cells; D: brain and heart"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Vitamin B1 helps brain and heart, B12 helps make red blood cells, K clots blood and D helps absorb calcium.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Match each vitamin with its food source: A, B12, C, D.",
+      "options": [
+        {
+          "key": "A",
+          "text": "A: carrot, papaya; B12: fish, milk, eggs; C: amla, orange; D: egg yolk, fatty fish"
+        },
+        {
+          "key": "B",
+          "text": "A: amla, orange; B12: egg yolk, carrot; C: fish, milk, eggs; D: carrot, papaya"
+        },
+        {
+          "key": "C",
+          "text": "A: fish, milk, eggs; B12: carrot, papaya; C: egg yolk, fatty fish; D: amla, orange"
+        },
+        {
+          "key": "D",
+          "text": "A: egg yolk, fatty fish; B12: amla, orange; C: carrot, papaya; D: fish, milk, eggs"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Carrots and papaya give vitamin A; fish, milk and eggs give B12; citrus fruits give C; egg yolk and fatty fish give D.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Match each mineral with its function: iron, phosphorus, calcium, sodium.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Iron: forms haemoglobin; phosphorus: bones and energy molecules; calcium: teeth and bones; sodium: blood pressure and nerves"
+        },
+        {
+          "key": "B",
+          "text": "Iron: nerve function and blood pressure; phosphorus: forms haemoglobin; calcium: energy molecules and teeth; sodium: strong bones"
+        },
+        {
+          "key": "C",
+          "text": "Iron: strong bones and teeth; phosphorus: nerve function; calcium: forms haemoglobin; sodium: energy molecules in cells"
+        },
+        {
+          "key": "D",
+          "text": "Iron: energy molecules in cells; phosphorus: strong teeth; calcium: nerve function and blood pressure; sodium: forms haemoglobin"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Iron is in haemoglobin, phosphorus is in bones and energy molecules, calcium builds teeth and bones, and sodium keeps nerves and blood pressure in order.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two sources of complex carbohydrates in the diet.",
+      "correct_answer": "Whole grains (wheat, rice) and potatoes (also pulses).",
+      "explanation": "Complex carbohydrates are starches that release energy slowly.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two food items rich in potassium.",
+      "correct_answer": "Banana and coconut water (also potato, spinach).",
+      "explanation": "Potassium helps muscles and nerves work.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two fat-soluble vitamins.",
+      "correct_answer": "Vitamin A and vitamin D (also E and K).",
+      "explanation": "Fat-soluble vitamins dissolve in fat and are stored in the body.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are the building blocks (smaller molecules) of proteins?",
+      "correct_answer": "Amino acids",
+      "explanation": "Proteins are long chains of amino acids.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food tests",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the test for checking the presence of proteins.",
+      "correct_answer": "Biuret test",
+      "explanation": "A purple colour with copper sulphate and sodium hydroxide shows protein.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call the substances in food that are essential for proper growth and functioning of the body?",
+      "correct_answer": "Nutrients",
+      "explanation": "Carbohydrates, proteins, fats, vitamins and minerals are nutrients.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A drop of a dark brown solution is put on a potato and a slice of bread and they turn blue-black. (a) Name the test. (b) Which chemical is used? (c) What colour change is seen? (d) Name two other foods that give the same result.",
+      "correct_answer": "(a) Test for starch. (b) Iodine solution. (c) Brown to blue-black. (d) Rice and wheat flour.",
+      "explanation": "Iodine turns blue-black in the presence of starch.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give one example of a food that contains first-class proteins.",
+      "correct_answer": "Egg (also milk, meat, fish).",
+      "explanation": "First-class proteins come from animal foods and contain all essential amino acids.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give one example of a monosaccharide (simple sugar).",
+      "correct_answer": "Glucose (also fructose).",
+      "explanation": "Monosaccharides are the simplest sugars.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the vitamin present in a lemon and state its function.",
+      "correct_answer": "Vitamin C; it keeps gums healthy, heals wounds and prevents scurvy.",
+      "explanation": "Citrus fruits are rich in vitamin C.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the vitamin present in a carrot and state its function.",
+      "correct_answer": "Vitamin A; it keeps the eyes healthy and helps us see in dim light.",
+      "explanation": "Carrots are rich in carotene which the body turns into vitamin A.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the vitamin present in cod liver oil and state its function.",
+      "correct_answer": "Vitamin D (and vitamin A); vitamin D helps absorb calcium for strong bones.",
+      "explanation": "Cod liver oil is a good source of vitamin D.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the stimulant present in tea.",
+      "correct_answer": "Caffeine",
+      "explanation": "Caffeine is a stimulant found in tea and coffee.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why should we eat raw leafy vegetables in our meal every day?",
+      "correct_answer": "They give iron, vitamins and fibre, which keep eyes, blood and digestion healthy.",
+      "explanation": "Leafy vegetables are rich in iron, vitamin A and fibre.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food tests",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A few drops of iodine fell on a shirt and turned blue-black. What is the likely reason?",
+      "correct_answer": "The shirt had starch (for example starched cloth) on it; iodine turns blue-black with starch.",
+      "explanation": "Iodine is the test for starch.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food preservation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Nuts do not rot at room temperature but dough needs refrigeration. Why?",
+      "correct_answer": "Nuts are dry with little water so microbes cannot grow; dough has water and spoils quickly unless it is kept cold.",
+      "explanation": "Microbes need moisture; cold slows their growth.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900028",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Constipation is common among people in western countries who eat more meat and processed food. What can be the reason?",
+      "correct_answer": "Their food has less roughage (fibre) from vegetables, fruits and whole grains.",
+      "explanation": "Fibre adds bulk and helps the gut move food along.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900029",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Before a marathon, Uma ate a slice of butter toast and Sheel took a spoon of glucose powder. Who did the right thing to get instant energy and why?",
+      "correct_answer": "Sheel; glucose is a simple sugar that is absorbed quickly, while butter toast has fat and starch that digest slowly.",
+      "explanation": "Simple sugars give quick energy.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900030",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "An overworked engineer is advised to eat more carbohydrates and fats for energy. Will this help him? Why?",
+      "correct_answer": "Carbohydrates in moderate amounts will give him energy; too much fat is harmful, so he should have a balanced diet instead.",
+      "explanation": "Carbohydrates are the main energy source; excess fat is stored and harms health.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900031",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Good nutrition leads to good health. Support this statement.",
+      "correct_answer": "Good nutrition gives strong bones and muscles, helps growth and keeps the body fit and free from deficiency diseases.",
+      "explanation": "The body gets what it needs to grow and work well.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900032",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why is it most important for children to eat healthy?",
+      "correct_answer": "Children are growing all the time and need the right nutrients for strong bones, muscles and development.",
+      "explanation": "Without enough nutrients a child will not grow as tall and strong as they could.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900033",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention the factors that decide the nutrition needed by a particular age group.",
+      "correct_answer": "Age, gender, how active the person is, and health or growth stage.",
+      "explanation": "A growing child needs different nutrition from an adult.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A child has difficulty seeing clearly in dim light. Which meal would help the most?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rice and butter"
+        },
+        {
+          "key": "B",
+          "text": "Carrot and mango"
+        },
+        {
+          "key": "C",
+          "text": "Bread and jam"
+        },
+        {
+          "key": "D",
+          "text": "Chips and cola"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Difficulty in dim light is night blindness, caused by lack of vitamin A, which carrots and mangoes provide.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A doctor advises a patient to spend some time in morning sunlight. Which nutrient is most closely related to this advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vitamin A"
+        },
+        {
+          "key": "B",
+          "text": "Vitamin C"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin D"
+        },
+        {
+          "key": "D",
+          "text": "Iron"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sunlight helps the skin make vitamin D.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Which student is most likely to suffer from constipation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "One who drinks enough water and eats fruits"
+        },
+        {
+          "key": "B",
+          "text": "One who eats salads and fruit regularly"
+        },
+        {
+          "key": "C",
+          "text": "One who eats mostly junk food"
+        },
+        {
+          "key": "D",
+          "text": "One who eats a balanced diet"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Junk food has little fibre, so it can cause constipation.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A boy feels weak and has problems with his nervous system. Lack of which vitamin could be the reason?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vitamin B1"
+        },
+        {
+          "key": "B",
+          "text": "Vitamin D"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin E"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin K"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Vitamin B1 helps the nerves and heart; its lack causes beri-beri.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A strict vegetarian who does not consume milk products may be at risk of deficiency of:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vitamin C"
+        },
+        {
+          "key": "B",
+          "text": "Vitamin B12"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin E"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin K"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Vitamin B12 comes mainly from animal foods such as milk, eggs and fish.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Student A eats bread and jam; Student B eats eggs and nuts. Who will feel full for longer and why?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A, because carbohydrates digest slowly"
+        },
+        {
+          "key": "B",
+          "text": "B, because proteins and fats last longer"
+        },
+        {
+          "key": "C",
+          "text": "A, because sugar gives more energy"
+        },
+        {
+          "key": "D",
+          "text": "Both equally, since both are full meals"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Proteins and fats are digested slowly, so they keep us full for longer.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "A biscuit packet shows per 100 g: carbohydrates 72 g, sugar 28 g, fat 18 g, protein 3 g, fibre 1 g. (a) Would this be a healthy everyday snack? (b) Give two reasons. (c) Suggest a healthier alternative.",
+      "correct_answer": "(a) No. (b) It has a lot of sugar and fat and very little fibre or protein. (c) Nuts, fruit or makhana.",
+      "explanation": "A healthy snack has nutrients and fibre, not mainly sugar.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900034",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two ways in which marasmus and kwashiorkor are different.",
+      "correct_answer": "Marasmus: lack of all nutrients (especially energy), seen up to 1 year, the body is very thin. Kwashiorkor: lack of protein, seen at 1 to 3 years, swollen belly and feet.",
+      "explanation": "Both are protein-energy deficiency diseases.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900035",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "A person has a swollen neck. Name the disease, the deficiency and a food source.",
+      "correct_answer": "Goitre; iodine; seafood or iodised salt.",
+      "explanation": "The thyroid gland swells when it lacks iodine.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900036",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Bleeding, swollen gums are a sign of which disease, which vitamin is lacking and which food helps?",
+      "correct_answer": "Scurvy; vitamin C; amla or orange.",
+      "explanation": "Vitamin C keeps the gums healthy.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900037",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Bent legs in a child are a sign of which disease, which vitamin is lacking and which food helps?",
+      "correct_answer": "Rickets; vitamin D (and calcium); milk.",
+      "explanation": "Lack of vitamin D makes bones soft.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900038",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Student A: chips and soft drink. Student B: roti, dal, salad and curd. Student C: rice and pickle. Which student has the most balanced meal, and which is most likely to have nutrient deficiencies?",
+      "correct_answer": "Student B has the most balanced meal. Student A is likely to have deficiencies because chips and soft drink have lots of sugar and fat and no proteins or vitamins.",
+      "explanation": "A balanced meal has carbohydrates, proteins, fibre and vitamins.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900039",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "evaluate",
+      "stem": "A student says: 'Roughage is not a nutrient, so it is useless for our body.' Do you agree? Explain.",
+      "correct_answer": "No. Roughage is not digested, but it adds bulk to food, helps remove waste, prevents constipation and makes us feel full.",
+      "explanation": "Roughage keeps the gut working well.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "All deficiency diseases can be prevented by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cleanliness"
+        },
+        {
+          "key": "B",
+          "text": "Antibiotics"
+        },
+        {
+          "key": "C",
+          "text": "Vaccination"
+        },
+        {
+          "key": "D",
+          "text": "A balanced diet"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Deficiency diseases come from lack of nutrients, so a balanced diet prevents them.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the vitamin which regulates the process of blood clotting.",
+      "correct_answer": "Vitamin K",
+      "explanation": "Vitamin K helps blood to clot.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are the building blocks of proteins?",
+      "correct_answer": "Amino acids",
+      "explanation": "Proteins are chains of amino acids.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the thread-like indigestible part of a plant food called?",
+      "correct_answer": "Fibre (roughage)",
+      "explanation": "It helps the gut to move food along.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "______ is the nutrient that gives insulation to the body and acts as a cushion for the internal organs.",
+      "correct_answer": "Fat",
+      "explanation": "A layer of fat keeps the body warm and protects organs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is it called when the body loses too much fluid?",
+      "correct_answer": "Dehydration",
+      "explanation": "Drinking enough water prevents it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900040",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: We eat the leaves of carrot and spinach.",
+      "correct_answer": "We eat the roots of carrot and the leaves of spinach.",
+      "explanation": "Carrot is a root vegetable.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900041",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: Scurvy is caused due to deficiency of vitamin D.",
+      "correct_answer": "Scurvy is caused by deficiency of vitamin C.",
+      "explanation": "Lack of vitamin D causes rickets.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900042",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How are cereals different from pulses? Give two points. What makes sprouts more nutritious than non-sprouted seeds?",
+      "correct_answer": "Cereals are rich in carbohydrates, pulses are rich in proteins. Sprouting increases vitamins and makes the seed easier to digest.",
+      "explanation": "Sprouting starts chemical changes in the seed.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-long-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give two differences between vitamins and minerals. Name two minerals, the deficiency disease and its symptoms.",
+      "correct_answer": "Vitamins are made by plants and animals; minerals come from soil and water. Iron: anaemia (pale, tired). Calcium: rickets or weak bones.",
+      "explanation": "Both are needed in small amounts.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900028",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which one of these foods does NOT provide dietary fibre?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Whole grains"
+        },
+        {
+          "key": "B",
+          "text": "Whole pulses"
+        },
+        {
+          "key": "C",
+          "text": "Fruits and vegetables"
+        },
+        {
+          "key": "D",
+          "text": "Milk"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Fibre comes only from plant foods.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900029",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which of these sources of protein is different from the others?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Green peas (matar)"
+        },
+        {
+          "key": "B",
+          "text": "Whole gram (chana)"
+        },
+        {
+          "key": "C",
+          "text": "Soya bean chunks"
+        },
+        {
+          "key": "D",
+          "text": "Paneer"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Paneer is an animal source; the others are plant sources.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900030",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Which pair of statements best describes a deficiency disease? (i) caused by germs (ii) caused by lack of nutrients (iii) passed on by contact (iv) prevented by a balanced diet",
+      "options": [
+        {
+          "key": "A",
+          "text": "i and ii"
+        },
+        {
+          "key": "B",
+          "text": "ii and iii"
+        },
+        {
+          "key": "C",
+          "text": "ii and iv"
+        },
+        {
+          "key": "D",
+          "text": "i and iii"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A deficiency disease comes from a lack of nutrients and can be prevented by a balanced diet; it does not spread.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the protein deficiency disease in children that leads to slow physical and mental development.",
+      "correct_answer": "Kwashiorkor",
+      "explanation": "It causes a swollen belly and thin limbs.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Lack of vitamin B1 in the diet leads to which disease?",
+      "correct_answer": "Beri-beri",
+      "explanation": "Beri-beri affects the nerves and the heart.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Which deficiency disease makes bones soft and bent?",
+      "correct_answer": "Rickets",
+      "explanation": "It is caused by a lack of vitamin D.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Eating a large amount of fat-rich junk food regularly could lead to what?",
+      "correct_answer": "Obesity (and heart problems)",
+      "explanation": "Extra fat is stored in the body.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900043",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are amino acids?",
+      "correct_answer": "The small molecules that join together to make proteins.",
+      "explanation": "There are about twenty amino acids.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900044",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "State two functions of proteins in our body.",
+      "correct_answer": "Growth and repair of the body; making muscles, skin, hair and enzymes.",
+      "explanation": "Proteins are body-building nutrients.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900045",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Sahil avoids vegetables but likes biscuits, noodles and white bread. He often has stomachache and constipation. (a) Which foods should he include? (b) How do they solve the problem?",
+      "correct_answer": "(a) Vegetables, fruits and whole grains. (b) They give fibre (roughage), which adds bulk and helps move waste out of the body.",
+      "explanation": "A diet low in fibre causes constipation.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900046",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Sarah the athlete eats lean proteins and carbohydrates, Tarun the desk-bound engineer needs portion control. Why do their diets differ?",
+      "correct_answer": "Their activity levels and needs are different.",
+      "explanation": "Diet depends on how active a person is.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900047",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which nutrients should an older person eat to look after bone health?",
+      "correct_answer": "Calcium, vitamin D and proteins.",
+      "explanation": "Calcium and vitamin D build and keep bones strong.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900048",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "On what factors does the balanced diet of a person depend?",
+      "correct_answer": "Age, gender, how active the person is, health and body needs.",
+      "explanation": "There is no single diet for everyone.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900049",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Reema ate an ice cream with 5 g fat, 34 g carbohydrates and 20 g protein. Taking 9 kcal per gram of fat and 4 kcal per gram of carbohydrates and protein, how many calories did she get?",
+      "correct_answer": "261 kcal",
+      "explanation": "Fat 5 x 9 = 45; carbohydrates 34 x 4 = 136; protein 20 x 4 = 80. Total 261 kcal.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900050",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food tests",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Drops of iodine fell on a teacher's saree and turned blue-black, but there was no change on a student's socks. What can be the reason?",
+      "correct_answer": "The saree had starch (it was starched), which turns blue-black with iodine; the socks did not.",
+      "explanation": "Iodine shows starch.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900051",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "evaluate",
+      "stem": "Nishant makes soup by chopping vegetables, washing them under running water and then boiling them. What mistake does he make for nutritional value?",
+      "correct_answer": "Washing after cutting and boiling for long wash away or destroy vitamins; vegetables should be washed before cutting and cooked briefly.",
+      "explanation": "Vitamins dissolve in water and are damaged by heat.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900052",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food preservation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Cereals and pulses do not rot at room temperature but fruits need refrigeration. Why?",
+      "correct_answer": "Cereals and pulses are dry and have little water, so microbes do not grow; fruits have much water and spoil quickly.",
+      "explanation": "Microbes need water to grow.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food tests",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A solution of ______ and sodium hydroxide is used to detect the presence of proteins.",
+      "correct_answer": "Copper sulphate",
+      "explanation": "This is the biuret test.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A disease characterised by abnormal enlargement of the thyroid gland is called ______.",
+      "correct_answer": "Goitre",
+      "explanation": "It is caused by lack of iodine.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900053",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Jatin made a meal with 15 g fat, 75 g protein and 120 g carbohydrates. Taking 9 kcal per gram of fat and 4 kcal per gram of protein and carbohydrates, how many calories will his brother get?",
+      "correct_answer": "915 kcal",
+      "explanation": "Fat 15 x 9 = 135; protein 75 x 4 = 300; carbohydrates 120 x 4 = 480. Total 915 kcal.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900054",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How does fibre help keep our digestive system healthy? What happens if fibre is missing from our diet?",
+      "correct_answer": "Fibre adds bulk and helps food and waste move through the gut. Without it, a person gets constipation and stomach trouble.",
+      "explanation": "Fibre gives bulk to the stool.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900055",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Balanced diet",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Obesity is a health hazard, not a disease. Mention the causes of obesity and the diseases someone may suffer due to it.",
+      "correct_answer": "Causes: too much fatty and sugary food and too little exercise. Diseases: heart disease, high blood pressure and diabetes.",
+      "explanation": "Extra food energy is stored as fat.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900056",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How are carbohydrates and proteins important for us?",
+      "correct_answer": "Carbohydrates give us energy; proteins help us grow and repair the body.",
+      "explanation": "Carbohydrates are energy foods and proteins are body-building foods.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-long-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food preservation",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "(a) Why are certain foods such as pickles preserved? What causes food to rot? (b) Why does the doctor advise glucose and fruit juices to a person who is ill for a long time?",
+      "correct_answer": "(a) Salt, oil and acid in pickles stop microbes from growing; microbes cause food to rot. (b) Glucose and juices give quick energy and are easy to digest.",
+      "explanation": "Preservatives slow down the growth of microbes.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-long-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the deficiency disease caused by lack of (a) vitamin A, (b) calcium, (c) vitamin B1, and give a symptom of each.",
+      "correct_answer": "(a) Night blindness: poor sight in dim light. (b) Weak bones or rickets: soft, bent bones. (c) Beri-beri: weak muscles and nerve problems.",
+      "explanation": "Each missing nutrient causes its own disease.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-term-sep-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900031",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Assertion: Sunbathing is good for our bones and teeth. Reason: Our body produces vitamin D in the presence of sunlight.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are true and the reason explains the assertion"
+        },
+        {
+          "key": "B",
+          "text": "Both are true but the reason does not explain the assertion"
+        },
+        {
+          "key": "C",
+          "text": "Assertion is true, reason is false"
+        },
+        {
+          "key": "D",
+          "text": "Assertion is false, reason is true"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Vitamin D helps the body absorb calcium for bones and teeth, and the skin makes it in sunlight.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-mcq-900032",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Match the food with its main nutrient: papaya, meat, milk, groundnut.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Papaya: vitamin C; meat: protein; milk: calcium; groundnut: fat"
+        },
+        {
+          "key": "B",
+          "text": "Papaya: fat; meat: vitamin C; milk: protein; groundnut: calcium"
+        },
+        {
+          "key": "C",
+          "text": "Papaya: protein; meat: calcium; milk: fat; groundnut: vitamin C"
+        },
+        {
+          "key": "D",
+          "text": "Papaya: calcium; meat: fat; milk: vitamin C; groundnut: protein"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Papaya has vitamin C, meat protein, milk calcium, and groundnut fat.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Deficiency of vitamin D leads to ______.",
+      "correct_answer": "Rickets",
+      "explanation": "Rickets makes bones soft and bent.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900057",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: Fats provide us with instant energy.",
+      "correct_answer": "Carbohydrates provide instant energy; fats give lasting, stored energy.",
+      "explanation": "Simple sugars are the quickest source of energy.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900058",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two sources of vitamin C.",
+      "correct_answer": "Orange and amla (also lemon, guava).",
+      "explanation": "Citrus fruits are rich in vitamin C.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900059",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food preservation",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two traditional methods of cooking.",
+      "correct_answer": "Boiling and steaming (also roasting, frying).",
+      "explanation": "These are methods used in homes.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900060",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of simple carbohydrates.",
+      "correct_answer": "Glucose and fructose (also sucrose).",
+      "explanation": "Simple sugars give quick energy.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900061",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Roughage",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Tisha thinks roughage gives zero nutrients so it is not important in a healthy diet. Is she right? Give a reason.",
+      "correct_answer": "No. Roughage gives no nutrients but it helps digestion and prevents constipation.",
+      "explanation": "Fibre keeps the gut healthy.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900062",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food preservation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Cooking vegetables for a short time in a small amount of water helps in keeping more vitamins. Is this a right method of cooking? Why?",
+      "correct_answer": "Yes. Vitamins dissolve in water and are destroyed by heat, so less water and less time keep more of them.",
+      "explanation": "Overcooking loses vitamins.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-long-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Riva eats a lot of seafood, is tall with strong bones, but her vision is poor in the evening. Rahul lives in a hilly region, eats junk food and has a swollen neck. (a) Which nutrient is Riva lacking and what disease is it? (b) What is Rahul's swollen neck called and which nutrient is lacking?",
+      "correct_answer": "(a) Vitamin A; the disease is night blindness. (b) Goitre; lack of iodine.",
+      "explanation": "Seafood is rich in iodine, so a coastal diet protects against goitre.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-long-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Anil mostly eats rice and potatoes. After some months his belly is swollen, his hair is reddish and his legs are thin. (a) What disease might he have and why? (b) Suggest two low-cost foods to improve his health. (c) What long-term effect will it have on his growth?",
+      "correct_answer": "(a) Kwashiorkor, due to lack of protein. (b) Pulses (dal) and eggs or milk. (c) Slow physical and mental growth that may not recover fully.",
+      "explanation": "Rice and potatoes give carbohydrates but little protein.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-fill-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Food sources",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Eggs are rich in the nutrients ______ and ______.",
+      "correct_answer": "Protein and calcium (also fat and vitamins)",
+      "explanation": "Eggs are a good body-building food.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900063",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Shalini made a meal with 25 g fat, 10 g protein and 65 g carbohydrates. Taking 9 kcal per gram of fat and 4 kcal per gram of protein and carbohydrates, how much energy does it give?",
+      "correct_answer": "525 kcal",
+      "explanation": "Fat 25 x 9 = 225; protein 10 x 4 = 40; carbohydrates 65 x 4 = 260. Total 525 kcal.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-long-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Deficiency diseases",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Rita's blood report shows haemoglobin 8 g/dl; the normal level is 12.5 to 15.5 g/dl. (a) What is she suffering from? (b) What is the function of haemoglobin? (c) Name two foods she should eat.",
+      "correct_answer": "(a) Anaemia. (b) It carries oxygen in the blood. (c) Spinach and beetroot (or jaggery, dates).",
+      "explanation": "Iron-rich foods help make haemoglobin.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900064",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Person A works at a computer and person B is chopping wood. Who needs more carbohydrate-rich food and why?",
+      "correct_answer": "B, because he does heavy physical work and needs more energy; carbohydrates give energy.",
+      "explanation": "The more active a person is, the more energy they need.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch03-short-900065",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 3,
+      "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+      "sub_topic": "Nutrients",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention two functions of proteins in our body, and name two sea creatures used as food by humans that are rich in proteins.",
+      "correct_answer": "Proteins help the body grow and repair tissue. Fish and prawns (also crabs) are rich in proteins.",
+      "explanation": "Proteins are body-building nutrients.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

@@ -5,8 +5,8 @@
     "chapter_no": 13,
     "chapter_title": "The Value of Work",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-27",
+    "total_questions": 21,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -538,6 +538,116 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch13-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Types of work",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are non-economic activities? Give two examples.",
+      "correct_answer": "Activities done for love, duty or service, not to earn money, such as cooking for the family or helping a neighbour.",
+      "explanation": "They do not bring income but are valuable.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch13-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Types of work",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Ravi's father runs a grocery shop, his mother is a teacher and his uncle is a doctor. Classify each as business, employment or profession.",
+      "correct_answer": "Father: business; mother: employment; uncle: profession.",
+      "explanation": "Business is run for profit; employment is working for a salary; a profession needs special training.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch13-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Types of work",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Compare business, employment and profession on the basis of risk, qualification and income.",
+      "correct_answer": "Business: high risk, no fixed qualification, income depends on profit. Employment: low risk, some qualification, fixed salary. Profession: moderate risk, special training, income from fees.",
+      "explanation": "Each differs in risk, training and pay.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch13-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Dignity of labour",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why does every type of work have equal importance in society?",
+      "correct_answer": "Society needs all kinds of work to run; every worker helps others, and each job deserves respect.",
+      "explanation": "The dignity of labour means no job is small.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch13-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 13,
+      "chapter_title": "The Value of Work",
+      "sub_topic": "Dignity of labour",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "There is great value attached to people engaged in community services. Discuss the statement giving reasons.",
+      "correct_answer": "Community service workers help others without profit, such as teachers, nurses and volunteers; they build trust and help society run, so their work is respected.",
+      "explanation": "Service strengthens the community.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

@@ -5,8 +5,8 @@
     "chapter_no": 2,
     "chapter_title": "Diversity in the Living World",
     "textbook": "Curiosity, Grade 6 Science (NCERT)",
-    "total_questions": 23,
-    "last_updated": "2026-12-27",
+    "total_questions": 158,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -775,6 +775,3158 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food chains",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Which of these organisms are decomposers: mushroom, earthworm, vulture, bear, bacteria, roundworm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mushroom, earthworm, roundworm"
+        },
+        {
+          "key": "B",
+          "text": "Earthworm, vulture, bacteria"
+        },
+        {
+          "key": "C",
+          "text": "Mushroom, earthworm, bacteria"
+        },
+        {
+          "key": "D",
+          "text": "Vulture, bear, roundworm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Mushrooms and bacteria break down dead matter, and earthworms help it rot; vultures and bears are not decomposers.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of parasites.",
+      "correct_answer": "Leech and tapeworm (also lice, tick).",
+      "explanation": "A parasite lives on or inside a host and takes food from it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of omnivores.",
+      "correct_answer": "Humans and crows (also bears, dogs).",
+      "explanation": "Omnivores eat both plants and animals.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of milch animals.",
+      "correct_answer": "Cow and buffalo (also goat).",
+      "explanation": "Milch animals are kept for their milk.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food chains",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the organisms that feed on dead and decaying organic matter.",
+      "correct_answer": "Decomposers",
+      "explanation": "Decomposers break dead matter down into simple substances.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the organisms that live inside the body of a host and take their food from it.",
+      "correct_answer": "Parasites",
+      "explanation": "Tapeworms live in the gut of a host and take nutrients from it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food chains",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "A set of interconnected food chains is called a ______.",
+      "correct_answer": "Food web",
+      "explanation": "Most animals eat more than one kind of food, so chains join together to form a web.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do plants store food in various parts of their body?",
+      "correct_answer": "They store the extra food in roots, stems, fruits or seeds so they can use it later when they need it.",
+      "explanation": "Stored food helps the plant through times when it cannot make enough.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "A leech is a parasite and not a carnivore. Why?",
+      "correct_answer": "A leech lives on a host and sucks its blood without killing it; a carnivore kills and eats its prey.",
+      "explanation": "A parasite depends on a living host for its food.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food chains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "In the food chain Grass, Grasshopper, Mouse, Owl, name the secondary consumer.",
+      "correct_answer": "Mouse",
+      "explanation": "Grasshopper is the primary consumer; the mouse eats it, so the mouse is the secondary consumer.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food chains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Can a food chain start with a grasshopper? Give a reason.",
+      "correct_answer": "No. A food chain starts with a producer (a green plant), which makes food using sunlight.",
+      "explanation": "Energy first enters a chain through plants.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name a carnivore in the chain Grass, Grasshopper, Mouse, Owl and give one special feature for its food habit.",
+      "correct_answer": "Owl; it has a sharp curved beak, strong claws and good eyesight to catch prey.",
+      "explanation": "Owls hunt at night and have features for seizing and tearing prey.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are the different factors that give India a variety of food habits?",
+      "correct_answer": "Climate, soil and the crops grown, geography, culture, religion and festivals.",
+      "explanation": "These factors decide what foods are grown and eaten in each region.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-apr-2024-and-jun-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give one example of a plant whose stem is edible.",
+      "correct_answer": "Sugarcane (also potato, ginger).",
+      "explanation": "Some plants store food in the stem and we eat it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give one example of a ruminant.",
+      "correct_answer": "Cow (also goat, buffalo, sheep).",
+      "explanation": "Ruminants chew the cud and have a special stomach to digest cellulose.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name a plant whose leaf and seeds are both eaten.",
+      "correct_answer": "Coriander (also mustard, fenugreek).",
+      "explanation": "Different parts of the same plant can be eaten.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Decomposers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are bacteria and fungi important in our environment?",
+      "correct_answer": "They are decomposers; they break down dead plants and animals and return nutrients to the soil.",
+      "explanation": "Without decomposers dead matter would pile up.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are fruits attractive and colourful?",
+      "correct_answer": "To attract animals and birds, which eat them and spread the seeds.",
+      "explanation": "Seed dispersal helps the plant spread to new places.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "In what way is a carnivore different from a parasite?",
+      "correct_answer": "A carnivore kills and eats its prey; a parasite lives on or in a living host and takes food from it without usually killing it.",
+      "explanation": "A parasite depends on its host for a long time.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food chains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "In the food chain Grass, Insect, Frog, Snake, Peacock: (a) What will happen if the frog disappears? (b) Can the chain start with humans? Justify.",
+      "correct_answer": "(a) Insects will increase and snakes will decrease because they lose food. (b) No; a chain starts with a producer (a plant), and humans are consumers.",
+      "explanation": "The chain depends on every link.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Decomposers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do earthworms help us as recyclers?",
+      "correct_answer": "They eat dead leaves and soil, break them into humus and loosen the soil, making it fertile.",
+      "explanation": "Earthworm castings return nutrients to the soil.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-1-jun-2022-and-nutrition-and-light-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Canines and incisors are well developed in ______ animals.",
+      "correct_answer": "Carnivorous (carnivores)",
+      "explanation": "Sharp teeth help them tear flesh.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Classification",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Pick the odd one out and give a reason: amoeba, paramecium, bacteria, earthworm.",
+      "correct_answer": "Earthworm; the others are single-celled organisms.",
+      "explanation": "An earthworm is made of many cells.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Pick the odd one out and give a reason: elephant, deer, giraffe, cheetah.",
+      "correct_answer": "Cheetah; it is a carnivore while the others are herbivores.",
+      "explanation": "The cheetah eats flesh.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of saprophytes.",
+      "correct_answer": "Mushroom and bread mould (also yeast).",
+      "explanation": "Saprophytes feed on dead and decaying matter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of cold-blooded animals.",
+      "correct_answer": "Fish and frog (also snake, lizard).",
+      "explanation": "Their body temperature changes with the surroundings.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food chains",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call the transfer of energy in the form of food from one organism to another?",
+      "correct_answer": "Food chain",
+      "explanation": "Each link feeds the next.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: Crows and vultures are omnivore birds.",
+      "correct_answer": "Crows are omnivores; vultures are scavengers (they eat dead animals).",
+      "explanation": "Vultures feed on dead animals.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What part of the plant is turmeric?",
+      "correct_answer": "Stem (rhizome, an underground stem)",
+      "explanation": "Turmeric is an underground stem.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Decomposers",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are living things that get nutrients from dead and decaying matter called?",
+      "correct_answer": "Saprotrophs (decomposers)",
+      "explanation": "Fungi and bacteria feed on dead matter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitats",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The area where a particular organism lives is called its ______.",
+      "correct_answer": "Habitat",
+      "explanation": "A fish's habitat is water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of herbivores.",
+      "correct_answer": "Cow and deer (also goat, elephant).",
+      "explanation": "Herbivores eat plants only.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is it called when animals travel away from adverse weather in their habitat and return when conditions are good?",
+      "correct_answer": "Migration",
+      "explanation": "Many birds migrate in winter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Plants",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: The part of the plant eaten in drumsticks is its stem.",
+      "correct_answer": "The part eaten is the fruit (pod).",
+      "explanation": "The drumstick pod is the fruit of the tree.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Omnivores can survive well in many environments. Why?",
+      "correct_answer": "They can eat both plants and animals, so they can find food in many places.",
+      "explanation": "They are not dependent on one kind of food.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biodiversity",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give an example of a living (biotic) component and a non-living (abiotic) component of an ecosystem.",
+      "correct_answer": "Biotic: plants or animals. Abiotic: soil, water or sunlight.",
+      "explanation": "An ecosystem has both.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900027",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biodiversity",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "How does temperature affect which organisms can live in an ecosystem?",
+      "correct_answer": "Each organism can survive only in a range of temperatures, so it can live only where the temperature suits it.",
+      "explanation": "Polar bears cannot live in deserts.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900028",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Decomposers",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the job of microorganisms in an ecosystem?",
+      "correct_answer": "They decompose dead plants and animals and return nutrients to the soil.",
+      "explanation": "Decomposers recycle matter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900029",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Conservation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "Think of ways in which people upset the balance between living and non-living parts of nature.",
+      "correct_answer": "Cutting forests, polluting air and water, and over-hunting.",
+      "explanation": "These actions harm habitats.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food habits",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call organisms that cannot prepare their own food?",
+      "correct_answer": "Heterotrophs",
+      "explanation": "Animals depend on plants or other animals for food.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-sep-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Decomposers",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Living things that feed on dead and decayed matter are called ______.",
+      "correct_answer": "Decomposers",
+      "explanation": "Fungi and bacteria are decomposers.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900030",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Food",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do honey bees make honey?",
+      "correct_answer": "Bees collect nectar from flowers and store it in their honey sacs, where it mixes with enzymes. They put it in the honeycomb and fan it with their wings so that the water evaporates and it thickens into honey.",
+      "explanation": "Honey is made from flower nectar.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-first-semester-sep-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Most cactus plants have no leaves. Why?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The leaves dry up in the heat and fall off"
+        },
+        {
+          "key": "B",
+          "text": "The cactus does not need any food"
+        },
+        {
+          "key": "C",
+          "text": "Water loss through leaves is reduced"
+        },
+        {
+          "key": "D",
+          "text": "It looks better without any leaves"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Without broad leaves a cactus loses less water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which features are typical of desert plants? (i) lose a lot of water (ii) leaves always broad and flat (iii) lose very little water (iv) roots grow very deep",
+      "options": [
+        {
+          "key": "A",
+          "text": "i and ii"
+        },
+        {
+          "key": "B",
+          "text": "ii and iv"
+        },
+        {
+          "key": "C",
+          "text": "ii and iii"
+        },
+        {
+          "key": "D",
+          "text": "iii and iv"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Desert plants save water and have deep roots to reach it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "In a desert you would expect to pass:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Small amount of concentrated urine"
+        },
+        {
+          "key": "B",
+          "text": "Large amount of dilute urine"
+        },
+        {
+          "key": "C",
+          "text": "Small amount of dilute urine"
+        },
+        {
+          "key": "D",
+          "text": "Large amount of concentrated urine"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The body saves water by passing less, more concentrated urine.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900031",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "Why does the soil in a cactus pot dry out slower than in a spider plant pot? Use transpiration.",
+      "correct_answer": "A cactus has few or no leaves, spines and a waxy stem, so it loses very little water by transpiration; a spider plant has many leaves and loses more water.",
+      "explanation": "Transpiration is loss of water through leaves.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900032",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name an adaptation in camels that keeps their bodies away from the heat of the sand.",
+      "correct_answer": "Long legs.",
+      "explanation": "Long legs lift the body above the hot ground.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900033",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name an adaptation in Arctic foxes that helps keep their bodies warm at night.",
+      "correct_answer": "A thick fur coat (and small ears).",
+      "explanation": "Fur traps body heat.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900034",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name an adaptation in yaks that helps them take in the maximum oxygen at high altitude.",
+      "correct_answer": "Large lungs and more red blood cells.",
+      "explanation": "The air is thin on mountains.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900035",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are desert snakes nocturnal?",
+      "correct_answer": "The desert is very hot by day, so they hide and come out in the cool night.",
+      "explanation": "Nocturnal animals are active at night.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900036",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Flora in the tundra grows in clumps. Why?",
+      "correct_answer": "Growing close together protects the plants from the cold winds.",
+      "explanation": "Clumps shelter each other.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900037",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biodiversity",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "What would be the consequences if the Bengal tiger became completely extinct?",
+      "correct_answer": "The food chain would be upset: the animals tigers eat would increase in number and overgraze, harming the forest.",
+      "explanation": "Every species has a role in the food chain.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900038",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biodiversity",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How does pollination help biodiversity? Give two points.",
+      "correct_answer": "It lets plants make seeds and fruits so they can spread; it also gives food (nectar) to pollinators, which keeps many species alive.",
+      "explanation": "Pollinators and plants depend on each other.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900039",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write the adaptation in hydrophytes due to which (a) submerged leaves can bend in the flowing water, (b) leaves can float on the surface.",
+      "correct_answer": "(a) The leaves are thin and long and flexible. (b) The leaves and stems have air spaces that make them light.",
+      "explanation": "Water plants have air-filled tissue.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-3-and-4-2021-to-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900040",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A cactus has a succulent green stem and spiny leaves. Justify.",
+      "correct_answer": "The thick stem stores water and does photosynthesis, and spines cut the loss of water.",
+      "explanation": "This is an adaptation to a dry place.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900041",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Epiphytes have special aerial roots. Justify.",
+      "correct_answer": "They take moisture from the humid air, so they can grow on other plants without harming them.",
+      "explanation": "Aerial roots absorb water from the air.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-4-nov-2022-and-amns-cyclic-4-dec-2023-and-dec-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A snail is placed on a very dry, rough surface and moves extremely slowly. What is the most likely reason?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It gets injured by the sharp, dry ground"
+        },
+        {
+          "key": "B",
+          "text": "It needs more mucus to reduce friction"
+        },
+        {
+          "key": "C",
+          "text": "Its tentacles stop working in the heat"
+        },
+        {
+          "key": "D",
+          "text": "It loses its sense of direction"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A snail moves on a trail of mucus; a rough, dry surface needs more mucus.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900012",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are the very small bristle-like structures in each segment of an earthworm called?",
+      "correct_answer": "Setae",
+      "explanation": "Setae help the earthworm grip the soil.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900013",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the organ of locomotion in a snail?",
+      "correct_answer": "A muscular foot",
+      "explanation": "The foot glides on mucus.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900042",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Which two kinds of muscles does an earthworm use to move? Which makes its body short and thick?",
+      "correct_answer": "Circular and longitudinal muscles. When the longitudinal muscles contract, the body becomes short and thick.",
+      "explanation": "The two sets of muscles work in turn.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900043",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "Explain the triangular (tripod) walking pattern in a cockroach.",
+      "correct_answer": "A cockroach moves three legs at a time (front and hind leg of one side with the middle leg of the other side) while the other three stay on the ground, so it is always stable.",
+      "explanation": "Six legs let it make two triangles.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-5-jan-2024-jan-2025-jan-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900014",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Desert plants have spines to reduce loss of water by the process called ______.",
+      "correct_answer": "Transpiration",
+      "explanation": "Spines have little surface for water loss.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900015",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "The trees whose leaves change colour in autumn, fall off in winter and grow back in spring are called ______ trees.",
+      "correct_answer": "Deciduous",
+      "explanation": "They shed leaves to save water in winter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900016",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Aquatic animals have a body shape called ______.",
+      "correct_answer": "Streamlined",
+      "explanation": "A streamlined shape lets them move easily in water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-tf-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: The taiga biome is also called the boreal forest.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The taiga is a cold coniferous forest, also known as the boreal forest.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-tf-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "True or False: Temperate forests experience the same climate throughout the year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Temperate forests have four distinct seasons.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900001",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do desert animals adapt to survive extreme heat?",
+      "correct_answer": "Camels have padded feet for sand, a hump that stores fat, thick fur on the back and long legs to keep the body off the hot sand; many animals come out at night and need little water.",
+      "explanation": "Desert animals save water and avoid heat.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900002",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "A submerged aquatic plant has finger-like leaves. (a) Why is the shape of its leaves finger-like? (b) How does it breathe underwater?",
+      "correct_answer": "(a) Thin narrow leaves bend with the flowing water and do not tear. (b) It takes in dissolved carbon dioxide and releases oxygen through its leaf surface.",
+      "explanation": "Water plants use the gases dissolved in water.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "Winter temperatures can fall to -51 degrees C, the warmest month averages 0 to 10 degrees C, and the soil is mostly frozen. Which biome is this?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Taiga forest"
+        },
+        {
+          "key": "B",
+          "text": "Tundra"
+        },
+        {
+          "key": "C",
+          "text": "Temperate forest"
+        },
+        {
+          "key": "D",
+          "text": "Grassland"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The tundra is the coldest biome with frozen soil for most of the year.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Match: large herds of grazing mammals, canopies of trees, -51 degrees C winters, succulent plants with grassland, tropical rainforest, tundra and desert.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Grazing herds: grassland; tree canopies: tropical rainforest; -51 degrees: tundra; succulent plants: desert"
+        },
+        {
+          "key": "B",
+          "text": "Grazing herds: tundra; tree canopies: desert; -51 degrees: grassland; succulent plants: rainforest"
+        },
+        {
+          "key": "C",
+          "text": "Grazing herds: desert; tree canopies: tundra; -51 degrees: rainforest; succulent plants: grassland"
+        },
+        {
+          "key": "D",
+          "text": "Grazing herds: rainforest; tree canopies: grassland; -51 degrees: desert; succulent plants: tundra"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Grasslands support grazers, rainforests have tall tree canopies, the tundra is freezing and deserts have succulents.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900017",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What do we call a long winter sleep of animals?",
+      "correct_answer": "Hibernation",
+      "explanation": "Bears hibernate in winter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900044",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of plants found in the taiga biome.",
+      "correct_answer": "Pine and fir (also spruce).",
+      "explanation": "The taiga has cone-bearing evergreen trees.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900003",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between a deciduous forest and a tropical rainforest on the basis of the trees found there (3 points).",
+      "correct_answer": "Deciduous forest trees shed their leaves in the dry or winter season, are less dense and have fewer layers. Rainforest trees are evergreen, very tall and dense with a thick canopy, and grow in the wet tropics.",
+      "explanation": "Rainforests are always green.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900004",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What kind of trees are found in the taiga forest? Describe their adaptations.",
+      "correct_answer": "Coniferous trees such as pine and fir. They are cone-shaped so snow slides off, have needle-like leaves that lose little water and have thick bark to protect against cold.",
+      "explanation": "They are suited to a cold climate.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900005",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Two foxes are very different: an Arctic fox and a fennec (desert) fox. Distinguish them by adaptive features with a reason for each.",
+      "correct_answer": "The Arctic fox has thick white fur to keep warm and hide in snow and small ears to lose less heat. The fennec fox has thin sandy fur to reflect heat and hide in sand and large ears to lose heat.",
+      "explanation": "Features match the climate.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "worksheet-jan-2025-and-cyclic-5-6-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900045",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitats",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two creatures found in a fresh water habitat.",
+      "correct_answer": "Fish and frog (also crab, duck).",
+      "explanation": "Rivers and ponds have fresh water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900046",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two animals that have an exoskeleton.",
+      "correct_answer": "Cockroach and crab (also prawn, beetle).",
+      "explanation": "An exoskeleton is a hard outer covering.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900018",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitats",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Plants living in water are called ______.",
+      "correct_answer": "Aquatic plants (hydrophytes)",
+      "explanation": "They are adapted to water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900019",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the permanently frozen sub-layer of soil called?",
+      "correct_answer": "Permafrost",
+      "explanation": "Permafrost is found in the tundra.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900020",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the body shape of fish or birds that helps them reduce resistance while moving.",
+      "correct_answer": "Streamlined",
+      "explanation": "A streamlined body cuts through water or air.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900047",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "An owl is shown. Name its habitat and say whether it is nocturnal or diurnal, with a reason.",
+      "correct_answer": "It lives in forests and trees. It is nocturnal: it has large eyes and good hearing to hunt at night.",
+      "explanation": "Nocturnal animals are active at night.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900048",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name two characteristics of coniferous (taiga) trees and give a scientific explanation.",
+      "correct_answer": "They are cone-shaped, which lets snow slide off; they have needle-like leaves, which lose little water.",
+      "explanation": "These help in cold, snowy places.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900049",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Animals in grasslands are the fastest runners. Why?",
+      "correct_answer": "Grasslands are open with few places to hide, so animals must run fast to escape from predators or catch prey.",
+      "explanation": "Speed helps survival.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900006",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention two features of the leaves of fixed aquatic plants. Describe how an earthworm moves.",
+      "correct_answer": "Floating leaves are broad and flat with a waxy upper surface and stomata on top; submerged leaves are thin, narrow and ribbon-like. An earthworm moves by contracting its circular muscles (long and thin) and longitudinal muscles (short and thick) in turn, gripping the soil with setae.",
+      "explanation": "Plants and animals are suited to their surroundings.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900007",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "An animal has reduced nostrils, excretes very little water, is nocturnal and burrows. Identify the habitat, describe its conditions, and explain why the plants there grow far apart whereas tundra plants grow in clusters.",
+      "correct_answer": "It lives in a desert (like a desert rat). The desert is very hot by day, cold at night and has very little rain. Plants grow far apart so each has enough water from a wide area; tundra plants grow close to protect each other from the cold wind.",
+      "explanation": "Each biome shapes how plants grow.",
+      "marks": 5,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2026",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900021",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the substance present in the exoskeleton of an insect.",
+      "correct_answer": "Chitin",
+      "explanation": "Chitin is a hard tough material.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900022",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the scientific name for the knee cap?",
+      "correct_answer": "Patella",
+      "explanation": "The patella protects the knee.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900050",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe how an earthworm moves on the ground.",
+      "correct_answer": "It lengthens its body by contracting its circular muscles and shortens it by contracting its longitudinal muscles, gripping the soil with its setae.",
+      "explanation": "The two muscle sets work in turn.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900051",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "In the polar circles the night lasts more than 24 hours. What effect does it have on the adaptations of the organisms living there?",
+      "correct_answer": "Animals have thick fur, stored fat and a low need for food; many hibernate or migrate, and plants make food in the short summer.",
+      "explanation": "They adapt to long darkness and cold.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exam-mar-2021",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900052",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the lower jaw called and what is the longest and strongest bone in our body?",
+      "correct_answer": "The lower jaw is the mandible; the longest and strongest bone is the thigh bone (femur).",
+      "explanation": "These are parts of the skeleton.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900053",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the wrong sentence and correct it: Epiphytes are found in deserts.",
+      "correct_answer": "Epiphytes are found in tropical rainforests, where the air is humid.",
+      "explanation": "Epiphytes absorb moisture from the air.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900054",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of grazing mammals found in the grassland biome, and two plants having a tap root.",
+      "correct_answer": "Zebra and antelope (also deer). Mango and carrot (also mustard).",
+      "explanation": "Grassland animals eat grass.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900055",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify the joints that give a ball-and-socket movement and a hinge movement and say what movements they allow.",
+      "correct_answer": "A ball-and-socket joint (shoulder, hip) lets the limb move in all directions; a hinge joint (elbow, knee) lets it move back and forth in one plane.",
+      "explanation": "Different joints give different movements.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900056",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between the movement of a snake and the movement of an earthworm. How are voluntary and involuntary muscles different?",
+      "correct_answer": "A snake moves by curving its body in loops using ribs and muscles; an earthworm moves by contracting circular and longitudinal muscles and gripping with setae. Voluntary muscles are under our control (arm); involuntary muscles work on their own (heart).",
+      "explanation": "Muscles pull on bones or the body wall to cause movement.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900057",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a deciduous forest? Why do trees in deciduous forests shed their leaves in winter?",
+      "correct_answer": "A forest whose trees shed their leaves in a season. In winter water is scarce, so shedding leaves reduces the loss of water.",
+      "explanation": "Leaves lose water by transpiration.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What helps a fish move in water? Mention two adaptations. What functions do its different fins perform?",
+      "correct_answer": "The fins and a streamlined body help it. Adaptations: gills for breathing and a streamlined shape. The tail fin pushes it forward, the pectoral fins turn and balance it, and the dorsal fin keeps it upright.",
+      "explanation": "Fish are adapted for water.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Compare the tropical rainforest and desert biomes in terms of climate and rainfall, animals found, and adaptations of plants.",
+      "correct_answer": "Rainforest: hot, very wet, all year; animals such as monkeys and frogs; tall trees with broad leaves. Desert: very hot by day, cold at night, very little rain; animals such as camels and snakes; plants such as cactus with spines and thick stems that store water.",
+      "explanation": "Adaptations match the climate.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-final-exam-mar-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900058",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitats",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of submerged hydrophytes.",
+      "correct_answer": "Hydrilla and Vallisneria.",
+      "explanation": "They live completely under water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900059",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of nocturnal xerocoles (desert animals active at night).",
+      "correct_answer": "Kangaroo rat and fennec fox (also desert snakes).",
+      "explanation": "They avoid the heat of the day.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900060",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of the flora of the tundra region.",
+      "correct_answer": "Mosses and lichens (also dwarf shrubs).",
+      "explanation": "Tundra plants stay small and close to the ground.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900061",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Pick the odd one out and give a reason: radius, ulna, tibia, humerus.",
+      "correct_answer": "Tibia; the others are bones of the arm.",
+      "explanation": "The tibia is in the leg.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900062",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "Pick the odd one out and give a reason: ilium, stapes, malleus, incus.",
+      "correct_answer": "Ilium; it is a hip bone, while the others are tiny bones of the ear.",
+      "explanation": "The ear bones are the smallest in the body.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900023",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the type of skeletal tissue that forms the pinna (outer ear).",
+      "correct_answer": "Cartilage",
+      "explanation": "Cartilage is soft and flexible.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900063",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe how a snail moves on the ground.",
+      "correct_answer": "A snail glides on its muscular foot over a layer of mucus it makes, which helps it slide and sticks it to the surface.",
+      "explanation": "The mucus reduces friction.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900064",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe the regions of the vertebral column in the human body and its functions.",
+      "correct_answer": "The regions are cervical (neck), thoracic (chest), lumbar (lower back), sacral and coccygeal. It protects the spinal cord, supports the body and lets us bend.",
+      "explanation": "The backbone has 33 small bones.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900065",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe the types of ribs that make up the human rib cage and the functions of the rib cage.",
+      "correct_answer": "True ribs (joined to the breastbone), false ribs (joined by cartilage) and floating ribs (not joined in front). The rib cage protects the heart and lungs and helps in breathing.",
+      "explanation": "Twelve pairs of ribs form the cage.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900066",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Leaves of conifers in the taiga are dark green. Justify.",
+      "correct_answer": "Dark colour absorbs more of the weak sunlight so that the trees can make more food.",
+      "explanation": "Dark surfaces absorb more light.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900067",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Arctic fox has a long bushy tail. Comment.",
+      "correct_answer": "The tail works like a blanket that it wraps around its body to keep warm when it sleeps.",
+      "explanation": "The tail reduces heat loss.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900068",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the soil quality in tropical rainforests?",
+      "correct_answer": "The soil is generally poor in nutrients: the heavy rain washes the nutrients out, and plants take up what organic matter releases very quickly.",
+      "explanation": "Rain washes nutrients away.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900069",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do the plants in a tropical rainforest have smooth bark and smooth leaves?",
+      "correct_answer": "So the heavy rainwater runs off quickly and does not collect to cause rotting.",
+      "explanation": "Rain runs off smooth surfaces.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900070",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Write two main features of the soil found in a taiga forest.",
+      "correct_answer": "It is acidic and poor in nutrients, and it is thin and often frozen.",
+      "explanation": "Needles from the trees make the soil acidic.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900010",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do the roots of a deciduous tree help it survive? How do xerophytes adapt to survive in their biome?",
+      "correct_answer": "Deciduous roots absorb water and store food for the leafless season. Xerophytes have deep roots, thick waxy stems that store water, small or spiny leaves and fewer stomata to reduce water loss.",
+      "explanation": "Desert plants save water.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900071",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do the roots of a mangrove help the plant survive in its special habitat?",
+      "correct_answer": "Mangroves have breathing roots (pneumatophores) that stick up out of the muddy water and take in air, and prop roots that hold them in the soft mud.",
+      "explanation": "They live in salty swamps.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-annual-exams-mar-2020-and-mar-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900008",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Habitats",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which statement is correct? (A) Several kinds of plants and animals may share the same habitat. (B) All the animals and plants in a habitat are adapted to it.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only A"
+        },
+        {
+          "key": "B",
+          "text": "Only B"
+        },
+        {
+          "key": "C",
+          "text": "Both A and B"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A habitat has many organisms and each is adapted to it.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-mcq-900009",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "apply",
+      "stem": "Underwater divers wear fin-like flippers on their feet to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Swim easily in water"
+        },
+        {
+          "key": "B",
+          "text": "Look like a fish"
+        },
+        {
+          "key": "C",
+          "text": "Walk on the water surface"
+        },
+        {
+          "key": "D",
+          "text": "Walk over the sea bed"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Flippers give more push in water, like a fish's fins.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900024",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What is the technical name of the breastbone?",
+      "correct_answer": "Sternum",
+      "explanation": "The sternum is in the middle of the chest.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900072",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: Animals of the forest biome secrete concentrated urine to conserve energy.",
+      "correct_answer": "Animals of the desert biome secrete concentrated urine to conserve water.",
+      "explanation": "Desert animals save water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900073",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Animals",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name the type of joint used for: (i) a cricket bowler bowling the ball, (ii) a girl turning her head right and left, (iii) lifting weights to build up the biceps, (iv) movement of the wrist.",
+      "correct_answer": "(i) Ball-and-socket joint. (ii) Pivot joint. (iii) Hinge joint (elbow). (iv) Gliding joint.",
+      "explanation": "Each joint allows its own movement.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-long-900011",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What features make a bird well suited for flying? Mention three.",
+      "correct_answer": "A streamlined body, light hollow bones, wings with feathers and strong flight muscles.",
+      "explanation": "Birds are adapted to fly.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900074",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do deciduous trees store food in their roots?",
+      "correct_answer": "They shed their leaves in the dry or cold season and use the stored food to grow new leaves.",
+      "explanation": "They have no leaves to make food in winter.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900075",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do xerophytes have extensive and well-developed root systems?",
+      "correct_answer": "The long roots go deep to reach water in dry soil.",
+      "explanation": "Desert plants need deep roots.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900076",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why do plants growing in the tundra have dark-coloured leaves?",
+      "correct_answer": "Dark leaves absorb more heat and light from the weak sunlight.",
+      "explanation": "Dark colours absorb heat.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900077",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Distinguish between the soil of a tropical rainforest and the soil of the taiga forest.",
+      "correct_answer": "Rainforest soil is rich in humus on top but nutrient-poor underneath because of heavy rain; taiga soil is thin, acidic and often frozen.",
+      "explanation": "Climate shapes the soil.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900078",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mention an adaptive feature found in (a) a lotus and (b) Hydrilla.",
+      "correct_answer": "(a) The lotus has long flexible stalks and broad floating leaves with waxy tops. (b) Hydrilla has thin narrow leaves and hollow stems that bend with the flow of water.",
+      "explanation": "Water plants are suited to water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900079",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are animals found in grasslands the fastest runners?",
+      "correct_answer": "The grassland is open with few hiding places, so speed helps them escape predators or catch prey.",
+      "explanation": "Speed helps them survive.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-exam-mar-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900080",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Give two examples of the fauna of the taiga region.",
+      "correct_answer": "Moose and wolf (also brown bear).",
+      "explanation": "Taiga animals have thick fur.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900025",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is the process by which living things gradually change and develop over millions of years?",
+      "correct_answer": "Evolution",
+      "explanation": "Adaptations arise through evolution.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-fill-900026",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "What are animals living in the desert called?",
+      "correct_answer": "Desert animals (xerocoles)",
+      "explanation": "They are adapted to dry, hot conditions.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900081",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: Animals of the grassland biome secrete concentrated urine to conserve energy.",
+      "correct_answer": "Animals of the desert biome secrete concentrated urine to conserve water.",
+      "explanation": "Desert animals save water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900082",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Correct the statement: The soil of a tropical rainforest is acidic and mineral deficient.",
+      "correct_answer": "The soil of the tropical rainforest is rich in humus on top but poor in minerals underneath because heavy rain washes the nutrients away; it is the taiga soil that is acidic.",
+      "explanation": "Rainforest soil is nutrient-poor.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900083",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Biomes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Identify a biome characterised by open landscape with a rainy season as well as a season of drought every year.",
+      "correct_answer": "The grassland (savanna)",
+      "explanation": "Grasslands have wet and dry seasons.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900084",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Name an animal with a large chest capacity to inhale maximum oxygen.",
+      "correct_answer": "The yak",
+      "explanation": "The yak lives on high mountains where the air is thin.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900085",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe how a fish moves in water.",
+      "correct_answer": "A fish swings its streamlined body and tail from side to side and uses its fins to push, steer and keep balance.",
+      "explanation": "The streamlined shape lessens resistance.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900086",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What do you mean by the term deciduous? Why do deciduous trees store food in their roots?",
+      "correct_answer": "A deciduous tree sheds its leaves in a season. It stores food in its roots to grow new leaves when the season is right.",
+      "explanation": "Stored food is used in the leafless period.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-sci-ch02-short-900087",
+      "grade": 6,
+      "subject": "science",
+      "chapter_no": 2,
+      "chapter_title": "Diversity in the Living World",
+      "sub_topic": "Adaptation",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How do animals living in cold regions cope with cold winters?",
+      "correct_answer": "They have thick fur and a layer of fat, some hibernate or migrate to warmer places.",
+      "explanation": "These adaptations keep the body warm.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-final-exam-mar-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

@@ -32,7 +32,7 @@ from .qbank import (
     is_draft, load_bank, question_group,
     public_question,
 )
-from .topics import MAX_TEXT_CHARS, match_topics
+from .topics import MAX_TEXT_CHARS, match_across, match_topics
 from .whatsapp import TwilioWhatsApp, WhatsApp
 
 # What a student can mark a question with. "incorrect" is not set directly: it comes with a written report.
@@ -969,6 +969,19 @@ def create_app(
             ).fetchall()
             approved = approved_ids(conn)
             finished = [(r, round_results(conn, r)) for r in rounds]
+            # Marked practice-test questions from outside the bank (passages, writing, map work, diagrams, a parent's own),
+            # filed under a chapter: the latest mark of each counts, as for bank questions.
+            filed: dict[tuple[str, str, str], bool] = {}
+            for m in conn.execute(
+                "SELECT m.question_id, m.max_marks, m.awarded, m.chapter_key, m.topic, m.submission_id FROM submission_marks m"
+                " JOIN test_submissions t ON t.id = m.submission_id JOIN paper_assignments a ON a.id = t.assignment_id"
+                " WHERE a.student_id = ? AND t.status = 'marked' AND m.chapter_key IS NOT NULL AND m.topic IS NOT NULL"
+                " ORDER BY t.marked_at, m.rowid", (sid,)):
+                who = f"{m['submission_id']}:{m['question_id']}" if m["question_id"].startswith("own:") else m["question_id"]
+                filed[(m["chapter_key"], m["topic"], who)] = m["awarded"] >= m["max_marks"] * 0.5
+        extra_topics: dict[str, dict[str, list[bool]]] = defaultdict(lambda: defaultdict(list))
+        for (ch_key, label, _), right in filed.items():
+            extra_topics[ch_key][label].append(right)
 
         # Latest answer per question, across all of this student's rounds.
         latest_all = {a["question_id"]: bool(a["is_correct"]) for a in answers_all}
@@ -1023,6 +1036,9 @@ def create_app(
                 totals[q["sub_topic"]] += 1
                 if q["id"] in latest:
                     topics[q["sub_topic"]].append(latest[q["id"]])
+            for label, results in extra_topics.get(ch.key, {}).items():  # marked test questions from outside the bank
+                topics[label].extend(results)
+                totals[label] += len(results)
             weak = sorted(
                 (
                     {"sub_topic": t, "right": sum(v), "seen": len(v)}
@@ -1168,16 +1184,19 @@ def create_app(
             (recipient, student_id, kind, report_id, title, body, db.now()))
         return int(cur.lastrowid)
 
-    def notify_parent(conn: sqlite3.Connection, parent_id: int, kind: str, title: str, body: str, claim_id: int | None = None) -> None:
+    def notify_parent(
+        conn: sqlite3.Connection, parent_id: int, kind: str, title: str, body: str, claim_id: int | None = None,
+        assignment_id: int | None = None, link: str = "/parent/rewards/", link_label: str = "Open Rewards",
+    ) -> None:
         """A message for a parent in their bell, and by email when they have email reminders on and mail is set up.
         A failing mailbox never blocks what the child did."""
         conn.execute(
-            "INSERT INTO notices (recipient, parent_id, kind, claim_id, title, body, created_at) VALUES ('parent', ?, ?, ?, ?, ?, ?)",
-            (parent_id, kind, claim_id, title, body, db.now()))
+            "INSERT INTO notices (recipient, parent_id, kind, claim_id, assignment_id, title, body, created_at)"
+            " VALUES ('parent', ?, ?, ?, ?, ?, ?, ?)", (parent_id, kind, claim_id, assignment_id, title, body, db.now()))
         p = conn.execute("SELECT email, notify_email FROM parents WHERE id = ?", (parent_id,)).fetchone()
         if p is not None and p["notify_email"] and mail.configured:
             try:
-                mail.send(p["email"], title, f"{body}\n\nOpen Rewards: {settings.public_url}/parent/rewards/\n\n— OwlMate")
+                mail.send(p["email"], title, f"{body}\n\n{link_label}: {settings.public_url}{link}\n\n— OwlMate")
             except MailError:
                 logging.getLogger("owlmate").warning("couldn't email a parent about a treat request")
 
@@ -1828,27 +1847,22 @@ def create_app(
             else:
                 grades = {r["grade"] for r in conn.execute("SELECT grade FROM students WHERE parent_id = ?", (parent["id"],))}
             approved = approved_ids(conn)
-        subjects = [body.subject] if body.subject else list(SUBJECT_NAMES)
-        matched: list[dict[str, Any]] = []
-        ambiguous: list[dict[str, Any]] = []
-        not_found: list[set[str]] = []
-        order: list[str] = []
-        for subj in subjects:
+        by_subject: dict[str, list[dict[str, Any]]] = {}
+        for subj in ([body.subject] if body.subject else list(SUBJECT_NAMES)):
             chapters = [
                 {"key": c.key, "chapter_no": c.chapter_no, "title": c.title,
                  "sub_topics": sorted({q["sub_topic"] for q in c.live_questions(approved)})}
                 for c in bank().chapters.values()
                 if c.subject == subj and c.grade in grades and c.live_questions(approved)
             ]
-            if not chapters:
-                continue
-            r = match_topics(body.text, chapters)
-            matched += [{**m, "subject": subj, "subject_name": SUBJECT_NAMES[subj]} for m in r["matched"]]
-            ambiguous += [a for a in r["ambiguous"] if a["text"] not in {x["text"] for x in ambiguous}]
-            not_found.append(set(r["not_found"]))
-            order += [x for x in r["not_found"] if x not in order]
-        missing = [x for x in order if all(x in nf for nf in not_found)] if not_found else []
-        return {"matched": matched, "ambiguous": ambiguous, "not_found": missing[:30]}
+            if chapters:
+                by_subject[subj] = chapters
+        r = match_across(body.text, by_subject, body.subject)
+        subject_of = {c["key"]: subj for subj, chs in by_subject.items() for c in chs}
+        matched = [{**m, "subject": subject_of[m["key"]], "subject_name": SUBJECT_NAMES[subject_of[m["key"]]]} for m in r["matched"]]
+        return {"matched": matched, "ambiguous": r["ambiguous"], "not_found": r["not_found"][:30], "subject_guess": r["subject_guess"],
+                "subject_unclear": [{"subject": x, "subject_name": SUBJECT_NAMES[x]} for x in r["subject_unclear"]],
+                "needs_subject": r["needs_subject"]}
 
     def preparation_view(
         conn: sqlite3.Connection, kid: sqlite3.Row, ev: sqlite3.Row, approved: set[str]
@@ -2037,11 +2051,13 @@ def create_app(
         half hour while the app runs, and by `python -m owlmate_local send-reminders`."""
         with db.session(settings.db_path) as conn:
             made = reminders.generate_alerts(conn, bank(), approved_ids(conn), today())
+            getattr(app.state, "sweep_assignments", lambda c: 0)(conn)  # due soon and overdue practice tests
             sent = reminders.deliver(conn, public_url=settings.public_url, secret=signing_key(), mail=mail,
                                      whatsapp=chat, today=today())
         return {"alerts_made": len(made), **sent}
 
     app.state.today = date.today  # tests replace this with a fixed day
+    app.state.now = datetime.now  # the local date and time, which a test replaces with a fixed moment
     app.state.run_reminders = run_reminders
 
     # ---- owner area: reviewing drafted questions ---------------------------------------------
@@ -2431,6 +2447,7 @@ def create_app(
 
     def notice_view(r: sqlite3.Row) -> dict[str, Any]:
         return {"id": r["id"], "kind": r["kind"], "title": r["title"], "body": r["body"], "report_id": r["report_id"],
+                "assignment_id": r["assignment_id"],
                 "created_at": r["created_at"], "read": r["read_at"] is not None}
 
     def notice_scope(request: Request) -> tuple[str, int | None]:
@@ -2447,6 +2464,7 @@ def create_app(
     def list_notices(request: Request) -> list[dict[str, Any]]:
         clause, arg = notice_scope(request)
         with db.session(settings.db_path) as conn:
+            getattr(app.state, "sweep_assignments", lambda c: 0)(conn)  # the bell asks often, so "due soon" and "overdue" appear on time
             rows = conn.execute(
                 f"SELECT * FROM notices WHERE {clause} AND read_at IS NULL ORDER BY id DESC LIMIT 50",
                 () if arg is None else (arg,)).fetchall()
@@ -3024,6 +3042,19 @@ def create_app(
 
     rewards_routes.register(app, settings=settings, current_child=current_child, current_parent=current_parent,
                             child_of=child_of, today=today, notify_parent=notify_parent)
+
+    # ---- the paper generator ---------------------------------------------------------------------
+    from . import papers_routes
+
+    papers_routes.register(app, settings=settings, state=state, current_parent=current_parent, child_of=child_of,
+                           approved_ids=approved_ids, ai_client=ai or ClaudeClient(settings.ai),
+                           current_child=current_child, notify_parent=notify_parent, now=lambda: app.state.now())
+
+    from . import submissions_routes
+
+    submissions_routes.register(app, settings=settings, state=state, current_parent=current_parent, current_child=current_child,
+                                notify_parent=notify_parent, now=lambda: app.state.now(), today=today,
+                                approved_ids=approved_ids, reward_checks=reward_checks)
 
     # ---- the owner's "Add to knowledge base" ---------------------------------------------------
     from . import knowledge_routes

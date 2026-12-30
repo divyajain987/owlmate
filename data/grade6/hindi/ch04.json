@@ -5,8 +5,8 @@
     "chapter_no": 4,
     "chapter_title": "हार की जीत",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 21,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,170 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "हार की जीत",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बाबा जी भी मनुष्य ही थे’ — लेखक ने ऐसा क्यों कहा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्योंकि वे साधु होकर भी अपने घोड़े से बहुत क्रोधित थे"
+        },
+        {
+          "key": "B",
+          "text": "क्योंकि वे बीमार होने के कारण बहुत बेचैन हो गए थे"
+        },
+        {
+          "key": "C",
+          "text": "क्योंकि वे अपने घोड़े के खो जाने से बहुत डर गए थे"
+        },
+        {
+          "key": "D",
+          "text": "क्योंकि अपनी वस्तु की प्रशंसा दूसरों से सुनने को उनका हृदय अधीर हो गया"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "घोड़े की तारीफ़ सुनने की उनकी इच्छा एक मानवीय कमज़ोरी थी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "हार की जीत",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "खड्गसिंह घोड़े को बाबा भारती के पास क्यों नहीं रहने देना चाहता था?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्योंकि वह डाकू था और पसंद की हर वस्तु पर अपना अधिकार समझता था"
+        },
+        {
+          "key": "B",
+          "text": "क्योंकि घोड़ा बीमार होने के कारण किसी काम का नहीं था"
+        },
+        {
+          "key": "C",
+          "text": "क्योंकि वह बाबा भारती का पुराना शत्रु था और बदला लेना चाहता था"
+        },
+        {
+          "key": "D",
+          "text": "क्योंकि घोड़ा बहुत बूढ़ा हो चुका था और चल नहीं पाता था"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "खड्गसिंह को घोड़ा पसंद आ गया था और उसके पास बाहुबल और आदमी थे।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch04-mcq-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "हार की जीत",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘प्रतिक्षण’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रतिदिन"
+        },
+        {
+          "key": "B",
+          "text": "हर क्षण"
+        },
+        {
+          "key": "C",
+          "text": "कभी-कभी"
+        },
+        {
+          "key": "D",
+          "text": "एक क्षण"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "प्रति + क्षण = हर क्षण।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch04-short-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "हार की जीत",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "बाबा भारती अपने घोड़े की किस प्रकार सेवा करते थे?",
+      "correct_answer": "वे अपने घोड़े को स्वयं खिलाते, उसकी देखभाल करते, उसकी पीठ पर हाथ फेरते और उससे अत्यंत प्रेम करते थे।",
+      "explanation": "बाबा भारती को सुल्तान (घोड़ा) अपने पुत्र जैसा प्रिय था।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch04-short-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 4,
+      "chapter_title": "हार की जीत",
+      "sub_topic": "हार की जीत",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "जब डाकू खड्गसिंह घोड़े को बाबा के अस्तबल में बाँध गया तब बाबा भारती पर उसका क्या असर हुआ?",
+      "correct_answer": "बाबा भारती को रात में नींद नहीं आती थी; सारी रात अस्तबल की रखवाली में कटने लगी और प्रतिक्षण खड्गसिंह का भय लगा रहता था।",
+      "explanation": "डाकू की धमकी से बाबा चिंतित रहने लगे।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

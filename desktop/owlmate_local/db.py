@@ -575,6 +575,132 @@ MIGRATIONS = [
     CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
     CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
     """,
+    # v18: practice papers a parent made (the generator keeps the question ids so a paper can be downloaded again
+    # and so later papers for the same child avoid repeating its questions).
+    """
+    CREATE TABLE papers (
+        id          INTEGER PRIMARY KEY,
+        parent_id   INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        title       TEXT NOT NULL,
+        subject     TEXT NOT NULL,
+        head        TEXT NOT NULL,
+        layout      TEXT NOT NULL,
+        warnings    TEXT NOT NULL DEFAULT '[]',
+        total_marks REAL NOT NULL,
+        created_at  TEXT NOT NULL
+    );
+    CREATE INDEX papers_student ON papers(student_id, id);
+    """,
+    # v19: a parent assigns a practice test to children with a date and time to finish it by. The child sees it and is
+    # alerted. Notices gain the kinds for this and a link to the assignment (the table is rebuilt to allow them).
+    """
+    CREATE TABLE paper_assignments (
+        id          INTEGER PRIMARY KEY,
+        paper_id    INTEGER NOT NULL REFERENCES papers(id) ON DELETE CASCADE,
+        student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        parent_id   INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        due_at      TEXT NOT NULL,
+        note        TEXT,
+        status      TEXT NOT NULL DEFAULT 'assigned' CHECK (status IN ('assigned', 'done', 'cancelled')),
+        assigned_at TEXT NOT NULL,
+        done_at     TEXT,
+        UNIQUE (paper_id, student_id)
+    );
+    CREATE INDEX paper_assignments_student ON paper_assignments(student_id, status, due_at);
+    ALTER TABLE notices RENAME TO notices_old;
+    DROP INDEX notices_inbox;
+    DROP INDEX notices_parent;
+    CREATE TABLE notices (
+        id            INTEGER PRIMARY KEY,
+        recipient     TEXT NOT NULL CHECK (recipient IN ('admin', 'child', 'parent')),
+        student_id    INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        parent_id     INTEGER REFERENCES parents(id) ON DELETE CASCADE,
+        kind          TEXT NOT NULL CHECK (kind IN ('report_received', 'report_sent', 'report_decided', 'treat_asked',
+                                                    'test_assigned', 'test_due_soon', 'test_overdue', 'test_done')),
+        report_id     INTEGER REFERENCES question_feedback(id) ON DELETE CASCADE,
+        claim_id      INTEGER,
+        assignment_id INTEGER REFERENCES paper_assignments(id) ON DELETE CASCADE,
+        title         TEXT NOT NULL,
+        body          TEXT NOT NULL,
+        created_at    TEXT NOT NULL,
+        read_at       TEXT,
+        emailed_at    TEXT
+    );
+    INSERT INTO notices (id, recipient, student_id, parent_id, kind, report_id, claim_id, title, body, created_at, read_at, emailed_at)
+        SELECT id, recipient, student_id, parent_id, kind, report_id, claim_id, title, body, created_at, read_at, emailed_at FROM notices_old;
+    DROP TABLE notices_old;
+    CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
+    CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
+    """,
+    # v20: a child's handwritten answers to an assigned test (photos or a scan), the parent's marks for each question, and
+    # the parent's marked sheet kept so grading can be learned later. A marked test also makes a finished round so the
+    # progress report finds strengths and weaknesses. Notices gain "test_submitted" and "test_marked".
+    """
+    CREATE TABLE test_submissions (
+        id            INTEGER PRIMARY KEY,
+        assignment_id INTEGER NOT NULL UNIQUE REFERENCES paper_assignments(id) ON DELETE CASCADE,
+        submitted_by  TEXT NOT NULL CHECK (submitted_by IN ('child', 'parent')),
+        submitted_at  TEXT NOT NULL,
+        note          TEXT,
+        status        TEXT NOT NULL DEFAULT 'submitted' CHECK (status IN ('submitted', 'marked')),
+        marked_at     TEXT,
+        total_awarded REAL,
+        round_id      INTEGER REFERENCES rounds(id) ON DELETE SET NULL
+    );
+    CREATE TABLE submission_files (
+        id            INTEGER PRIMARY KEY,
+        submission_id INTEGER NOT NULL REFERENCES test_submissions(id) ON DELETE CASCADE,
+        kind          TEXT NOT NULL CHECK (kind IN ('answers', 'marked')),
+        file_name     TEXT NOT NULL,
+        stored_as     TEXT NOT NULL,
+        mime          TEXT NOT NULL,
+        bytes         INTEGER NOT NULL,
+        sha256        TEXT NOT NULL,
+        learn_ok      INTEGER NOT NULL DEFAULT 0 CHECK (learn_ok IN (0, 1)),
+        uploaded_at   TEXT NOT NULL
+    );
+    CREATE INDEX submission_files_sub ON submission_files(submission_id, kind);
+    CREATE TABLE submission_marks (
+        submission_id INTEGER NOT NULL REFERENCES test_submissions(id) ON DELETE CASCADE,
+        question_id   TEXT NOT NULL,
+        number        INTEGER NOT NULL,
+        max_marks     REAL NOT NULL,
+        awarded       REAL NOT NULL,
+        PRIMARY KEY (submission_id, question_id)
+    );
+    ALTER TABLE notices RENAME TO notices_old;
+    DROP INDEX notices_inbox;
+    DROP INDEX notices_parent;
+    CREATE TABLE notices (
+        id            INTEGER PRIMARY KEY,
+        recipient     TEXT NOT NULL CHECK (recipient IN ('admin', 'child', 'parent')),
+        student_id    INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        parent_id     INTEGER REFERENCES parents(id) ON DELETE CASCADE,
+        kind          TEXT NOT NULL CHECK (kind IN ('report_received', 'report_sent', 'report_decided', 'treat_asked',
+                                                    'test_assigned', 'test_due_soon', 'test_overdue', 'test_done',
+                                                    'test_submitted', 'test_marked')),
+        report_id     INTEGER REFERENCES question_feedback(id) ON DELETE CASCADE,
+        claim_id      INTEGER,
+        assignment_id INTEGER REFERENCES paper_assignments(id) ON DELETE CASCADE,
+        title         TEXT NOT NULL,
+        body          TEXT NOT NULL,
+        created_at    TEXT NOT NULL,
+        read_at       TEXT,
+        emailed_at    TEXT
+    );
+    INSERT INTO notices (id, recipient, student_id, parent_id, kind, report_id, claim_id, assignment_id, title, body, created_at, read_at, emailed_at)
+        SELECT id, recipient, student_id, parent_id, kind, report_id, claim_id, assignment_id, title, body, created_at, read_at, emailed_at FROM notices_old;
+    DROP TABLE notices_old;
+    CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
+    CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
+    """,
+    # v21: a marked question that isn't from the question bank (passage, writing, map, diagram, or one a parent typed) can still
+    # count in topic mastery: the chapter it belongs to, and the label it shows under (its section's title).
+    """
+    ALTER TABLE submission_marks ADD COLUMN chapter_key TEXT;
+    ALTER TABLE submission_marks ADD COLUMN topic TEXT;
+    """,
 ]
 
 

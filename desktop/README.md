@@ -213,6 +213,70 @@ once they have given the treat; only then are the stars spent. A child's request
 decides. When a child asks, the parent gets a message in their bell and an email (unless they turned email reminders off).
 The star amounts are constants at the top of `owlmate_local/rewards.py`.
 
+## Practice Test Generator (in Study plan)
+
+On a parent's **Study plan** page, the **Practice Test Generator** tab makes a practice test from the question bank for one
+child (so it follows their grade and board), shows it, and downloads it as a PDF, with or without the **answer key and
+marking scheme**.
+
+1. **What should it cover?** Tick chapters, or choose an **exam from the academic calendar** that has a syllabus attached
+   (its chapters are ticked), or **upload or paste a syllabus** there (a text file, or a PDF with real text). The chapters it
+   names are ticked and you can change them.
+2. **How should it be set out?** Choose the sections yourself (how many **objective**, **short answer** and **long answer**
+   questions, and the marks each; a written question worth 3 marks or more counts as long), or **upload an old paper** and
+   copy its pattern. A paper with text is read on this computer. A scan or photo needs Claude (and the API key): the page asks
+   you to tick that the pages may be sent to Anthropic; they are not kept. The total marks and the split are filled into the
+   table, and you can change them. If the questions found are worth different marks, the page says the test misses the old
+   paper's total.
+   The sections can be changed freely: add, remove and reorder them, give each its own heading, and repeat a kind. Besides
+   objective, short and long questions from the bank there are: **Reading: unseen passage** and **Writing** (letter, story,
+   notice, paragraph, dialogue) for English, Hindi and Sanskrit; **Map work** for Social Science; **Diagrams** for Science;
+   and **Your own questions** that you type, for any subject. These tasks are written by hand for Grade 6 (a small library in
+   `owlmate_local/paper_library.py`), with marking points in the answer key. Map work and diagrams follow the chosen chapters.
+3. Set the mix of easy, medium and hard (40:40:20 by default), add a heading and instructions if you like, and make the test.
+
+Questions are picked so that nothing repeats inside a test, the chosen chapters are spread evenly, and a later test for the
+same child avoids questions from their earlier tests (reusing some, and saying so, only when there are not enough new ones).
+If there are too few questions of a kind, the page says how many it could find.
+
+**Give the test to a child.** On a test's preview, choose one or more children, the date and time to finish by, and an
+optional note. The child sees the test on their **Study plan** page with a PDF (never the answer key) and an **I've finished
+it** button, and gets an alert in their bell now, again when under a day is left, and again when it is overdue. You are told in
+your bell (and by email, if you have email reminders on) when it is overdue, and in your bell when it is done. The times are the
+local time of this computer. Taking the test on the screen is not built.
+
+**Handing in handwritten answers, and marking them.** The child does the test on paper, then presses **Hand in my answers** on
+their Study plan page and adds photos (on a phone this opens the camera) or PDFs. That opens the test on the **Answer Key** tab, with
+its answer key as a PDF; before that the key is refused. You are told in your bell. On **Given to children**, press **Mark this
+test**: you see the pages, can **Show the answer key**, and enter the marks for each question (in halves, up to what it is worth).
+**Save draft** keeps what you have; **Finish marking** needs every question and tells the child. You can change the marks later.
+You can also add the child's pages yourself, or mark with no pages. A marked test counts in the progress report (strengths
+under **Going well**, weaknesses under **Needs more practice**) for its question-bank questions. A marked sheet can be uploaded
+only after you tick that OwlMate may learn from it; it is kept in `desktop/var/submissions` (not in git) for the later AI
+marking, which is not built.
+
+**Stars and mastery for a marked test.** Finishing the marks pays the child stars by the share of the marks they earned (85%
+one star, 95% two, 100% three), once per test, with the same daily cap as other tests. A question that is not from the question
+bank (one you typed, or a passage, writing, map or diagram question) always counts in the score. To count it in topic mastery
+too, pick a chapter under **Counts towards** while marking; map and diagram questions already know theirs.
+
+Hindi and Sanskrit print correctly (the PDF library shapes Devanagari). The text font is a system font: Arial Unicode on a
+Mac. On another computer set `OWLMATE_PDF_FONT` in `config.env` to a `.ttf` file that covers your languages. New packages:
+`pip install -r requirements.txt` (adds `fpdf2` and `uharfbuzz`). Word (.docx) output is not built yet.
+
+## Finding chapters from a syllabus
+
+A pasted or uploaded syllabus is matched to chapters by their words (no AI), in three places: an exam's syllabus in the
+calendar, the Practice Test Generator, and a student's list of topics for a test. It only suggests: you confirm.
+
+- Choose the **subject** when you can. Chapter numbers ("chapters 1 to 5", "पाठ 1 से 5") mean a different chapter in each
+  subject, so they are only used for a chosen subject; with none the page asks you to choose one.
+- With no subject chosen, the clearly best subject is used. Hindi and Sanskrit share a script and some chapter names (grammar):
+  when they fit equally, nothing is guessed and you are asked which one.
+- To check it after a change: `python evals/matching/run.py` (from `desktop/`) matches chapter titles, titles with extra words,
+  sub-topics and three-title syllabi from the real question bank and reports how many were found, and whether a chapter of
+  another subject came with them.
+
 ## Accounts: the owner, parents and children
 
 There are three kinds of login, and they are kept apart:

@@ -5,8 +5,8 @@
     "chapter_no": 20,
     "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 38,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,1206 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आँख’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नयन-भूमि"
+        },
+        {
+          "key": "B",
+          "text": "नेत्र"
+        },
+        {
+          "key": "C",
+          "text": "अंग"
+        },
+        {
+          "key": "D",
+          "text": "नासिका"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘आँख’ का पर्यायवाची ‘नेत्र’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आकाश’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धरा"
+        },
+        {
+          "key": "B",
+          "text": "सागर"
+        },
+        {
+          "key": "C",
+          "text": "गगन"
+        },
+        {
+          "key": "D",
+          "text": "पवन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘आकाश’ का पर्यायवाची ‘गगन’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उपवन’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जंगल"
+        },
+        {
+          "key": "B",
+          "text": "खेत"
+        },
+        {
+          "key": "C",
+          "text": "पर्वत"
+        },
+        {
+          "key": "D",
+          "text": "बगीचा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘उपवन’ का पर्यायवाची ‘बगीचा’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कमल’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पंकज"
+        },
+        {
+          "key": "B",
+          "text": "जलधि"
+        },
+        {
+          "key": "C",
+          "text": "पुष्प-मंजरी"
+        },
+        {
+          "key": "D",
+          "text": "पर्ण"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘कमल’ का पर्यायवाची ‘पंकज’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘असुर’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "देवता"
+        },
+        {
+          "key": "B",
+          "text": "मानव"
+        },
+        {
+          "key": "C",
+          "text": "दानी"
+        },
+        {
+          "key": "D",
+          "text": "राक्षस"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘असुर’ का पर्यायवाची ‘राक्षस’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अंधकार’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तिमिर"
+        },
+        {
+          "key": "B",
+          "text": "प्रकाश"
+        },
+        {
+          "key": "C",
+          "text": "सूर्य"
+        },
+        {
+          "key": "D",
+          "text": "किरण"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘अंधकार’ का पर्यायवाची ‘तिमिर’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अतिथि’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पड़ोसी"
+        },
+        {
+          "key": "B",
+          "text": "मेहमान"
+        },
+        {
+          "key": "C",
+          "text": "मित्र"
+        },
+        {
+          "key": "D",
+          "text": "सेवक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘अतिथि’ का पर्यायवाची ‘मेहमान’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ईश्वर’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "संसार"
+        },
+        {
+          "key": "B",
+          "text": "आदमी"
+        },
+        {
+          "key": "C",
+          "text": "भगवान"
+        },
+        {
+          "key": "D",
+          "text": "वरदान"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "ईश्वर = भगवान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गगन’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धरती"
+        },
+        {
+          "key": "B",
+          "text": "सागर"
+        },
+        {
+          "key": "C",
+          "text": "बादल"
+        },
+        {
+          "key": "D",
+          "text": "आकाश"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "गगन = आकाश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘असुर’ शब्द के उचित पर्यायवाची शब्द कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "राक्षस, देव"
+        },
+        {
+          "key": "B",
+          "text": "दानव, दैत्य"
+        },
+        {
+          "key": "C",
+          "text": "रक्षक, भक्षक"
+        },
+        {
+          "key": "D",
+          "text": "दानव, देवता"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "असुर = दानव, दैत्य, राक्षस।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘गृह’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मकान-मालिक"
+        },
+        {
+          "key": "B",
+          "text": "आँगन"
+        },
+        {
+          "key": "C",
+          "text": "घर"
+        },
+        {
+          "key": "D",
+          "text": "द्वार"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "गृह = घर, भवन, आलय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कमल’ के दो पर्यायवाची शब्द कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "राजीव, चंद्र"
+        },
+        {
+          "key": "B",
+          "text": "धरा, वसुधा"
+        },
+        {
+          "key": "C",
+          "text": "सूर्य, रवि"
+        },
+        {
+          "key": "D",
+          "text": "पंकज, जलज"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कमल = पंकज, जलज, नीरज, राजीव।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जंगल’ और ‘तालाब’ के पर्यायवाची शब्द न होने वाला विकल्प कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अरण्य, सर"
+        },
+        {
+          "key": "B",
+          "text": "विहग, हवा"
+        },
+        {
+          "key": "C",
+          "text": "कानन, ताल"
+        },
+        {
+          "key": "D",
+          "text": "वन, सरोवर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "विहग का अर्थ पक्षी और हवा का अर्थ वायु है, इसलिए वे जंगल/तालाब के पर्याय नहीं हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘गज’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "घोड़ा"
+        },
+        {
+          "key": "B",
+          "text": "ऊँट"
+        },
+        {
+          "key": "C",
+          "text": "बैल"
+        },
+        {
+          "key": "D",
+          "text": "हाथी"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘गज’ का पर्याय ‘हाथी’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘नदी’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सरिता"
+        },
+        {
+          "key": "B",
+          "text": "सागर"
+        },
+        {
+          "key": "C",
+          "text": "तालाब"
+        },
+        {
+          "key": "D",
+          "text": "पर्वत"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘नदी’ का पर्याय ‘सरिता’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘नौका’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जहाज़"
+        },
+        {
+          "key": "B",
+          "text": "नाव"
+        },
+        {
+          "key": "C",
+          "text": "पहिया"
+        },
+        {
+          "key": "D",
+          "text": "रथ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘नौका’ का पर्याय ‘नाव’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘जंगल’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तट"
+        },
+        {
+          "key": "B",
+          "text": "पथ"
+        },
+        {
+          "key": "C",
+          "text": "धरा"
+        },
+        {
+          "key": "D",
+          "text": "वन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "जंगल = वन, कानन, अरण्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘किनारा’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तट"
+        },
+        {
+          "key": "B",
+          "text": "लहर"
+        },
+        {
+          "key": "C",
+          "text": "धारा"
+        },
+        {
+          "key": "D",
+          "text": "नीर"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "किनारा = तट, कूल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कपड़ा’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धागा"
+        },
+        {
+          "key": "B",
+          "text": "वस्त्र"
+        },
+        {
+          "key": "C",
+          "text": "रंग"
+        },
+        {
+          "key": "D",
+          "text": "सुई"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘कपड़ा’ = ‘वस्त्र’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘तालाब’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नदी"
+        },
+        {
+          "key": "B",
+          "text": "सरोवर"
+        },
+        {
+          "key": "C",
+          "text": "झरना"
+        },
+        {
+          "key": "D",
+          "text": "सागर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘तालाब’ = ‘सरोवर’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पृथ्वी’ के सही पर्यायवाची वाला विकल्प कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धरती, पुष्प"
+        },
+        {
+          "key": "B",
+          "text": "मिट्टी, धरा"
+        },
+        {
+          "key": "C",
+          "text": "सरिता, वसुधा"
+        },
+        {
+          "key": "D",
+          "text": "धरा, वसुंधरा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पृथ्वी = धरा, वसुधा, धरती।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मेघ’ के सही पर्यायवाची वाला विकल्प कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जलद, नीरद"
+        },
+        {
+          "key": "B",
+          "text": "घन, घनाकार"
+        },
+        {
+          "key": "C",
+          "text": "आसमान, पयोधर"
+        },
+        {
+          "key": "D",
+          "text": "बादल, आकाश"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मेघ = बादल, घन, जलद, नीरद, पयोधर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘पवन’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जल"
+        },
+        {
+          "key": "B",
+          "text": "आग"
+        },
+        {
+          "key": "C",
+          "text": "धरा"
+        },
+        {
+          "key": "D",
+          "text": "वायु"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘पवन’ = ‘वायु’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘मयूर’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मोर"
+        },
+        {
+          "key": "B",
+          "text": "भूमि"
+        },
+        {
+          "key": "C",
+          "text": "माता"
+        },
+        {
+          "key": "D",
+          "text": "भुमी"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मयूर = मोर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बालक’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाला"
+        },
+        {
+          "key": "B",
+          "text": "बालिका"
+        },
+        {
+          "key": "C",
+          "text": "बाल-नहीं"
+        },
+        {
+          "key": "D",
+          "text": "लड़का"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘बालक’ = ‘लड़का’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘मेघ’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बादल"
+        },
+        {
+          "key": "B",
+          "text": "सागर"
+        },
+        {
+          "key": "C",
+          "text": "नदी"
+        },
+        {
+          "key": "D",
+          "text": "पवन"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘मेघ’ = ‘बादल’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पर्वत’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अचल, भूधर"
+        },
+        {
+          "key": "B",
+          "text": "सारंग, शैल"
+        },
+        {
+          "key": "C",
+          "text": "रत्नाकर, सागर"
+        },
+        {
+          "key": "D",
+          "text": "जलद, नीरद"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "पर्वत = अचल, भूधर, शैल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘राजा’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सेवक"
+        },
+        {
+          "key": "B",
+          "text": "रंक"
+        },
+        {
+          "key": "C",
+          "text": "पथिक"
+        },
+        {
+          "key": "D",
+          "text": "नरेश"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "राजा = नरेश, भूपति, नृप।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘रात’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रजनी"
+        },
+        {
+          "key": "B",
+          "text": "दिवस"
+        },
+        {
+          "key": "C",
+          "text": "प्रभात"
+        },
+        {
+          "key": "D",
+          "text": "सायं"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "रात = रजनी, निशा, यामिनी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-900030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सागर’ का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सरिता"
+        },
+        {
+          "key": "B",
+          "text": "पोखर"
+        },
+        {
+          "key": "C",
+          "text": "समुद्र"
+        },
+        {
+          "key": "D",
+          "text": "झील"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "सागर = समुद्र, जलधि, रत्नाकर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4222",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

@@ -5,8 +5,8 @@
     "chapter_no": 3,
     "chapter_title": "Landforms and Life",
     "textbook": "Exploring Society: India and Beyond, Grade 6 Social Science (NCERT)",
-    "total_questions": 23,
-    "last_updated": "2026-12-27",
+    "total_questions": 77,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), read from the textbook pages; awaiting a parent's review"
   },
@@ -775,6 +775,1492 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-27"
+    },
+    {
+      "id": "g6-ss-ch03-short-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give reasons: the Himalayas protected India from many invasions.",
+      "correct_answer": "The Himalayas form a high wall of mountains in the north that is hard to cross, so enemies could not easily enter India from that side.",
+      "explanation": "High, snow-covered mountains with few passes act as a natural barrier.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Give reasons: the vast and fertile plains of north India formed a base for mighty empires like Magadha.",
+      "correct_answer": "The plains have rich soil and plenty of water from rivers, so farming gave much food and wealth, which supported large armies, cities and empires.",
+      "explanation": "Fertile land meant more crops, taxes and people, so strong kingdoms could rise.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Most invasions of India took place from the north-western part and not from the north. Explain.",
+      "correct_answer": "In the north the high Himalayas are very hard to cross, but in the north-west there are mountain passes (such as the Khyber and Bolan passes) that let armies enter easily.",
+      "explanation": "Passes in the north-west gave invaders a route into India.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-sst-cyclic-1-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How did the northern plains influence the history of India?",
+      "correct_answer": "The fertile plains, watered by rivers, supported farming, big cities and powerful kingdoms, and were also the main routes for travel and trade.",
+      "explanation": "Rivers and good soil made the plains rich.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-long-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Goa lies on a coastal plain. Name the plain and write three features of it.",
+      "correct_answer": "The Konkan coast (Western coastal plain). It is a narrow plain between the Western Ghats and the Arabian Sea; it has beaches and palm trees; many short, fast rivers flow across it.",
+      "explanation": "The Konkan coast lies along the western coast of India.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "A picture shows a small island on a coral reef. Identify the type of island and explain how it is formed.",
+      "correct_answer": "A coral island. It is formed by tiny sea animals (coral polyps) whose hard skeletons build up over a very long time into a reef above the sea.",
+      "explanation": "Lakshadweep is made of coral islands.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-amns-first-term-2021-and-2024",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-long-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "Identify the two landforms shown (a narrow land bridge between two landmasses, and a narrow water channel between two seas) and write the difference between them.",
+      "correct_answer": "An isthmus and a strait. An isthmus is a narrow strip of land that joins two larger landmasses; a strait is a narrow stretch of water that joins two larger water bodies.",
+      "explanation": "Isthmus joins land to land and strait joins sea to sea.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What does the Isthmus of Panama connect?",
+      "correct_answer": "North America and South America.",
+      "explanation": "It also separates the Pacific Ocean and the Caribbean Sea.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which two water bodies does the Palk Strait connect?",
+      "correct_answer": "The Bay of Bengal and the Gulf of Mannar (separating India and Sri Lanka).",
+      "explanation": "It lies between India and Sri Lanka.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-long-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What causes a tsunami, and why are tsunamis so destructive?",
+      "correct_answer": "Tsunamis are caused by earthquakes under the sea (or volcanoes or landslides) that push a huge amount of water. They are destructive because the waves travel very fast, reach the coast with great force and flood the land.",
+      "explanation": "The waves grow taller near the shore.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-first-term-2025-and-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why did all the invasions into India take place from the Sulaiman range and not from the Himalayas?",
+      "correct_answer": "The Himalayas are very high and hard to cross, while the Sulaiman range in the north-west has mountain passes that armies could use.",
+      "explanation": "Passes in the Sulaiman range gave easy entry.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-term1-2023-class-6b",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-long-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How are the western coastal plains different from the eastern coastal plains?",
+      "correct_answer": "The western coastal plain is narrow and lies between the Western Ghats and the Arabian Sea, with short fast rivers and few deltas. The eastern coastal plain is wide, lies between the Eastern Ghats and the Bay of Bengal and has large deltas of rivers such as the Mahanadi, Godavari, Krishna and Kaveri.",
+      "explanation": "One is narrow, the other broad.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Deltas",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a delta?",
+      "correct_answer": "A fan-shaped landform at the mouth of a river, made of the silt it drops before joining the sea.",
+      "explanation": "The river splits into many channels.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Deltas",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the largest delta of the world.",
+      "correct_answer": "The Sundarbans (the Ganga-Brahmaputra delta).",
+      "explanation": "It lies in India and Bangladesh.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What type of island is Lakshadweep? How is it formed?",
+      "correct_answer": "A coral island. It is formed by the skeletons of tiny sea animals called coral polyps piling up over a long time.",
+      "explanation": "Coral polyps build reefs in warm, shallow water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-semester-1-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The Aravallis are an example of:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Block mountains"
+        },
+        {
+          "key": "B",
+          "text": "Old fold mountains"
+        },
+        {
+          "key": "C",
+          "text": "Volcanic mountains"
+        },
+        {
+          "key": "D",
+          "text": "Young fold mountains"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Aravallis are among the oldest fold mountains and are low and worn down.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900002",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Mount Fujiyama in Japan is a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Block mountain"
+        },
+        {
+          "key": "B",
+          "text": "Fold mountain"
+        },
+        {
+          "key": "C",
+          "text": "Plateau"
+        },
+        {
+          "key": "D",
+          "text": "Volcanic mountain"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Mount Fuji is a volcano.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900003",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The Vosges mountains of France are:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Block mountains"
+        },
+        {
+          "key": "B",
+          "text": "Volcanic mountains"
+        },
+        {
+          "key": "C",
+          "text": "Dome mountains"
+        },
+        {
+          "key": "D",
+          "text": "Fold mountains"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Vosges are block mountains formed when blocks of land were lifted.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900004",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which is a characteristic of a plain?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A large flat summit"
+        },
+        {
+          "key": "B",
+          "text": "Dense forests only"
+        },
+        {
+          "key": "C",
+          "text": "Low height and flat surface"
+        },
+        {
+          "key": "D",
+          "text": "Steep slopes"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Plains are flat or gently rolling areas at low heights.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Rivers",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "Which river in India flows through a rift valley?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Narmada"
+        },
+        {
+          "key": "B",
+          "text": "Kaveri"
+        },
+        {
+          "key": "C",
+          "text": "Godavari"
+        },
+        {
+          "key": "D",
+          "text": "Krishna"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Narmada flows westwards through a rift valley between the Vindhya and Satpura ranges.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Mountains have many advantages. Why are they still sparsely populated?",
+      "correct_answer": "Steep slopes, cold harsh climate, poor soil and difficult transport make living and farming hard.",
+      "explanation": "Hard conditions keep numbers low.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Differentiate between old fold mountains and young fold mountains.",
+      "correct_answer": "Old fold mountains (Aravallis) are low with rounded peaks because of long erosion; young fold mountains (Himalayas) are high with sharp, jagged peaks and are still rising.",
+      "explanation": "Age shows in height and shape.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900014",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plateaus",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Most of the iron and steel industry in India is in the Chota Nagpur plateau. Why?",
+      "correct_answer": "The plateau is rich in minerals such as iron ore and coal, so industries grow close to their raw materials.",
+      "explanation": "Plateaus are storehouses of minerals.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900015",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are the plains densely populated?",
+      "correct_answer": "They have flat, fertile land and water for farming, easy transport and building, and more jobs.",
+      "explanation": "Plains offer good living conditions.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900016",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Life and landforms",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "In recent years farm production has increased but groundwater has gone down. Give reasons.",
+      "correct_answer": "More tubewells are used to water crops, more water is pumped than rain refills it.",
+      "explanation": "Heavy irrigation depletes underground water.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-cyclic-2023-2025",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Aravallis are:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Old fold mountains"
+        },
+        {
+          "key": "B",
+          "text": "Block mountains"
+        },
+        {
+          "key": "C",
+          "text": "Young fold mountains"
+        },
+        {
+          "key": "D",
+          "text": "A plateau"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Aravallis are among the oldest fold mountains in the world.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Appalachians are an example of:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A plateau"
+        },
+        {
+          "key": "B",
+          "text": "Young fold mountains"
+        },
+        {
+          "key": "C",
+          "text": "Volcanic mountains"
+        },
+        {
+          "key": "D",
+          "text": "Old fold mountains"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Appalachians of North America are old, worn-down fold mountains.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900008",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plateaus",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "Which is the highest plateau in the world?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Deccan plateau"
+        },
+        {
+          "key": "B",
+          "text": "Chota Nagpur plateau"
+        },
+        {
+          "key": "C",
+          "text": "Tibetan plateau"
+        },
+        {
+          "key": "D",
+          "text": "Malwa plateau"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Tibetan plateau is called the Roof of the World.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900009",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The northern plains of India were formed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Folding of rocks"
+        },
+        {
+          "key": "B",
+          "text": "Wind erosion"
+        },
+        {
+          "key": "C",
+          "text": "The deposition of silt brought down by rivers"
+        },
+        {
+          "key": "D",
+          "text": "Volcanic eruptions"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The Ganga and its tributaries have deposited silt for ages to make the plains.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-long-900005",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Explain the formation of a block mountain. Give an example of a block mountain in India and a river flowing through a rift valley.",
+      "correct_answer": "When large blocks of land break along cracks (faults), some blocks rise and others sink; the raised blocks are block mountains and the sunken land between is a rift valley. The Satpura range is an example; the Narmada flows through a rift valley.",
+      "explanation": "The Vosges in France are also block mountains.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900017",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "The Himalayas are areas of crustal instability. Give a reason.",
+      "correct_answer": "They are young fold mountains still rising, and lie where the Indian plate pushes into the Eurasian plate, so earthquakes and landslides are common.",
+      "explanation": "The plates are still moving.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900018",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Old fold mountains have rounded summits and gentle slopes. Give a reason.",
+      "correct_answer": "They are very old and have been worn down by wind, rain and ice for millions of years.",
+      "explanation": "Erosion softens their shape.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-essar-cyclic-2022-2025-worksheets",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900019",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "How are block mountains formed? Give two examples.",
+      "correct_answer": "They are formed when large blocks of land move up or down along cracks (faults), leaving raised blocks (horsts) and sunken blocks (grabens). Examples: the Vosges in France and the Black Forest in Germany (also the Satpura in India).",
+      "explanation": "Horsts are the raised blocks.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900010",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "In a diagram of block mountains, the raised block is called a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Horst"
+        },
+        {
+          "key": "B",
+          "text": "Graben"
+        },
+        {
+          "key": "C",
+          "text": "Delta"
+        },
+        {
+          "key": "D",
+          "text": "Isthmus"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A horst is a raised block of land; a graben is a sunken block.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900020",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Why are democratic governments called 'representative'?",
+      "correct_answer": "Because the people elect representatives who take decisions and make laws on their behalf.",
+      "explanation": "Elected members speak for the people.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900011",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A narrow strip of land that connects two large areas of land is called an:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Peninsula"
+        },
+        {
+          "key": "B",
+          "text": "Isthmus"
+        },
+        {
+          "key": "C",
+          "text": "Strait"
+        },
+        {
+          "key": "D",
+          "text": "Island"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "An isthmus joins two larger landmasses, like the Isthmus of Panama.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900012",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A large area of land surrounded by water on three sides is a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Isthmus"
+        },
+        {
+          "key": "B",
+          "text": "Peninsula"
+        },
+        {
+          "key": "C",
+          "text": "Delta"
+        },
+        {
+          "key": "D",
+          "text": "Island"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A peninsula is land with water on three sides; peninsular India is an example.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900013",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A large crack in the Earth's crust formed by earthquakes or rivers, with a long low area, is a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Delta"
+        },
+        {
+          "key": "B",
+          "text": "Plateau"
+        },
+        {
+          "key": "C",
+          "text": "Rift valley"
+        },
+        {
+          "key": "D",
+          "text": "Hill"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A rift valley is a low area that sinks between faults.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900014",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "A mound of raised land that is smaller than a mountain is a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Plateau"
+        },
+        {
+          "key": "B",
+          "text": "Hill"
+        },
+        {
+          "key": "C",
+          "text": "Plain"
+        },
+        {
+          "key": "D",
+          "text": "Valley"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Hills are lower and smaller than mountains.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900015",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Landforms",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "A large area of flat land that is raised higher than the land around it is a:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Valley"
+        },
+        {
+          "key": "B",
+          "text": "Delta"
+        },
+        {
+          "key": "C",
+          "text": "Plateau"
+        },
+        {
+          "key": "D",
+          "text": "Plain"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A plateau is a flat-topped highland.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900021",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'Northern plains are the densely populated region of India.' Justify your answer.",
+      "correct_answer": "The plains are flat and fertile, with rivers for water, so farming is easy and gives good crops; they are easy for transport and building, and have many towns and jobs.",
+      "explanation": "Fertile land and water support many people.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-long-900006",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "With reference to a picture of fold mountains, explain the formation of the Himalayas. Also differentiate between old and young fold mountains.",
+      "correct_answer": "The Indian plate moved north and collided with the Eurasian plate, so the layers of rock between them folded and rose to form the Himalayas. Old fold mountains are low and rounded because of much erosion; young fold mountains are high with sharp peaks.",
+      "explanation": "Folding happens when plates push together.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900022",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Volcanoes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a magma chamber?",
+      "correct_answer": "A large underground chamber that holds hot molten rock (magma) under very high pressure.",
+      "explanation": "Magma that reaches the surface is called lava.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900023",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Volcanoes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is a pyroclastic flow?",
+      "correct_answer": "A fast-moving, very hot cloud of ash, gas and rock that rushes down the side of a volcano.",
+      "explanation": "It is one of the most dangerous volcanic hazards.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900024",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Volcanoes",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What is lava flow and what are volcanic bombs?",
+      "correct_answer": "Lava flow is molten rock that runs down the sides of the volcanic cone; volcanic bombs are chunks of lava thrown out that cool in the air before landing.",
+      "explanation": "Volcanoes throw out lava, ash and rocks.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900025",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Volcanoes",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the part of a volcano through which magma comes up to the surface.",
+      "correct_answer": "The vent (the main vent or pipe); it opens at the crater.",
+      "explanation": "Magma rises through the vent.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-tf-900001",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "true_false",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "The Indo-Gangetic plains are the most densely populated regions of the country.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The fertile plains of the Ganga and Indus support a very large population.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "essar-cyclic-2022-2023-annual-2022",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-mcq-900016",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plateaus",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "The Tibetan plateau is called the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "White plateau"
+        },
+        {
+          "key": "B",
+          "text": "Land of the midnight sun"
+        },
+        {
+          "key": "C",
+          "text": "Land of lakes"
+        },
+        {
+          "key": "D",
+          "text": "Roof of the world"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "It is the highest plateau, at over 4,000 metres.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900026",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "On a summer holiday you visited Mussoorie. In which mountains does the hill station lie, what type of mountain is it, and how is it different from the Aravallis?",
+      "correct_answer": "It lies in the Himalayas, which are young fold mountains. The Himalayas are young, high and still rising; the Aravallis are old, low and worn down.",
+      "explanation": "Age and height differ.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900027",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Which two plates collided to form the Himalayas? Name and explain the type of plate movement.",
+      "correct_answer": "The Indian plate and the Eurasian plate. They moved towards each other (a convergent movement), so the land between them folded and rose.",
+      "explanation": "Colliding plates push up fold mountains.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900028",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What are an anticline and a syncline in a fold mountain?",
+      "correct_answer": "An anticline is an upward fold (arch) of rock layers; a syncline is a downward fold (trough).",
+      "explanation": "Folds give the mountain its ridges and valleys.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900029",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "Name the mountain range that lies in Rajasthan and mention its type.",
+      "correct_answer": "The Aravalli range; it is an old fold mountain.",
+      "explanation": "They are among the oldest mountains.",
+      "marks": 1,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-long-900007",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Plains",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "What type of place is Allahabad (Prayagraj)? How are plains formed? Draw a labelled diagram of a block mountain.",
+      "correct_answer": "A plain. Plains are formed by the silt that rivers carry and deposit over long periods. A block mountain has a raised block (horst) between sunken blocks (grabens).",
+      "explanation": "Rivers build plains.",
+      "marks": 3,
+      "source": "curated",
+      "batch": "amns-annual-2025-and-sem2-2023",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-ss-ch03-short-900030",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter_no": 3,
+      "chapter_title": "Landforms and Life",
+      "sub_topic": "Mountains",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "Describe the mountain ranges that make up the Himalayas.",
+      "correct_answer": "From north to south: the Greater Himalayas or Himadri (the highest), the Lesser Himalayas or Himachal, and the Shiwaliks (the outer and lowest).",
+      "explanation": "Three parallel ranges make up the Himalayas.",
+      "marks": 2,
+      "source": "curated",
+      "batch": "amns-annual-2024-and-civics-worksheet",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

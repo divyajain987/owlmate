@@ -121,6 +121,16 @@ export function AlertsBell({ role }: { role: "parent" | "child" | "admin" }) {
                   <p className="mt-0.5 whitespace-pre-line text-slate-700">{a.body}</p>
                   <div className="mt-2 flex flex-wrap gap-1.5">
                     <Button variant="secondary" className="!px-2.5 !py-1 text-xs" onClick={() => doneNotice(a.id)}>Got it</Button>
+                    {role === "child" && a.kind.startsWith("test_") && (
+                      <Link href="/study-plan/#tests" onClick={() => { doneNotice(a.id); setOpen(false); }} className="inline-flex items-center rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-indigo-700">
+                        Open my tests
+                      </Link>
+                    )}
+                    {role === "parent" && (a.kind === "test_done" || a.kind === "test_overdue") && (
+                      <Link href="/parent/study-plans/#tests" onClick={() => { doneNotice(a.id); setOpen(false); }} className="inline-flex items-center rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-indigo-700">
+                        See the tests
+                      </Link>
+                    )}
                     {role === "parent" && a.kind === "treat_asked" && (
                       <Link href="/parent/rewards/" onClick={() => { doneNotice(a.id); setOpen(false); }} className="inline-flex items-center rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-indigo-700">
                         Open Rewards
