@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowDown, ArrowUp, CalendarClock, Download, FileText, FileUp, Trash2, X } from "lucide-react";
 import clsx from "clsx";
 import { api, ApiError } from "@/lib/api";
-import type { Assignment, CalendarEvent, Child, Paper, PaperBank, PaperRow, QGroup, SectionKind, SyllabusMatch } from "@/lib/types";
+import type { Assignment, CalendarEvent, Child, Paper, PaperBank, PaperLayout, PaperRow, QGroup, SectionKind, SyllabusMatch } from "@/lib/types";
 import { Alert, Badge, Button, Card, EmptyState, ResetSelections, SectionTitle, SelectField, TextField } from "@/components/ui";
 import { TestMarking } from "@/components/test-marking";
 
@@ -14,7 +14,7 @@ const BANK_KINDS: { group: QGroup; label: string; count: number; marks: number }
   { group: "long", label: "Long answer questions", count: 2, marks: 5 },
 ];
 /** One section of the test being built. */
-interface Sec { key: number; kind: SectionKind; group?: QGroup; title: string; count: number; marks: number; topic: string; text: string }
+interface Sec { key: number; kind: SectionKind; group?: QGroup; title: string; count: number; marks: number; topic: string; text: string; themes?: string[] }
 let nextKey = 1;
 const newSec = (s: Omit<Sec, "key">): Sec => ({ ...s, key: nextKey++ });
 const defaultSections = (): Sec[] => BANK_KINDS.map((k) => newSec({ kind: "bank", group: k.group, title: "", count: k.count, marks: k.marks, topic: "", text: "" }));
@@ -37,7 +37,7 @@ const input = "block w-20 rounded-lg border border-slate-300 bg-white px-2 py-1.
 const pill = (on: boolean) => clsx("rounded-lg border-2 px-3 py-1.5 text-sm font-semibold transition-colors", on ? "border-indigo-600 bg-indigo-600 text-white" : "border-slate-200 bg-white text-slate-800 hover:border-slate-300");
 
 type Cover = "chapters" | "exam" | "upload";
-type Layout = "custom" | "template";
+type Layout = "custom" | "template" | "exam";
 interface Template { source: "text" | "ai"; total_marks: number; counted_marks: number; questions: number; notes: string[]; sections: { group: QGroup; count: number; marks_each: number; marks: number }[] }
 
 /** The practice test generator, inside Study plan: pick what it covers (chapters, an exam's syllabus, or an uploaded
@@ -53,6 +53,8 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
   const [layout, setLayout] = useState<Layout>("custom");
   const [sections, setSections] = useState<Sec[]>(defaultSections);
   const [template, setTemplate] = useState<Template | null>(null);
+  const [layouts, setLayouts] = useState<PaperLayout[]>([]);
+  const [chosenLayout, setChosenLayout] = useState<PaperLayout | null>(null);
   const [mix, setMix] = useState({ easy: 40, medium: 40, hard: 20 });
   const [paper, setPaper] = useState<Paper | null>(null);
   const [recent, setRecent] = useState<PaperRow[]>([]);
@@ -66,7 +68,7 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
     const first = children[0]?.id ?? null;
     setPicked(new Set()); setSubject(""); setCover("chapters"); setExamId(""); setExamTitle("");
     setLayout("custom"); setSections(defaultSections());
-    setTemplate(null); setMix({ easy: 40, medium: 40, hard: 20 }); setFields({}); setError("");
+    setTemplate(null); setChosenLayout(null); setMix({ easy: 40, medium: 40, hard: 20 }); setFields({}); setError("");
     setChildId(first);
     setResetKey((k) => k + 1);
   }
@@ -83,6 +85,12 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
   }, [childId]);
 
   const current = bank?.subjects.find((s) => s.subject === subject) ?? null;
+  // the exam-style layouts (cyclic test, term exam) of the chosen subject
+  useEffect(() => {
+    setChosenLayout(null);
+    if (!subject) { setLayouts([]); return; }
+    api.get<PaperLayout[]>(`/parent/papers/layouts?subject=${subject}`).then(setLayouts).catch(() => setLayouts([]));
+  }, [subject]);
   const chosen = useMemo(() => (current?.chapters ?? []).filter((c) => picked.has(c.key)), [current, picked]);
   const available = (g: QGroup) => chosen.reduce((n, c) => n + c.counts[g], 0);
   const asked = sections.reduce((n, s) => n + (s.kind === "own" ? ownLines(s.text).length : s.count), 0);
@@ -140,8 +148,10 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
         sections: sections.filter((s) => (s.kind === "own" ? ownLines(s.text).length > 0 : s.count > 0)).map((s) => ({
           kind: s.kind, group: s.kind === "bank" ? s.group : undefined, title: s.title.trim(), count: s.kind === "own" ? 0 : s.count,
           marks_each: s.kind === "passage" ? 1 : s.marks, topic: s.kind === "writing" ? s.topic : "", text: s.kind === "own" ? ownLines(s.text) : [],
+          themes: s.themes ?? [],
         })),
-        mix, target_marks: layout === "template" && template ? template.total_marks : null,
+        mix, target_marks: layout === "template" && template ? template.total_marks : layout === "exam" && chosenLayout ? chosenLayout.total_marks : null,
+        layout_id: layout === "exam" && chosenLayout ? chosenLayout.id : "",
         title: String(f.get("title") || ""), school: String(f.get("school") || bank?.student.school || ""),
         exam_name: String(f.get("exam_name") || examTitle || ""), duration: String(f.get("duration") || ""),
         instructions: String(f.get("instructions") || "").split("\n"),
@@ -160,6 +170,36 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
     await api.delete(`/parent/papers/${id}`).catch(() => undefined);
     if (paper?.id === id) setPaper(null);
     loadRecent();
+  }
+
+  function useLayout(l: PaperLayout) {
+    setChosenLayout(l);
+    setSections(l.sections.map((s) => newSec({ kind: s.kind, group: s.group ?? undefined, title: s.title, count: s.count, marks: s.marks_each, topic: s.topic, text: "", themes: s.themes })));
+    setMix(l.mix);
+    setExamTitle(l.exam_name);
+  }
+
+  /** One press: a cyclic test or a term exam like the school's (a paper kept in the library as a layout, else the usual layout). */
+  async function makeLike(kind: "cyclic" | "term") {
+    const l = layouts.find((x) => x.kind === kind && x.id.startsWith("src-")) ?? layouts.find((x) => x.kind === kind);
+    if (!l || !current || !childId) return;
+    const chapters = chosen.length ? chosen : current.chapters;
+    setBusy(true); setError(""); setFields({});
+    try {
+      const p = await api.post<Paper>("/parent/papers", {
+        student_id: childId, subject, chapter_keys: chapters.map((c) => c.key),
+        sections: l.sections.filter((s) => s.count > 0).map((s) => ({
+          kind: s.kind, group: s.kind === "bank" ? s.group : undefined, title: s.title, count: s.count,
+          marks_each: s.kind === "passage" ? 1 : s.marks_each, topic: s.topic, text: [], themes: s.themes,
+        })),
+        mix: l.mix, target_marks: l.total_marks, layout_id: l.id, title: "", school: bank?.student.school || "",
+        exam_name: examTitle || l.exam_name, duration: l.duration, instructions: [],
+      });
+      setPaper(p); loadRecent();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } catch (e) {
+      if (e instanceof ApiError) setError(e.message); else setError("Couldn't make the test.");
+    } finally { setBusy(false); }
   }
 
   function useTemplate(t: Template) {
@@ -241,19 +281,51 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
               </ul>
               {fields.chapter_keys && <p className="mt-1 text-xs text-rose-600">{fields.chapter_keys}</p>}
 
+              {subject && layouts.length > 0 && (
+                <div className="mt-6 rounded-lg border border-indigo-200 bg-indigo-50 p-3">
+                  <p className="text-sm font-semibold text-slate-900">Quick: make it like my school&apos;s tests</p>
+                  <p className="mt-0.5 text-xs text-slate-600">
+                    One press makes a whole paper, set out like a school exam{layouts.some((l) => l.id.startsWith("src-")) ? " (using the papers you kept as layouts)" : ""}. It uses the chapters ticked above, or all of them if none are ticked.
+                  </p>
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    <Button type="button" loading={busy} onClick={() => makeLike("cyclic")}>Make a cyclic test (25 marks)</Button>
+                    <Button type="button" variant="secondary" loading={busy} onClick={() => makeLike("term")}>Make a term exam (80 marks)</Button>
+                  </div>
+                </div>
+              )}
+
               {/* ---- 2. how it is set out ---- */}
               <p className="mb-2 mt-6 text-sm font-semibold text-slate-900">2. How should it be set out?</p>
               <div role="radiogroup" aria-label="How the test is set out" className="flex flex-wrap gap-2">
                 <button type="button" role="radio" aria-checked={layout === "custom"} className={pill(layout === "custom")} onClick={() => setLayout("custom")}>Choose the sections myself</button>
                 <button type="button" role="radio" aria-checked={layout === "template"} className={pill(layout === "template")} onClick={() => setLayout("template")}>Copy an old paper&apos;s pattern</button>
+                <button type="button" role="radio" aria-checked={layout === "exam"} className={pill(layout === "exam")} onClick={() => setLayout("exam")}>Like a school exam (cyclic test or term exam)</button>
               </div>
+              {layout === "exam" && (
+                <div className="mt-3 rounded-lg border border-slate-200 bg-slate-50 p-3">
+                  {!subject || layouts.length === 0 ? (
+                    <p className="text-sm text-slate-600">Choose a subject above to see its exam layouts.</p>
+                  ) : (
+                    <>
+                      <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="Exam layout">
+                        {layouts.map((l) => (
+                          <button key={l.id} type="button" role="radio" aria-checked={chosenLayout?.id === l.id} className={pill(chosenLayout?.id === l.id)} onClick={() => useLayout(l)}>
+                            {l.name}: {l.total_marks} marks, {l.duration}
+                          </button>
+                        ))}
+                      </div>
+                      <p className="mt-2 text-xs text-slate-600">Set out like the school papers you uploaded: the same sections, the share of marks for each kind of question and, in language papers, reading, grammar, writing and literature. You can still change any section.</p>
+                    </>
+                  )}
+                </div>
+              )}
               {layout === "template" && <TemplateUpload template={template} onRead={useTemplate} onClear={() => setTemplate(null)} />}
 
-              {(layout === "custom" || template) && (
+              {(layout === "custom" || (layout === "template" && template) || (layout === "exam" && chosenLayout)) && (
                 <SectionEditor
-                  sections={sections} subject={current} chosenCount={chosen.length} available={available} heading={layout === "template" ? "Sections found in your old paper (change them if needed)" : "Sections"}
+                  sections={sections} subject={current} chosenCount={chosen.length} available={available} heading={layout === "template" ? "Sections found in your old paper (change them if needed)" : layout === "exam" && chosenLayout ? `${chosenLayout.name} sections (change them if needed)` : "Sections"}
                   addable={addable} onAdd={addSection} onPatch={patch} onMove={move} onRemove={(key) => setSections((all) => all.filter((s) => s.key !== key))}
-                  summary={`About ${asked} questions, around ${marks} marks${layout === "template" && template ? ` (your old paper: ${template.total_marks} marks)` : ""}. Questions worth other marks may be used if there are not enough that match.`}
+                  summary={`About ${asked} questions, around ${marks} marks${layout === "template" && template ? ` (your old paper: ${template.total_marks} marks)` : layout === "exam" && chosenLayout ? ` (${chosenLayout.name}: ${chosenLayout.total_marks} marks)` : ""}. Questions worth other marks may be used if there are not enough that match.`}
                 />
               )}
 
@@ -272,13 +344,13 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
                   <TextField name="title" label="Title" optional placeholder="Maths practice test" maxLength={120} />
                   <TextField name="school" label="School name" optional defaultValue={bank?.student.school ?? ""} maxLength={120} />
                   <TextField key={examTitle} name="exam_name" label="Exam" optional defaultValue={examTitle} placeholder="Half-yearly" maxLength={100} />
-                  <TextField name="duration" label="Time allowed" optional placeholder="1 hour 30 minutes" maxLength={40} />
+                  <TextField key={chosenLayout?.id ?? "d"} name="duration" label="Time allowed" optional defaultValue={chosenLayout?.duration ?? ""} placeholder="1 hour 30 minutes" maxLength={40} />
                 </div>
                 <label htmlFor="instructions" className="mt-1 block text-sm font-medium text-slate-800">Instructions <span className="font-normal text-slate-500">(one per line; leave empty for the usual ones)</span></label>
                 <textarea id="instructions" name="instructions" rows={3} maxLength={1200} className="mt-1 block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
               </details>
               {fields.sections && <Alert tone="error" className="mt-3">{fields.sections}</Alert>}
-              <Button type="submit" loading={busy} disabled={picked.size === 0 || asked === 0 || sections.length === 0 || (layout === "template" && !template)} className="mt-5">Make a practice test</Button>
+              <Button type="submit" loading={busy} disabled={picked.size === 0 || asked === 0 || sections.length === 0 || (layout === "template" && !template) || (layout === "exam" && !chosenLayout)} className="mt-5">Make a practice test</Button>
             </>
           ) : (
             <p className="mt-4 text-sm text-slate-500">Choose a subject to see its chapters.</p>
@@ -451,6 +523,12 @@ function TestPreview({ paper, children, onClose, onDelete }: { paper: Paper; chi
           <Button variant="ghost" onClick={onClose}>Close</Button>
         </div>
       </div>
+      {paper.layout && (
+        <p className="mt-2 text-sm text-slate-700">
+          Set out like <span className="font-medium">{paper.layout.name}</span> ({paper.layout.total_marks} marks):{" "}
+          <Badge tone={paper.layout.similarity >= 80 ? "emerald" : "amber"}>{paper.layout.similarity}% alike</Badge>
+        </p>
+      )}
       {paper.warnings.map((w) => <Alert key={w} tone="warning" className="mt-3">{w}</Alert>)}
       <AssignPanel key={paper.id} paper={paper} children={children} />
       <div className="mt-4 space-y-4">
@@ -505,6 +583,9 @@ function SectionEditor({
                 </span>
               </div>
               <div className="mt-2 flex flex-wrap items-end gap-x-4 gap-y-2">
+                {s.themes && s.themes.length > 0 && (
+                  <p className="basis-full text-xs text-slate-500">Questions on: {s.themes.slice(0, 8).join(", ")}{s.themes.length > 8 ? ` and ${s.themes.length - 8} more` : ""}</p>
+                )}
                 <label className="text-xs font-medium text-slate-600">Heading in the paper
                   <input className="mt-1 block w-56 rounded-lg border border-slate-300 px-2 py-1.5 text-sm text-slate-900" value={s.title} maxLength={80} placeholder={label}
                     onChange={(e) => onPatch(s.key, { title: e.target.value })} /></label>

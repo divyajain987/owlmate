@@ -15,7 +15,7 @@ from pathlib import Path
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Response, UploadFile
 from pydantic import BaseModel, Field
 
-from . import assignments, db, knowledge, paper_library as library, paper_pdf, paper_template, papers
+from . import assignments, db, knowledge, paper_layouts, paper_library as library, paper_pdf, paper_template, papers
 from .ai import AiClient, AiError
 from .qbank import BOARDS, QTYPE_GROUPS, SUBJECT_NAMES, QuestionBank
 
@@ -32,6 +32,7 @@ class SectionIn(BaseModel):
     marks_each: float = Field(default=1, ge=0.5, le=50)
     topic: str = Field(default="", max_length=20)  # for writing: letter, story, notice, essay, dialogue, sentences
     text: list[str] = Field(default_factory=list, max_length=20)  # for the parent's own questions: one per entry
+    themes: list[str] = Field(default_factory=list, max_length=30)  # for an exam-style section: pick questions whose sub-topic has one of these
 
 
 class AssignIn(BaseModel):
@@ -47,6 +48,7 @@ class PaperIn(BaseModel):
     sections: list[SectionIn] = Field(min_length=1, max_length=12)
     mix: dict[str, int] = Field(default_factory=lambda: dict(papers.DEFAULT_MIX))
     target_marks: float | None = Field(default=None, ge=1, le=1000)  # the marks the test should come to (from a template)
+    layout_id: str = Field(default="", max_length=40)  # an exam-style layout the sections came from (cyclic test, term exam)
     title: str = Field(default="", max_length=120)
     school: str = Field(default="", max_length=120)
     exam_name: str = Field(default="", max_length=100)
@@ -103,6 +105,23 @@ def register(
                             "board": child["board"], "board_name": BOARD_NAMES.get(child["board"], child["board"]),
                             "school": child["school"]},
                 "subjects": list(subjects.values())}
+
+    @app.get("/api/parent/papers/layouts")
+    def paper_layouts_for(subject: str, parent: sqlite3.Row = Depends(current_parent)) -> list[dict[str, Any]]:
+        """The exam-style layouts for a subject: the cyclic test (25 marks) and the term or semester exam (80 marks)."""
+        if subject not in SUBJECT_NAMES:
+            raise HTTPException(404, "No such subject")
+        out = paper_layouts.layouts_for(subject)
+        # papers the parent (or the app owner) kept in the content library "to make a layout from"
+        with db.session(settings.db_path) as conn:
+            rows = conn.execute(
+                "SELECT id, title, exam_name, layout FROM content_sources WHERE make_layout = 1 AND layout IS NOT NULL AND subject = ?"
+                " AND (parent_id = ? OR parent_id IS NULL) ORDER BY id DESC", (subject, parent["id"])).fetchall()
+        for r in rows:
+            lay = paper_layouts.from_saved(r["id"], r["exam_name"] or r["title"], json.loads(r["layout"]))
+            if lay["sections"]:
+                out.insert(0, {**lay, "subject": subject})
+        return out
 
     @app.post("/api/parent/papers", status_code=201)
     def make_paper(body: PaperIn, parent: sqlite3.Row = Depends(current_parent)) -> dict[str, Any]:
@@ -167,9 +186,19 @@ def register(
                 "chapters": [{"chapter_no": c.chapter_no, "title": c.title} for c in chapters],
             }
             paper = papers.assemble(bank(), layout, head)
+            chosen_layout = None
+            if body.layout_id:
+                chosen_layout = next((l for l in paper_layouts_for(body.subject, parent) if l["id"] == body.layout_id), None)
+            if chosen_layout:
+                score = paper_layouts.similarity(paper["sections"], paper_layouts.expected_marks(body.subject, chosen_layout))
+                head["layout"] = {"id": chosen_layout["id"], "name": chosen_layout["name"], "total_marks": chosen_layout["total_marks"], "similarity": score}
+                if score < 80:
+                    warnings.append(f"This paper's split of marks is {score}% like \"{chosen_layout['name']}\". The bank may not have enough "
+                                    "questions of some kind in these chapters: add chapters, or change the sections.")
             if body.target_marks and abs(paper["total_marks"] - body.target_marks) > 0.01:
-                warnings.append(f"Your template has {body.target_marks:g} marks but this test comes to {paper['total_marks']:g}: the questions "
-                                "found are worth different marks from the template's. Change the marks each, or the counts, and make it again.")
+                what = "The layout" if body.layout_id else "Your template"
+                warnings.append(f"{what} has {body.target_marks:g} marks but this test comes to {paper['total_marks']:g}: the questions "
+                                "found are worth different marks from the layout's. Change the marks each, or the counts, and make it again.")
             cur = conn.execute(
                 "INSERT INTO papers (parent_id, student_id, title, subject, head, layout, warnings, total_marks, created_at)"
                 " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",

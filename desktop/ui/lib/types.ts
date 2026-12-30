@@ -64,6 +64,9 @@ export interface Source {
   school: string | null;
   total_marks: number | null;
   has_answer_key: boolean | null;
+  /** The uploader asked for a practice test layout to be made from this paper, and what was read from it (null while waiting). */
+  make_layout: boolean;
+  layout: { total_marks: number; questions: number } | null;
   via: "upload" | "camera";
   capture_batch: string | null;
   page_no: number | null;
@@ -580,6 +583,8 @@ export interface Paper {
   id: number; title: string; subject: string; subject_name: string; grade: number; board_name: string; school: string | null;
   exam_name: string | null; duration: string | null; total_marks: number; question_count: number; warnings: string[];
   created_at: string; for: string | null; student_id: number;
+  /** The exam-style layout this paper was made from, and how alike its split of marks is (0 to 100). */
+  layout?: { id: string; name: string; total_marks: number; similarity: number };
   sections: { name: string; group: QGroup; title: string; marks: number; questions: PaperQuestion[] }[];
 }
 export interface Assignment {
@@ -608,3 +613,12 @@ export interface MarkingData {
   questions: MarkingQuestion[]; result: TestResult | null;
 }
 export interface PaperRow { id: number; title: string; subject_name: string; total_marks: number; created_at: string; for: string; questions: number }
+
+export interface PaperLayoutSection {
+  kind: SectionKind; group: QGroup | null; title: string; count: number; marks_each: number; themes: string[]; topic: string;
+}
+/** An exam-style layout: the cyclic test (25 marks) or the term / semester exam (80 marks). */
+export interface PaperLayout {
+  id: string; subject: string; kind: "cyclic" | "term"; name: string; total_marks: number; marks: number; duration: string;
+  exam_name: string; mix: { easy: number; medium: number; hard: number }; instructions: string[]; sections: PaperLayoutSection[];
+}

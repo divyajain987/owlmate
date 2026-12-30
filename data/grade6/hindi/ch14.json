@@ -5,8 +5,8 @@
     "chapter_no": 14,
     "chapter_title": "व्याकरण: संज्ञा",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-31",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,446 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900067",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ई. श्रीधरन’ किस प्रकार की संज्ञा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जातिवाचक संज्ञा"
+        },
+        {
+          "key": "B",
+          "text": "भाववाचक संज्ञा"
+        },
+        {
+          "key": "C",
+          "text": "व्यक्तिवाचक संज्ञा"
+        },
+        {
+          "key": "D",
+          "text": "द्रव्यवाचक संज्ञा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "किसी व्यक्ति विशेष का नाम व्यक्तिवाचक संज्ञा है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900068",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘व्यक्ति’ किस प्रकार की संज्ञा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "व्यक्तिवाचक संज्ञा"
+        },
+        {
+          "key": "B",
+          "text": "भाववाचक संज्ञा"
+        },
+        {
+          "key": "C",
+          "text": "सर्वनाम"
+        },
+        {
+          "key": "D",
+          "text": "जातिवाचक संज्ञा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पूरी जाति का बोध कराने वाले नाम जातिवाचक संज्ञा हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900078",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "भाववाचक संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चुनना’ से बनी भाववाचक संज्ञा कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चुनौती"
+        },
+        {
+          "key": "B",
+          "text": "चुनरी"
+        },
+        {
+          "key": "C",
+          "text": "चुनाव"
+        },
+        {
+          "key": "D",
+          "text": "चुनना-शील"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘चुनना’ → ‘चुनाव’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900079",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "भाववाचक संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मनुष्य’ से बनी भाववाचक संज्ञा कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मानव"
+        },
+        {
+          "key": "B",
+          "text": "मनुज"
+        },
+        {
+          "key": "C",
+          "text": "मनुष्यों"
+        },
+        {
+          "key": "D",
+          "text": "मनुष्यता"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘मनुष्य’ → ‘मनुष्यता’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900161",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "निम्नलिखित में से संज्ञा शब्दों का सही विकल्प कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पढ़ना, खेलना"
+        },
+        {
+          "key": "B",
+          "text": "सुंदर, घर"
+        },
+        {
+          "key": "C",
+          "text": "गाना, पढ़ना"
+        },
+        {
+          "key": "D",
+          "text": "खुशी, विद्यालय"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "व्यक्ति, वस्तु, स्थान या भाव के नाम संज्ञा हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900162",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "किस वाक्य में संज्ञा का प्रयोग नहीं हुआ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वह बहुत तेज़ दौड़ता है।"
+        },
+        {
+          "key": "B",
+          "text": "उसने एक किताब पढ़ी।"
+        },
+        {
+          "key": "C",
+          "text": "संगीता ने खाना बनाया।"
+        },
+        {
+          "key": "D",
+          "text": "मोहन के पास एक कुत्ता है।"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘वह बहुत तेज़ दौड़ता है’ में कोई संज्ञा नहीं है — वह सर्वनाम है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900219",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "भाववाचक संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "किस विकल्प में सभी शब्द भाववाचक संज्ञाएँ हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मनुष्य, मित्रता, अपना, अच्छाई"
+        },
+        {
+          "key": "B",
+          "text": "मनुष्यता, मित्रता, अपनापन, अच्छाई"
+        },
+        {
+          "key": "C",
+          "text": "अच्छा, मित्रता, अपनापन, मनुष्यता"
+        },
+        {
+          "key": "D",
+          "text": "मनुष्य, मित्र, अपना, अच्छा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "भाववाचक संज्ञा भाव या गुण का बोध कराती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900221",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सभी ने पूरन को बधाई दी।’ वाक्य में संज्ञा शब्द कौन-सा है और उसका भेद क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सभी — जातिवाचक संज्ञा"
+        },
+        {
+          "key": "B",
+          "text": "बधाई — सर्वनाम"
+        },
+        {
+          "key": "C",
+          "text": "ने — संज्ञा"
+        },
+        {
+          "key": "D",
+          "text": "पूरन — व्यक्तिवाचक संज्ञा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "व्यक्ति का नाम व्यक्तिवाचक संज्ञा होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900222",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आज पूरा गाँव खाली हो गया।’ वाक्य में संज्ञा शब्द कौन-सा है और उसका भेद क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गाँव — जातिवाचक संज्ञा"
+        },
+        {
+          "key": "B",
+          "text": "आज — भाववाचक संज्ञा"
+        },
+        {
+          "key": "C",
+          "text": "पूरा — संज्ञा"
+        },
+        {
+          "key": "D",
+          "text": "खाली — व्यक्तिवाचक संज्ञा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "गाँव पूरी जाति का बोध कराने वाला शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900246",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "भाववाचक संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वीर’ से बनी भाववाचक संज्ञा कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वीरता"
+        },
+        {
+          "key": "B",
+          "text": "वीरत्व-हीन"
+        },
+        {
+          "key": "C",
+          "text": "वीराना"
+        },
+        {
+          "key": "D",
+          "text": "वीरों"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "वीर → वीरता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900247",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 14,
+      "chapter_title": "व्याकरण: संज्ञा",
+      "sub_topic": "भाववाचक संज्ञा",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मज़दूर’ से बनी भाववाचक संज्ञा कौन-सी है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मज़दूरता"
+        },
+        {
+          "key": "B",
+          "text": "मज़दूरी"
+        },
+        {
+          "key": "C",
+          "text": "मज़दूरपन"
+        },
+        {
+          "key": "D",
+          "text": "मज़दूरों"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "मज़दूर → मज़दूरी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

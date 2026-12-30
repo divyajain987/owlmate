@@ -1,0 +1,875 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 26,
+    "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+    "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
+    "total_questions": 22,
+    "last_updated": "2026-12-31"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch22-mcq-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कर्ण’ शब्द का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नेत्र"
+        },
+        {
+          "key": "B",
+          "text": "नाक"
+        },
+        {
+          "key": "C",
+          "text": "कान"
+        },
+        {
+          "key": "D",
+          "text": "कंठ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कर्ण (तत्सम) → कान (तद्भव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘घृत’ शब्द का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तेल"
+        },
+        {
+          "key": "B",
+          "text": "दूध"
+        },
+        {
+          "key": "C",
+          "text": "दही"
+        },
+        {
+          "key": "D",
+          "text": "घी"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "घृत (तत्सम) → घी (तद्भव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900059",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दुग्ध’ शब्द का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दूध"
+        },
+        {
+          "key": "B",
+          "text": "दही"
+        },
+        {
+          "key": "C",
+          "text": "दुधिया"
+        },
+        {
+          "key": "D",
+          "text": "नांद"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "दुग्ध (तत्सम) → दूध (तद्भव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900060",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘निद्रा’ शब्द का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "निंदिया"
+        },
+        {
+          "key": "B",
+          "text": "नींद"
+        },
+        {
+          "key": "C",
+          "text": "नांद"
+        },
+        {
+          "key": "D",
+          "text": "निशा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "निद्रा (तत्सम) → नींद (तद्भव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900107",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कर्ण’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नाक"
+        },
+        {
+          "key": "B",
+          "text": "आँख"
+        },
+        {
+          "key": "C",
+          "text": "कंठ"
+        },
+        {
+          "key": "D",
+          "text": "कान"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कर्ण → कान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900108",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धैर्य’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धीरज"
+        },
+        {
+          "key": "B",
+          "text": "धैर्यता"
+        },
+        {
+          "key": "C",
+          "text": "धर्म"
+        },
+        {
+          "key": "D",
+          "text": "धरा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "धैर्य → धीरज।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900109",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पूर्ण’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुरी"
+        },
+        {
+          "key": "B",
+          "text": "पूरा"
+        },
+        {
+          "key": "C",
+          "text": "पूर"
+        },
+        {
+          "key": "D",
+          "text": "पौर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पूर्ण → पूरा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900110",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वधू’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वर"
+        },
+        {
+          "key": "B",
+          "text": "बहन"
+        },
+        {
+          "key": "C",
+          "text": "बहू"
+        },
+        {
+          "key": "D",
+          "text": "बेटी"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "वधू → बहू।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900133",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धैर्य’ और ‘दुग्ध’ शब्दों के तद्भव रूप क्रमशः कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दूध, धीरज"
+        },
+        {
+          "key": "B",
+          "text": "धीरज, दूध"
+        },
+        {
+          "key": "C",
+          "text": "धर्म, चमकदार"
+        },
+        {
+          "key": "D",
+          "text": "दूध, दाँत"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "धैर्य → धीरज; दुग्ध → दूध।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900250",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मातृ’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मित्र"
+        },
+        {
+          "key": "B",
+          "text": "मात"
+        },
+        {
+          "key": "C",
+          "text": "माँ/माता"
+        },
+        {
+          "key": "D",
+          "text": "मात्र"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "मातृ → माँ/माता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900251",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पंच’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पंछी"
+        },
+        {
+          "key": "B",
+          "text": "पंखा"
+        },
+        {
+          "key": "C",
+          "text": "पचास"
+        },
+        {
+          "key": "D",
+          "text": "पाँच"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पंच → पाँच।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900266",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘काक’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कोयल"
+        },
+        {
+          "key": "B",
+          "text": "कौआ"
+        },
+        {
+          "key": "C",
+          "text": "कबूतर"
+        },
+        {
+          "key": "D",
+          "text": "काका"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "काक → कौआ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900267",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गृह’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "घड़ा"
+        },
+        {
+          "key": "B",
+          "text": "गाँव"
+        },
+        {
+          "key": "C",
+          "text": "घर"
+        },
+        {
+          "key": "D",
+          "text": "ग्रह"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "गृह → घर। (हिन्दी)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900268",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पत्र’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पतंग"
+        },
+        {
+          "key": "B",
+          "text": "पत्थर"
+        },
+        {
+          "key": "C",
+          "text": "पता"
+        },
+        {
+          "key": "D",
+          "text": "पत्ता"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "पत्र → पत्ता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900269",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नासिका’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नाक"
+        },
+        {
+          "key": "B",
+          "text": "नास"
+        },
+        {
+          "key": "C",
+          "text": "नासी"
+        },
+        {
+          "key": "D",
+          "text": "नींद"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "नासिका → नाक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900274",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दंत’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दंतुर"
+        },
+        {
+          "key": "B",
+          "text": "दाँत"
+        },
+        {
+          "key": "C",
+          "text": "दाना"
+        },
+        {
+          "key": "D",
+          "text": "दंड"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "दंत → दाँत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900275",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हस्त’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हस्ती"
+        },
+        {
+          "key": "B",
+          "text": "हसना"
+        },
+        {
+          "key": "C",
+          "text": "हाथ"
+        },
+        {
+          "key": "D",
+          "text": "हार"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "हस्त → हाथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-short-900084",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तत्सम-तद्भव",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘कौवा, खेत, घर, पिता’ आदि तद्भव शब्दों के तत्सम रूप लिखिए।",
+      "correct_answer": "कौवा = काक; खेत = क्षेत्र; घर = गृह; पिता = पितृ।",
+      "explanation": "तद्भव शब्द तत्सम शब्दों से बदलकर बने हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900369",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पितृ’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पीतल"
+        },
+        {
+          "key": "B",
+          "text": "पिता"
+        },
+        {
+          "key": "C",
+          "text": "पीता-नहीं"
+        },
+        {
+          "key": "D",
+          "text": "पित्त"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पितृ → पिता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900377",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सप्त’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सप्ताह"
+        },
+        {
+          "key": "B",
+          "text": "सपत"
+        },
+        {
+          "key": "C",
+          "text": "सात"
+        },
+        {
+          "key": "D",
+          "text": "सत"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "सप्त → सात।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900378",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दधि’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दूध"
+        },
+        {
+          "key": "B",
+          "text": "दाध"
+        },
+        {
+          "key": "C",
+          "text": "दिन"
+        },
+        {
+          "key": "D",
+          "text": "दही"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "दधि → दही।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900379",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘भ्रातृ’ (तत्सम) का तद्भव रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भात"
+        },
+        {
+          "key": "B",
+          "text": "भाई"
+        },
+        {
+          "key": "C",
+          "text": "भाट"
+        },
+        {
+          "key": "D",
+          "text": "भ्राता"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "भ्रातृ → भाई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    }
+  ]
+}

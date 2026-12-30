@@ -89,3 +89,12 @@ The papers ask mostly short answers, fill-in-the-blank, grammar rewrites and wri
 ## Answer-length fix (30 December 2026)
 
 In 52 multiple-choice questions across all six subjects the correct option was clearly the longest (30% or more longer than every wrong option, and at least 20 characters long). The wrong options were lengthened (the correct option and its letter did not change). The pattern now shows in about 10% of multiple-choice questions if one-word options are counted, and in 3.3% if they are not (it was 12% and 5%). About 100 questions in Hindi, English and Social Science are still 1.3 to 1.5 times longer than the next option; that is within natural variation.
+
+## Hindi grammar topics and unseen passages (31 December 2026)
+
+The Hindi bank was reorganised so every grammar topic is its own chapter (14 to 21 and 24 to 31), with the unseen passages in chapters 32 (prose) and 33 (poems). Questions moved out of chapter 22 keep their ids. 231 new questions were written (`pending_review`, hidden from students until the owner approves them): anekarthi shabd (28), lokoktiyan (29), upsarg and pratyay (30), viram-chihn and vakya-shuddhi (31), 12 prose passages of about 163 to 201 words and 3 poems with 7 questions each (32, 33). Each passage question carries the whole passage in its text.
+
+**Held back:** 278 older questions (266 'apthit gadyansh' and 12 'gadyansh-bodh') in chapter 34. They were written from the scanned papers but the passage itself was never saved with them, so they cannot be answered. They are `pending_review` and tagged `passage-missing`. To bring them back, the passages need to be read again from the papers and added to each question.
+
+Please check first: the meanings of the lokoktiyan and anekarthi words, the prefix and suffix splits (for example समाज + इक), and the facts in the passages (Nalanda, Chipko, Dhyan Chand, ISRO dates). Multiple-choice answer lengths were balanced; in about 15% of the new multiple-choice questions the correct option is still 1.3 to 1.4 times the longest wrong one.
+

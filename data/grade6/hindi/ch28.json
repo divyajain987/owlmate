@@ -1,0 +1,1023 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 28,
+    "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+    "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
+    "total_questions": 32,
+    "last_updated": "2026-12-31"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch28-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कल’ शब्द के अर्थ हैं— बीता या आने वाला दिन, मशीन और चैन। ‘मुझे कल नहीं पड़ रहा है’ में ‘कल’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मशीन"
+        },
+        {
+          "key": "B",
+          "text": "आने वाला दिन"
+        },
+        {
+          "key": "C",
+          "text": "चैन, आराम"
+        },
+        {
+          "key": "D",
+          "text": "बीता हुआ दिन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘कल न पड़ना’ का अर्थ है बेचैन होना, आराम न मिलना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘पानी’ शब्द के तीन अर्थ हैं— जल, सम्मान और चमक। ‘रहिमन पानी राखिए, बिनु पानी सब सून’ में पहले ‘पानी’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चमक"
+        },
+        {
+          "key": "B",
+          "text": "जल"
+        },
+        {
+          "key": "C",
+          "text": "बारिश"
+        },
+        {
+          "key": "D",
+          "text": "सम्मान (इज़्ज़त)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "रहीम के दोहे में ‘पानी राखिए’ का अर्थ है सम्मान या विनम्रता बनाए रखिए।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘फल’ शब्द का कौन-सा अर्थ ‘मेहनत का फल मीठा होता है’ वाक्य में है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चाकू का नुकीला भाग"
+        },
+        {
+          "key": "B",
+          "text": "खाने का फल"
+        },
+        {
+          "key": "C",
+          "text": "परिणाम"
+        },
+        {
+          "key": "D",
+          "text": "पेड़ का बीज"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "यहाँ फल का अर्थ परिणाम है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कर’ शब्द के अर्थ हैं— हाथ, किरण और टैक्स। ‘सरकार को समय पर कर चुकाना चाहिए’ में ‘कर’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हाथ"
+        },
+        {
+          "key": "B",
+          "text": "टैक्स (शुल्क)"
+        },
+        {
+          "key": "C",
+          "text": "किरण"
+        },
+        {
+          "key": "D",
+          "text": "करना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "सरकार को दिया जाने वाला धन ‘कर’ कहलाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हर’ शब्द का अर्थ है— प्रत्येक, शिव, हरण करने वाला। ‘हर हर महादेव’ में ‘हर’ का अर्थ है—",
+      "options": [
+        {
+          "key": "A",
+          "text": "शिव"
+        },
+        {
+          "key": "B",
+          "text": "चुराने वाला"
+        },
+        {
+          "key": "C",
+          "text": "हल"
+        },
+        {
+          "key": "D",
+          "text": "प्रत्येक"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘हर’ भगवान शिव का एक नाम है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सोना’ शब्द के दो अर्थ क्या हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक कीमती पीली धातु; नींद लेना"
+        },
+        {
+          "key": "B",
+          "text": "पीतल की धातु; जागते रहना"
+        },
+        {
+          "key": "C",
+          "text": "चाँदी की धातु; आराम करना"
+        },
+        {
+          "key": "D",
+          "text": "कोई भी धातु; खेलना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘सोना’ संज्ञा के रूप में धातु है और क्रिया के रूप में नींद लेना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "इनमें से कौन-सा ‘गुरु’ शब्द का अर्थ नहीं है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शिक्षक"
+        },
+        {
+          "key": "B",
+          "text": "भारी"
+        },
+        {
+          "key": "C",
+          "text": "पतला"
+        },
+        {
+          "key": "D",
+          "text": "बृहस्पति ग्रह"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "गुरु के अर्थ हैं— शिक्षक, भारी और बृहस्पति; ‘पतला’ इसका अर्थ नहीं है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘तीर’ शब्द के दो अर्थ क्या हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाण; किनारा"
+        },
+        {
+          "key": "B",
+          "text": "धनुष; नदी"
+        },
+        {
+          "key": "C",
+          "text": "बाण; पानी"
+        },
+        {
+          "key": "D",
+          "text": "किनारा; पुल"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "नदी का तीर (किनारा) और धनुष का तीर (बाण) दोनों सही हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘घन’ शब्द का अर्थ ‘घन गरजे’ में क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हथौड़ा"
+        },
+        {
+          "key": "B",
+          "text": "भारी"
+        },
+        {
+          "key": "C",
+          "text": "बादल"
+        },
+        {
+          "key": "D",
+          "text": "तीन बार गुणा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘घन’ का एक अर्थ बादल है, जैसे ‘घनघोर घटा’।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वर्ण’ शब्द का अर्थ ‘हिंदी में कुल कितने वर्ण हैं’ में क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकार"
+        },
+        {
+          "key": "B",
+          "text": "अक्षर"
+        },
+        {
+          "key": "C",
+          "text": "रंग"
+        },
+        {
+          "key": "D",
+          "text": "जाति"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "ध्वनि के लिखित रूप को वर्ण (अक्षर) कहते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नाग’ शब्द के कौन-से दो अर्थ होते हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "साँप; शेर"
+        },
+        {
+          "key": "B",
+          "text": "साँप; हाथी"
+        },
+        {
+          "key": "C",
+          "text": "हाथी; घोड़ा"
+        },
+        {
+          "key": "D",
+          "text": "साँप; मोर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "संस्कृत में नाग का अर्थ साँप और हाथी दोनों है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कनक’ शब्द का एक अर्थ है ‘सोना’। इसका दूसरा अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "धतूरा"
+        },
+        {
+          "key": "B",
+          "text": "लोहा"
+        },
+        {
+          "key": "C",
+          "text": "चाँदी"
+        },
+        {
+          "key": "D",
+          "text": "तांबा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कनक के दो अर्थ हैं— सोना और धतूरा।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "analyse",
+      "stem": "‘अंक’ शब्द के अर्थ हैं— संख्या, गोद और नंबर। ‘माँ ने बच्चे को अंक में भर लिया’ में ‘अंक’ का अर्थ है—",
+      "options": [
+        {
+          "key": "A",
+          "text": "अध्याय"
+        },
+        {
+          "key": "B",
+          "text": "पृष्ठ"
+        },
+        {
+          "key": "C",
+          "text": "संख्या"
+        },
+        {
+          "key": "D",
+          "text": "गोद"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘अंक में भरना’ का अर्थ गोद में लेना है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आम’ शब्द के दो अर्थ क्या हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक फल; खट्टा"
+        },
+        {
+          "key": "B",
+          "text": "एक पेड़; बड़ा"
+        },
+        {
+          "key": "C",
+          "text": "एक सब्ज़ी; खास"
+        },
+        {
+          "key": "D",
+          "text": "एक फल; साधारण"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘आम आदमी’ में आम का अर्थ साधारण है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘काल’ शब्द के अर्थ हैं— समय और मृत्यु। ‘काल के गाल में समा जाना’ में काल का अर्थ है—",
+      "options": [
+        {
+          "key": "A",
+          "text": "अकाल"
+        },
+        {
+          "key": "B",
+          "text": "बादल"
+        },
+        {
+          "key": "C",
+          "text": "मृत्यु"
+        },
+        {
+          "key": "D",
+          "text": "समय"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘काल के गाल में समाना’ का अर्थ है मर जाना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पत्र’ शब्द के अर्थ हैं— चिट्ठी और पत्ता। ‘पतझड़ में वृक्ष के पत्र गिर जाते हैं’ में अर्थ है—",
+      "options": [
+        {
+          "key": "A",
+          "text": "चिट्ठी"
+        },
+        {
+          "key": "B",
+          "text": "पन्ना"
+        },
+        {
+          "key": "C",
+          "text": "पत्ता"
+        },
+        {
+          "key": "D",
+          "text": "समाचार"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "वृक्ष के पत्र का अर्थ उसके पत्ते हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "‘मूल’ शब्द का अर्थ ‘पौधे का मूल ज़मीन के भीतर होता है’ में क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जड़"
+        },
+        {
+          "key": "B",
+          "text": "कीमत"
+        },
+        {
+          "key": "C",
+          "text": "तना"
+        },
+        {
+          "key": "D",
+          "text": "आरंभ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "मूल का एक अर्थ जड़ है; इसके अन्य अर्थ मूलधन और आरंभ भी हैं।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘कल’ शब्द के तीन अलग-अलग अर्थ लिखिए और प्रत्येक अर्थ का एक वाक्य बनाइए।",
+      "correct_answer": "(1) बीता/आने वाला दिन— ‘कल मेरा जन्मदिन है।’ (2) मशीन— ‘इस कल-कारखाने में कपड़े बनते हैं।’ (3) चैन— ‘बिना काम के मुझे कल नहीं पड़ती।’",
+      "explanation": "‘कल’ तीन अर्थों में आता है।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘फल’ शब्द का प्रयोग दो अलग अर्थों में दो वाक्यों में कीजिए।",
+      "correct_answer": "(1) बाज़ार से मीठे फल लाओ। (2) परिश्रम का फल अवश्य मिलता है।",
+      "explanation": "फल = खाने का फल / परिणाम।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘कर’ शब्द के तीन अर्थ लिखिए।",
+      "correct_answer": "हाथ, किरण और टैक्स (शुल्क)",
+      "explanation": "‘दिनकर’ में कर का अर्थ किरण है।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘हर’ शब्द के अलग-अलग अर्थों वाले दो वाक्य बनाइए।",
+      "correct_answer": "(1) हर बच्चा खेलना पसंद करता है। (हर = प्रत्येक) (2) हर हर महादेव का नारा गूँज उठा। (हर = शिव)",
+      "explanation": "‘हर’ अनेकार्थी है।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-long-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘पानी’ शब्द के तीन अर्थ लिखकर प्रत्येक का एक वाक्य बनाइए।",
+      "correct_answer": "(1) जल— ‘मुझे पानी दो।’ (2) सम्मान— ‘वह बात-बात पर पानी उतार देता है।’ (3) चमक— ‘इस मोती का पानी बहुत सुंदर है।’",
+      "explanation": "रहीम के दोहे में तीनों अर्थ आए हैं।",
+      "marks": 3,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘गुरु’ शब्द के तीन अर्थ लिखिए।",
+      "correct_answer": "शिक्षक, भारी और बृहस्पति ग्रह",
+      "explanation": "गुरु अनेकार्थी शब्द है।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘वर्ण’ के तीन अर्थ लिखिए।",
+      "correct_answer": "अक्षर, रंग और जाति",
+      "explanation": "वर्ण = अक्षर/रंग/जाति।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "‘तीर’ और ‘घन’ शब्दों के दो-दो अर्थ लिखिए।",
+      "correct_answer": "तीर: बाण, किनारा। घन: बादल, हथौड़ा।",
+      "explanation": "दोनों अनेकार्थी हैं।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘सोना’ शब्द का दो अर्थों में प्रयोग कीजिए: धातु और नींद लेना।",
+      "correct_answer": "(1) सोना बहुत कीमती धातु है। (2) बच्चे रात को जल्दी सोना सीखें।",
+      "explanation": "एक संज्ञा, दूसरा क्रिया।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-fill-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "understand",
+      "stem": "‘आम’ शब्द के दो अर्थ लिखिए।",
+      "correct_answer": "एक फल और साधारण",
+      "explanation": "आम फल है; ‘आम बात’ साधारण बात।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-fill-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘नाग’ शब्द के दो अर्थ ____ और ____ हैं।",
+      "correct_answer": "साँप; हाथी",
+      "explanation": "नाग = साँप/हाथी।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-fill-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘कनक’ शब्द के दो अर्थ ____ और ____ हैं।",
+      "correct_answer": "सोना; धतूरा",
+      "explanation": "कनक के दो अर्थ।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-fill-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अंक’ शब्द के तीन अर्थ ____, ____ और ____ हैं।",
+      "correct_answer": "संख्या, गोद, नंबर",
+      "explanation": "अंक अनेकार्थी है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-short-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘पत्र’ शब्द के दो अर्थ लिखकर प्रत्येक का एक वाक्य बनाइए।",
+      "correct_answer": "(1) चिट्ठी— ‘मैंने मित्र को पत्र लिखा।’ (2) पत्ता— ‘पतझड़ में पत्र गिरते हैं।’",
+      "explanation": "पत्र = चिट्ठी/पत्ता।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-long-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "long",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘फूट’ शब्द के भिन्न-भिन्न अर्थ दिखाने वाले दो वाक्य बनाइए, जैसे पाठ्यपुस्तक में दिया गया है।",
+      "correct_answer": "(1) अंग्रेज़ों ने भारतीयों में फूट डालकर राज किया। (फूट = आपसी मतभेद) (2) गर्मी में घड़ा हाथ से छूटकर फूट गया। (फूटना = टूटना)",
+      "explanation": "पाठ ‘पहली बूँद’ में ‘फूट’ के अनेक अर्थ बताए गए हैं।",
+      "marks": 3,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    }
+  ]
+}

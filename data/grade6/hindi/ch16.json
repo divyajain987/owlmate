@@ -5,8 +5,8 @@
     "chapter_no": 16,
     "chapter_title": "व्याकरण: विशेषण",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 12,
+    "last_updated": "2026-12-31",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,166 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900324",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 16,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मेरे दोस्त ने मुझे नया बैग दिया।’ वाक्य में विशेषण कौन-सा है और उसका भेद क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मेरे — संख्यावाचक विशेषण"
+        },
+        {
+          "key": "B",
+          "text": "नया — गुणवाचक विशेषण"
+        },
+        {
+          "key": "C",
+          "text": "बैग — गुणवाचक विशेषण"
+        },
+        {
+          "key": "D",
+          "text": "दिया — परिमाणवाचक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘नया’ बैग का गुण बताता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900325",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 16,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘रवि के पास दो पेंसिल हैं।’ वाक्य में विशेषण कौन-सा है और उसका भेद क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पास — गुणवाचक"
+        },
+        {
+          "key": "B",
+          "text": "पेंसिल — संख्यावाचक"
+        },
+        {
+          "key": "C",
+          "text": "दो — संख्यावाचक विशेषण"
+        },
+        {
+          "key": "D",
+          "text": "रवि — परिमाणवाचक"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘दो’ संख्या बताता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900351",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 16,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कुछ बच्चे बगीचे में खेल रहे हैं।’ वाक्य में विशेषण कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बच्चे"
+        },
+        {
+          "key": "B",
+          "text": "बगीचे"
+        },
+        {
+          "key": "C",
+          "text": "कुछ"
+        },
+        {
+          "key": "D",
+          "text": "खेल रहे"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘कुछ’ बच्चों की मात्रा बताता है, इसलिए विशेषण है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900352",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 16,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उत्तर भारत में ठंड बढ़ गई है।’ वाक्य में विशेषण कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भारत"
+        },
+        {
+          "key": "B",
+          "text": "ठंड"
+        },
+        {
+          "key": "C",
+          "text": "गई"
+        },
+        {
+          "key": "D",
+          "text": "उत्तर"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘उत्तर’ भारत की दिशा बताने वाला विशेषण है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

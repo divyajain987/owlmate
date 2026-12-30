@@ -5,8 +5,8 @@
     "chapter_no": 15,
     "chapter_title": "व्याकरण: सर्वनाम",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 16,
+    "last_updated": "2026-12-31",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,308 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch22-short-900045",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "उचित सर्वनाम शब्दों द्वारा वाक्य पूर्ण कीजिए: (i) मुझे ______ पर विश्वास नहीं है। (ii) ______ आज बाहर जाना है।",
+      "correct_answer": "(i) मुझे उन पर विश्वास नहीं है। (ii) हमें / तुम्हें / उसे आज बाहर जाना है।",
+      "explanation": "सर्वनाम संज्ञा के स्थान पर प्रयुक्त होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900149",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘इस ताले की चाबी ______ के पास है?’ (कौन) — सही रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कौन"
+        },
+        {
+          "key": "B",
+          "text": "किसके"
+        },
+        {
+          "key": "C",
+          "text": "किसने"
+        },
+        {
+          "key": "D",
+          "text": "किन्हें"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘के पास’ के साथ ‘कौन’ का रूप ‘किसके’ होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900150",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘राजुल को ______ डर लगता है।’ (वह) — सही रूप कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वह"
+        },
+        {
+          "key": "B",
+          "text": "उसने"
+        },
+        {
+          "key": "C",
+          "text": "उससे"
+        },
+        {
+          "key": "D",
+          "text": "उनका"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘से’ के साथ ‘वह’ का रूप ‘उससे’ होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900198",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मैं’, ‘तुम’, ‘वह’ ______ सर्वनाम के उदाहरण हैं।",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रश्नवाचक"
+        },
+        {
+          "key": "B",
+          "text": "भाववाचक"
+        },
+        {
+          "key": "C",
+          "text": "पुरुषवाचक"
+        },
+        {
+          "key": "D",
+          "text": "निश्चयवाचक"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "व्यक्तियों के लिए प्रयुक्त सर्वनाम पुरुषवाचक कहलाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900223",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आज ______ सब फ़िल्म देखेंगे।’ (तुम, हम) — सही सर्वनाम कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुम"
+        },
+        {
+          "key": "B",
+          "text": "हम"
+        },
+        {
+          "key": "C",
+          "text": "वे"
+        },
+        {
+          "key": "D",
+          "text": "तू"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘सब फ़िल्म देखेंगे’ (उत्तम पुरुष, बहुवचन) के साथ ‘हम’ उपयुक्त है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900224",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘देखकर लाना चाहिए, पानी में ______ गिरा है।’ (कुछ, कोई) — सही सर्वनाम कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कोई"
+        },
+        {
+          "key": "B",
+          "text": "सब"
+        },
+        {
+          "key": "C",
+          "text": "कुछ"
+        },
+        {
+          "key": "D",
+          "text": "कौन"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "वस्तु के लिए ‘कुछ’ और व्यक्ति के लिए ‘कोई’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900299",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ तुमने अपनी किताबें रखी हैं?’ (क्या/किसने) — सही सर्वनाम कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्या"
+        },
+        {
+          "key": "B",
+          "text": "किसने"
+        },
+        {
+          "key": "C",
+          "text": "कौन"
+        },
+        {
+          "key": "D",
+          "text": "किसको"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "प्रश्न वस्तु के बारे में है, इसलिए ‘क्या’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch22-mcq-900300",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘______ नया खिलौना बहुत पसंद है।’ (मैं/मुझे) — सही सर्वनाम कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मैं"
+        },
+        {
+          "key": "B",
+          "text": "मुझे"
+        },
+        {
+          "key": "C",
+          "text": "हम"
+        },
+        {
+          "key": "D",
+          "text": "मेरा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पसंद है’ के साथ ‘मुझे’ आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

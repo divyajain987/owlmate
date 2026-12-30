@@ -1,0 +1,1263 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 29,
+    "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+    "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
+    "total_questions": 38,
+    "last_updated": "2026-12-31"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch29-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘ऊँट के मुँह में जीरा’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत अधिक वस्तु मिल जाना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत तेज़ गति से भागना"
+        },
+        {
+          "key": "C",
+          "text": "आवश्यकता से बहुत कम वस्तु मिलना"
+        },
+        {
+          "key": "D",
+          "text": "ऊँट को जीरा बहुत पसंद होना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘ऊँट के मुँह में जीरा’ का अर्थ: आवश्यकता से बहुत कम वस्तु मिलना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आम के आम गुठलियों के दाम’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आम बेचना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत महँगा होना"
+        },
+        {
+          "key": "C",
+          "text": "बहुत हानि होना"
+        },
+        {
+          "key": "D",
+          "text": "दोहरा लाभ होना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘आम के आम गुठलियों के दाम’ का अर्थ: दोहरा लाभ होना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘एक अनार सौ बीमार’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बीमारों का मिलकर रहना"
+        },
+        {
+          "key": "B",
+          "text": "अनार का बहुत सस्ता होना"
+        },
+        {
+          "key": "C",
+          "text": "वस्तु कम और चाहने वाले बहुत"
+        },
+        {
+          "key": "D",
+          "text": "अनार से बीमारी दूर होना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘एक अनार सौ बीमार’ का अर्थ: वस्तु कम और चाहने वाले बहुत।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘ऊँची दुकान फीका पकवान’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "महँगी वस्तु का अच्छा होना"
+        },
+        {
+          "key": "B",
+          "text": "पकवान का स्वादिष्ट होना"
+        },
+        {
+          "key": "C",
+          "text": "दुकान का ऊँचाई पर होना"
+        },
+        {
+          "key": "D",
+          "text": "दिखावा अधिक, गुण कम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘ऊँची दुकान फीका पकवान’ का अर्थ: दिखावा अधिक, गुण कम।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नौ दिन चले अढ़ाई कोस’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नौ दिन में यात्रा पूरी करना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत धीमी गति से काम करना"
+        },
+        {
+          "key": "C",
+          "text": "बहुत तेज़ काम करना"
+        },
+        {
+          "key": "D",
+          "text": "अढ़ाई कोस दूर जाना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘नौ दिन चले अढ़ाई कोस’ का अर्थ: बहुत धीमी गति से काम करना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अधजल गगरी छलकत जाए’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "घड़ा फोड़कर पानी बहा देना"
+        },
+        {
+          "key": "B",
+          "text": "गगरी का पूरा भरा होना"
+        },
+        {
+          "key": "C",
+          "text": "पानी का बहुत अधिक होना"
+        },
+        {
+          "key": "D",
+          "text": "कम ज्ञान वाला अधिक दिखावा करता है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘अधजल गगरी छलकत जाए’ का अर्थ: कम ज्ञान वाला अधिक दिखावा करता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘जैसी करनी वैसी भरनी’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिना कर्म किए ही फल मिलना"
+        },
+        {
+          "key": "B",
+          "text": "अपनी करनी को भूल जाना"
+        },
+        {
+          "key": "C",
+          "text": "जैसा कर्म करेंगे वैसा फल मिलेगा"
+        },
+        {
+          "key": "D",
+          "text": "सबको एक-सा फल मिल जाना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘जैसी करनी वैसी भरनी’ का अर्थ: जैसा कर्म करेंगे वैसा फल मिलेगा।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चोर की दाढ़ी में तिनका’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चोर का सब से चतुर होना"
+        },
+        {
+          "key": "B",
+          "text": "तिनका ढूँढ़ना"
+        },
+        {
+          "key": "C",
+          "text": "अपराधी सदा डरा-डरा रहता है"
+        },
+        {
+          "key": "D",
+          "text": "चोर की दाढ़ी बहुत बड़ी होना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘चोर की दाढ़ी में तिनका’ का अर्थ: अपराधी सदा डरा-डरा रहता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दूध का दूध पानी का पानी’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत शुद्ध और मीठा दूध होना"
+        },
+        {
+          "key": "B",
+          "text": "दूध में पानी मिलाकर बेचना"
+        },
+        {
+          "key": "C",
+          "text": "सही-सही और निष्पक्ष न्याय करना"
+        },
+        {
+          "key": "D",
+          "text": "दूध को बाज़ार में बेचना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘दूध का दूध पानी का पानी’ का अर्थ: सही-सही और निष्पक्ष न्याय करना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बंदर क्या जाने अदरक का स्वाद’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण या मूल्य न पहचानने वाला"
+        },
+        {
+          "key": "B",
+          "text": "बंदर का समझदार होना"
+        },
+        {
+          "key": "C",
+          "text": "अदरक का बहुत तीखा होना"
+        },
+        {
+          "key": "D",
+          "text": "बंदर को अदरक बहुत भाना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘बंदर क्या जाने अदरक का स्वाद’ का अर्थ: गुण या मूल्य न पहचानने वाला।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसकी लाठी उसकी भैंस’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सब लोगों को भैंस मिल जाना"
+        },
+        {
+          "key": "B",
+          "text": "भैंस का लाठी से डर जाना"
+        },
+        {
+          "key": "C",
+          "text": "लाठी लेकर भैंस चराना"
+        },
+        {
+          "key": "D",
+          "text": "शक्तिशाली की ही जीत होती है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘जिसकी लाठी उसकी भैंस’ का अर्थ: शक्तिशाली की ही जीत होती है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘घर की मुर्गी दाल बराबर’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "घर में मुर्गी पालना शुरू करना"
+        },
+        {
+          "key": "B",
+          "text": "मुर्गी का दाल खा जाना"
+        },
+        {
+          "key": "C",
+          "text": "घर की वस्तु का महत्त्व कम समझा जाना"
+        },
+        {
+          "key": "D",
+          "text": "दाल का बहुत महँगा हो जाना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘घर की मुर्गी दाल बराबर’ का अर्थ: घर की वस्तु का महत्त्व कम समझा जाना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बूँद-बूँद से घड़ा भरता है’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बूँदों का व्यर्थ बह जाना"
+        },
+        {
+          "key": "B",
+          "text": "बारिश का बहुत अधिक होना"
+        },
+        {
+          "key": "C",
+          "text": "घड़ा बहुत जल्दी भर जाना"
+        },
+        {
+          "key": "D",
+          "text": "थोड़ा-थोड़ा बचाने से बड़ा संचय होता है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘बूँद-बूँद से घड़ा भरता है’ का अर्थ: थोड़ा-थोड़ा बचाने से बड़ा संचय होता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘करत-करत अभ्यास के जड़मति होत सुजान’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुजान का सदा सुजान ही रहना"
+        },
+        {
+          "key": "B",
+          "text": "अभ्यास करना पूरी तरह बेकार है"
+        },
+        {
+          "key": "C",
+          "text": "मूर्ख सदा मूर्ख ही रहता है"
+        },
+        {
+          "key": "D",
+          "text": "अभ्यास से मूर्ख भी चतुर हो जाता है"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘करत-करत अभ्यास के जड़मति होत सुजान’ का अर्थ: अभ्यास से मूर्ख भी चतुर हो जाता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दीपक तले अँधेरा’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीपक का तेल खत्म हो जाना"
+        },
+        {
+          "key": "B",
+          "text": "पास रहने वाले के दोष का न दिखना"
+        },
+        {
+          "key": "C",
+          "text": "अँधेरे में दीपक जला देना"
+        },
+        {
+          "key": "D",
+          "text": "हवा से दीपक का बुझ जाना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘दीपक तले अँधेरा’ का अर्थ: पास रहने वाले के दोष का न दिखना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘हाथ कंगन को आरसी क्या’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "हाथ का कंगन कहीं खो जाना"
+        },
+        {
+          "key": "B",
+          "text": "प्रत्यक्ष को प्रमाण की आवश्यकता नहीं"
+        },
+        {
+          "key": "C",
+          "text": "हाथ में सुंदर कंगन पहनना"
+        },
+        {
+          "key": "D",
+          "text": "आरसी (शीशा) बाज़ार में बेचना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘हाथ कंगन को आरसी क्या’ का अर्थ: प्रत्यक्ष को प्रमाण की आवश्यकता नहीं।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘खोदा पहाड़ निकली चुहिया’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत परिश्रम करने पर थोड़ा लाभ मिलना"
+        },
+        {
+          "key": "B",
+          "text": "चुहिया को पकड़कर बाहर लाना"
+        },
+        {
+          "key": "C",
+          "text": "पहाड़ को खोदना बहुत कठिन होना"
+        },
+        {
+          "key": "D",
+          "text": "पहाड़ से बहुत बड़ा खज़ाना निकलना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘खोदा पहाड़ निकली चुहिया’ का अर्थ: बहुत परिश्रम करने पर थोड़ा लाभ मिलना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘का बरसा जब कृषि सुखाने’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बारिश का ठीक समय पर हो जाना"
+        },
+        {
+          "key": "B",
+          "text": "खेती का बहुत हरा-भरा हो जाना"
+        },
+        {
+          "key": "C",
+          "text": "अवसर बीत जाने पर सहायता व्यर्थ है"
+        },
+        {
+          "key": "D",
+          "text": "किसान का वर्षा से बहुत डरना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘का बरसा जब कृषि सुखाने’ का अर्थ: अवसर बीत जाने पर सहायता व्यर्थ है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अब पछताए होत क्या जब चिड़िया चुग गई खेत’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "समय निकल जाने पर पछताना व्यर्थ है"
+        },
+        {
+          "key": "B",
+          "text": "खेत में चिड़िया पालकर रखना"
+        },
+        {
+          "key": "C",
+          "text": "समय पर खेत जोत देना"
+        },
+        {
+          "key": "D",
+          "text": "चिड़िया को खेत से भगा देना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘अब पछताए होत क्या जब चिड़िया चुग गई खेत’ का अर्थ: समय निकल जाने पर पछताना व्यर्थ है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘थोथा चना बाजे घना’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "चने की फ़सल का बहुत होना"
+        },
+        {
+          "key": "B",
+          "text": "चने का बहुत अधिक बज उठना"
+        },
+        {
+          "key": "C",
+          "text": "गुणहीन व्यक्ति अधिक दिखावा करता है"
+        },
+        {
+          "key": "D",
+          "text": "चना अधिक मात्रा में खाना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘थोथा चना बाजे घना’ का अर्थ: गुणहीन व्यक्ति अधिक दिखावा करता है।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नाच न जाने आँगन टेढ़ा’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "काम न आने पर दूसरों में दोष निकालना"
+        },
+        {
+          "key": "B",
+          "text": "आँगन में खुशी से नाचना"
+        },
+        {
+          "key": "C",
+          "text": "नाच का बहुत ही कठिन होना"
+        },
+        {
+          "key": "D",
+          "text": "आँगन का सचमुच टेढ़ा होना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘नाच न जाने आँगन टेढ़ा’ का अर्थ: काम न आने पर दूसरों में दोष निकालना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘ढाक के तीन पात’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पेड़ का हरा होना"
+        },
+        {
+          "key": "B",
+          "text": "तीन पत्तों का गिरना"
+        },
+        {
+          "key": "C",
+          "text": "ढाक के पेड़ पर तीन पत्ते होना"
+        },
+        {
+          "key": "D",
+          "text": "स्थिति में कोई परिवर्तन न होना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘ढाक के तीन पात’ का अर्थ: स्थिति में कोई परिवर्तन न होना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-900023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कौआ चला हंस की चाल’ लोकोक्ति का क्या अर्थ है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कौए का सचमुच हंस बन जाना"
+        },
+        {
+          "key": "B",
+          "text": "हंस का कौए से मिल जाना"
+        },
+        {
+          "key": "C",
+          "text": "दूसरे की नकल करके अपनी हानि करना"
+        },
+        {
+          "key": "D",
+          "text": "कौए का बहुत तेज़ उड़ जाना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘कौआ चला हंस की चाल’ का अर्थ: दूसरे की नकल करके अपनी हानि करना।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: अब पछताए होत क्या जब ____ चुग गई खेत।",
+      "correct_answer": "चिड़िया",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: बूँद-बूँद से ____ भरता है।",
+      "correct_answer": "घड़ा",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: ऊँची दुकान ____ पकवान।",
+      "correct_answer": "फीका",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: थोथा चना ____ घना।",
+      "correct_answer": "बाजे",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: जैसी करनी वैसी ____।",
+      "correct_answer": "भरनी",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: नौ दिन चले ____ कोस।",
+      "correct_answer": "अढ़ाई",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: दीपक तले ____।",
+      "correct_answer": "अँधेरा",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: आम के आम ____ के दाम।",
+      "correct_answer": "गुठलियों",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: खोदा पहाड़ निकली ____।",
+      "correct_answer": "चुहिया",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "लोकोक्ति पूरी कीजिए: एक ____ सौ बीमार।",
+      "correct_answer": "अनार",
+      "explanation": "प्रसिद्ध लोकोक्ति का शेष भाग।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-short-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘अधजल गगरी छलकत जाए’ लोकोक्ति का अर्थ बताइए और उसका एक वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: कम ज्ञान वाला व्यक्ति अधिक दिखावा करता है। वाक्य: थोड़ा-सा पढ़कर वह बड़े विद्वान की तरह बोलता है; सच है, अधजल गगरी छलकत जाए।",
+      "explanation": "लोकोक्ति पूरे वाक्य का अर्थ देती है।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-short-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘चोर की दाढ़ी में तिनका’ का अर्थ बताइए और इसे प्रयोग करने वाली एक स्थिति लिखिए।",
+      "correct_answer": "अर्थ: अपराधी सदा डरा रहता है। स्थिति: शिक्षक ने किसी का नाम नहीं लिया, फिर भी चोरी करने वाला छात्र घबरा गया।",
+      "explanation": "अपराधी स्वयं ही संदेह जगाता है।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-short-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "analyse",
+      "stem": "मुहावरे और लोकोक्ति में दो अंतर लिखिए।",
+      "correct_answer": "मुहावरा वाक्य का अंश होता है और अपना अर्थ बदलकर आता है (जैसे आँख लगना); लोकोक्ति पूरा वाक्य होती है और अपने आप में पूरा अर्थ देती है, उसमें कोई सीख होती है।",
+      "explanation": "मुहावरा = वाक्यांश; लोकोक्ति = पूरा वाक्य।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-short-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘आम के आम गुठलियों के दाम’ किस स्थिति में प्रयोग होता है? उदाहरण दीजिए।",
+      "correct_answer": "जब एक ही काम से दो लाभ मिलें। उदाहरण: पुरानी किताबें बेचकर नई किताबें लीं और कुछ पैसे भी बच गए।",
+      "explanation": "दोहरा लाभ।",
+      "marks": 2,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch29-fill-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ और कहावतें",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘ढाक के तीन पात’ का अर्थ लिखिए।",
+      "correct_answer": "स्थिति में कोई परिवर्तन न होना; वही का वही रहना",
+      "explanation": "लोकोक्ति का अर्थ।",
+      "marks": 1,
+      "source": "pending_review",
+      "batch": "hindi-grammar-topics-2026-12-31",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted"
+      ],
+      "created_at": "2026-12-31"
+    }
+  ]
+}
