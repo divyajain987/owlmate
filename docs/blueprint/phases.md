@@ -2,7 +2,7 @@
 
 The single plan for OwlMate: what it is, the rules every phase follows, the six phases, and the
 status of every feature. It merges the original architecture blueprint (six phases, cloud-first)
-with the local-first decision made since. **Last updated: 2026-12-27.**
+with the local-first decision made since. **Last updated: 2026-12-30.**
 
 OwlMate is CBSE Grade 6 exam practice for one student at home, designed to grow to other grades,
 subjects and families.
@@ -47,7 +47,7 @@ is a deploy decision, not a rewrite.
 **Status:** ✅ done and tested · 🟡 partly done, or built but not proven · ⬜ not started · ⏸ replaced by a different approach
 
 **Where:**
-- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 352 automated tests.
+- **Local** is the app in `desktop/` (PR #4). It has been run in a browser and has 454 automated tests.
 - **Cloud** is the separate service repos. They were built earlier and have not been run end to end
   against real AWS. Their status comes from the routes and tables that exist in code, not from a
   fresh test.
@@ -64,13 +64,13 @@ is a deploy decision, not a rewrite.
 
 ## Critical gaps, as of 30 December 2026
 
-What is built and working: a local app with parent, child and owner screens, practice with filters, progress, calendar and reminders, rewards, the Practice Test Generator (PDF, assignable), hand marking, the content library, and **7,299 questions in 126 chapters** (Maths 874, Science 1,276, Social Science 762, English 1,155, Hindi 1,224, Sanskrit 2,008). 231 new Hindi questions wait for your approval. The 900 new English questions were approved on 30 December.
+What is built and working: a local app with parent, child and owner screens, practice with filters, progress, calendar and reminders, rewards, the Practice Test Generator (PDF, assignable; set out like a **25-mark cyclic test or an 80-mark term exam** in every subject, or like a paper you keep in the content library, with a similarity score and a one-press button), hand marking, the content library, and **7,299 questions in 126 chapters, all live** (Maths 874, Science 1,276, Social Science 762, English 1,155, Hindi 1,224 with every grammar topic as its own chapter and 12 long unseen passages, Sanskrit 2,008). A read reminder now stays in the bell for 30 days. Everything above is merged to `main` (PR #7, 30 December).
 
 What is **missing or unproven**, most important first:
 
 1. **The question generator (row 33) is not built.** This is what grows the bank from thousands to tens of thousands. Today every new question is written by hand in a session.
 2. **No Claude API key is set.** Until it is, nothing AI runs: reading scans in *Add to knowledge base* (rows 31 and 32, never run on a real paper), generating questions, and marking written answers.
-3. **Depth is far below the goal.** About 7,000 questions against tens of thousands, roughly 15 to 60 per chapter, not hundreds (English has 1,155, 900 of them new). Maths is the only subject with a skill map (69 skills, 3,035 target questions, 0 made).
+3. **Depth is far below the goal.** About 7,300 questions against tens of thousands, roughly 15 to 60 per chapter, not hundreds (English has 1,155 and Hindi 1,224 after the paper work). 278 older Hindi unseen-passage questions are held back because their passage was never saved, and the library has only 2 or 3 passages per language, so term exams reuse them. Maths is the only subject with a skill map (69 skills, 3,035 target questions, 0 made).
 4. **Quality control is still bulk approval.** No sampled owner review with an error-rate bar, no independent solver or duplicate checks, and no questions tagged to skills or wrong-answer reasons. The answer-length pattern is much smaller after the 30 December fix (the correct option is clearly the longest, by 30% or more, in 10% of multiple-choice questions, and in 3.3% once one-word options are ignored, down from 12% and 5%), and most paper questions are medium difficulty.
 5. **Written-answer marking is manual.** Parents mark by hand. AI marking needs the golden sets (teacher-marked answers) and an agreement bar, neither started.
 6. **Learning from answers is thin.** Mastery is "latest answer right", not a 0 to 100 score per sub-topic; time taken, hints and chosen option are not logged; there is no AI weakness diagnosis or day-by-day study plan (Phase 3).
@@ -79,7 +79,7 @@ What is **missing or unproven**, most important first:
 9. **Account basics:** Google login and deleting a whole parent account are not built.
 10. **The feedback loop (Phase 5) is not started:** automatic quality scoring, quarantine of bad questions, prompt versioning, offline cache.
 11. **Not started:** Grade 7 content, Word output for papers, a child asking for their own test (row 62), school admin, payments, the oral "Maa" bot, handwritten answer-sheet marking by AI.
-12. **Housekeeping:** the Social Science and Hindi paper work and this tracker are not committed yet, and the description of PR #6 does not yet mention Hindi, Social Science or the tracker changes after the last update.
+12. **Housekeeping:** nothing is waiting to be committed except this update. The exam layouts have not been tried in a browser, Social Science map work is not in them yet, layouts read from scanned papers need the Claude key, and choosing single items inside a Hindi topic (particular idioms, for example) is not built.
 
 ## Your requests, in the order made
 
@@ -226,7 +226,7 @@ paper can be generated for chosen chapters and downloaded.
 | Mastery scores in the cloud DB | 🟡 | Cloud | `mastery_scores` table and a `/mastery` route exist |
 | Weak-topic list | ✅ | Local | Sub-topics under 60% |
 | Charts: score by chapter, score over time, topic mastery heat map, 4-week activity | ✅ | Local | Student and parent views, from the data already stored |
-| Paper generator (Word/PDF) | 🟡 | Local | **PDF built** (rows 50 and 51, the Practice Test Generator in Study plan): a parent picks a child, subject, chapters, sections (objective, short, long: how many and marks each) and an easy/medium/hard mix; questions are picked without repeats, spread over chapters and avoiding the child's earlier papers; the PDF has a heading, instructions, ruled answer lines and an optional answer key with marking points. Hindi and Sanskrit print correctly. **Word (.docx) ⬜**, and "matches your school's exact format" is only approximated by the editable heading and instructions |
+| Paper generator (Word/PDF) | 🟡 | Local | **PDF built** (rows 50 and 51, the Practice Test Generator in Study plan): a parent picks a child, subject, chapters, sections (objective, short, long: how many and marks each) and an easy/medium/hard mix; questions are picked without repeats, spread over chapters and avoiding the child's earlier papers; the PDF has a heading, instructions, ruled answer lines and an optional answer key with marking points. Hindi and Sanskrit print correctly. **Word (.docx) ⬜**. "Matches your school's format" is now much closer: cyclic-test and term-exam layouts for every subject, layouts from papers kept in the library, and a similarity score (row 68) |
 | Parent account linking and view | ✅ | Local | Parent adds several children and sees each one's progress, rounds and weak topics (read only). Notifications and a parent dashboard with charts ⬜ |
 
 ## Phase 3: AI layer
@@ -321,7 +321,7 @@ AI-written questions never reach students until a person approves them.
 
 - **Biggest gap now:** depth. Every subject has chapters and all are approved after a spot check, but each chapter has about 16 to 23 questions, not hundreds. The Maths questions
   from school papers (794) are outside git and mostly written-answer, so only 107 are playable.
-- **Next up:** more questions per chapter (7) and the rest of the answer-length pattern (42; the worst cases are fixed), then Word output for papers and the written-answer grader (Phases 2 and 3). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
+- **Next up:** the question generator that grows the bank from the papers you upload (33, needs the Claude key), more long passages and Social Science map work for the exam layouts (68), then Word output for papers and the written-answer grader (Phases 2 and 3). The calendar and reminders (18–24) are built; WhatsApp still needs trying on a real Twilio account.
 - **Content found wrong while testing:** a drafted Maths question uses "HCF" (highest common factor), which the Grade 6 book never uses; it says "common factors". Questions drafted from memory need checking against the books, and the new student reports are the way for you and Aarav to catch more.
 - **Reminders were built with defaults you can change:** email first (WhatsApp built, off until set up),
   reminders only while the app runs, and snooze links that use `OWLMATE_PUBLIC_URL` (this Mac only, unless
