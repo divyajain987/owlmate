@@ -1,0 +1,1807 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 23,
+    "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+    "textbook": "Added from school papers",
+    "total_questions": 57,
+    "last_updated": "2026-12-29"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch23-long-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: वह चिड़िया जो— / कंठ खोलकर / बूढ़े वन-बाबा की खातिर / रस उँड़ेलकर गा लेती है / वह छोटी मुँहबोली चिड़िया / नीले पंखोंवाली मैं हूँ / मुझे विजन से बहुत प्यार है।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ केदारनाथ अग्रवाल की कविता ‘वह चिड़िया जो’ से ली गई हैं। व्याख्या: चिड़िया कहती है कि वह खुले कंठ से बूढ़े वन-बाबा (वन) के लिए रस घोलकर गाती है। वह छोटी, मुँहबोली (बोलने वाली) और नीले पंखों वाली चिड़िया है, और उसे एकान्त (विजन) से बहुत प्यार है।",
+      "explanation": "विजन = एकान्त/सुनसान स्थान; वन-बाबा = बूढ़ा वन।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वह चिड़िया जो’ कविता के कवि कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूर्यकांत त्रिपाठी निराला"
+        },
+        {
+          "key": "B",
+          "text": "सुमित्रानंदन पंत"
+        },
+        {
+          "key": "C",
+          "text": "केदारनाथ अग्रवाल"
+        },
+        {
+          "key": "D",
+          "text": "महादेवी वर्मा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "यह कविता केदारनाथ अग्रवाल की है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता में चिड़िया किस प्रकार के दाने खाती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूखे चने के दाने"
+        },
+        {
+          "key": "B",
+          "text": "गेहूँ के दाने"
+        },
+        {
+          "key": "C",
+          "text": "चावल के दाने"
+        },
+        {
+          "key": "D",
+          "text": "दूध-भरे जुंडी के दाने"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कविता के अनुसार वह चोंच मारकर दूध-भरे जुंडी के दाने खाती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "चिड़िया को किन-किन चीज़ों से प्यार है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अन्न, विजन (एकान्त) और नदी से"
+        },
+        {
+          "key": "B",
+          "text": "पिंजरे और दानों से"
+        },
+        {
+          "key": "C",
+          "text": "शहर की भीड़ और शोर से"
+        },
+        {
+          "key": "D",
+          "text": "धन और सोने-चाँदी से"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "तीनों छंदों में क्रमशः अन्न, विजन और नदी से प्यार बताया गया है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "चिड़िया को ‘गरबीली’ क्यों कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्योंकि वह बहुत घमंडी और अहंकारी है"
+        },
+        {
+          "key": "B",
+          "text": "क्योंकि वह स्वाभिमानी और निर्भीक है"
+        },
+        {
+          "key": "C",
+          "text": "क्योंकि वह बहुत गरीब और असहाय है"
+        },
+        {
+          "key": "D",
+          "text": "क्योंकि वह बहुत डरपोक और कमज़ोर है"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "गरबीली = आत्मसम्मान से भरी, जो नदी की चढ़ी धारा का भी दिल टटोल लेती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘खातिर’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाद में"
+        },
+        {
+          "key": "B",
+          "text": "साथ"
+        },
+        {
+          "key": "C",
+          "text": "के लिए"
+        },
+        {
+          "key": "D",
+          "text": "पास"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "खातिर = के लिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चढ़ी नदी’ का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सूखी नदी"
+        },
+        {
+          "key": "B",
+          "text": "पहाड़ी नदी"
+        },
+        {
+          "key": "C",
+          "text": "शांत नदी"
+        },
+        {
+          "key": "D",
+          "text": "बाढ़ से भरी हुई नदी"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "चढ़ी नदी = उफनती (भरी) नदी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दूध-भरे’ दानों का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जिनमें अभी रस/दूध जैसा पदार्थ भरा है (कच्चे, कोमल दाने)"
+        },
+        {
+          "key": "B",
+          "text": "जो पूरी तरह सूखकर कड़े हो चुके हैं"
+        },
+        {
+          "key": "C",
+          "text": "जो अनाज के काले और खराब दाने हैं"
+        },
+        {
+          "key": "D",
+          "text": "जो आकार में बहुत बड़े और भारी हैं"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कच्चे दाने रस से भरे और कोमल होते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "प्रश्नोत्तर",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘वह चिड़िया जो’ कविता के आधार पर बताइए कि चिड़िया को किन-किन चीज़ों से प्यार है और क्यों?",
+      "correct_answer": "चिड़िया को अन्न, विजन (एकान्त) और नदी से प्यार है, क्योंकि अन्न उसका भोजन है, विजन में वह स्वतंत्र होकर गाती है और नदी से वह जल की चमकती बूँदें (जल के मोती) पाती है।",
+      "explanation": "तीनों छंदों में अलग-अलग प्यार का कारण बताया गया है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "प्रश्नोत्तर",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "‘वह चिड़िया जो’ कविता के माध्यम से कवि हमें क्या संदेश देना चाहते हैं?",
+      "correct_answer": "कवि कहते हैं कि हमें चिड़िया की तरह संतोषी, स्वाभिमानी और प्रकृति-प्रेमी बनकर सादा जीवन जीना चाहिए।",
+      "explanation": "कविता सादे, स्वतंत्र और संतोषी जीवन का संदेश देती है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: वह चिड़िया जो— / चोंच मारकर / दूध-भरे जुंडी के दाने / रुचि से, रस से खा लेती है / वह छोटी संतोषी चिड़िया / नीले पंखोंवाली मैं हूँ / मुझे अन्न से बहुत प्यार है।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ केदारनाथ अग्रवाल की कविता ‘वह चिड़िया जो’ से हैं। व्याख्या: चिड़िया चोंच मारकर जुंडी के रस भरे कच्चे दाने रुचि और आनंद से खाती है। वह छोटी और संतोषी है और कहती है कि नीले पंखों वाली मैं हूँ, मुझे अन्न से बहुत प्यार है।",
+      "explanation": "चिड़िया का संतोषी स्वभाव और अन्न-प्रेम इन पंक्तियों का केंद्र है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘विजन’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "एकान्त, सुनसान स्थान"
+        },
+        {
+          "key": "B",
+          "text": "भीड़-भाड़ वाली जगह"
+        },
+        {
+          "key": "C",
+          "text": "बाज़ार"
+        },
+        {
+          "key": "D",
+          "text": "खेल का मैदान"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "विजन = निर्जन, एकान्त।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गौर-से’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "जल्दी से"
+        },
+        {
+          "key": "B",
+          "text": "ध्यान से"
+        },
+        {
+          "key": "C",
+          "text": "चुपके से"
+        },
+        {
+          "key": "D",
+          "text": "गुस्से से"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "गौर से = ध्यानपूर्वक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: गोल हैं खूब मगर / आप तिरछे नज़र आते हैं ज़रा। / आप पहने हुए हैं कुल आकाश / तारों-जड़ा; / सिर्फ़ मुँह खोले हुए हैं अपना / गोरा-चिट्टा / गोल-मटोल, / अपनी पोशाक को फैलाए हुए चारों सिम्त।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ शमशेर बहादुर सिंह की कविता ‘चाँद से थोड़ी-सी गप्पें’ से ली गई हैं। व्याख्या: कवि चाँद के बारे में कहते हैं कि वह पूरा गोल है, पर ज़रा तिरछा दिखता है। उसने पूरा आकाश पोशाक की तरह तारों से जड़ा हुआ पहन रखा है, और वह गोरा-चिट्टा, गोल-मटोल अपनी पोशाक चारों ओर फैलाए खड़ा है।",
+      "explanation": "कविता में चाँद का मानवीकरण किया गया है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कवि ने अन्न की पूजा को सच्ची पूजा क्यों माना है? (कविता: ‘अन्न की पूजा सच्ची पूजा, अन्न बिन जीवन सूना...’)",
+      "correct_answer": "क्योंकि अन्न के बिना जीवन सूना है; अन्न से ही जीवन चलता है, दुःख दूर होता है और खुशियाँ आती हैं।",
+      "explanation": "कविता में अन्न को जीवन का आधार बताया गया है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता के अनुसार परिश्रमी व्यक्ति का जीवन कैसा होता है?",
+      "correct_answer": "परिश्रमी व्यक्ति हर जगह सफलता पाता है और उसके उन्नति का पथ निष्कंटक (बाधा-रहित) हो जाता है।",
+      "explanation": "‘करता है जो श्रम, हर जगह सफलता वह पाता है’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार ‘अन्न का जलता दीप जहाँ’, वहाँ क्या नहीं रहता?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुख का दरिया"
+        },
+        {
+          "key": "B",
+          "text": "खुशियों की खुशबू"
+        },
+        {
+          "key": "C",
+          "text": "अन्न की पूजा"
+        },
+        {
+          "key": "D",
+          "text": "दुःख का तम (अंधकार)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "अन्न का दीप दुःख के अंधकार को दूर करता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार ‘मई दिवस’ हमें क्या सिखाता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्रमिकों का आदर करना और अन्न से नाता जोड़ना"
+        },
+        {
+          "key": "B",
+          "text": "छुट्टी मनाना और आराम करना"
+        },
+        {
+          "key": "C",
+          "text": "खेल-कूद में भाग लेना"
+        },
+        {
+          "key": "D",
+          "text": "विदेश घूमने जाना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कविता: ‘करें सदा आदर श्रमिकों का, जोड़ें श्रम से नाता’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कवि के अनुसार मनचाही चीज़ कब मिलती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "केवल मन के चाहने मात्र से"
+        },
+        {
+          "key": "B",
+          "text": "जब इच्छा के साथ उद्यम (परिश्रम) जुड़ा हो"
+        },
+        {
+          "key": "C",
+          "text": "केवल भाग्य के भरोसे बैठने से"
+        },
+        {
+          "key": "D",
+          "text": "केवल दूसरों की मदद के सहारे"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कविता: ‘इच्छा पूरी होती तब जब उसके साथ जुड़ा हो उद्यम’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कवि के अनुसार सागर से मोती लाने के लिए क्या करना पड़ता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नाव चलाना"
+        },
+        {
+          "key": "B",
+          "text": "पर्वत पर चढ़ना"
+        },
+        {
+          "key": "C",
+          "text": "गोता खाना"
+        },
+        {
+          "key": "D",
+          "text": "दौड़ना"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कविता: ‘सागर से मोती लाने को गोता खाना ही पड़ता है’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "कवि के अनुसार सफलता प्राप्त करने का मूल मंत्र क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मनचाही इच्छा"
+        },
+        {
+          "key": "B",
+          "text": "गोता खाना"
+        },
+        {
+          "key": "C",
+          "text": "पर्वत चढ़ना"
+        },
+        {
+          "key": "D",
+          "text": "उद्योग परिश्रम"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कविता: ‘मूल मंत्र उद्योग परिश्रम’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "चींटी और सिंह के उदाहरण से कवि क्या समझाना चाहता है?",
+      "correct_answer": "कवि समझाना चाहता है कि उद्यम (परिश्रम) के बिना चींटी अपना घर नहीं बना पाती और सिंह को अपना शिकार नहीं मिल पाता; हर कार्य के लिए परिश्रम ज़रूरी है।",
+      "explanation": "कविता का संदेश: परिश्रम के बिना सफलता नहीं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "पर्वत की चोटी तक पहुँचने के लिए क्या करना पड़ता है?",
+      "correct_answer": "पर्वत की चोटी छूने के लिए पर्वत पर चढ़ना पड़ता है।",
+      "explanation": "कविता: ‘पर्वत की चोटी छूने को पर्वत पर चढ़ना पड़ता है’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: वह चिड़िया जो— / चोंच मार कर / चढ़ी नदी का दिल टटोल कर / जल का मोती ले जाती है / वह छोटी ग़रबीली चिड़िया / नीले पंखोंवाली मैं हूँ / मुझे नदी से बहुत प्यार है।",
+      "correct_answer": "प्रसंग: केदारनाथ अग्रवाल की कविता ‘वह चिड़िया जो’ से। व्याख्या: चिड़िया उफनती नदी के पानी में निडर होकर चोंच मारती है और उसके दिल (गहराई) को टटोलकर जल की बूँद रूपी मोती ले जाती है। वह छोटी, स्वाभिमानी चिड़िया कहती है कि उसे नदी से बहुत प्यार है।",
+      "explanation": "चिड़िया के साहस और नदी-प्रेम का वर्णन है।",
+      "marks": 5,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: जन्मे जहाँ थे रघुपति, जन्मी जहाँ थी सीता, / श्रीकृष्ण ने सुनाई, वंशी पुनीत गीता। / गौतम ने जन्म लेकर, जिसका सुयश बढ़ाया, / जग को दया सिखाई, जग को दिया दिखाया। / वह युद्ध-भूमि मेरी, वह बुद्ध-भूमि मेरी। / वह मातृभूमि मेरी, वह जन्मभूमि मेरी।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ सोहनलाल द्विवेदी की कविता ‘मातृभूमि’ से ली गई हैं। व्याख्या: कवि कहते हैं कि जहाँ राम और सीता का जन्म हुआ, जहाँ श्रीकृष्ण ने गीता का उपदेश दिया, जहाँ गौतम बुद्ध ने जन्म लेकर संसार को दया और ज्ञान का मार्ग दिखाया — वही युद्ध-भूमि और बुद्ध-भूमि मेरी मातृभूमि और जन्मभूमि है।",
+      "explanation": "कविता में भारत की गौरवशाली परंपरा का वर्णन है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार आगे बढ़ने के लिए सबसे ज़रूरी क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आराम करना"
+        },
+        {
+          "key": "B",
+          "text": "हर चुनौती से बचकर निकलना"
+        },
+        {
+          "key": "C",
+          "text": "दूसरों की मदद पर निर्भर रहना"
+        },
+        {
+          "key": "D",
+          "text": "मेहनत और हिम्मत बनाए रखना"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कविता: ‘मुश्किल चाहे आए कितनी, हिम्मत को तुम छोड़ना मत’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अगर हम गिर जाएँ या गलती हो जाए, तो कविता के अनुसार हमें क्या करना चाहिए?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दोबारा कोशिश करते रहना चाहिए"
+        },
+        {
+          "key": "B",
+          "text": "रुक जाना और हार मान लेना"
+        },
+        {
+          "key": "C",
+          "text": "समझ लेना कि सफलता नहीं मिलेगी"
+        },
+        {
+          "key": "D",
+          "text": "सोचना कि सफलता सिर्फ़ किस्मत से मिलती है"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कविता: ‘जो गिरते हैं, वो उठते हैं’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता में ‘सूरज का चमकना’ किसका प्रतीक है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आलस और थकान का बढ़ना"
+        },
+        {
+          "key": "B",
+          "text": "नई उम्मीद और खुशियों का आना"
+        },
+        {
+          "key": "C",
+          "text": "केवल दिन निकलना"
+        },
+        {
+          "key": "D",
+          "text": "हमेशा रुक जाना"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कविता: ‘हर अँधियारा छँट जाएगा, सूरज फिर से दमक जाएगा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कठिनाई से लड़ने के लिए कविता में क्या सलाह दी गई है?",
+      "correct_answer": "कविता में सलाह दी गई है कि कठिनाई से डरना नहीं चाहिए, उससे हिम्मत और परिश्रम से लड़ना चाहिए और साहस से अपनी राह बनानी चाहिए।",
+      "explanation": "कविता: ‘बच्चो! सीखो सबक यही, कठिनाई से लड़ना सही’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता में सुख पाने का सही तरीका क्या बताया गया है?",
+      "correct_answer": "कविता के अनुसार जो साहस से अपनी राह बनाता है, वही जीवन में सुख पाता है।",
+      "explanation": "अंतिम पंक्तियाँ: ‘साहस से जो राह बनाए, वो ही जीवन में सुख पाए’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बरसात की आती हवा’ कविता में बरसात की हवा किसका प्रतीक है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "क्रोध का"
+        },
+        {
+          "key": "B",
+          "text": "खुशी का"
+        },
+        {
+          "key": "C",
+          "text": "दुख का"
+        },
+        {
+          "key": "D",
+          "text": "संपन्नता का"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कविता में हवा को आनंद से सरसाती हुई बताया गया है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार बरसात की हवा कहाँ से आती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "घरों से"
+        },
+        {
+          "key": "B",
+          "text": "धूप से"
+        },
+        {
+          "key": "C",
+          "text": "वर्षा-धुले आकाश से"
+        },
+        {
+          "key": "D",
+          "text": "पाताल से"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कविता: ‘बरसात की आती हवा वर्षा-धुले आकाश से’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "बरसाती हवा किससे अठखेलियाँ करती है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बादलों से"
+        },
+        {
+          "key": "B",
+          "text": "पहाड़ों से"
+        },
+        {
+          "key": "C",
+          "text": "आकाश से"
+        },
+        {
+          "key": "D",
+          "text": "हरी लताओं से"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कविता: ‘हरी लता के जाल से, अठखेलती इठलाती हवा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "बरसात की हवा को ‘ऊँचे शिखर के भाल से खेलती’ क्यों कहा गया है?",
+      "correct_answer": "क्योंकि वर्षा की हवा ऊँचे पर्वत-शिखरों से टकराकर उन पर खेलती हुई चलती है।",
+      "explanation": "कवि ने हवा का मानवीकरण किया है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: वह चिड़िया जो— / कंठ खोलकर / बूढ़े वन-बाबा की खातिर / रस उँड़ेलकर गा लेती है / वह छोटी मुँह बोली चिड़िया / नीले पंखों वाली मैं हूँ / मुझे विजन से बहुत प्यार है।",
+      "correct_answer": "प्रसंग: केदारनाथ अग्रवाल की कविता ‘वह चिड़िया जो’ से। व्याख्या: चिड़िया खुले कंठ से वन-बाबा के लिए मीठा गीत गाती है। वह छोटी, बोलने वाली, नीले पंखों वाली चिड़िया कहती है कि उसे एकांत से बहुत प्यार है।",
+      "explanation": "चिड़िया का स्वतंत्र, प्रकृति-प्रेमी स्वभाव झलकता है।",
+      "marks": 5,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार झरने का मन कैसा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत अकड़ वाला और घमंडी"
+        },
+        {
+          "key": "B",
+          "text": "बहुत क्रोधी और गुस्सैल"
+        },
+        {
+          "key": "C",
+          "text": "निर्मल मन वाला, वह अकड़ना नहीं जानता"
+        },
+        {
+          "key": "D",
+          "text": "डरा हुआ और सहमा हुआ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कविता: ‘झरने का मन निर्मल है, वह नहीं अकड़ना जाने’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता में पर्वत के स्वभाव की क्या विशेषता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रेम और संतोष"
+        },
+        {
+          "key": "B",
+          "text": "दया"
+        },
+        {
+          "key": "C",
+          "text": "निरंतर चलना"
+        },
+        {
+          "key": "D",
+          "text": "अकड़ और गुस्सा"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कविता: ‘अकड़ भरी थी पर्वत में’; वह गुस्से में भर गया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार झरने का काम क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "निरंतर चलना और राह में आने वालों के दुःख दूर करना"
+        },
+        {
+          "key": "B",
+          "text": "पर्वत से लड़ना और उसका रास्ता रोकना"
+        },
+        {
+          "key": "C",
+          "text": "एक ही स्थान पर ठहरकर आराम करना"
+        },
+        {
+          "key": "D",
+          "text": "पर्वत को अकड़ दिखाना और डराना"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "कविता: ‘चलना उसका काम निरंतर... होते दूर दुख सभी के, राह में जो आता है’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पर्वत को क्यों लग रहा था कि झरने ने उसका अपमान किया है?",
+      "correct_answer": "क्योंकि झरना उसकी बात का उत्तर दिए बिना ही पर्वत के पास से चलता जा रहा था; इसी पर पर्वत को उसकी हिम्मत से अपमान महसूस हुआ।",
+      "explanation": "कविता: ‘उत्तर दिए बिना जाता है, इसकी क्या है कीमत!’",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "झरना और पर्वत के स्वभाव में क्या अंतर है?",
+      "correct_answer": "पर्वत अकड़ वाला और गुस्सैल है, जबकि झरना निर्मल मन वाला, सबसे प्रेम करने वाला और संतोषी है।",
+      "explanation": "कविता में दोनों के स्वभाव का तुलनात्मक चित्रण है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "evaluate",
+      "stem": "उपरोक्त कविता से हमें क्या सीख मिलती है?",
+      "correct_answer": "हमें झरने की तरह निर्मल मन रखना चाहिए, सबसे प्रेम करना चाहिए, निरंतर चलते रहना चाहिए और अकड़ तथा क्रोध से बचना चाहिए।",
+      "explanation": "कविता का संदेश: विनम्रता और निरंतरता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: फ़ौलादी हैं सीने अपने, फ़ौलादी हैं बाँहें / हम चाहें तो चट्टानों में पैदा कर दें राहें / साथी हाथ बढ़ाना।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ गीत ‘साथी हाथ बढ़ाना’ से ली गई हैं। व्याख्या: मेहनतकश लोग कहते हैं कि हमारे सीने और बाँहें लोहे जैसी मज़बूत हैं। हम चाहें तो चट्टानों को काटकर भी रास्ता बना दें। इसलिए साथियो, हाथ बढ़ाकर मिलकर काम करो।",
+      "explanation": "गीत का संदेश: एकता और परिश्रम।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘साथी हाथ बढ़ाना’ गीत में सीने और बाँहों को फ़ौलादी क्यों कहा गया है?",
+      "correct_answer": "क्योंकि मेहनतकश लोगों के सीने और बाँहें लोहे (फ़ौलाद) जैसे मज़बूत हैं, जो चट्टानों में भी राह बना सकते हैं।",
+      "explanation": "फ़ौलाद = इस्पात, बहुत मज़बूत।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘फ़ौलादी’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत कमज़ोर"
+        },
+        {
+          "key": "B",
+          "text": "बहुत सुंदर"
+        },
+        {
+          "key": "C",
+          "text": "बहुत ठंडा"
+        },
+        {
+          "key": "D",
+          "text": "इस्पात जैसा मज़बूत"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "फ़ौलाद = इस्पात (लोहे का कठोर रूप)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: अपने कर से खिला-पिला कर, / धूल पोंछ, सज्जित कर गात, / दिखा खिलौने नहीं सुलाती, / हर्षित सुनकर परियों की बात। / ऐसी बड़ी न होऊँ मैं, / तेरा स्नेह न खोऊँ मैं, / तेरे अंचल की छाया में / छिपी रहूँ निस्पृह, निर्भय, / कहूँ दिवा द कहानी।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ कविता ‘माँ’/‘मेरी माँ’ से ली गई हैं। व्याख्या: बालिका कहती है कि माँ अपने हाथ से खिला-पिलाकर, शरीर की धूल पोंछकर और सजाकर, परियों की कहानियाँ सुनाकर सुलाती है। वह बड़ी नहीं होना चाहती क्योंकि वह माँ का स्नेह नहीं खोना चाहती और उनके आँचल की छाया में निर्भय रहना चाहती है।",
+      "explanation": "कविता में माँ के प्यार और सुरक्षा का भाव है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: मैं सबसे छोटी होऊँ, / तेरी गोदी में सोऊँ, / तेरा अंचल पकड़-पकड़कर / फिरूँ सदा माँ तेरे साथ, / कभी न छोड़ूँ तेरा हाथ! / बड़ा बनाकर पहले हमको तू पीछे छलती है मात / हाथ पकड़ फिर सदा हमारे साथ नहीं फिरती दिन-रात!",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ सुमित्रानंदन पंत/कवि की कविता ‘माँ’ से ली गई हैं। व्याख्या: बालिका कहती है कि वह सबसे छोटी बनी रहना चाहती है ताकि माँ की गोद में सोए और उनका आँचल पकड़कर सदा साथ घूमे। वह शिकायत करती है कि माँ बड़ा बना देने के बाद पीछे छोड़ देती है और दिन-रात साथ नहीं फिरती।",
+      "explanation": "कविता में माँ के साथ रहने की बच्चे की चाह दिखाई गई है।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: हुई वीरता की वैभव के साथ सगाई झाँसी में, / ब्याह हुआ रानी बन आई लक्ष्मीबाई झाँसी में, / राजमहल में बजी बधाई खुशियाँ छाई झाँसी में, / सुभट बुंदेलों की विरुदावली-सी वह आई झाँसी में।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ सुभद्राकुमारी चौहान की कविता ‘झाँसी की रानी’ से ली गई हैं। व्याख्या: कवयित्री कहती हैं कि वीरता और वैभव के साथ लक्ष्मीबाई का संबंध जुड़ा; विवाह के बाद वे झाँसी की रानी बनकर आईं। राजमहल में बधाई बजी और झाँसी में खुशियाँ छा गईं। वे वीर बुंदेलों की यशगाथा के समान झाँसी में आई थीं।",
+      "explanation": "कविता में रानी लक्ष्मीबाई के झाँसी आगमन का वर्णन है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘झाँसी की रानी’ कविता की कवयित्री कौन हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुभद्राकुमारी चौहान"
+        },
+        {
+          "key": "B",
+          "text": "महादेवी वर्मा"
+        },
+        {
+          "key": "C",
+          "text": "सरोजिनी नायडू"
+        },
+        {
+          "key": "D",
+          "text": "अमृता प्रीतम"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "यह कविता सुभद्राकुमारी चौहान की है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता में रानी को किसकी तरह लड़ने वाली ‘मर्दानी’ कहा गया है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अर्जुन के समान तीर चलाने वाली"
+        },
+        {
+          "key": "B",
+          "text": "खूब लड़ने वाली मर्दानी, झाँसी वाली रानी"
+        },
+        {
+          "key": "C",
+          "text": "शिव के समान शक्ति रखने वाली"
+        },
+        {
+          "key": "D",
+          "text": "बुंदेलों की तरह साधारण सैनिक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कविता: ‘खूब लड़ी मर्दानी वह तो झाँसी वाली रानी थी’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-short-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "कविता-बोध",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कविता की दूसरी पंक्ति में भारत को ‘बूढ़ा’ कहकर और उसमें ‘नई जवानी’ आने की बात कहकर सुभद्रा कुमारी चौहान क्या बताना चाहती हैं?",
+      "correct_answer": "वे बताना चाहती हैं कि भारत पराधीनता के कारण कमज़ोर और बूढ़ा-सा हो गया था, पर रानी लक्ष्मीबाई की वीरता से पूरे देश में स्वतंत्रता पाने का नया जोश (नई जवानी) जाग उठा।",
+      "explanation": "पंक्ति: ‘बूढ़े भारत में भी आई फिर से नई जवानी थी’।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘भृकुटी’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आँख"
+        },
+        {
+          "key": "B",
+          "text": "नाक"
+        },
+        {
+          "key": "C",
+          "text": "भौंह"
+        },
+        {
+          "key": "D",
+          "text": "माथा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "भृकुटी = भौंह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उदित’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "डूबा हुआ"
+        },
+        {
+          "key": "B",
+          "text": "छिपा हुआ"
+        },
+        {
+          "key": "C",
+          "text": "बुझा हुआ"
+        },
+        {
+          "key": "D",
+          "text": "उगा हुआ"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उदित = उगा हुआ (सूर्य आदि)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: मैया मैं नहिं माखन खायो। / भोर भयो गैयन के पाछे, मधुवन मोहि पठायो। / चार पहर बंसीवट भटक्यो, साँझ परे घर आयो॥ / मैं बालक बहियन को छोटो, छीको केहि बिधि पायो। / ग्वाल-बाल सब बैर परे हैं, बरबस मुख लपटायो॥",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ सूरदास के पद ‘मैया मैं नहिं माखन खायो’ से हैं। व्याख्या: बालकृष्ण माँ से कहते हैं कि मैंने माखन नहीं खाया; सुबह होते ही तुमने मुझे गायों के पीछे मधुवन भेज दिया था और मैं चार पहर बंसीवट में भटकता रहा, साँझ को घर आया। मेरे हाथ छोटे हैं, मैं छींका कैसे पाता? सारे ग्वाल-बाल मुझसे बैर रखते हैं और ज़बरदस्ती मेरे मुँह पर माखन लगा दिया।",
+      "explanation": "पद का भाव बाल-सुलभ चतुराई और माँ-बेटे का प्रेम है।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: कानपुर के नाना की मुँहबोली बहन ‘छबीली’ थी, / लक्ष्मीबाई नाम पिता की वह संतान अकेली थी, / नाना के संग पढ़ती थी वह, नाना के संग खेली थी। / बरछी, ढाल, कृपाण, कटारी उसकी यही सहेली थी।",
+      "correct_answer": "प्रसंग: सुभद्राकुमारी चौहान की कविता ‘झाँसी की रानी’ से। व्याख्या: कवयित्री बताती हैं कि लक्ष्मीबाई, जिसे प्यार से ‘छबीली’ कहते थे, कानपुर के नाना साहब की मुँहबोली बहन थी और अपने पिता की अकेली संतान थी। वह नाना के साथ पढ़ती और खेलती थी और बरछी, ढाल, कृपाण, कटारी ही उसकी सहेलियाँ थीं।",
+      "explanation": "कविता में लक्ष्मीबाई के बचपन और वीरता का वर्णन है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-long-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: उदित हुआ सौभाग्य, मुदित महलों में उजियाली छाई, / किंतु कालगति चुपके-चुपके काली घटा घेर लाई, / तीर चलाने वाले कर में उसे चूड़ियाँ कब भाई, / रानी विधवा हुई हाय! विधि को भी नहीं दया आई। / निःसंतान मरे राजा जी, रानी शोक-समानी थी, / बुंदेले हरबोलों के मुँह हमने सुनी कहानी थी।",
+      "correct_answer": "प्रसंग: सुभद्राकुमारी चौहान की कविता ‘झाँसी की रानी’ से। व्याख्या: रानी के आने पर सौभाग्य उदित हुआ और महलों में खुशी छाई, पर समय ने चुपके से दुख की काली घटा ला दी। राजा के निःसंतान मरने से रानी विधवा हुईं और शोक में डूब गईं। यह कहानी हमने बुंदेले हरबोलों के मुँह से सुनी थी।",
+      "explanation": "कविता में रानी के जीवन के दुख का वर्णन है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कवि के अनुसार जब फसल सूख जाए तो फिर होने वाली वर्षा का क्या अर्थ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत लाभ"
+        },
+        {
+          "key": "B",
+          "text": "कोई अर्थ नहीं"
+        },
+        {
+          "key": "C",
+          "text": "थोड़ा लाभ"
+        },
+        {
+          "key": "D",
+          "text": "बहुत हानि"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "कविता: ‘जब फसल सूख कर जल के बिन… फिर होने वाली वर्षा का रह जाता कोई अर्थ नहीं’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4222",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch23-mcq-900030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 23,
+      "chapter_title": "कविताएँ, दोहे और पाठ-आधारित प्रश्न (from school papers)",
+      "sub_topic": "काव्यांश",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "कविता के अनुसार तब सुख के मिले समंदर का क्या अर्थ रह जाता है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत आनंद मिलता है"
+        },
+        {
+          "key": "B",
+          "text": "कुछ लाभ होता है"
+        },
+        {
+          "key": "C",
+          "text": "कोई अर्थ नहीं रह जाता"
+        },
+        {
+          "key": "D",
+          "text": "सुख दोगुना होता है"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "कविता: जब मन टूट चुका हो तो सुख के समंदर का कोई अर्थ नहीं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4222",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    }
+  ]
+}

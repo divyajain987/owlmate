@@ -65,3 +65,11 @@ Approved questions go live straight away. When you are happy with a whole chapte
 1,691 Sanskrit questions were written from scanned school papers (17 PDFs, 110 pages) in `data/grade6/sanskrit/ch01.json` to `ch26.json`: 998 multiple choice, 533 short answer and 160 long answer. Chapters 25 (*School paper questions*) and 26 (*Subhashitas and shlokas*) are new. They were marked reviewed and approved (`curated`) on 30 December after the owner asked.
 
 Please check these first: the noun and verb **tables** (every vibhakti and lakara form), the Hindi translations of the passages, stories and shlokas, and the questions about **लोट्, लृट् and the verb पा/पिब्** (for example पास्यति). The correct option is the longest in 44% of the multiple-choice questions (counting ties) and clearly longer in about 3%.
+
+## Hindi questions read from school papers (30 December 2026)
+
+720 Hindi questions were written from the scanned school papers (26 PDFs). They are in `data/grade6/hindi/` (chapters 22 and 23 are new; the rest go into chapters 1 to 21) and are marked `pending_review`, so children do not see them until they are approved.
+
+Please check these first: the answers to lesson-based questions (the lesson texts were not in the scans, so only answers the page supports were written), the model answers for essays, letters and stories, and the multiple-choice answer lengths (rebalanced once: the correct option is clearly longer than every wrong one in 17% of them, down from 32%, and is still the longest or tied for longest in about 57%). Some PDFs were blurred or sideways and only partly readable.
+
+The Hindi school-paper questions were approved by the user on 30 December 2026 (`source: curated`).

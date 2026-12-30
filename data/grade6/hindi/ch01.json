@@ -5,8 +5,8 @@
     "chapter_no": 1,
     "chapter_title": "मातृभूमि",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 17,
-    "last_updated": "2026-12-24",
+    "total_questions": 23,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -573,6 +573,192 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘पुनीत’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुन्दर"
+        },
+        {
+          "key": "B",
+          "text": "पवित्र"
+        },
+        {
+          "key": "C",
+          "text": "पुराना"
+        },
+        {
+          "key": "D",
+          "text": "कठोर"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "पुनीत = पवित्र।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "शब्दार्थ",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सुयश’ शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपयश"
+        },
+        {
+          "key": "B",
+          "text": "धन"
+        },
+        {
+          "key": "C",
+          "text": "अच्छी कीर्ति"
+        },
+        {
+          "key": "D",
+          "text": "विजय"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "सु + यश = अच्छा यश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch01-long-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: ऊँचा खड़ा हिमालय / आकाश चूमता है, / नीचे चरण तले झुक, / नित सिंधु झूमता है। / गंगा यमुना त्रिवेणी / नदियाँ लहर रही हैं, / जगमग छटा निराली, / पग-पग छहर रही है।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ सोहनलाल द्विवेदी की कविता ‘मातृभूमि’ से ली गई हैं। व्याख्या: कवि भारत की प्राकृतिक सुन्दरता बताते हैं। ऊँचा हिमालय आकाश को छूता है और उसके चरणों में समुद्र नित झूमता रहता है। गंगा, यमुना और त्रिवेणी की नदियाँ लहरा रही हैं। इस देश की निराली छटा जगह-जगह बिखरी हुई है।",
+      "explanation": "हिमालय उत्तर में और सागर दक्षिण में भारत की सीमाएँ हैं; कवि इन्हीं के सौन्दर्य का वर्णन करते हैं।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch01-short-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "प्रश्नोत्तर",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "कवि ने भारत को अपनी जन्मभूमि और मातृभूमि क्यों कहा है?",
+      "correct_answer": "क्योंकि भारत में ही कवि का जन्म हुआ है और भारत उसे माँ की तरह पालता, रक्षा करता और सब कुछ देता है।",
+      "explanation": "जन्म देने वाली भूमि = जन्मभूमि; माँ की तरह पालने वाली = मातृभूमि।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch01-mcq-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "भाव-बोध",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘जग को दया सिखाई, जग को दिया दिखाई’ — इस पंक्ति से कवि का क्या तात्पर्य है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "भारत ने दुनिया को युद्ध करना और लड़ना सिखाया"
+        },
+        {
+          "key": "B",
+          "text": "भारत ने केवल अपने देश के लिए ज्ञान का दीप जलाया"
+        },
+        {
+          "key": "C",
+          "text": "भारत ने दुनिया से दया का पाठ सीखकर अपनाया"
+        },
+        {
+          "key": "D",
+          "text": "भारत ने दुनिया को दया सिखाई और ज्ञान का प्रकाश दिखाया"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "भारत ने संसार को दया, करुणा और ज्ञान का मार्ग दिखाया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch01-long-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 1,
+      "chapter_title": "मातृभूमि",
+      "sub_topic": "काव्यांश",
+      "type": "long",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "व्याख्या कीजिए: ऊँचा खड़ा हिमालय, आकाश चूमता है, / नीचे चरण तले झुक, नित सिंधु झूमता है। / गंगा, यमुना, त्रिवेणी नदियाँ लहर रही हैं, / जगमग छटा निराली, पग-पग पर छहर रही है / वह पुण्य-भूमि मेरी, वह स्वर्ण-भूमि मेरी। / वह जन्मभूमि मेरी, वह मातृभूमि मेरी।",
+      "correct_answer": "प्रसंग: ये पंक्तियाँ सोहनलाल द्विवेदी की कविता ‘मातृभूमि’ से ली गई हैं। व्याख्या: कवि कहते हैं कि भारत की जन्मभूमि का वैभव अपार है। ऊँचा हिमालय आकाश को छूता है और समुद्र उसके चरणों में झूमता है। गंगा, यमुना और त्रिवेणी लहरा रही हैं। यह पुण्य-भूमि, स्वर्ण-भूमि, जन्मभूमि और मातृभूमि मेरी है।",
+      "explanation": "कविता में भारत की प्राकृतिक सुंदरता और मातृभूमि के प्रति प्रेम व्यक्त हुआ है।",
+      "marks": 4,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }

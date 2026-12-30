@@ -5,8 +5,8 @@
     "chapter_no": 19,
     "chapter_title": "शब्द-भंडार: विलोम शब्द",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 8,
-    "last_updated": "2026-12-24",
+    "total_questions": 61,
+    "last_updated": "2026-12-29",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -274,6 +274,2126 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘हमें अपने बड़ों का ______ नहीं करना चाहिए।’ (अनादर) — ‘अनादर’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपमान"
+        },
+        {
+          "key": "B",
+          "text": "आदर"
+        },
+        {
+          "key": "C",
+          "text": "सम्मान-रहित"
+        },
+        {
+          "key": "D",
+          "text": "अवज्ञा"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "अनादर का विलोम ‘आदर’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उपेक्षा’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उपयोग"
+        },
+        {
+          "key": "B",
+          "text": "अवहेलना"
+        },
+        {
+          "key": "C",
+          "text": "अपेक्षा"
+        },
+        {
+          "key": "D",
+          "text": "समीक्षा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "उपेक्षा ↔ अपेक्षा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नास्तिकता’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आस्तिकता"
+        },
+        {
+          "key": "B",
+          "text": "अनास्था"
+        },
+        {
+          "key": "C",
+          "text": "निर्भरता"
+        },
+        {
+          "key": "D",
+          "text": "विश्वासघात"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘नास्तिकता’ का विलोम ‘आस्तिकता’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘विकर्षण’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपकर्षण"
+        },
+        {
+          "key": "B",
+          "text": "आकर्षण"
+        },
+        {
+          "key": "C",
+          "text": "अपमान"
+        },
+        {
+          "key": "D",
+          "text": "आभूषण"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘विकर्षण’ का विलोम ‘आकर्षण’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अग्रज’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "पूर्वज"
+        },
+        {
+          "key": "B",
+          "text": "वंशज"
+        },
+        {
+          "key": "C",
+          "text": "अनुज"
+        },
+        {
+          "key": "D",
+          "text": "सहज"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘अग्रज’ का विलोम ‘अनुज’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4092",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अनुराग’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकर्षण"
+        },
+        {
+          "key": "B",
+          "text": "आस्तिक"
+        },
+        {
+          "key": "C",
+          "text": "विराग"
+        },
+        {
+          "key": "D",
+          "text": "उपेक्षा"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अनुराग ↔ विराग।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आस्तिक’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनास्था"
+        },
+        {
+          "key": "B",
+          "text": "आकर्षण"
+        },
+        {
+          "key": "C",
+          "text": "उपेक्षा"
+        },
+        {
+          "key": "D",
+          "text": "नास्तिक"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "आस्तिक ↔ नास्तिक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आकर्षण’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विकर्षण"
+        },
+        {
+          "key": "B",
+          "text": "अपकर्षण"
+        },
+        {
+          "key": "C",
+          "text": "अनुराग"
+        },
+        {
+          "key": "D",
+          "text": "उपेक्षा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "आकर्षण ↔ विकर्षण।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘खंडन’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "निंदा"
+        },
+        {
+          "key": "B",
+          "text": "दंड"
+        },
+        {
+          "key": "C",
+          "text": "आदर"
+        },
+        {
+          "key": "D",
+          "text": "मंडन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "खंडन ↔ मंडन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘निंदा’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रशंसा"
+        },
+        {
+          "key": "B",
+          "text": "आलोचना"
+        },
+        {
+          "key": "C",
+          "text": "अपमान"
+        },
+        {
+          "key": "D",
+          "text": "घृणा"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "निंदा ↔ प्रशंसा/स्तुति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4101",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आय’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "लाभ"
+        },
+        {
+          "key": "B",
+          "text": "आमदनी"
+        },
+        {
+          "key": "C",
+          "text": "व्यय"
+        },
+        {
+          "key": "D",
+          "text": "खर्च-रहित"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "आय ↔ व्यय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उचित’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उत्तम"
+        },
+        {
+          "key": "B",
+          "text": "ठीक"
+        },
+        {
+          "key": "C",
+          "text": "सही"
+        },
+        {
+          "key": "D",
+          "text": "अनुचित"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "उचित ↔ अनुचित।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मौखिक’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शाब्दिक"
+        },
+        {
+          "key": "B",
+          "text": "लिखित"
+        },
+        {
+          "key": "C",
+          "text": "भाषिक"
+        },
+        {
+          "key": "D",
+          "text": "प्रायोगिक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘मौखिक’ ↔ ‘लिखित’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जीवित’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अमर"
+        },
+        {
+          "key": "B",
+          "text": "जीवंत"
+        },
+        {
+          "key": "C",
+          "text": "मृत"
+        },
+        {
+          "key": "D",
+          "text": "प्राणी"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘जीवित’ ↔ ‘मृत’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘संपन्न’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "समृद्ध"
+        },
+        {
+          "key": "B",
+          "text": "धनी"
+        },
+        {
+          "key": "C",
+          "text": "निर्धनता"
+        },
+        {
+          "key": "D",
+          "text": "विपन्न"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘संपन्न’ ↔ ‘विपन्न’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सज्जन’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्जन"
+        },
+        {
+          "key": "B",
+          "text": "साधु"
+        },
+        {
+          "key": "C",
+          "text": "शिष्ट"
+        },
+        {
+          "key": "D",
+          "text": "सुजन"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘सज्जन’ ↔ ‘दुर्जन’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4110",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कटु’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "तीखा"
+        },
+        {
+          "key": "B",
+          "text": "कठोर"
+        },
+        {
+          "key": "C",
+          "text": "मधुर"
+        },
+        {
+          "key": "D",
+          "text": "कड़वाहट"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘कटु’ ↔ ‘मधुर’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उत्थान’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उन्नति"
+        },
+        {
+          "key": "B",
+          "text": "उत्कर्ष"
+        },
+        {
+          "key": "C",
+          "text": "अपयश"
+        },
+        {
+          "key": "D",
+          "text": "पतन"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘उत्थान’ ↔ ‘पतन’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उधार’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्ज"
+        },
+        {
+          "key": "B",
+          "text": "ऋण"
+        },
+        {
+          "key": "C",
+          "text": "उधारी"
+        },
+        {
+          "key": "D",
+          "text": "नकद"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘उधार’ ↔ ‘नकद’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गहरा’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऊँचा"
+        },
+        {
+          "key": "B",
+          "text": "उथला"
+        },
+        {
+          "key": "C",
+          "text": "गहराई"
+        },
+        {
+          "key": "D",
+          "text": "भारी"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘गहरा’ ↔ ‘उथला’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आर्द्र’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गीला"
+        },
+        {
+          "key": "B",
+          "text": "नम"
+        },
+        {
+          "key": "C",
+          "text": "शुष्क"
+        },
+        {
+          "key": "D",
+          "text": "तर"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘आर्द्र’ ↔ ‘शुष्क’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4118",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘विष’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अमृत"
+        },
+        {
+          "key": "B",
+          "text": "जहर-रहित"
+        },
+        {
+          "key": "C",
+          "text": "औषधि"
+        },
+        {
+          "key": "D",
+          "text": "शहद"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘विष’ ↔ ‘अमृत’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अनुकूल’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रतीकूल"
+        },
+        {
+          "key": "B",
+          "text": "प्रतिकूल"
+        },
+        {
+          "key": "C",
+          "text": "अतीकुल"
+        },
+        {
+          "key": "D",
+          "text": "सहायक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘अनुकूल’ ↔ ‘प्रतिकूल’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘परतंत्र’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "स्वतंत्रता"
+        },
+        {
+          "key": "B",
+          "text": "आज़ाद-रहित"
+        },
+        {
+          "key": "C",
+          "text": "स्वतंत्र"
+        },
+        {
+          "key": "D",
+          "text": "परवश"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘परतंत्र’ ↔ ‘स्वतंत्र’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4124",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अपमान’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपमानित"
+        },
+        {
+          "key": "B",
+          "text": "सम्मान"
+        },
+        {
+          "key": "C",
+          "text": "आदर-रहित"
+        },
+        {
+          "key": "D",
+          "text": "तिरस्कार"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘अपमान’ ↔ ‘सम्मान’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उत्तीर्ण’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उत्तर"
+        },
+        {
+          "key": "B",
+          "text": "पास"
+        },
+        {
+          "key": "C",
+          "text": "अनुत्तीर्ण"
+        },
+        {
+          "key": "D",
+          "text": "निष्फल-रहित"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘उत्तीर्ण’ ↔ ‘अनुत्तीर्ण’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4132",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रलय’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विनाश"
+        },
+        {
+          "key": "B",
+          "text": "बाढ़"
+        },
+        {
+          "key": "C",
+          "text": "सृजन"
+        },
+        {
+          "key": "D",
+          "text": "अंत"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘प्रलय’ ↔ ‘सृजन’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘परतंत्रता’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुलामी"
+        },
+        {
+          "key": "B",
+          "text": "बंधन"
+        },
+        {
+          "key": "C",
+          "text": "विवशता"
+        },
+        {
+          "key": "D",
+          "text": "स्वतंत्रता"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘परतंत्रता’ ↔ ‘स्वतंत्रता’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आहार’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "उपवास"
+        },
+        {
+          "key": "B",
+          "text": "भोजन"
+        },
+        {
+          "key": "C",
+          "text": "भूख"
+        },
+        {
+          "key": "D",
+          "text": "नाश्ता"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘आहार’ ↔ ‘उपवास’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4135",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सरस’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "रसीला"
+        },
+        {
+          "key": "B",
+          "text": "मीठा"
+        },
+        {
+          "key": "C",
+          "text": "सुस्वाद"
+        },
+        {
+          "key": "D",
+          "text": "नीरस"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘सरस’ ↔ ‘नीरस’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘विस्तृत’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "विशाल"
+        },
+        {
+          "key": "B",
+          "text": "संक्षिप्त"
+        },
+        {
+          "key": "C",
+          "text": "लंबा"
+        },
+        {
+          "key": "D",
+          "text": "फैला हुआ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "विस्तृत ↔ संक्षिप्त।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4149",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हिंसा’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अहिंसा"
+        },
+        {
+          "key": "B",
+          "text": "क्रोध"
+        },
+        {
+          "key": "C",
+          "text": "द्वेष"
+        },
+        {
+          "key": "D",
+          "text": "मार-पीट"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘हिंसा’ ↔ ‘अहिंसा’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4158",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900033",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नूतन’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "नवीन"
+        },
+        {
+          "key": "B",
+          "text": "पुरातन"
+        },
+        {
+          "key": "C",
+          "text": "अर्वाचीन"
+        },
+        {
+          "key": "D",
+          "text": "आधुनिक"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "नूतन ↔ पुरातन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900034",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गमन’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रस्थान"
+        },
+        {
+          "key": "B",
+          "text": "आगमन"
+        },
+        {
+          "key": "C",
+          "text": "निर्गमन"
+        },
+        {
+          "key": "D",
+          "text": "भ्रमण"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "गमन ↔ आगमन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900035",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अनुग्रह’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कृपा"
+        },
+        {
+          "key": "B",
+          "text": "दया"
+        },
+        {
+          "key": "C",
+          "text": "विग्रह/निग्रह"
+        },
+        {
+          "key": "D",
+          "text": "आभार"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "अनुग्रह (कृपा) का विलोम निग्रह या विग्रह माना जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4174",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900036",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आयात’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आवक"
+        },
+        {
+          "key": "B",
+          "text": "आगमन"
+        },
+        {
+          "key": "C",
+          "text": "व्यय"
+        },
+        {
+          "key": "D",
+          "text": "निर्यात"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘आयात’ ↔ ‘निर्यात’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उन्नति’ और ‘गमन’ के उचित विलोम शब्द क्रमशः कौन-से हैं?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आगम, अपगति"
+        },
+        {
+          "key": "B",
+          "text": "उन्नति, निरगमन"
+        },
+        {
+          "key": "C",
+          "text": "अवनति, आगमन"
+        },
+        {
+          "key": "D",
+          "text": "प्रगति, सुगम"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "उन्नति ↔ अवनति; गमन ↔ आगमन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4184",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बंधन’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बंध"
+        },
+        {
+          "key": "B",
+          "text": "मुक्ति"
+        },
+        {
+          "key": "C",
+          "text": "कैद"
+        },
+        {
+          "key": "D",
+          "text": "जकड़"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "बंधन ↔ मुक्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘यश’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "कीर्ति"
+        },
+        {
+          "key": "B",
+          "text": "प्रसिद्धि"
+        },
+        {
+          "key": "C",
+          "text": "अपयश"
+        },
+        {
+          "key": "D",
+          "text": "बदनाम-नहीं"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "यश ↔ अपयश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900040",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कोमल’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दयालु"
+        },
+        {
+          "key": "B",
+          "text": "शांत"
+        },
+        {
+          "key": "C",
+          "text": "मुलायम"
+        },
+        {
+          "key": "D",
+          "text": "कठोर"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "कोमल ↔ कठोर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900041",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उष्ण’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "शीतल"
+        },
+        {
+          "key": "B",
+          "text": "आर्द्र"
+        },
+        {
+          "key": "C",
+          "text": "कठोर"
+        },
+        {
+          "key": "D",
+          "text": "गरम"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "उष्ण (गरम) ↔ शीतल (ठंडा)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4193",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900042",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘विरोध’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "समर्थन"
+        },
+        {
+          "key": "B",
+          "text": "विरोधी"
+        },
+        {
+          "key": "C",
+          "text": "विवाद"
+        },
+        {
+          "key": "D",
+          "text": "विद्रोह"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "विरोध ↔ समर्थन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900043",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अपयश’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "यश"
+        },
+        {
+          "key": "B",
+          "text": "बदनामी"
+        },
+        {
+          "key": "C",
+          "text": "अपमान"
+        },
+        {
+          "key": "D",
+          "text": "अकीर्ति-रहित"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘अपयश’ ↔ ‘यश’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900044",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पुरातन’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्राचीन"
+        },
+        {
+          "key": "B",
+          "text": "नूतन"
+        },
+        {
+          "key": "C",
+          "text": "पुराना"
+        },
+        {
+          "key": "D",
+          "text": "बीता"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘पुरातन’ ↔ ‘नूतन’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900045",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘निर्दोष’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सज्जन"
+        },
+        {
+          "key": "B",
+          "text": "निष्पाप"
+        },
+        {
+          "key": "C",
+          "text": "दोषी"
+        },
+        {
+          "key": "D",
+          "text": "अपराध"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "‘निर्दोष’ ↔ ‘दोषी’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900046",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आरोह’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "आरोग्य"
+        },
+        {
+          "key": "B",
+          "text": "आरोपण"
+        },
+        {
+          "key": "C",
+          "text": "अवसर"
+        },
+        {
+          "key": "D",
+          "text": "अवरोह"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "आरोह (चढ़ाव) ↔ अवरोह (उतार)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900047",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अभिशाप’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वरदान"
+        },
+        {
+          "key": "B",
+          "text": "शाप"
+        },
+        {
+          "key": "C",
+          "text": "कृपा"
+        },
+        {
+          "key": "D",
+          "text": "श्राप-रहित"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "अभिशाप ↔ वरदान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4201",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900048",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सौभाग्य’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "अभाग्य-नहीं"
+        },
+        {
+          "key": "B",
+          "text": "वियोग"
+        },
+        {
+          "key": "C",
+          "text": "संयोग"
+        },
+        {
+          "key": "D",
+          "text": "दुर्भाग्य"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "सौभाग्य ↔ दुर्भाग्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900049",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘संयोग’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "वियोग"
+        },
+        {
+          "key": "B",
+          "text": "दुर्जन"
+        },
+        {
+          "key": "C",
+          "text": "सूक्ष्म"
+        },
+        {
+          "key": "D",
+          "text": "शोक"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "संयोग ↔ वियोग।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900050",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘स्थूल’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्जन"
+        },
+        {
+          "key": "B",
+          "text": "सूक्ष्म"
+        },
+        {
+          "key": "C",
+          "text": "वियोग"
+        },
+        {
+          "key": "D",
+          "text": "दुर्भाग्य"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "स्थूल ↔ सूक्ष्म।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4210",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900051",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अपराह्न’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "सायं"
+        },
+        {
+          "key": "B",
+          "text": "रात्रि"
+        },
+        {
+          "key": "C",
+          "text": "मध्याह्न"
+        },
+        {
+          "key": "D",
+          "text": "पूर्वाह्न"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "‘अपराह्न’ ↔ ‘पूर्वाह्न’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4222",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900052",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अपव्यय’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "मितव्यय"
+        },
+        {
+          "key": "B",
+          "text": "खर्च"
+        },
+        {
+          "key": "C",
+          "text": "व्यय"
+        },
+        {
+          "key": "D",
+          "text": "अपयश"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "‘अपव्यय’ ↔ ‘मितव्यय’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4222",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-900053",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ऊसर’ का विलोम शब्द कौन-सा है?",
+      "options": [
+        {
+          "key": "A",
+          "text": "बंजर"
+        },
+        {
+          "key": "B",
+          "text": "उपजाऊ"
+        },
+        {
+          "key": "C",
+          "text": "शुष्क"
+        },
+        {
+          "key": "D",
+          "text": "रेतीला"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "‘ऊसर’ ↔ ‘उपजाऊ’।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "4222",
+      "tags": [
+        "from-paper",
+        "school-paper"
+      ],
+      "created_at": "2026-12-29"
     }
   ]
 }
