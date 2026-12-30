@@ -728,19 +728,19 @@
       "options": [
         {
           "key": "A",
-          "text": "To reduce waste"
+          "text": "To reduce the waste in our homes"
         },
         {
           "key": "B",
-          "text": "To organise materials by their properties"
+          "text": "To organise them by their properties"
         },
         {
           "key": "C",
-          "text": "To confuse people"
+          "text": "To confuse people about materials"
         },
         {
           "key": "D",
-          "text": "To make their study difficult"
+          "text": "To make their study more difficult"
         }
       ],
       "correct_answer": "B",
@@ -856,11 +856,11 @@
         },
         {
           "key": "C",
-          "text": "Wood is less dense than water; iron is denser"
+          "text": "Wood is less dense; iron is denser"
         },
         {
           "key": "D",
-          "text": "Iron is attracted to water"
+          "text": "Iron is attracted to the water"
         }
       ],
       "correct_answer": "C",
@@ -888,19 +888,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Plastic is expensive"
+          "text": "Plastic is much more expensive"
         },
         {
           "key": "B",
-          "text": "Glass is transparent, withstands heat and does not react with most chemicals"
+          "text": "Glass resists heat and most chemicals"
         },
         {
           "key": "C",
-          "text": "Plastic melts easily"
+          "text": "Plastic is too light to use"
         },
         {
           "key": "D",
-          "text": "Glass is heavier"
+          "text": "Glass is heavier and looks better"
         }
       ],
       "correct_answer": "B",
@@ -1740,15 +1740,15 @@
         },
         {
           "key": "B",
-          "text": "Weight of the liquid"
+          "text": "Weight of the whole liquid"
         },
         {
           "key": "C",
-          "text": "Density of the liquid"
+          "text": "Density of the liquid displaced"
         },
         {
           "key": "D",
-          "text": "Volume of the liquid"
+          "text": "Volume of the liquid displaced"
         }
       ],
       "correct_answer": "A",

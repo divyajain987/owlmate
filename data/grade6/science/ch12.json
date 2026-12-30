@@ -806,7 +806,7 @@
         },
         {
           "key": "C",
-          "text": "It pulls the planets towards it while their motion keeps them moving around it"
+          "text": "It pulls planets in while their motion keeps them circling"
         },
         {
           "key": "D",
@@ -842,7 +842,7 @@
         },
         {
           "key": "B",
-          "text": "They revolve around the Sun and rotate on their axes at different speeds"
+          "text": "They revolve around the Sun and rotate on axes"
         },
         {
           "key": "C",
@@ -918,19 +918,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Venus: hottest with thick clouds; Mars: red planet with largest volcano; Jupiter: Great Red Spot; Neptune: farthest with strong winds"
+          "text": "Venus: hottest, thick clouds; Mars: red planet, largest volcano; Jupiter: Great Red Spot; Neptune: farthest, strong winds"
         },
         {
           "key": "B",
-          "text": "Venus: Great Red Spot; Mars: hottest; Jupiter: farthest; Neptune: red planet"
+          "text": "Venus: has the Great Red Spot; Mars: hottest with thick clouds; Jupiter: farthest with strong winds; Neptune: the red planet with a volcano"
         },
         {
           "key": "C",
-          "text": "Venus: farthest; Mars: Great Red Spot; Jupiter: hottest; Neptune: red planet"
+          "text": "Venus: farthest with strong winds; Mars: has the Great Red Spot; Jupiter: hottest with thick clouds; Neptune: the red planet with a volcano"
         },
         {
           "key": "D",
-          "text": "Venus: red planet; Mars: farthest; Jupiter: hottest; Neptune: Great Red Spot"
+          "text": "Venus: the red planet with a volcano; Mars: farthest with strong winds; Jupiter: hottest with thick clouds; Neptune: has the Great Red Spot"
         }
       ],
       "correct_answer": "A",

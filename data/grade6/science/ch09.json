@@ -1086,19 +1086,19 @@
       "options": [
         {
           "key": "A",
-          "text": "It changes the colour of substances"
+          "text": "It changes the colour of the substances"
         },
         {
           "key": "B",
-          "text": "It separates substances based on their solubility"
+          "text": "It separates substances based on their weight"
         },
         {
           "key": "C",
-          "text": "It turns a liquid into a gas, leaving the impurities behind"
+          "text": "The liquid turns to gas, leaving solids behind"
         },
         {
           "key": "D",
-          "text": "It creates a chemical reaction"
+          "text": "It creates a chemical reaction in the mixture"
         }
       ],
       "correct_answer": "C",

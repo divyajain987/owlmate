@@ -820,15 +820,15 @@
         },
         {
           "key": "B",
-          "text": "Cell: group of cells; organ: basic unit; tissue: several tissues"
+          "text": "Cell: group of cells working together; organ: basic unit; tissue: several tissues doing a job"
         },
         {
           "key": "C",
-          "text": "Cell: several tissues; organ: group of cells; tissue: basic unit"
+          "text": "Cell: several tissues doing a job; organ: group of cells working together; tissue: basic unit"
         },
         {
           "key": "D",
-          "text": "Cell: group of cells; organ: several tissues; tissue: basic unit"
+          "text": "Cell: group of cells working together; organ: several tissues doing a job; tissue: basic unit"
         }
       ],
       "correct_answer": "A",

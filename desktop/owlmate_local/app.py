@@ -3034,6 +3034,11 @@ def create_app(
                            approved_ids=approved_ids, ai_client=ai or ClaudeClient(settings.ai),
                            current_child=current_child, notify_parent=notify_parent, now=lambda: app.state.now())
 
+    from . import submissions_routes
+
+    submissions_routes.register(app, settings=settings, state=state, current_parent=current_parent, current_child=current_child,
+                                notify_parent=notify_parent, now=lambda: app.state.now())
+
     # ---- the owner's "Add to knowledge base" ---------------------------------------------------
     from . import knowledge_routes
 

@@ -1707,19 +1707,19 @@
       "options": [
         {
           "key": "A",
-          "text": "It is very hard"
+          "text": "It is a very hard material"
         },
         {
           "key": "B",
-          "text": "It comes in different sizes"
+          "text": "It comes in different sizes and shapes"
         },
         {
           "key": "C",
-          "text": "It is adhesive"
+          "text": "It is sticky and adhesive"
         },
         {
           "key": "D",
-          "text": "It contains different types of polymer resins"
+          "text": "It has many types of resins"
         }
       ],
       "correct_answer": "D",

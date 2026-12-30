@@ -760,19 +760,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Only some materials have magnetic properties"
+          "text": "Only some have magnetic properties"
         },
         {
           "key": "B",
-          "text": "Magnets are selective"
+          "text": "Magnets choose what to attract"
         },
         {
           "key": "C",
-          "text": "Magnets are weak"
+          "text": "Magnets are weak and cannot pull"
         },
         {
           "key": "D",
-          "text": "All materials are the same"
+          "text": "All materials behave in the same way"
         }
       ],
       "correct_answer": "A",
@@ -800,19 +800,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Heating makes it stronger"
+          "text": "Heating makes it stronger than before"
         },
         {
           "key": "B",
-          "text": "Heating disorders its tiny magnetic parts and weakens it"
+          "text": "Heating disorders its magnetic parts"
         },
         {
           "key": "C",
-          "text": "Heating makes it heavier"
+          "text": "Heating makes it heavier and denser"
         },
         {
           "key": "D",
-          "text": "Heating increases its attraction"
+          "text": "Heating increases its attraction a lot"
         }
       ],
       "correct_answer": "B",
@@ -902,19 +902,19 @@
       "options": [
         {
           "key": "A",
-          "text": "It pulls only plastic"
+          "text": "It pulls only plastic and wooden things"
         },
         {
           "key": "B",
-          "text": "Like poles repel"
+          "text": "Like poles repel each other strongly"
         },
         {
           "key": "C",
-          "text": "A freely hanging magnet lines up in the north-south direction"
+          "text": "It settles in the north-south direction"
         },
         {
           "key": "D",
-          "text": "It heats up in sunlight"
+          "text": "It heats up in the sunlight each day"
         }
       ],
       "correct_answer": "C",
@@ -2284,19 +2284,19 @@
       "options": [
         {
           "key": "A",
-          "text": "B is necessarily a magnet"
+          "text": "B must necessarily be a magnet"
         },
         {
           "key": "B",
-          "text": "B is necessarily unmagnetised"
+          "text": "B must be an unmagnetised iron piece"
         },
         {
           "key": "C",
-          "text": "B may be an insulator"
+          "text": "B may be an insulating material"
         },
         {
           "key": "D",
-          "text": "B may be either a magnet or an unmagnetised iron piece"
+          "text": "B may be a magnet or unmagnetised iron"
         }
       ],
       "correct_answer": "D",

@@ -1103,19 +1103,19 @@
       "options": [
         {
           "key": "A",
-          "text": "A day"
+          "text": "A day of twenty-four hours"
         },
         {
           "key": "B",
-          "text": "A second"
+          "text": "A second on the clock"
         },
         {
           "key": "C",
-          "text": "A school period"
+          "text": "A school period of forty minutes"
         },
         {
           "key": "D",
-          "text": "Time of the first bell in the school"
+          "text": "Time of the first bell"
         }
       ],
       "correct_answer": "D",
@@ -2299,15 +2299,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Circular"
+          "text": "Circular motion only"
         },
         {
           "key": "B",
-          "text": "Periodic"
+          "text": "Periodic motion only"
         },
         {
           "key": "C",
-          "text": "Oscillatory"
+          "text": "Oscillatory motion only"
         },
         {
           "key": "D",

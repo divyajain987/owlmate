@@ -585,5 +585,25 @@ export interface Paper {
 export interface Assignment {
   id: number; paper_id: number; title: string; student_id: number; child: string; subject_name: string; total_marks: number;
   due_at: string; due_label: string; note: string | null; status: "assigned" | "done" | "cancelled"; overdue: boolean; done_at: string | null; assigned_at: string;
+  submission: "submitted" | "marked" | null; awarded: number | null;
+}
+export interface SubmissionInfo {
+  id: number; status: "submitted" | "marked"; submitted_by: "child" | "parent"; submitted_at: string; marked_at: string | null;
+  total_awarded: number | null; total_marks: number; answer_files: number; note: string | null;
+}
+export interface TestTopicScore { sub_topic: string; awarded: number; max_marks: number; percent: number }
+export interface TestResult {
+  assignment_id: number; title: string; total_awarded: number; total_marks: number; percent: number; marked_at: string | null;
+  questions: { question_id: string; number: number; section: string; max_marks: number; awarded: number | null; sub_topic: string }[];
+  weak: TestTopicScore[]; strong: TestTopicScore[];
+}
+export interface MarkingQuestion {
+  id: string; number: number; section: string; stem: string; type: string; marks: number; answer: string; rubric: unknown[];
+  options: { key: string; text: string }[]; awarded: number | null; sub_topic: string;
+}
+export interface SubmissionFile { id: number; kind: "answers" | "marked"; file_name: string; mime: string; bytes: number; learn_ok: boolean; uploaded_at: string }
+export interface MarkingData {
+  assignment_id: number; title: string; child: string; total_marks: number; submission: SubmissionInfo | null; files: SubmissionFile[];
+  questions: MarkingQuestion[]; result: TestResult | null;
 }
 export interface PaperRow { id: number; title: string; subject_name: string; total_marks: number; created_at: string; for: string; questions: number }

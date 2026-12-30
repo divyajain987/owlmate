@@ -698,15 +698,15 @@
         },
         {
           "key": "B",
-          "text": "Curiosity: uncovering new knowledge; discovery: a way of thinking; scientific method: key ingredient"
+          "text": "Curiosity: uncovering new knowledge; discovery: a way of thinking, observing and doing; scientific method: key ingredient for exploration"
         },
         {
           "key": "C",
-          "text": "Curiosity: a way of thinking; discovery: key ingredient; scientific method: uncovering knowledge"
+          "text": "Curiosity: a way of thinking, observing and doing; discovery: key ingredient for exploration; scientific method: uncovering new knowledge"
         },
         {
           "key": "D",
-          "text": "Curiosity: uncovering knowledge; discovery: key ingredient; scientific method: a way of thinking"
+          "text": "Curiosity: uncovering new knowledge; discovery: key ingredient for exploration; scientific method: a way of thinking, observing and doing"
         }
       ],
       "correct_answer": "A",

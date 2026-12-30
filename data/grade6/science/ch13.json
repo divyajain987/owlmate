@@ -235,19 +235,19 @@
       "options": [
         {
           "key": "A",
-          "text": "The light is absorbed"
+          "text": "The light is completely absorbed"
         },
         {
           "key": "B",
-          "text": "The light reflects at the same angle"
+          "text": "It reflects at the same angle"
         },
         {
           "key": "C",
-          "text": "The light passes through"
+          "text": "The light passes straight through"
         },
         {
           "key": "D",
-          "text": "The light bends"
+          "text": "The light bends sharply"
         }
       ],
       "correct_answer": "B",
@@ -315,15 +315,15 @@
       "options": [
         {
           "key": "A",
-          "text": "It absorbs more light"
+          "text": "It absorbs more of the light"
         },
         {
           "key": "B",
-          "text": "Its smooth surface reflects light uniformly"
+          "text": "Its smooth surface reflects regularly"
         },
         {
           "key": "C",
-          "text": "A rough surface is shiny"
+          "text": "A rough surface is always shiny"
         },
         {
           "key": "D",
@@ -355,7 +355,7 @@
       "options": [
         {
           "key": "A",
-          "text": "It absorbs sunlight"
+          "text": "It absorbs the sunlight around it"
         },
         {
           "key": "B",
@@ -363,11 +363,11 @@
         },
         {
           "key": "C",
-          "text": "Its taste changes"
+          "text": "Its taste changes in the air"
         },
         {
           "key": "D",
-          "text": "It absorbs more water"
+          "text": "It absorbs more water from air"
         }
       ],
       "correct_answer": "B",
@@ -395,19 +395,19 @@
       "options": [
         {
           "key": "A",
-          "text": "The object's size changes"
+          "text": "The object's size changes slowly"
         },
         {
           "key": "B",
-          "text": "The Sun moves in the sky and changes the angle of its light"
+          "text": "The Sun's position in the sky changes"
         },
         {
           "key": "C",
-          "text": "Shadows are an illusion"
+          "text": "Shadows are only an illusion"
         },
         {
           "key": "D",
-          "text": "The distance of the Sun changes"
+          "text": "The distance of the Sun keeps changing"
         }
       ],
       "correct_answer": "B",
@@ -435,19 +435,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Some metals are shiny"
+          "text": "Some metals are shiny and polished"
         },
         {
           "key": "B",
-          "text": "Only certain metals react with oxygen and water to form rust"
+          "text": "Only some react with oxygen and water"
         },
         {
           "key": "C",
-          "text": "All metals are the same"
+          "text": "All metals are exactly the same"
         },
         {
           "key": "D",
-          "text": "Some metals are heavy"
+          "text": "Some metals are very heavy indeed"
         }
       ],
       "correct_answer": "B",
@@ -479,15 +479,15 @@
         },
         {
           "key": "B",
-          "text": "Dark clothes absorb more sunlight and turn it into heat"
+          "text": "Dark clothes absorb more sunlight"
         },
         {
           "key": "C",
-          "text": "Dark clothes are thicker"
+          "text": "Dark clothes are thicker than light ones"
         },
         {
           "key": "D",
-          "text": "Dark clothes are lighter"
+          "text": "Dark clothes are lighter in weight"
         }
       ],
       "correct_answer": "B",
@@ -515,19 +515,19 @@
       "options": [
         {
           "key": "A",
-          "text": "They have more fat"
+          "text": "They have more fat than grains"
         },
         {
           "key": "B",
-          "text": "They have high protein and water content, which help bacteria grow"
+          "text": "They are rich in water and protein"
         },
         {
           "key": "C",
-          "text": "Grains kill bacteria"
+          "text": "Grains kill bacteria quickly"
         },
         {
           "key": "D",
-          "text": "Fish and meat are denser"
+          "text": "Fish and meat are much denser"
         }
       ],
       "correct_answer": "B",
@@ -555,15 +555,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Moisture loss"
+          "text": "Moisture loss from the cut surface"
         },
         {
           "key": "B",
-          "text": "A short shelf life"
+          "text": "Its short shelf life in the open"
         },
         {
           "key": "C",
-          "text": "Oxidation, because the cut surface meets air"
+          "text": "Oxidation of the cut surface"
         },
         {
           "key": "D",
@@ -1399,19 +1399,19 @@
       "options": [
         {
           "key": "A",
-          "text": "The position of the light source"
+          "text": "Only the position of the light source"
         },
         {
           "key": "B",
-          "text": "The movement of the light source"
+          "text": "Only the movement of the light source"
         },
         {
           "key": "C",
-          "text": "Both the position and the movement of the light source"
+          "text": "Position and movement of the light source"
         },
         {
           "key": "D",
-          "text": "None of these"
+          "text": "None of the above"
         }
       ],
       "correct_answer": "C",
@@ -2287,19 +2287,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Herbs: short and soft stem; shrubs: bushy with woody stem; creepers: spread on the ground; climbers: climb with tendrils; trees: tall with one main stem"
+          "text": "Herbs: short soft stem; shrubs: bushy woody stem; creepers: spread on ground; climbers: climb with tendrils; trees: tall, one main stem"
         },
         {
           "key": "B",
-          "text": "Herbs: tall with woody trunk; shrubs: soft stems; creepers: climb up; climbers: spread on ground; trees: short"
+          "text": "Herbs: tall with a woody trunk; shrubs: soft and tender stems; creepers: climb with tendrils; climbers: spread on the ground; trees: short and soft"
         },
         {
           "key": "C",
-          "text": "Herbs: bushy; shrubs: spread on ground; creepers: tall; climbers: short; trees: soft stem"
+          "text": "Herbs: bushy with woody stem; shrubs: spread on the ground; creepers: tall with one main stem; climbers: short and soft; trees: climb with tendrils"
         },
         {
           "key": "D",
-          "text": "Herbs: spread on ground; shrubs: tall trees; creepers: soft stem; climbers: bushy; trees: tendrils"
+          "text": "Herbs: spread on the ground; shrubs: tall with one main stem; creepers: short and soft stem; climbers: bushy with woody stem; trees: climb with tendrils"
         }
       ],
       "correct_answer": "A",
@@ -2447,19 +2447,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Petiole: stalk that attaches the leaf to the stem; lamina: flat green part; veins: network of tubes; midrib: extension of the petiole in the lamina"
+          "text": "Petiole: stalk joining leaf to stem; lamina: flat green part; veins: network of tubes; midrib: petiole's extension in the lamina"
         },
         {
           "key": "B",
-          "text": "Petiole: flat green part; lamina: stalk; veins: midrib; midrib: network of tubes"
+          "text": "Petiole: flat green part of the leaf; lamina: stalk that attaches the leaf; veins: extension in the lamina; midrib: network of tubes"
         },
         {
           "key": "C",
-          "text": "Petiole: network of tubes; lamina: midrib; veins: stalk; midrib: flat green part"
+          "text": "Petiole: network of tubes; lamina: extension of the petiole; veins: stalk that attaches the leaf; midrib: flat green part"
         },
         {
           "key": "D",
-          "text": "Petiole: midrib; lamina: network; veins: flat part; midrib: stalk"
+          "text": "Petiole: extension in the lamina; lamina: network of tubes; veins: flat green part; midrib: stalk that attaches the leaf to the stem"
         }
       ],
       "correct_answer": "A",
@@ -3821,19 +3821,19 @@
       "options": [
         {
           "key": "A",
-          "text": "AC flows in one direction; DC changes direction"
+          "text": "AC flows one way; DC changes direction"
         },
         {
           "key": "B",
-          "text": "AC changes direction periodically; DC flows in one direction"
+          "text": "AC changes direction; DC flows one way"
         },
         {
           "key": "C",
-          "text": "Both change direction"
+          "text": "Both change direction periodically"
         },
         {
           "key": "D",
-          "text": "Both flow in one direction"
+          "text": "Both flow in one direction only"
         }
       ],
       "correct_answer": "B",
@@ -4647,19 +4647,19 @@
       "options": [
         {
           "key": "A",
-          "text": "The ring expands"
+          "text": "The ring expands when it is heated"
         },
         {
           "key": "B",
-          "text": "The ring comes almost to its same size on cooling"
+          "text": "The ring almost regains its size on cooling"
         },
         {
           "key": "C",
-          "text": "The change can be reversed"
+          "text": "The expansion is a reversible change"
         },
         {
           "key": "D",
-          "text": "The ring changes its shape and the change cannot be reversed"
+          "text": "Its change in shape cannot be reversed"
         }
       ],
       "correct_answer": "D",

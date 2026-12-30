@@ -775,19 +775,19 @@
       "options": [
         {
           "key": "A",
-          "text": "It provides vitamins only"
+          "text": "It provides vitamins and nothing else"
         },
         {
           "key": "B",
-          "text": "It gives energy and helps absorb some vitamins"
+          "text": "It gives energy and helps absorb vitamins"
         },
         {
           "key": "C",
-          "text": "It forms bones"
+          "text": "It forms bones and teeth in the body"
         },
         {
           "key": "D",
-          "text": "It improves eyesight"
+          "text": "It improves eyesight and hearing"
         }
       ],
       "correct_answer": "B",
@@ -815,7 +815,7 @@
       "options": [
         {
           "key": "A",
-          "text": "To eat more food"
+          "text": "To eat a larger amount of food each day"
         },
         {
           "key": "B",
@@ -823,11 +823,11 @@
         },
         {
           "key": "C",
-          "text": "To lose weight"
+          "text": "To lose weight quickly and easily"
         },
         {
           "key": "D",
-          "text": "To avoid junk food"
+          "text": "To make sure meals are always tasty"
         }
       ],
       "correct_answer": "B",
@@ -855,19 +855,19 @@
       "options": [
         {
           "key": "A",
-          "text": "For taste"
+          "text": "For giving taste and flavour to food"
         },
         {
           "key": "B",
-          "text": "For sleep"
+          "text": "For sleep and for rest at night"
         },
         {
           "key": "C",
-          "text": "For strong bones and teeth and for body functions"
+          "text": "For strong bones, teeth and body functions"
         },
         {
           "key": "D",
-          "text": "For gaining weight"
+          "text": "For gaining weight and body size"
         }
       ],
       "correct_answer": "C",
@@ -1015,19 +1015,19 @@
       "options": [
         {
           "key": "A",
-          "text": "To enjoy different tastes"
+          "text": "To enjoy a lot of different tastes"
         },
         {
           "key": "B",
-          "text": "To get all the different nutrients the body needs"
+          "text": "To get all the nutrients the body needs"
         },
         {
           "key": "C",
-          "text": "To make meals colourful"
+          "text": "To make meals look colourful"
         },
         {
           "key": "D",
-          "text": "To increase the amount of food"
+          "text": "To increase the amount of food eaten"
         }
       ],
       "correct_answer": "B",
@@ -1055,7 +1055,7 @@
       "options": [
         {
           "key": "A",
-          "text": "They taste good"
+          "text": "They taste good and are easy to cook"
         },
         {
           "key": "B",
@@ -1063,11 +1063,11 @@
         },
         {
           "key": "C",
-          "text": "They build muscles"
+          "text": "They build muscles and strengthen bones"
         },
         {
           "key": "D",
-          "text": "They make athletes healthier"
+          "text": "They make athletes healthier overall"
         }
       ],
       "correct_answer": "B",
@@ -1095,19 +1095,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Different water content"
+          "text": "Their water content is always different"
         },
         {
           "key": "B",
-          "text": "They contain different kinds and amounts of nutrients"
+          "text": "They contain different amounts of nutrients"
         },
         {
           "key": "C",
-          "text": "They are different colours"
+          "text": "They are different colours and textures"
         },
         {
           "key": "D",
-          "text": "They are cooked differently"
+          "text": "They are cooked in different ways"
         }
       ],
       "correct_answer": "B",
@@ -1135,19 +1135,19 @@
       "options": [
         {
           "key": "A",
-          "text": "It has calcium and proteins for bone growth and development"
+          "text": "It has calcium and proteins for growth"
         },
         {
           "key": "B",
-          "text": "It makes children feel full"
+          "text": "It makes children feel full for a long time"
         },
         {
           "key": "C",
-          "text": "It is sweet"
+          "text": "It is sweet and tastes very pleasant"
         },
         {
           "key": "D",
-          "text": "It is easy to digest"
+          "text": "It is easy to digest and quick to drink"
         }
       ],
       "correct_answer": "A",
@@ -1475,15 +1475,15 @@
         },
         {
           "key": "B",
-          "text": "A: amla, orange; B12: egg yolk; C: fish, milk; D: carrot"
+          "text": "A: amla, orange; B12: egg yolk, carrot; C: fish, milk, eggs; D: carrot, papaya"
         },
         {
           "key": "C",
-          "text": "A: fish, milk; B12: carrot; C: egg yolk; D: amla"
+          "text": "A: fish, milk, eggs; B12: carrot, papaya; C: egg yolk, fatty fish; D: amla, orange"
         },
         {
           "key": "D",
-          "text": "A: egg yolk; B12: amla; C: carrot; D: fish"
+          "text": "A: egg yolk, fatty fish; B12: amla, orange; C: carrot, papaya; D: fish, milk, eggs"
         }
       ],
       "correct_answer": "A",
@@ -1511,19 +1511,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Iron: forms haemoglobin; phosphorus: bones and energy molecules; calcium: strong teeth and bones; sodium: blood pressure and nerve function"
+          "text": "Iron: forms haemoglobin; phosphorus: bones and energy molecules; calcium: teeth and bones; sodium: blood pressure and nerves"
         },
         {
           "key": "B",
-          "text": "Iron: nerve function; phosphorus: haemoglobin; calcium: energy molecules; sodium: bones"
+          "text": "Iron: nerve function and blood pressure; phosphorus: forms haemoglobin; calcium: energy molecules and teeth; sodium: strong bones"
         },
         {
           "key": "C",
-          "text": "Iron: bones; phosphorus: nerve function; calcium: haemoglobin; sodium: energy molecules"
+          "text": "Iron: strong bones and teeth; phosphorus: nerve function; calcium: forms haemoglobin; sodium: energy molecules in cells"
         },
         {
           "key": "D",
-          "text": "Iron: energy molecules; phosphorus: teeth; calcium: nerves; sodium: haemoglobin"
+          "text": "Iron: energy molecules in cells; phosphorus: strong teeth; calcium: nerve function and blood pressure; sodium: forms haemoglobin"
         }
       ],
       "correct_answer": "A",
@@ -2119,11 +2119,11 @@
         },
         {
           "key": "B",
-          "text": "One who eats salads regularly"
+          "text": "One who eats salads and fruit regularly"
         },
         {
           "key": "C",
-          "text": "One who eats mainly junk food and very few vegetables"
+          "text": "One who eats mostly junk food"
         },
         {
           "key": "D",
@@ -2239,7 +2239,7 @@
         },
         {
           "key": "B",
-          "text": "B, because proteins and fats give lasting energy"
+          "text": "B, because proteins and fats last longer"
         },
         {
           "key": "C",
@@ -2247,7 +2247,7 @@
         },
         {
           "key": "D",
-          "text": "Both equally"
+          "text": "Both equally, since both are full meals"
         }
       ],
       "correct_answer": "B",
@@ -2707,19 +2707,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Peas"
+          "text": "Green peas (matar)"
         },
         {
           "key": "B",
-          "text": "Gram"
+          "text": "Whole gram (chana)"
         },
         {
           "key": "C",
-          "text": "Soya bean"
+          "text": "Soya bean chunks"
         },
         {
           "key": "D",
-          "text": "Cottage cheese (paneer)"
+          "text": "Paneer"
         }
       ],
       "correct_answer": "D",

@@ -633,6 +633,68 @@ MIGRATIONS = [
     CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
     CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
     """,
+    # v20: a child's handwritten answers to an assigned test (photos or a scan), the parent's marks for each question, and
+    # the parent's marked sheet kept so grading can be learned later. A marked test also makes a finished round so the
+    # progress report finds strengths and weaknesses. Notices gain "test_submitted" and "test_marked".
+    """
+    CREATE TABLE test_submissions (
+        id            INTEGER PRIMARY KEY,
+        assignment_id INTEGER NOT NULL UNIQUE REFERENCES paper_assignments(id) ON DELETE CASCADE,
+        submitted_by  TEXT NOT NULL CHECK (submitted_by IN ('child', 'parent')),
+        submitted_at  TEXT NOT NULL,
+        note          TEXT,
+        status        TEXT NOT NULL DEFAULT 'submitted' CHECK (status IN ('submitted', 'marked')),
+        marked_at     TEXT,
+        total_awarded REAL,
+        round_id      INTEGER REFERENCES rounds(id) ON DELETE SET NULL
+    );
+    CREATE TABLE submission_files (
+        id            INTEGER PRIMARY KEY,
+        submission_id INTEGER NOT NULL REFERENCES test_submissions(id) ON DELETE CASCADE,
+        kind          TEXT NOT NULL CHECK (kind IN ('answers', 'marked')),
+        file_name     TEXT NOT NULL,
+        stored_as     TEXT NOT NULL,
+        mime          TEXT NOT NULL,
+        bytes         INTEGER NOT NULL,
+        sha256        TEXT NOT NULL,
+        learn_ok      INTEGER NOT NULL DEFAULT 0 CHECK (learn_ok IN (0, 1)),
+        uploaded_at   TEXT NOT NULL
+    );
+    CREATE INDEX submission_files_sub ON submission_files(submission_id, kind);
+    CREATE TABLE submission_marks (
+        submission_id INTEGER NOT NULL REFERENCES test_submissions(id) ON DELETE CASCADE,
+        question_id   TEXT NOT NULL,
+        number        INTEGER NOT NULL,
+        max_marks     REAL NOT NULL,
+        awarded       REAL NOT NULL,
+        PRIMARY KEY (submission_id, question_id)
+    );
+    ALTER TABLE notices RENAME TO notices_old;
+    DROP INDEX notices_inbox;
+    DROP INDEX notices_parent;
+    CREATE TABLE notices (
+        id            INTEGER PRIMARY KEY,
+        recipient     TEXT NOT NULL CHECK (recipient IN ('admin', 'child', 'parent')),
+        student_id    INTEGER REFERENCES students(id) ON DELETE CASCADE,
+        parent_id     INTEGER REFERENCES parents(id) ON DELETE CASCADE,
+        kind          TEXT NOT NULL CHECK (kind IN ('report_received', 'report_sent', 'report_decided', 'treat_asked',
+                                                    'test_assigned', 'test_due_soon', 'test_overdue', 'test_done',
+                                                    'test_submitted', 'test_marked')),
+        report_id     INTEGER REFERENCES question_feedback(id) ON DELETE CASCADE,
+        claim_id      INTEGER,
+        assignment_id INTEGER REFERENCES paper_assignments(id) ON DELETE CASCADE,
+        title         TEXT NOT NULL,
+        body          TEXT NOT NULL,
+        created_at    TEXT NOT NULL,
+        read_at       TEXT,
+        emailed_at    TEXT
+    );
+    INSERT INTO notices (id, recipient, student_id, parent_id, kind, report_id, claim_id, assignment_id, title, body, created_at, read_at, emailed_at)
+        SELECT id, recipient, student_id, parent_id, kind, report_id, claim_id, assignment_id, title, body, created_at, read_at, emailed_at FROM notices_old;
+    DROP TABLE notices_old;
+    CREATE INDEX notices_inbox ON notices(recipient, student_id, read_at);
+    CREATE INDEX notices_parent ON notices(recipient, parent_id, read_at);
+    """,
 ]
 
 

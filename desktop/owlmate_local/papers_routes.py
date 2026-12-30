@@ -288,9 +288,13 @@ def register(
             "due_at": r["due_at"], "due_label": assignments.pretty(due) if due else r["due_at"], "note": r["note"], "status": r["status"],
             "overdue": r["status"] == "assigned" and due is not None and due < current, "done_at": r["done_at"],
             "assigned_at": r["assigned_at"],
+            "submission": r["sub_status"],  # None, "submitted" (answers handed in) or "marked"
+            "awarded": r["sub_awarded"],
         }
 
-    ASSIGN_SQL = ("SELECT a.*, p.title, p.subject, p.total_marks, p.layout, s.first_name FROM paper_assignments a"
+    ASSIGN_SQL = ("SELECT a.*, p.title, p.subject, p.total_marks, p.layout, s.first_name,"
+                  " (SELECT status FROM test_submissions t WHERE t.assignment_id = a.id) AS sub_status,"
+                  " (SELECT total_awarded FROM test_submissions t WHERE t.assignment_id = a.id) AS sub_awarded FROM paper_assignments a"
                   " JOIN papers p ON p.id = a.paper_id JOIN students s ON s.id = a.student_id")
 
     def run_sweep(conn: sqlite3.Connection) -> int:

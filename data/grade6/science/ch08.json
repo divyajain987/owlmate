@@ -980,19 +980,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Very loosely arranged, with low attraction"
+          "text": "Very loosely arranged, with low attraction and high energy"
         },
         {
           "key": "B",
-          "text": "Very tightly arranged, with high attraction and low kinetic energy"
+          "text": "Tightly arranged, with high attraction and low kinetic energy"
         },
         {
           "key": "C",
-          "text": "Loosely arranged, with very high kinetic energy"
+          "text": "Loosely arranged, with very high kinetic energy and low attraction"
         },
         {
           "key": "D",
-          "text": "Fairly apart, with medium attraction"
+          "text": "Fairly far apart, with medium attraction and medium energy"
         }
       ],
       "correct_answer": "B",
@@ -1286,15 +1286,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Some oceans have no salt"
+          "text": "Some oceans have no salt at all"
         },
         {
           "key": "B",
-          "text": "Ocean water reaches us through rain in the water cycle, which fills ponds and lakes"
+          "text": "Rain from the water cycle fills our ponds and lakes"
         },
         {
           "key": "C",
-          "text": "Rivers make oceans non-salty"
+          "text": "Rivers remove salt from the oceans"
         },
         {
           "key": "D",

@@ -82,6 +82,9 @@ function View({
 }) {
   const started = p.chapters.filter((c) => c.rounds > 0);
   const weak = p.chapters.flatMap((c) => c.weak_sub_topics.map((w) => ({ ...w, chapter: c })));
+  // A topic is a strength when at least two of its questions were tried and 80% or more were right the last time.
+  const strong = p.chapters.flatMap((c) => c.topics.filter((t) => t.seen >= 2 && t.right / t.seen >= 0.8).map((t) => ({ ...t, chapter: c })))
+    .sort((a, b) => b.right / b.seen - a.right / a.seen || b.seen - a.seen);
   const rows = subject ? p.chapters : p.chapters.filter((c) => c.rounds > 0 || c.seen > 0);
 
   return (
@@ -143,6 +146,23 @@ function View({
           </p>
           <MasteryByTopic p={p} onOpen={onOpen} />
         </Card>
+      )}
+
+      <SectionTitle hint="From practice rounds and from practice tests a parent has marked">Going well{subject ? `: ${name}` : ""}</SectionTitle>
+      {strong.length ? (
+        <Card>
+          <ul className="divide-y divide-slate-100">
+            {strong.slice(0, 12).map((t) => (
+              <li key={`${t.chapter.key}:${t.sub_topic}`} className="flex flex-wrap items-baseline justify-between gap-2 py-2 text-sm">
+                <span><span className="font-medium text-slate-900">{t.sub_topic}</span>
+                  <span className="text-slate-500"> · {t.chapter.subject_name} chapter {t.chapter.chapter_no}</span></span>
+                <span className="text-emerald-700">{t.right} of {t.seen} right last time</span>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      ) : (
+        <EmptyState title="No strengths to show yet">A topic shows here once at least two of its questions have been tried and most were right.</EmptyState>
       )}
 
       <SectionTitle>Needs more practice{subject ? `: ${name}` : ""}</SectionTitle>

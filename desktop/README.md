@@ -245,6 +245,16 @@ it** button, and gets an alert in their bell now, again when under a day is left
 your bell (and by email, if you have email reminders on) when it is overdue, and in your bell when it is done. The times are the
 local time of this computer. Taking the test on the screen is not built.
 
+**Handing in handwritten answers, and marking them.** The child does the test on paper, then presses **Hand in my answers** on
+their Study plan page and adds photos (on a phone this opens the camera) or PDFs. That opens the test on the **Answer Key** tab, with
+its answer key as a PDF; before that the key is refused. You are told in your bell. On **Given to children**, press **Mark this
+test**: you see the pages, can **Show the answer key**, and enter the marks for each question (in halves, up to what it is worth).
+**Save draft** keeps what you have; **Finish marking** needs every question and tells the child. You can change the marks later.
+You can also add the child's pages yourself, or mark with no pages. A marked test counts in the progress report (strengths
+under **Going well**, weaknesses under **Needs more practice**) for its question-bank questions. A marked sheet can be uploaded
+only after you tick that OwlMate may learn from it; it is kept in `desktop/var/submissions` (not in git) for the later AI
+marking, which is not built.
+
 Hindi and Sanskrit print correctly (the PDF library shapes Devanagari). The text font is a system font: Arial Unicode on a
 Mac. On another computer set `OWLMATE_PDF_FONT` in `config.env` to a `.ttf` file that covers your languages. New packages:
 `pip install -r requirements.txt` (adds `fpdf2` and `uharfbuzz`). Word (.docx) output is not built yet.

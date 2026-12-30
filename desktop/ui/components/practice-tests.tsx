@@ -6,6 +6,7 @@ import clsx from "clsx";
 import { api, ApiError } from "@/lib/api";
 import type { Assignment, CalendarEvent, Child, Paper, PaperBank, PaperRow, QGroup, SectionKind, SyllabusMatch } from "@/lib/types";
 import { Alert, Badge, Button, Card, EmptyState, ResetSelections, SectionTitle, SelectField, TextField } from "@/components/ui";
+import { TestMarking } from "@/components/test-marking";
 
 const BANK_KINDS: { group: QGroup; label: string; count: number; marks: number }[] = [
   { group: "objective", label: "Objective questions (multiple choice, true or false)", count: 10, marks: 1 },
@@ -622,7 +623,9 @@ function AssignPanel({ paper, children }: { paper: Paper; children: Child[] }) {
 /** Every test given to a child, with whether it is done. */
 function AssignedOverview({ refresh }: { refresh: number }) {
   const [rows, setRows] = useState<Assignment[]>([]);
-  useEffect(() => { api.get<Assignment[]>("/parent/assignments").then(setRows).catch(() => undefined); }, [refresh]);
+  const [marking, setMarking] = useState<number | null>(null);
+  const [tick, setTick] = useState(0);
+  useEffect(() => { api.get<Assignment[]>("/parent/assignments").then(setRows).catch(() => undefined); }, [refresh, tick]);
   if (rows.length === 0) return null;
   return (
     <>
@@ -635,8 +638,14 @@ function AssignedOverview({ refresh }: { refresh: number }) {
                 <p className="font-medium text-slate-900">{a.title}</p>
                 <p className="text-xs text-slate-500">{a.child} · finish by {a.due_label}{a.done_at ? ` · done ${a.done_at.slice(0, 10)}` : ""}</p>
               </div>
-              <Badge tone={a.status === "done" ? "emerald" : a.overdue ? "rose" : "amber"}>{a.status === "done" ? "Done" : a.overdue ? "Overdue" : "To do"}</Badge>
+              <div className="flex flex-wrap items-center gap-2">
+                <Badge tone={a.submission === "marked" ? "emerald" : a.submission === "submitted" ? "indigo" : a.status === "done" ? "emerald" : a.overdue ? "rose" : "amber"}>
+                  {a.submission === "marked" ? `Marked ${a.awarded}/${a.total_marks}` : a.submission === "submitted" ? "Answers handed in" : a.status === "done" ? "Done" : a.overdue ? "Overdue" : "To do"}</Badge>
+                <Button variant="secondary" className="!px-3 !py-1 text-xs" onClick={() => setMarking(marking === a.id ? null : a.id)}>
+                  {marking === a.id ? "Close" : a.submission === "marked" ? "See marks" : "Mark this test"}</Button>
+              </div>
             </Card>
+            {marking === a.id && <div className="mt-2"><TestMarking assignmentId={a.id} onChanged={() => setTick((t) => t + 1)} /></div>}
           </li>
         ))}
       </ul>

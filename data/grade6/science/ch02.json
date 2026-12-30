@@ -1732,19 +1732,19 @@
       "options": [
         {
           "key": "A",
-          "text": "The leaves dry up in the heat"
+          "text": "The leaves dry up in the heat and fall off"
         },
         {
           "key": "B",
-          "text": "The cactus does not need food"
+          "text": "The cactus does not need any food"
         },
         {
           "key": "C",
-          "text": "The loss of water through leaves is minimised"
+          "text": "Water loss through leaves is reduced"
         },
         {
           "key": "D",
-          "text": "It looks beautiful without leaves"
+          "text": "It looks better without any leaves"
         }
       ],
       "correct_answer": "C",
@@ -2094,15 +2094,15 @@
       "options": [
         {
           "key": "A",
-          "text": "It gets injured"
+          "text": "It gets injured by the sharp, dry ground"
         },
         {
           "key": "B",
-          "text": "It needs more mucus to overcome the friction of the rough surface"
+          "text": "It needs more mucus to reduce friction"
         },
         {
           "key": "C",
-          "text": "Its tentacles stop working"
+          "text": "Its tentacles stop working in the heat"
         },
         {
           "key": "D",
