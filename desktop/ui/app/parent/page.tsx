@@ -36,6 +36,13 @@ export default function ParentHome() {
         description="Your children and how they're doing. To keep their practice private, this area locks after 20 minutes without use."
         actions={<LinkButton href="/parent/add/">+ Add a child</LinkButton>}
       />
+      {rows.length > 0 && (
+        <div className="mb-5 flex flex-wrap gap-2" aria-label="Quick actions">
+          <LinkButton href="/parent/study-plans/#tests">Make a practice test</LinkButton>
+          <LinkButton href="/parent/content-library/" variant="secondary">Add a paper to the library</LinkButton>
+          <LinkButton href="/parent/rewards/" variant="secondary">Stars and treats</LinkButton>
+        </div>
+      )}
       {rows.length === 0 ? (
         <EmptyState title="No children yet" action={<LinkButton href="/parent/add/">Add your first child</LinkButton>}>
           Add a child to give them a username and password. They can then log in and practise.

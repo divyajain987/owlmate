@@ -16,6 +16,8 @@ export const MARKS: { mark: Mark; emoji: string; label: string; help: string }[]
 ];
 
 const emojiOf = (m: Mark) => MARKS.find((x) => x.mark === m)!;
+// Three buttons are always shown; the rest are under "More" (they stay shown once pressed)
+const MAIN_MARKS: Mark[] = ["revisit", "favourite", "incorrect"];
 
 /** The marks someone put on a question, shown but not changeable (a parent's view). */
 export function MarkChips({ marks }: { marks: Mark[] }) {
@@ -41,6 +43,7 @@ export function QuestionMarks({
   const [text, setText] = useState("");
   const [error, setError] = useState("");
   const [thanks, setThanks] = useState(false);
+  const [more, setMore] = useState(false);
 
   async function toggle(mark: Mark) {
     setError("");
@@ -81,7 +84,7 @@ export function QuestionMarks({
     <div className="mt-4 border-t border-slate-100 pt-3">
       <p className="mb-2 text-xs text-slate-500">Mark this question</p>
       <div className="flex flex-wrap gap-1.5" role="group" aria-label="Mark this question">
-        {MARKS.map(({ mark, emoji, label, help }) => {
+        {MARKS.filter((m) => more || MAIN_MARKS.includes(m.mark) || marks.includes(m.mark)).map(({ mark, emoji, label, help }) => {
           const on = marks.includes(mark) || (mark === "incorrect" && reporting);
           return (
             <button
@@ -102,6 +105,12 @@ export function QuestionMarks({
             </button>
           );
         })}
+        {!more && MARKS.some((m) => !MAIN_MARKS.includes(m.mark) && !marks.includes(m.mark)) && (
+          <button type="button" onClick={() => setMore(true)} aria-expanded={false}
+            className="inline-flex items-center rounded-full border border-dashed border-slate-300 px-2.5 py-1 text-xs font-medium text-slate-600 hover:bg-slate-50">
+            More…
+          </button>
+        )}
       </div>
 
       {reporting && (
