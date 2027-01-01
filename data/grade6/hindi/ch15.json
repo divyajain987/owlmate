@@ -5,8 +5,8 @@
     "chapter_no": 15,
     "chapter_title": "व्याकरण: सर्वनाम",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 16,
-    "last_updated": "2026-12-31",
+    "total_questions": 20,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -576,6 +576,94 @@
         "school-paper"
       ],
       "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch15-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "पुरुष",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'मैं' किस पुरुष का सर्वनाम है? लिखिए।",
+      "correct_answer": "उत्तम पुरुष",
+      "explanation": "बोलने वाले के लिए प्रयुक्त सर्वनाम (मैं, हम) उत्तम पुरुष कहलाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch15-mcq-003"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch15-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "पुरुष",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'तुम' किस पुरुष का सर्वनाम है? लिखिए।",
+      "correct_answer": "मध्यम पुरुष",
+      "explanation": "सुनने वाले के लिए प्रयुक्त सर्वनाम (तुम, आप) मध्यम पुरुष कहलाते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch15-mcq-004"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch15-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'कौन' किस प्रकार का सर्वनाम है? लिखिए।",
+      "correct_answer": "प्रश्नवाचक सर्वनाम",
+      "explanation": "जो सर्वनाम प्रश्न पूछने के लिए आता है, वह प्रश्नवाचक है: कौन, क्या, कब।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch15-mcq-005"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch15-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 15,
+      "chapter_title": "व्याकरण: सर्वनाम",
+      "sub_topic": "सर्वनाम के भेद",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "'वह खुद गया' वाक्य में 'खुद' किस प्रकार का सर्वनाम है? लिखिए।",
+      "correct_answer": "निजवाचक सर्वनाम",
+      "explanation": "'आप', 'खुद', 'स्वयं' जैसे शब्द कर्ता पर ज़ोर देते हैं, इसलिए निजवाचक सर्वनाम हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch15-mcq-006"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

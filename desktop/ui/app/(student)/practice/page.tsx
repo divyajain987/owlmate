@@ -43,6 +43,7 @@ export default function PracticePage() {
   const [qtype, setQtype] = useState<QtypeChoice>("all");
   const [count, setCount] = useState<number | "all">(10);
   const [starting, setStarting] = useState(false);
+  const [showMore, setShowMore] = useState(false);
   const [error, setError] = useState("");
   const [resetKey, setResetKey] = useState(0); // remounts the topic-list box so its typed text is cleared too
 
@@ -88,6 +89,21 @@ export default function PracticePage() {
     setResetKey((k) => k + 1);
     setError("");
   }
+  /** A quick round: up to three topics of the subject that were practised least or went worst, ten questions of any kind. */
+  async function quickStart(s: { subject: string; chapters: Chapter[] }) {
+    const pool = s.chapters.filter((c) => c.practice_count > 0);
+    const rank = (c: Chapter) => [byKey[c.key]?.rounds ?? 0, byKey[c.key]?.best_percent ?? 0];
+    const keys = [...pool].sort((a, b) => rank(a)[0] - rank(b)[0] || rank(a)[1] - rank(b)[1]).slice(0, 3).map((c) => c.key);
+    if (!keys.length) { setError("There are no questions in this subject yet."); return; }
+    setStarting(true); setError("");
+    try {
+      const round = await api.post<RoundStart>("/rounds", { chapter_keys: keys, difficulty: "any", qtype: "all", count: 10 });
+      router.push(`/practice/play/?round=${round.round_id}`);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Couldn't start.");
+      setStarting(false);
+    }
+  }
   function toggle(key: string) {
     setPicked((p) => {
       const n = new Set(p);
@@ -131,7 +147,7 @@ export default function PracticePage() {
       <>
         <PageHeader
           title={`Hi ${me.profile.first_name}! What shall we practise today?`}
-          description="Step 1 of 2. Pick a subject. Next you choose the topics."
+          description="Press Practise now for a quick round of 10 questions, or choose your own topics."
         />
         {error && <Alert tone="error" className="mb-4">{error}</Alert>}
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -139,11 +155,7 @@ export default function PracticePage() {
             const p = bySubject[s.subject];
             const total = s.chapters.reduce((n, c) => n + c.practice_count, 0);
             return (
-              <button
-                key={s.subject}
-                onClick={() => pickSubject(s.subject)}
-                className="rounded-xl border border-slate-200 bg-white p-5 text-left shadow-sm transition-colors hover:border-indigo-400 hover:bg-indigo-50/40 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-              >
+              <div key={s.subject} className="flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
                 <h2 className="text-lg font-semibold text-slate-900">{s.name}</h2>
                 <p className="mt-1 text-sm text-slate-600">{s.chapters.length} topic{s.chapters.length === 1 ? "" : "s"} · {total} questions</p>
                 {p && p.practice_count > 0 && (
@@ -152,7 +164,11 @@ export default function PracticePage() {
                     <p className="mt-1 text-xs text-slate-500">{p.mastered} of {p.practice_count} mastered</p>
                   </div>
                 )}
-              </button>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  <Button onClick={() => quickStart(s)} loading={starting} disabled={total === 0}>Practise now</Button>
+                  <Button variant="secondary" onClick={() => pickSubject(s.subject)}>Choose topics</Button>
+                </div>
+              </div>
             );
           })}
         </div>
@@ -167,8 +183,8 @@ export default function PracticePage() {
   return (
     <>
       <PageHeader
-        title={`${current.name}: choose your topics`}
-        description="Step 2 of 2. Tick one or more topics, or add a list of topics for a test."
+        title={`${current.name}: pick your topics`}
+        description="Tick one or more topics, then press Start practice."
       />
       {error && <Alert tone="error" className="mb-4">{error}</Alert>}
 
@@ -180,13 +196,6 @@ export default function PracticePage() {
         <span className="text-sm text-slate-600">{chosen.length} of {current.chapters.length} selected</span>
         <ResetSelections onReset={resetSelections} className="ml-auto" />
       </div>
-
-      <TopicList
-        key={resetKey}
-        subject={current.subject}
-        chapters={current.chapters}
-        onSuggest={(keys) => setPicked(new Set(keys))}
-      />
 
       <ul className="grid gap-2 sm:grid-cols-2" aria-label="Topics">
         {current.chapters.map((c) => {
@@ -223,6 +232,20 @@ export default function PracticePage() {
         })}
       </ul>
 
+      <div className="mt-6 flex flex-wrap items-center gap-3">
+        <Button variant="secondary" onClick={() => setShowMore((m) => !m)} aria-expanded={showMore}>{showMore ? "Hide options" : "More options"}</Button>
+        <span className="text-sm text-slate-600">
+          {LEVELS.find((l) => l.value === level)!.label} level · {qtype === "all" ? "all kinds of question" : QTYPES.find((t) => t.value === qtype)!.label.toLowerCase()} · {count === "all" ? "all the questions" : `${count} questions`}
+        </span>
+      </div>
+
+      {showMore && (<div className="mt-2">
+      <TopicList
+        key={resetKey}
+        subject={current.subject}
+        chapters={current.chapters}
+        onSuggest={(keys) => setPicked(new Set(keys))}
+      />
       <SectionTitle hint="Any mixes all levels and shows the questions in random order">How hard?</SectionTitle>
       <div role="radiogroup" aria-label="Difficulty" className="flex flex-wrap gap-2">
         {LEVELS.map((l) => (
@@ -242,7 +265,7 @@ export default function PracticePage() {
         ))}
       </div>
 
-      <SectionTitle hint="Objective questions are marked for you. For short and long answers you write, then check the model answer and mark yourself">
+      <SectionTitle hint="Every answer is marked for you. For short and long answers you write, then press Check">
         What kind of questions?
       </SectionTitle>
       <div role="radiogroup" aria-label="Kind of question" className="flex flex-wrap gap-2">
@@ -284,6 +307,7 @@ export default function PracticePage() {
           </button>
         ))}
       </div>
+      </div>)}
 
       <Card className="mt-6 flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-slate-700" aria-live="polite">

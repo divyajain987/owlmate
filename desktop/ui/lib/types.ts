@@ -140,6 +140,7 @@ export interface KbGroup {
 
 export interface AdminSummary {
   reports: { open: number };
+  feedback: { new: number };
   review: { drafts: number; pending: number; approved: number; rejected: number; approved_in_bulk: number };
   library: { total: number; needs_ocr: number; by_kind: Record<string, number>; access_requests: number };
 }
@@ -322,7 +323,12 @@ export interface AnswerResult {
 export interface MarkingPoint { point: string; marks: number }
 
 /** What a student sees after writing an answer: the model answer and the marking points. */
-export interface WrittenReveal { model_answer: string; marking_rubric: MarkingPoint[]; explanation: string; marks: number }
+export interface WrittenReveal {
+  model_answer: string; marking_rubric: MarkingPoint[]; explanation: string; marks: number;
+  /** True when the app marked the answer against the answer key (the default); false when the student has to mark it. */
+  auto?: boolean; is_correct?: boolean; awarded?: number; rewards?: RewardEarned; confidence?: "high" | "rough";
+  matched?: string[]; missed?: string[];
+}
 export interface WrittenMarked extends WrittenReveal { is_correct: boolean; awarded: number; rewards?: RewardEarned }
 
 export interface ResultItem extends Question {
@@ -615,10 +621,21 @@ export interface MarkingData {
 export interface PaperRow { id: number; title: string; subject_name: string; total_marks: number; created_at: string; for: string; questions: number }
 
 export interface PaperLayoutSection {
-  kind: SectionKind; group: QGroup | null; title: string; count: number; marks_each: number; themes: string[]; topic: string;
+  kind: SectionKind; group: QGroup | null; title: string; count: number; marks_each: number; themes: string[]; chapters: number[]; topic: string;
 }
 /** An exam-style layout: the cyclic test (25 marks) or the term / semester exam (80 marks). */
 export interface PaperLayout {
   id: string; subject: string; kind: "cyclic" | "term"; name: string; total_marks: number; marks: number; duration: string;
   exam_name: string; mix: { easy: number; medium: number; hard: number }; instructions: string[]; sections: PaperLayoutSection[];
 }
+
+/** Feedback about the app itself, from a parent or a child. */
+export interface FeedbackItem {
+  id: number; kind: "problem" | "idea" | "question" | "praise" | "content"; kind_name: string; text: string;
+  status: "new" | "seen" | "done"; reply: string | null; created_at: string;
+}
+export interface AdminFeedbackItem extends FeedbackItem {
+  page: string | null; device: string | null; author_role: "parent" | "child"; parent_name: string | null; parent_email: string | null;
+  child: { name: string; grade: number; school: string | null; board: string } | null;
+}
+

@@ -25,7 +25,7 @@ from . import academic, consent, db, paper_template, reminders, rewards
 from . import students as st
 from .ai import AiClient, ClaudeClient
 from .config import Settings
-from .grading import NotGradable, grade
+from .grading import NotGradable, grade, grade_written
 from .mailer import MailError, Mailer, SmtpMailer
 from .qbank import (
     PENDING_REVIEW, PRACTICE_TYPES, QTYPE_GROUPS, SUBJECT_NAMES, WRITTEN_TYPES, Approved, QuestionBank, chapter_key,
@@ -863,19 +863,32 @@ def create_app(
 
     @app.post("/api/rounds/{round_id}/written")
     def written_answer(round_id: int, body: WrittenIn, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
-        """Step 1 of a written question: the student's own answer is kept, then the model answer and the
-        marking points are shown so they can mark themself (step 2)."""
+        """A written answer is kept and marked at once by comparing it with the answer key (see grading.grade_written). The
+        model answer and the marking points are shown with the marks. If the question has nothing the app can compare with,
+        `auto` is false and the student marks it themself with /written/mark."""
         with db.session(settings.db_path) as conn:
             _, q = written_question(conn, round_id, student, body.question_id)
             existing = conn.execute("SELECT * FROM written_answers WHERE round_id = ? AND question_id = ?",
                                     (round_id, q["id"])).fetchone()
+            if existing is not None and existing["awarded"] is not None:
+                raise HTTPException(409, "That question was already answered in this round")
             if existing is None:
                 conn.execute(
                     "INSERT INTO written_answers (round_id, question_id, answer_text, max_marks, submitted_at)"
                     " VALUES (?, ?, ?, ?, ?)", (round_id, q["id"], body.text.strip(), float(q["marks"]), db.now()))
-            elif existing["awarded"] is not None:
-                raise HTTPException(409, "That question was already answered in this round")
-        return reveal_of(q)
+            graded = grade_written(q, body.text)
+            if graded is None:
+                return {**reveal_of(q), "auto": False}
+            awarded = float(graded["awarded"])
+            is_correct = awarded >= float(q["marks"]) / 2
+            conn.execute("UPDATE written_answers SET awarded = ?, marked_at = ? WHERE round_id = ? AND question_id = ?",
+                         (awarded, db.now(), round_id, q["id"]))
+            conn.execute("INSERT INTO answers (round_id, question_id, chosen, is_correct, answered_at) VALUES (?, ?, ?, ?, ?)",
+                         (round_id, q["id"], "W", int(is_correct), db.now()))
+            reward = rewards.on_answer(conn, student, q, is_correct=is_correct, round_id=round_id, written=True,
+                                       today=today(), now=db.now())
+        return {**reveal_of(q), "auto": True, "is_correct": is_correct, "awarded": awarded, "rewards": reward,
+                "confidence": graded["confidence"], "matched": graded["matched"], "missed": graded["missed"]}
 
     @app.post("/api/rounds/{round_id}/written/mark")
     def written_mark(round_id: int, body: WrittenMarkIn, student: sqlite3.Row = Depends(current_child)) -> dict[str, Any]:
@@ -2332,9 +2345,11 @@ def create_app(
             in_bulk = len({q["id"] for q in drafts} & bulk_ids(conn))
         with db.session(settings.db_path) as conn:
             open_reports = conn.execute("SELECT COUNT(*) FROM question_feedback WHERE status = 'open'").fetchone()[0]
+            new_feedback = conn.execute("SELECT COUNT(*) FROM app_feedback WHERE status = 'new'").fetchone()[0]
             access_requests = conn.execute("SELECT COUNT(*) FROM library_access WHERE status = 'requested'").fetchone()[0]
         return {
             "reports": {"open": open_reports},
+            "feedback": {"new": new_feedback},
             "review": {"drafts": len(drafts), **counts, "approved_in_bulk": in_bulk},
             "library": {
                 "total": sum(r["n"] for r in sources),
@@ -3054,6 +3069,8 @@ def create_app(
         return {"parent_id": parent_id, "status": new_status}
 
     # ---- rewards ---------------------------------------------------------------------------------
+    from . import feedback_routes
+    feedback_routes.register(app, settings=settings, current_principal=current_principal, current_admin=current_admin)
     from . import rewards_routes
 
     rewards_routes.register(app, settings=settings, current_child=current_child, current_parent=current_parent,

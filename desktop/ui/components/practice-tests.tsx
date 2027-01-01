@@ -14,7 +14,7 @@ const BANK_KINDS: { group: QGroup; label: string; count: number; marks: number }
   { group: "long", label: "Long answer questions", count: 2, marks: 5 },
 ];
 /** One section of the test being built. */
-interface Sec { key: number; kind: SectionKind; group?: QGroup; title: string; count: number; marks: number; topic: string; text: string; themes?: string[] }
+interface Sec { key: number; kind: SectionKind; group?: QGroup; title: string; count: number; marks: number; topic: string; text: string; themes?: string[]; chapters?: number[] }
 let nextKey = 1;
 const newSec = (s: Omit<Sec, "key">): Sec => ({ ...s, key: nextKey++ });
 const defaultSections = (): Sec[] => BANK_KINDS.map((k) => newSec({ kind: "bank", group: k.group, title: "", count: k.count, marks: k.marks, topic: "", text: "" }));
@@ -148,7 +148,7 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
         sections: sections.filter((s) => (s.kind === "own" ? ownLines(s.text).length > 0 : s.count > 0)).map((s) => ({
           kind: s.kind, group: s.kind === "bank" ? s.group : undefined, title: s.title.trim(), count: s.kind === "own" ? 0 : s.count,
           marks_each: s.kind === "passage" ? 1 : s.marks, topic: s.kind === "writing" ? s.topic : "", text: s.kind === "own" ? ownLines(s.text) : [],
-          themes: s.themes ?? [],
+          themes: s.themes ?? [], chapters: s.chapters ?? [],
         })),
         mix, target_marks: layout === "template" && template ? template.total_marks : layout === "exam" && chosenLayout ? chosenLayout.total_marks : null,
         layout_id: layout === "exam" && chosenLayout ? chosenLayout.id : "",
@@ -174,7 +174,7 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
 
   function useLayout(l: PaperLayout) {
     setChosenLayout(l);
-    setSections(l.sections.map((s) => newSec({ kind: s.kind, group: s.group ?? undefined, title: s.title, count: s.count, marks: s.marks_each, topic: s.topic, text: "", themes: s.themes })));
+    setSections(l.sections.map((s) => newSec({ kind: s.kind, group: s.group ?? undefined, title: s.title, count: s.count, marks: s.marks_each, topic: s.topic, text: "", themes: s.themes, chapters: s.chapters })));
     setMix(l.mix);
     setExamTitle(l.exam_name);
   }
@@ -190,7 +190,7 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
         student_id: childId, subject, chapter_keys: chapters.map((c) => c.key),
         sections: l.sections.filter((s) => s.count > 0).map((s) => ({
           kind: s.kind, group: s.kind === "bank" ? s.group : undefined, title: s.title, count: s.count,
-          marks_each: s.kind === "passage" ? 1 : s.marks_each, topic: s.topic, text: [], themes: s.themes,
+          marks_each: s.kind === "passage" ? 1 : s.marks_each, topic: s.topic, text: [], themes: s.themes, chapters: s.chapters,
         })),
         mix: l.mix, target_marks: l.total_marks, layout_id: l.id, title: "", school: bank?.student.school || "",
         exam_name: examTitle || l.exam_name, duration: l.duration, instructions: [],

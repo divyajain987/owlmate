@@ -5,8 +5,8 @@
     "chapter_no": 6,
     "chapter_title": "मेरी माँ",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,72 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch06-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ की जानकारी",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "माँ ने पढ़ना-लिखना कैसे सीखा? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "घर का काम निपटाकर सखियों से अक्षर सीखे, फिर पुस्तकें पढ़ीं",
+      "explanation": "वे घर के काम के बाद बचे समय में पढ़ती थीं। मुहल्ले की शिक्षित सखियों से अक्षर-बोध सीखकर वे देवनागरी की पुस्तकें पढ़ने लगीं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch06-mcq-007"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch06-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ का संदेश",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "माँ ने बिस्मिल को सबसे बड़ा आदेश क्या दिया था? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "किसी की प्राणहानि न करना, शत्रु को भी प्राणदंड न देना",
+      "explanation": "माताजी कहती थीं कि अपने शत्रु को भी कभी प्राणदंड न देना। बिस्मिल को इस आदेश के कारण एक-दो बार अपनी प्रतिज्ञा भंग करनी पड़ी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch06-mcq-008"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch06-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 6,
+      "chapter_title": "मेरी माँ",
+      "sub_topic": "पाठ का संदेश",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "बिस्मिल ने पिताजी के वकालतनामे पर हस्ताक्षर करने से मना क्यों कर दिया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "उन्हें लगा कि यह धर्म-विरुद्ध और झूठ का साथ देना होगा",
+      "explanation": "वे जीवन में हमेशा सत्य का आचरण करते थे। वकील के समझाने पर भी उन्होंने ऐसा पाप करना स्वीकार नहीं किया।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch06-mcq-009"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

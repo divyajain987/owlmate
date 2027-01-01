@@ -5,8 +5,8 @@
     "chapter_no": 26,
     "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
     "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
-    "total_questions": 22,
-    "last_updated": "2026-12-31"
+    "total_questions": 42,
+    "last_updated": "2026-12-30"
   },
   "questions": [
     {
@@ -870,6 +870,446 @@
         "school-paper"
       ],
       "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch26-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कर्ण’ शब्द का तद्भव रूप लिखिए।",
+      "correct_answer": "कान",
+      "explanation": "कर्ण (तत्सम) → कान (तद्भव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900017"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘घृत’ शब्द का तद्भव रूप लिखिए।",
+      "correct_answer": "घी",
+      "explanation": "घृत (तत्सम) → घी (तद्भव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900018"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दुग्ध’ शब्द का तद्भव रूप लिखिए।",
+      "correct_answer": "दूध",
+      "explanation": "दुग्ध (तत्सम) → दूध (तद्भव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900059"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘निद्रा’ शब्द का तद्भव रूप लिखिए।",
+      "correct_answer": "नींद",
+      "explanation": "निद्रा (तत्सम) → नींद (तद्भव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900060"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कर्ण’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "कान",
+      "explanation": "कर्ण → कान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900107"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धैर्य’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "धीरज",
+      "explanation": "धैर्य → धीरज।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900108"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पूर्ण’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "पूरा",
+      "explanation": "पूर्ण → पूरा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900109"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वधू’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "बहू",
+      "explanation": "वधू → बहू।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900110"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मातृ’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "माँ/माता",
+      "explanation": "मातृ → माँ/माता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900250"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पंच’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "पाँच",
+      "explanation": "पंच → पाँच।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900251"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘काक’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "कौआ",
+      "explanation": "काक → कौआ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900266"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गृह’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "घर",
+      "explanation": "गृह → घर। (हिन्दी)",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900267"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पत्र’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "पत्ता",
+      "explanation": "पत्र → पत्ता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900268"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नासिका’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "नाक",
+      "explanation": "नासिका → नाक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900269"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दंत’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "दाँत",
+      "explanation": "दंत → दाँत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900274"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हस्त’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "हाथ",
+      "explanation": "हस्त → हाथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900275"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पितृ’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "पिता",
+      "explanation": "पितृ → पिता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900369"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सप्त’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "सात",
+      "explanation": "सप्त → सात।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900377"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दधि’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "दही",
+      "explanation": "दधि → दही।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900378"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch26-short-800020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 26,
+      "chapter_title": "व्याकरण: तत्सम और तद्भव शब्द",
+      "sub_topic": "तद्भव शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘भ्रातृ’ (तत्सम) का तद्भव रूप लिखिए।",
+      "correct_answer": "भाई",
+      "explanation": "भ्रातृ → भाई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch22-mcq-900379"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

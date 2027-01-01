@@ -98,3 +98,7 @@ The Hindi bank was reorganised so every grammar topic is its own chapter (14 to 
 
 Please check first: the meanings of the lokoktiyan and anekarthi words, the prefix and suffix splits (for example समाज + इक), and the facts in the passages (Nalanda, Chipko, Dhyan Chand, ISRO dates). Multiple-choice answer lengths were balanced; in about 15% of the new multiple-choice questions the correct option is still 1.3 to 1.4 times the longest wrong one.
 
+## Hindi written-form questions and long passages (30 December 2026)
+
+283 Hindi questions without choices were made from existing curated multiple-choice questions (225 grammar in chapters 14 to 31, 58 lesson questions in chapters 1 to 13 and 23). They keep the right answer of the original and are approved by the owner on 30 December 2026 (`source: curated`), with the tags `written-form` and `from:<original id>`. Lesson questions ask for a one-sentence answer worth 1 mark. Six new unseen passages of about 190 to 215 words (8 marks each, written questions only) are in `desktop/owlmate_local/paper_library_hindi.py`; please check the facts and the model answers.
+

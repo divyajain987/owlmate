@@ -10,6 +10,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from .paper_library_hindi import HINDI_LONG
+
 # ---- how each kind appears ------------------------------------------------------------------------
 
 KINDS = {
@@ -219,6 +221,20 @@ DIAGRAMS: list[dict[str, Any]] = [
        [("Sun and Earth drawn", 1), ("Revolution shown with the path", 1.5), ("Rotation shown with an arrow on the axis", 1.5)]),
 ]
 
+# The first two Hindi passages are short (about 60 words). They stay, so tests already made still rebuild, but new tests use the long ones.
+for _old in PASSAGES:
+    if _old["id"] in ("lib:hindi:passage:1", "lib:hindi:passage:2"):
+        _old["legacy"] = True
+PASSAGES.extend(HINDI_LONG)
+
+# Language papers have no multiple choice: a passage's choice questions are asked as written questions (the right option is the model answer).
+for _p_ in PASSAGES:
+    if _p_["id"].split(":")[1] in ("english", "hindi", "sanskrit"):
+        _p_["parts"] = [
+            {**x, "options": [], "answer": next((o["text"] for o in x["options"] if o["key"] == x["answer"]), x["answer"])} if x["options"] else x
+            for x in _p_["parts"]
+        ]
+
 ALL: dict[str, dict[str, Any]] = {e["id"]: e for e in [*PASSAGES, *WRITING, *MAPS, *DIAGRAMS]}
 
 
@@ -229,7 +245,7 @@ def get(entry_id: str) -> dict[str, Any] | None:
 def candidates(kind: str, subject: str, chapter_nos: set[int], topic: str = "") -> list[dict[str, Any]]:
     """The tasks of a kind for a subject. Map work and diagrams follow the chosen chapters; passages and writing do not."""
     if kind == "passage":
-        return [p for p in PASSAGES if p["id"].startswith(f"lib:{subject}:")]
+        return [p for p in PASSAGES if p["id"].startswith(f"lib:{subject}:") and not p.get("legacy")]
     if kind == "writing":
         return [w for w in WRITING if w["subject"] == subject and (not topic or w["topic"] == topic)]
     if kind == "map":

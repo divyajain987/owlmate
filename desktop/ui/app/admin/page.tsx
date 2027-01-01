@@ -80,6 +80,15 @@ export default function AdminHome() {
         </Card>
 
         <Card className="flex flex-col gap-3">
+          <h2 className="font-semibold text-slate-900">Feedback about the app</h2>
+          <p className="text-sm text-slate-600">Ideas, problems and questions sent by parents and children. You can reply, and they see it.</p>
+          <p className="flex flex-wrap gap-2">
+            <Badge tone={s.feedback.new ? "amber" : "emerald"}>{s.feedback.new} new</Badge>
+          </p>
+          <div className="mt-auto"><LinkButton href="/admin/feedback/">Read the feedback</LinkButton></div>
+        </Card>
+
+        <Card className="flex flex-col gap-3">
           <h2 className="font-semibold text-slate-900">Content library</h2>
           <p className="text-sm text-slate-600">Books, question papers, worksheets and links used to improve the questions.</p>
           <p className="flex flex-wrap gap-2">

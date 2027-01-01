@@ -5,8 +5,8 @@
     "chapter_no": 10,
     "chapter_title": "परीक्षा",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 22,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,138 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch10-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सुजानसिंह ने महाराज से क्या प्रार्थना की? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "कि अब उन्हें दीवान के पद से मुक्त किया जाए। (वे बूढ़े हो गए थे और डरते थे कि कहीं भूल-चूक से उनकी चालीस साल की नेकनामी मिट्टी में न मिल जाए।)",
+      "explanation": "वे बूढ़े हो गए थे और डरते थे कि कहीं भूल-चूक से उनकी चालीस साल की नेकनामी मिट्टी में न मिल जाए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch10-mcq-005"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch10-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "महाराज ने सुजानसिंह की प्रार्थना किस शर्त पर स्वीकार की? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "कि नया दीवान सुजानसिंह स्वयं खोजें। (राजा ने हारकर प्रार्थना स्वीकार कर ली, पर शर्त रखी कि नया दीवान सुजानसिंह को ही खोजना पड़ेगा।)",
+      "explanation": "राजा ने हारकर प्रार्थना स्वीकार कर ली, पर शर्त रखी कि नया दीवान सुजानसिंह को ही खोजना पड़ेगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch10-mcq-006"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch10-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "विज्ञापन में दीवान के उम्मीदवारों के लिए क्या शर्त थी? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "ग्रेजुएट होना ज़रूरी नहीं, पर हृष्ट-पुष्ट होना आवश्यक था",
+      "explanation": "विज्ञापन में लिखा था कि ग्रेजुएट होना ज़रूरी नहीं, पर हृष्ट-पुष्ट होना आवश्यक है। विद्या से अधिक कर्तव्य का विचार किया जाएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch10-mcq-007"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch10-short-800004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "उम्मीदवारों की परीक्षा किस प्रकार ली जाने वाली थी? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "एक महीने तक रहन-सहन और आचार-विचार की देखभाल की जाएगी",
+      "explanation": "एक महीने तक उम्मीदवारों के रहन-सहन और आचार-विचार को देखा गया, ताकि उनके सच्चे गुण पता चलें।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch10-mcq-008"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch10-short-800005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी की घटनाएँ",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "नाले में फँसे किसान की सहायता किसने की? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "पैर में चोट खाए एक युवक ने, जो हॉकी खेल चुका था",
+      "explanation": "जो खिलाड़ी लँगड़ाता हुआ आया था, उसी ने कोट उतारकर, कीचड़ में उतरकर गाड़ी निकलवाई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch10-mcq-010"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch10-short-800006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 10,
+      "chapter_title": "परीक्षा",
+      "sub_topic": "कहानी का संदेश",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "अंत में कौन दीवान चुना गया और क्यों? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "पंडित जानकीनाथ, क्योंकि उनमें दया, साहस और उदारता थी",
+      "explanation": "सुजानसिंह ने कहा कि जो घायल होकर भी एक गरीब किसान की मदद के लिए आगे आया, उसके हृदय में साहस, आत्मबल और उदारता है। वही दीवान होने योग्य है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch10-mcq-011"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

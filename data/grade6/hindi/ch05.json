@@ -5,8 +5,8 @@
     "chapter_no": 5,
     "chapter_title": "रहीम के दोहे",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,72 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch05-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"रहिमन देखि बड़ेन को, लघु न दीजिये डारि। जहाँ काम आवे सुई, कहा करे तलवारि॥\" इस दोहे का भाव क्या है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "हर छोटी-बड़ी चीज़ का अपना महत्त्व होता है। (जहाँ सुई की ज़रूरत होती है, वहाँ तलवार काम नहीं आती।)",
+      "explanation": "जहाँ सुई की ज़रूरत होती है, वहाँ तलवार काम नहीं आती। इसलिए किसी को छोटा समझकर छोड़ नहीं देना चाहिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch05-mcq-007"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch05-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "\"तरुवर फल नहिं खात हैं, सरवर पियहिं न पान\" से हमें क्या सीख मिलती है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "सज्जन दूसरों की भलाई के लिए जीते हैं। (पेड़ अपने फल खुद नहीं खाते और तालाब अपना पानी स्वयं नहीं पीता।)",
+      "explanation": "पेड़ अपने फल खुद नहीं खाते और तालाब अपना पानी स्वयं नहीं पीता। इसी तरह सज्जन धन दूसरों के हित के लिए जोड़ते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch05-mcq-009"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch05-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 5,
+      "chapter_title": "रहीम के दोहे",
+      "sub_topic": "दोहों का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"रहिमन पानी राखिये, बिनु पानी सब सून\" में 'पानी' शब्द का क्या महत्त्व बताया गया है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "पानी (चमक, सम्मान, जल) के बिना मोती, मनुष्य, चूना बेकार हैं",
+      "explanation": "दोहे में 'पानी' के तीन अर्थ हैं: मोती की चमक, मनुष्य का आत्म-सम्मान और चूने का पानी। पानी जाने पर सब व्यर्थ हो जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch05-mcq-012"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

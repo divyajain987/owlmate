@@ -33,10 +33,10 @@ def test_a_themed_section_takes_its_themes_first_and_says_when_it_ran_short(kid,
     assert r.status_code == 201, r.text
     paper = r.json()
     assert len(paper["sections"][0]["questions"]) == 4
-    assert any("themes" in w for w in paper["warnings"])
+    assert any("of the kind" in w for w in paper["warnings"])
     sec["themes"] = ["Topic"]
     ok = parent.post("/api/parent/papers", json=body(kid, sections=[sec])).json()
-    assert not any("themes" in w for w in ok["warnings"])
+    assert not any("of the kind" in w for w in ok["warnings"])
 
 
 # ---- a past paper kept in the content library as a layout ---------------------------------------
@@ -83,3 +83,28 @@ def test_similarity_is_100_for_the_same_split_and_falls_when_it_differs():
     assert pl.similarity(sections, [("objective", 10), ("short", 15)]) == 100
     assert pl.similarity(sections, [("objective", 25)]) == 40
     assert pl.similarity(sections, [("long", 25)]) == 0
+
+
+def test_hindi_grammar_and_lesson_sections_are_written_and_the_passages_are_long():
+    from owlmate_local import paper_library as lib
+    for l in pl.layouts_for("hindi"):
+        for s in l["sections"]:
+            if s["kind"] == "bank":
+                assert s["group"] == "short" and s["chapters"], s["title"]  # no multiple choice, and only from the grammar or lesson chapters
+    new = lib.candidates("passage", "hindi", set())
+    assert len(new) >= 6 and all(len(p["text"].split()) >= 190 for p in new)
+    assert all(not part["options"] and part["marks"] > 0 for p in new for part in p["parts"])
+    assert all(sum(part["marks"] for part in p["parts"]) == pl.PASSAGE_MARKS["hindi"] for p in new)
+    assert lib.get("lib:hindi:passage:1") is not None  # a test made before still rebuilds
+
+
+def test_no_multiple_choice_in_language_and_social_science_papers_and_a_few_in_maths_and_science():
+    from owlmate_local import paper_library as lib
+    for subject in pl.NO_CHOICE_SUBJECTS:
+        for l in pl.layouts_for(subject):
+            assert all(s.get("group") != "objective" for s in l["sections"]), (subject, l["kind"])
+    for subject in ("english", "hindi", "sanskrit"):
+        assert all(not part["options"] for p in lib.PASSAGES if p["id"].split(":")[1] == subject for part in p["parts"]), subject
+    for subject in ("maths", "science"):
+        mcq = {l["kind"]: sum(s["count"] for s in l["sections"] if s.get("group") == "objective") for l in pl.layouts_for(subject)}
+        assert mcq == {"cyclic": 3, "term": 10}, (subject, mcq)

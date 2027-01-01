@@ -5,8 +5,8 @@
     "chapter_no": 8,
     "chapter_title": "सत्रिया और बिहू नृत्य",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,72 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch08-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "बिहू",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पाठ के अनुसार बिहू किस प्रकार का त्योहार है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "कृषि पर आधारित त्योहार। (भारत में जनसंख्या का बड़ा हिस्सा किसानों का है।)",
+      "explanation": "भारत में जनसंख्या का बड़ा हिस्सा किसानों का है। असम में बिहू खेती से जुड़ा त्योहार है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch08-mcq-005"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch08-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "सत्रिया नृत्य",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "सत्रिया नृत्य में बीसवीं शताब्दी के मध्य में क्या परिवर्तन आया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "साधु मठों से बाहर आकर पुरुषों-महिलाओं को यह नृत्य सिखाने लगे",
+      "explanation": "पहले यह नृत्य मठों के साधु करते थे। बाद में यह मठों से बाहर आया और आज महिला कलाकार भी मंच पर इसे करती हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch08-mcq-011"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch08-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 8,
+      "chapter_title": "सत्रिया और बिहू नृत्य",
+      "sub_topic": "पाठ का संदेश",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "माँ ने एंजेला को संगीत और नृत्य के बारे में क्या समझाया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "संस्कृतियों में लोग नृत्य और संगीत से अपनी भावनाएँ प्रकट करते हैं",
+      "explanation": "माँ ने बताया कि भारत में ही नहीं, पूरी दुनिया में लोग नृत्य और संगीत के ज़रिए भावनाएँ व्यक्त करते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch08-mcq-012"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

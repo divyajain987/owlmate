@@ -5,8 +5,8 @@
     "chapter_no": 16,
     "chapter_title": "व्याकरण: विशेषण",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 12,
-    "last_updated": "2026-12-31",
+    "total_questions": 15,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -434,6 +434,72 @@
         "school-paper"
       ],
       "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch16-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 16,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'चार किताबें' में 'चार' किस प्रकार का विशेषण है? लिखिए।",
+      "correct_answer": "संख्यावाचक विशेषण",
+      "explanation": "जो विशेषण संख्या बताए, वह संख्यावाचक है, जैसे चार, दस, सौ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch16-mcq-003"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch16-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 16,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'मीठा आम' में 'मीठा' किस प्रकार का विशेषण है? लिखिए।",
+      "correct_answer": "गुणवाचक विशेषण",
+      "explanation": "जो विशेषण किसी गुण, रंग, स्वाद आदि का बोध कराए, वह गुणवाचक विशेषण है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch16-mcq-004"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch16-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 16,
+      "chapter_title": "व्याकरण: विशेषण",
+      "sub_topic": "विशेषण के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "'थोड़ा दूध' में 'थोड़ा' किस प्रकार का विशेषण है? लिखिए।",
+      "correct_answer": "परिमाणवाचक विशेषण",
+      "explanation": "जो विशेषण मात्रा या नाप-तौल बताए, वह परिमाणवाचक है, जैसे थोड़ा, बहुत, सारा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch16-mcq-005"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

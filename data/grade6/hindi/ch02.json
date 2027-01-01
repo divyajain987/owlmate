@@ -5,8 +5,8 @@
     "chapter_no": 2,
     "chapter_title": "गोल",
     "textbook": "Malhar, Grade 6 Hindi (NCERT)",
-    "total_questions": 16,
-    "last_updated": "2026-12-24",
+    "total_questions": 19,
+    "last_updated": "2026-12-30",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -538,6 +538,72 @@
       "marks": 1,
       "source": "curated",
       "created_at": "2026-12-24"
+    },
+    {
+      "id": "g6-hin-ch02-short-800001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पाठ की घटना",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "सन् 1933 के मैच में चोट लगने के बाद ध्यानचंद ने उस खिलाड़ी से बदला कैसे लिया? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "एक के बाद एक छह गोल करके। (उन्होंने गुस्से में मारपीट नहीं की।)",
+      "explanation": "उन्होंने गुस्से में मारपीट नहीं की। उन्होंने खेल से ही जवाब दिया और झटपट छह गोल कर दिए।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch02-mcq-007"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch02-short-800002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पंक्तियों का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "\"बुरा काम करने वाला आदमी हर समय इस बात से डरता रहता है कि उसके साथ भी बुराई की जाएगी।\" इस पंक्ति से क्या सीख मिलती है? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "बुराई करने वाले को मन में हमेशा डर बना रहता है",
+      "explanation": "जिस खिलाड़ी ने ध्यानचंद को चोट पहुँचाई थी, वह उनके बदले के डर से घबराता रहा। बुरा करने वाले के मन में डर बना रहता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch02-mcq-011"
+      ],
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch02-short-800003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 2,
+      "chapter_title": "गोल",
+      "sub_topic": "पंक्तियों का भाव",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "ध्यानचंद गेंद को गोल के पास ले जाकर किसी साथी को क्यों दे देते थे? (एक वाक्य में उत्तर लिखिए।)",
+      "correct_answer": "ताकि साथी को गोल करने का श्रेय मिल सके। (यह उनकी खेल भावना थी।)",
+      "explanation": "यह उनकी खेल भावना थी। वे चाहते थे कि दूसरे खिलाड़ियों को भी गोल करने की खुशी और श्रेय मिले।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-written-form",
+      "tags": [
+        "written-form",
+        "from:g6-hin-ch02-mcq-012"
+      ],
+      "created_at": "2026-12-30"
     }
   ]
 }

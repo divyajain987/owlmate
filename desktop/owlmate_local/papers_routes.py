@@ -32,6 +32,7 @@ class SectionIn(BaseModel):
     marks_each: float = Field(default=1, ge=0.5, le=50)
     topic: str = Field(default="", max_length=20)  # for writing: letter, story, notice, essay, dialogue, sentences
     text: list[str] = Field(default_factory=list, max_length=20)  # for the parent's own questions: one per entry
+    chapters: list[int] = Field(default_factory=list, max_length=80)  # for an exam-style section: pick questions from these chapter numbers
     themes: list[str] = Field(default_factory=list, max_length=30)  # for an exam-style section: pick questions whose sub-topic has one of these
 
 

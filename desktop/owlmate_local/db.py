@@ -706,6 +706,24 @@ MIGRATIONS = [
     ALTER TABLE content_sources ADD COLUMN make_layout INTEGER NOT NULL DEFAULT 0;
     ALTER TABLE content_sources ADD COLUMN layout TEXT;
     """,
+    # feedback about the app itself (an idea, a problem, a question) from a parent or a child, for the owner; the owner can reply
+    """
+    CREATE TABLE app_feedback (
+        id          INTEGER PRIMARY KEY,
+        author_role TEXT NOT NULL CHECK (author_role IN ('parent', 'child')),
+        parent_id   INTEGER REFERENCES parents(id) ON DELETE SET NULL,
+        student_id  INTEGER REFERENCES students(id) ON DELETE SET NULL,
+        kind        TEXT NOT NULL CHECK (kind IN ('problem', 'idea', 'question', 'praise', 'content')),
+        text        TEXT NOT NULL,
+        page        TEXT,
+        device      TEXT,
+        status      TEXT NOT NULL DEFAULT 'new' CHECK (status IN ('new', 'seen', 'done')),
+        owner_note  TEXT,
+        created_at  TEXT NOT NULL,
+        updated_at  TEXT
+    );
+    CREATE INDEX app_feedback_status ON app_feedback(status, id);
+    """,
 ]
 
 

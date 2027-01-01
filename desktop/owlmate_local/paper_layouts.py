@@ -13,7 +13,7 @@ from __future__ import annotations
 from typing import Any
 
 # marks of one library passage (its parts add up to this), by subject; a passage section's marks follow it
-PASSAGE_MARKS = {"english": 5, "hindi": 5, "sanskrit": 4}
+PASSAGE_MARKS = {"english": 5, "hindi": 8, "sanskrit": 4}
 
 KINDS = {"cyclic": {"name": "Cyclic test", "total": 25, "duration": "1 hour"},
          "term": {"name": "Term / semester exam", "total": 80, "duration": "3 hours"}}
@@ -26,18 +26,21 @@ ENGLISH_LITERATURE = ["Poetry", "Story", "Literature", "Habits", "Tiger", "Giant
 HINDI_GRAMMAR = ["विलोम", "पर्यायवाची", "मुहावरे", "अनेक शब्दों के लिए एक शब्द", "श्रुतिसम", "तद्भव", "वर्ण", "संज्ञा", "सर्वनाम",
                  "विशेषण", "क्रिया", "काल", "लिंग", "वचन", "वर्तनी", "अनेकार्थी", "उपसर्ग", "प्रत्यय", "लोकोक्ति"]
 HINDI_LITERATURE = ["काव्यांश", "शब्दार्थ", "भाषा और साहित्य", "कविता-बोध", "प्रश्नोत्तर", "बाल रामकथा", "भाव-बोध"]
+HINDI_GRAMMAR_CHAPTERS = [14, 15, 16, 17, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29, 30, 31]
+HINDI_LESSON_CHAPTERS = [*range(1, 14), 23]
 SANSKRIT_GRAMMAR = ["शब्दरूप", "धातुरूप", "कर्ता", "क्रियापद", "सर्वनाम", "अव्यय", "काल-परिवर्तन", "वाक्य-वचन", "संख्या", "उपसर्ग"]
 SANSKRIT_READING = ["श्लोक", "गद्यांश", "कथा-पूर्ति", "हिन्दी अर्थ"]
 
 
 def _s(kind: str, title: str, count: int, marks_each: float = 1, group: str | None = None, themes: list[str] | None = None,
-       topic: str = "") -> dict[str, Any]:
+       topic: str = "", chapters: list[int] | None = None) -> dict[str, Any]:
     return {"kind": kind, "group": group if kind == "bank" else None, "title": title, "count": count, "marks_each": marks_each,
-            "themes": themes or [], "topic": topic}
+            "themes": themes or [], "topic": topic, "chapters": chapters or []}
 
 
-def _bank(group: str, title: str, count: int, marks_each: float = 1, themes: list[str] | None = None) -> dict[str, Any]:
-    return _s("bank", title, count, marks_each, group, themes)
+def _bank(group: str, title: str, count: int, marks_each: float = 1, themes: list[str] | None = None,
+          chapters: list[int] | None = None) -> dict[str, Any]:
+    return _s("bank", title, count, marks_each, group, themes, chapters=chapters)
 
 
 SECTIONS: dict[str, dict[str, list[dict[str, Any]]]] = {
@@ -48,16 +51,16 @@ SECTIONS: dict[str, dict[str, list[dict[str, Any]]]] = {
                  _bank("short", "Section C: Short answer", 20, 2), _bank("long", "Section D: Long answer", 6, 3)],
     },
     "science": {
-        "cyclic": [_bank("objective", "Section A: Multiple choice", 4), _bank("short", "Section B: Very short answer", 5, 1),
+        "cyclic": [_bank("objective", "Section A: Multiple choice", 3), _bank("short", "Section B: Very short answer", 6, 1),
                    _bank("short", "Section C: Short answer", 5, 2), _bank("long", "Section D: Long answer", 2, 3)],
-        "term": [_bank("objective", "Section A: Multiple choice", 12), _bank("short", "Section B: Very short answer", 18, 1),
+        "term": [_bank("objective", "Section A: Multiple choice", 10), _bank("short", "Section B: Very short answer", 20, 1),
                  _bank("short", "Section C: Short answer", 16, 2), _bank("long", "Section D: Long answer", 6, 3)],
     },
     "social-science": {
-        "cyclic": [_bank("objective", "Section A: Multiple choice", 4), _bank("short", "Section B: Very short answer", 3, 1),
-                   _bank("short", "Section C: Short answer", 6, 2), _bank("long", "Section D: Long answer", 2, 3)],
-        "term": [_bank("objective", "Section A: Multiple choice", 11), _bank("short", "Section B: Very short answer", 8, 1),
-                 _bank("short", "Section C: Short answer", 20, 2), _bank("long", "Section D: Long answer", 7, 3)],
+        "cyclic": [_bank("short", "Section A: Very short answer", 7, 1), _bank("short", "Section B: Short answer", 6, 2),
+                   _bank("long", "Section C: Long answer", 2, 3)],
+        "term": [_bank("short", "Section A: Very short answer", 19, 1), _bank("short", "Section B: Short answer", 20, 2),
+                 _bank("long", "Section C: Long answer", 7, 3)],
     },
     "english": {
         "cyclic": [_s("passage", "Section A: Reading", 1), _bank("short", "Section B: Grammar", 8, 1, ENGLISH_GRAMMAR),
@@ -66,20 +69,25 @@ SECTIONS: dict[str, dict[str, list[dict[str, Any]]]] = {
                  _s("writing", "Section C: Writing", 3, 7), _bank("short", "Section D: Literature", 12, 2, ENGLISH_LITERATURE)],
     },
     "hindi": {
-        "cyclic": [_s("passage", "खंड क: पठन (अपठित गद्यांश)", 1), _bank("objective", "खंड ख: व्याकरण", 7, 1, HINDI_GRAMMAR),
-                   _s("writing", "खंड ग: लेखन", 1, 6), _bank("objective", "खंड घ: पाठ्यपुस्तक (गद्य और पद्य)", 7, 1, HINDI_LITERATURE)],
-        "term": [_s("passage", "खंड क: पठन (अपठित गद्यांश)", 2), _bank("objective", "खंड क (भाग 2): काव्यांश", 10, 1, HINDI_LITERATURE),
-                 _bank("objective", "खंड ख: व्याकरण", 20, 1, HINDI_GRAMMAR), _s("writing", "खंड ग: लेखन", 3, 6),
-                 _bank("short", "खंड घ: पाठ्यपुस्तक", 11, 2, HINDI_LITERATURE)],
+        # Hindi grammar and lesson questions are written: no multiple choice. Grammar is chapters 14 to 21 and 24 to 31 (every grammar
+        # topic is its own chapter); lesson and poem questions are chapters 1 to 13 and 23, each worth 1 mark with a one-sentence answer.
+        "cyclic": [_s("passage", "खंड क: पठन (अपठित गद्यांश)", 1), _bank("short", "खंड ख: व्याकरण", 7, 1, chapters=HINDI_GRAMMAR_CHAPTERS),
+                   _s("writing", "खंड ग: लेखन", 1, 5), _bank("short", "खंड घ: पाठ्यपुस्तक (गद्य और पद्य)", 5, 1, chapters=HINDI_LESSON_CHAPTERS)],
+        "term": [_s("passage", "खंड क: पठन (अपठित गद्यांश)", 2), _bank("short", "खंड ख: व्याकरण", 20, 1, chapters=HINDI_GRAMMAR_CHAPTERS),
+                 _s("writing", "खंड ग: लेखन", 3, 6), _bank("short", "खंड घ: पाठ्यपुस्तक (गद्य और पद्य)", 26, 1, chapters=HINDI_LESSON_CHAPTERS)],
     },
     "sanskrit": {
-        "cyclic": [_s("passage", "खण्ड क: अपठित गद्यांश", 1), _bank("objective", "खण्ड ख: व्याकरण (बहुविकल्पी)", 10, 1, SANSKRIT_GRAMMAR),
+        "cyclic": [_s("passage", "खण्ड क: अपठित गद्यांश", 1), _bank("short", "खण्ड ख: व्याकरण", 10, 1, SANSKRIT_GRAMMAR),
                    _bank("short", "खण्ड ग: लघु-उत्तर", 5, 1, SANSKRIT_READING), _bank("long", "खण्ड घ: दीर्घ-उत्तर", 2, 3)],
-        "term": [_s("passage", "खण्ड क: अपठित गद्यांश", 2), _bank("objective", "खण्ड ख: बहुविकल्पी", 22, 1, SANSKRIT_GRAMMAR),
+        "term": [_s("passage", "खण्ड क: अपठित गद्यांश", 2), _bank("short", "खण्ड ख: व्याकरण", 22, 1, SANSKRIT_GRAMMAR),
                  _bank("short", "खण्ड ग: लघु-उत्तर", 15, 1, SANSKRIT_READING), _bank("long", "खण्ड घ: दीर्घ-उत्तर", 9, 3),
                  _s("writing", "खण्ड ङ: रचना", 1, 8)],
     },
 }
+
+# Language and Social Science papers have no multiple choice at all: every question is answered in writing.
+# Maths and Science keep a few (3 in a 25-mark test, 10 in an 80-mark exam).
+NO_CHOICE_SUBJECTS = ("english", "hindi", "sanskrit", "social-science")
 
 INSTRUCTIONS = ["Answer all the questions.", "Write neatly. Marks are shown against each question.",
                 "For multiple choice questions, write the letter of the correct option."]
