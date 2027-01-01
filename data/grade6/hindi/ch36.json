@@ -1,0 +1,3673 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 36,
+    "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+    "textbook": "Hindi grammar topics (from a grammar workbook, reworded)",
+    "total_questions": 96,
+    "last_updated": "2027-01-01"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch36-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘फ़ायदा’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘फ़ायदा’ अरबी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अरबी"
+        },
+        {
+          "key": "B",
+          "text": "चीनी"
+        },
+        {
+          "key": "C",
+          "text": "तुर्की"
+        },
+        {
+          "key": "D",
+          "text": "फ़ारसी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘फ़ौज’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘फ़ौज’ अरबी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "चीनी"
+        },
+        {
+          "key": "B",
+          "text": "अरबी"
+        },
+        {
+          "key": "C",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ग़ैर’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘ग़ैर’ अरबी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "चीनी"
+        },
+        {
+          "key": "B",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "C",
+          "text": "अरबी"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अक्ल’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "D",
+      "explanation": "‘अक्ल’ अरबी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "चीनी"
+        },
+        {
+          "key": "B",
+          "text": "तुर्की"
+        },
+        {
+          "key": "C",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "अरबी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘औरत’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘औरत’ अरबी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अरबी"
+        },
+        {
+          "key": "B",
+          "text": "चीनी"
+        },
+        {
+          "key": "C",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कसाई’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘कसाई’ अरबी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "चीनी"
+        },
+        {
+          "key": "B",
+          "text": "अरबी"
+        },
+        {
+          "key": "C",
+          "text": "तुर्की"
+        },
+        {
+          "key": "D",
+          "text": "फ़ारसी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-fill-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "अरबी भाषा से आए हुए कोई दो शब्द लिखिए।",
+      "correct_answer": "फ़ायदा, फ़ौज",
+      "explanation": "अरबी से आए शब्द: फ़ायदा, फ़ौज, ग़ैर, अक्ल, औरत, कसाई।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अंगूर’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘अंगूर’ फ़ारसी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुर्की"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "अरबी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘खरगोश’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "D",
+      "explanation": "‘खरगोश’ फ़ारसी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुर्की"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "अरबी"
+        },
+        {
+          "key": "D",
+          "text": "फ़ारसी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मेहमान’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘मेहमान’ फ़ारसी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "तुर्की"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "अरबी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कोशिश’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘कोशिश’ फ़ारसी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुर्की"
+        },
+        {
+          "key": "B",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "अरबी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अचार’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘अचार’ फ़ारसी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुर्की"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "अरबी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अनार’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "D",
+      "explanation": "‘अनार’ फ़ारसी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुर्की"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "चीनी"
+        },
+        {
+          "key": "D",
+          "text": "फ़ारसी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-fill-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "फ़ारसी भाषा से आए हुए कोई दो शब्द लिखिए।",
+      "correct_answer": "अंगूर, खरगोश",
+      "explanation": "फ़ारसी से आए शब्द: अंगूर, खरगोश, मेहमान, कोशिश, अचार, अनार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कुली’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘कुली’ तुर्की भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तुर्की"
+        },
+        {
+          "key": "B",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "चीनी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बेगम’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘बेगम’ तुर्की भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "तुर्की"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "चीनी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बाबा’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘बाबा’ तुर्की भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "तुर्की"
+        },
+        {
+          "key": "D",
+          "text": "चीनी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दारोगा’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "D",
+      "explanation": "‘दारोगा’ तुर्की भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "चीनी"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-fill-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "तुर्की भाषा से आए हुए कोई दो शब्द लिखिए।",
+      "correct_answer": "कुली, बेगम",
+      "explanation": "तुर्की से आए शब्द: कुली, बेगम, बाबा, दारोगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अनन्नास’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘अनन्नास’ पुर्तगाली भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अलमारी’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘अलमारी’ पुर्तगाली भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "B",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्याला’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘प्याला’ पुर्तगाली भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तंबाकू’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "D",
+      "explanation": "‘तंबाकू’ पुर्तगाली भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "पुर्तगाली"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बाल्टी’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘बाल्टी’ पुर्तगाली भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पिस्तौल’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘पिस्तौल’ पुर्तगाली भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "B",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-fill-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "पुर्तगाली भाषा से आए हुए कोई दो शब्द लिखिए।",
+      "correct_answer": "अनन्नास, अलमारी",
+      "explanation": "पुर्तगाली से आए शब्द: अनन्नास, अलमारी, प्याला, तंबाकू, बाल्टी, पिस्तौल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मास्टर’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘मास्टर’ अंग्रेज़ी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘स्कूल’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "D",
+      "explanation": "‘स्कूल’ अंग्रेज़ी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "अंग्रेज़ी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कोट’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘कोट’ अंग्रेज़ी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "B",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘स्टेशन’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘स्टेशन’ अंग्रेज़ी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘फ़ीस’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘फ़ीस’ अंग्रेज़ी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चॉक’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "D",
+      "explanation": "‘चॉक’ अंग्रेज़ी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुर्तगाली"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "तुर्की"
+        },
+        {
+          "key": "D",
+          "text": "अंग्रेज़ी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-fill-950033",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "अंग्रेज़ी भाषा से आए हुए कोई दो शब्द लिखिए।",
+      "correct_answer": "मास्टर, स्कूल",
+      "explanation": "अंग्रेज़ी से आए शब्द: मास्टर, स्कूल, कोट, स्टेशन, फ़ीस, चॉक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950034",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चाय’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘चाय’ चीनी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "चीनी"
+        },
+        {
+          "key": "B",
+          "text": "अरबी"
+        },
+        {
+          "key": "C",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "तुर्की"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950035",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘लीची’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘लीची’ चीनी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अरबी"
+        },
+        {
+          "key": "B",
+          "text": "चीनी"
+        },
+        {
+          "key": "C",
+          "text": "तुर्की"
+        },
+        {
+          "key": "D",
+          "text": "फ़ारसी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950036",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘चीकू’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘चीकू’ चीनी भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अरबी"
+        },
+        {
+          "key": "B",
+          "text": "तुर्की"
+        },
+        {
+          "key": "C",
+          "text": "चीनी"
+        },
+        {
+          "key": "D",
+          "text": "फ़ारसी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-fill-950037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "चीनी भाषा से आए हुए कोई दो शब्द लिखिए।",
+      "correct_answer": "चाय, लीची",
+      "explanation": "चीनी से आए शब्द: चाय, लीची, चीकू।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कूपन’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "D",
+      "explanation": "‘कूपन’ फ़्रेंच भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "तुर्की"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी"
+        },
+        {
+          "key": "D",
+          "text": "फ़्रेंच"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कारतूस’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "A",
+      "explanation": "‘कारतूस’ फ़्रेंच भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "B",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "C",
+          "text": "तुर्की"
+        },
+        {
+          "key": "D",
+          "text": "पुर्तगाली"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950040",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कर्फ़्यू’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "B",
+      "explanation": "‘कर्फ़्यू’ फ़्रेंच भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "C",
+          "text": "तुर्की"
+        },
+        {
+          "key": "D",
+          "text": "पुर्तगाली"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950041",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बिगुल’ शब्द हिंदी में किस भाषा से आया है?",
+      "correct_answer": "C",
+      "explanation": "‘बिगुल’ फ़्रेंच भाषा से आया हुआ विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "तुर्की"
+        },
+        {
+          "key": "C",
+          "text": "फ़्रेंच"
+        },
+        {
+          "key": "D",
+          "text": "अंग्रेज़ी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-fill-950042",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "फ़्रेंच भाषा से आए हुए कोई दो शब्द लिखिए।",
+      "correct_answer": "कूपन, कारतूस",
+      "explanation": "फ़्रेंच से आए शब्द: कूपन, कारतूस, कर्फ़्यू, बिगुल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950043",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पगड़ी’ किस प्रकार का शब्द है?",
+      "correct_answer": "D",
+      "explanation": "‘पगड़ी’ स्थानीय बोलियों से आया है और उसकी उत्पत्ति का पता नहीं है, इसलिए यह देशज शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्सम"
+        },
+        {
+          "key": "B",
+          "text": "विदेशी"
+        },
+        {
+          "key": "C",
+          "text": "संकर"
+        },
+        {
+          "key": "D",
+          "text": "देशज"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950044",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘लोटा’ किस प्रकार का शब्द है?",
+      "correct_answer": "A",
+      "explanation": "‘लोटा’ स्थानीय बोलियों से आया है और उसकी उत्पत्ति का पता नहीं है, इसलिए यह देशज शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "देशज"
+        },
+        {
+          "key": "B",
+          "text": "तत्सम"
+        },
+        {
+          "key": "C",
+          "text": "विदेशी"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950045",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘खाट’ किस प्रकार का शब्द है?",
+      "correct_answer": "B",
+      "explanation": "‘खाट’ स्थानीय बोलियों से आया है और उसकी उत्पत्ति का पता नहीं है, इसलिए यह देशज शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्सम"
+        },
+        {
+          "key": "B",
+          "text": "देशज"
+        },
+        {
+          "key": "C",
+          "text": "विदेशी"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950046",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘झाड़ू’ किस प्रकार का शब्द है?",
+      "correct_answer": "C",
+      "explanation": "‘झाड़ू’ स्थानीय बोलियों से आया है और उसकी उत्पत्ति का पता नहीं है, इसलिए यह देशज शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्सम"
+        },
+        {
+          "key": "B",
+          "text": "विदेशी"
+        },
+        {
+          "key": "C",
+          "text": "देशज"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950047",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘इडली’ किस प्रकार का शब्द है?",
+      "correct_answer": "D",
+      "explanation": "‘इडली’ स्थानीय बोलियों से आया है और उसकी उत्पत्ति का पता नहीं है, इसलिए यह देशज शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्सम"
+        },
+        {
+          "key": "B",
+          "text": "विदेशी"
+        },
+        {
+          "key": "C",
+          "text": "संकर"
+        },
+        {
+          "key": "D",
+          "text": "देशज"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-short-950048",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "देशज शब्द किसे कहते हैं? दो उदाहरण दीजिए।",
+      "correct_answer": "जो शब्द स्थानीय बोलियों से हिंदी में आए हों या जिनकी उत्पत्ति का पता न हो, वे देशज शब्द कहलाते हैं। जैसे — लोटा, झाड़ू।",
+      "explanation": "परिभाषा और दो उदाहरण।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950049",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "‘छायादार’ संकर शब्द किन दो भाषाओं के शब्दों से बना है?",
+      "correct_answer": "A",
+      "explanation": "‘छायादार’ में दो अलग भाषाओं के शब्द जुड़े हैं: हिंदी और फ़ारसी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "हिंदी और फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "हिंदी और अंग्रेज़ी"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी और हिंदी"
+        },
+        {
+          "key": "D",
+          "text": "अंग्रेज़ी और फ़ारसी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950050",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "‘अपीलकर्ता’ संकर शब्द किन दो भाषाओं के शब्दों से बना है?",
+      "correct_answer": "B",
+      "explanation": "‘अपीलकर्ता’ में दो अलग भाषाओं के शब्द जुड़े हैं: अंग्रेज़ी और संस्कृत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंग्रेज़ी और फ़ारसी"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ी और संस्कृत"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी और हिंदी"
+        },
+        {
+          "key": "D",
+          "text": "हिंदी और अंग्रेज़ी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950051",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "‘रेलगाड़ी’ संकर शब्द किन दो भाषाओं के शब्दों से बना है?",
+      "correct_answer": "C",
+      "explanation": "‘रेलगाड़ी’ में दो अलग भाषाओं के शब्द जुड़े हैं: अंग्रेज़ी और हिंदी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "हिंदी और अंग्रेज़ी"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ी और फ़ारसी"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी और हिंदी"
+        },
+        {
+          "key": "D",
+          "text": "अंग्रेज़ी और संस्कृत"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950052",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "‘जेलखाना’ संकर शब्द किन दो भाषाओं के शब्दों से बना है?",
+      "correct_answer": "D",
+      "explanation": "‘जेलखाना’ में दो अलग भाषाओं के शब्द जुड़े हैं: अंग्रेज़ी और फ़ारसी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "हिंदी और अंग्रेज़ी"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ी और संस्कृत"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी और हिंदी"
+        },
+        {
+          "key": "D",
+          "text": "अंग्रेज़ी और फ़ारसी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950053",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "‘लाठीचार्ज’ संकर शब्द किन दो भाषाओं के शब्दों से बना है?",
+      "correct_answer": "A",
+      "explanation": "‘लाठीचार्ज’ में दो अलग भाषाओं के शब्द जुड़े हैं: हिंदी और अंग्रेज़ी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "हिंदी और अंग्रेज़ी"
+        },
+        {
+          "key": "B",
+          "text": "अंग्रेज़ी और हिंदी"
+        },
+        {
+          "key": "C",
+          "text": "अंग्रेज़ी और फ़ारसी"
+        },
+        {
+          "key": "D",
+          "text": "अंग्रेज़ी और संस्कृत"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-short-950054",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "संकर शब्द किसे कहते हैं? एक उदाहरण दीजिए।",
+      "correct_answer": "जो शब्द अलग-अलग भाषाओं के शब्दों को जोड़कर बने हों, वे संकर शब्द कहलाते हैं। जैसे — रेलगाड़ी (रेल अंग्रेज़ी + गाड़ी हिंदी)।",
+      "explanation": "दो भाषाओं का मेल होना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950055",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘पुस्तक’ शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘पुस्तक’ रचना की दृष्टि से रूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यौगिक"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950056",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘कमल’ शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘कमल’ रचना की दृष्टि से रूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यौगिक"
+        },
+        {
+          "key": "B",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "C",
+          "text": "रूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950057",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘दूध’ शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘दूध’ रचना की दृष्टि से रूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यौगिक"
+        },
+        {
+          "key": "B",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "C",
+          "text": "संकर"
+        },
+        {
+          "key": "D",
+          "text": "रूढ़"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950058",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘कलम’ शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘कलम’ रचना की दृष्टि से रूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "यौगिक"
+        },
+        {
+          "key": "C",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950059",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘मेज़’ शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘मेज़’ रचना की दृष्टि से रूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यौगिक"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950060",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘पेड़’ शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘पेड़’ रचना की दृष्टि से रूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यौगिक"
+        },
+        {
+          "key": "B",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "C",
+          "text": "रूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950061",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘विद्यालय’ शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘विद्यालय’ रचना की दृष्टि से यौगिक शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "C",
+          "text": "संकर"
+        },
+        {
+          "key": "D",
+          "text": "यौगिक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950062",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘रेलगाड़ी’ शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘रेलगाड़ी’ रचना की दृष्टि से यौगिक शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यौगिक"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950063",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘रसोईघर’ शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘रसोईघर’ रचना की दृष्टि से यौगिक शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "यौगिक"
+        },
+        {
+          "key": "C",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950064",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘देवदूत’ शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘देवदूत’ रचना की दृष्टि से यौगिक शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "C",
+          "text": "यौगिक"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950065",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘महासागर’ शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘महासागर’ रचना की दृष्टि से यौगिक शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "C",
+          "text": "संकर"
+        },
+        {
+          "key": "D",
+          "text": "यौगिक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950066",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘राजकुमार’ शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘राजकुमार’ रचना की दृष्टि से यौगिक शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यौगिक"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950067",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘जलज’ शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘जलज’ रचना की दृष्टि से योगरूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "C",
+          "text": "यौगिक"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950068",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘पंकज’ शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘पंकज’ रचना की दृष्टि से योगरूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "यौगिक"
+        },
+        {
+          "key": "C",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950069",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘नीरज’ शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘नीरज’ रचना की दृष्टि से योगरूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "यौगिक"
+        },
+        {
+          "key": "C",
+          "text": "संकर"
+        },
+        {
+          "key": "D",
+          "text": "योगरूढ़"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950070",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘वारिज’ शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘वारिज’ रचना की दृष्टि से योगरूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "यौगिक"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950071",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘सरोज’ शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘सरोज’ रचना की दृष्टि से योगरूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "C",
+          "text": "यौगिक"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950072",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "रचना के आधार पर ‘जलद’ शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘जलद’ रचना की दृष्टि से योगरूढ़ शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रूढ़"
+        },
+        {
+          "key": "B",
+          "text": "यौगिक"
+        },
+        {
+          "key": "C",
+          "text": "योगरूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-short-950073",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "रूढ़ शब्द किसे कहते हैं? दो उदाहरण दीजिए।",
+      "correct_answer": "जिन शब्दों के टुकड़े करने पर कोई सार्थक अर्थ न निकले, वे रूढ़ शब्द कहलाते हैं। जैसे — कमल, दूध।",
+      "explanation": "खंड करने पर अर्थहीन हो जाना रूढ़ की पहचान है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-short-950074",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "यौगिक शब्द किसे कहते हैं? दो उदाहरण दीजिए।",
+      "correct_answer": "जो शब्द दो या अधिक सार्थक शब्दों के मेल से बनें और जिनके टुकड़ों का भी अर्थ निकले, वे यौगिक शब्द कहलाते हैं। जैसे — विद्यालय, रेलगाड़ी।",
+      "explanation": "खंड सार्थक होना यौगिक की पहचान है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-short-950075",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "योगरूढ़ शब्द किसे कहते हैं? ‘जलज’ का उदाहरण देकर समझाइए।",
+      "correct_answer": "जो शब्द मिले हुए शब्दों से बनते हैं, पर किसी एक विशेष अर्थ में ही प्रयोग होते हैं, वे योगरूढ़ कहलाते हैं। ‘जलज’ का अर्थ है जल में जन्म लेने वाला, पर इसे केवल कमल के लिए बोलते हैं।",
+      "explanation": "विशेष अर्थ में बँध जाना योगरूढ़ की पहचान है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950076",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अर्थ के आधार पर ‘महल’ किस तरह का शब्द है?",
+      "correct_answer": "D",
+      "explanation": "‘महल’ एकार्थी शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनेकार्थी"
+        },
+        {
+          "key": "B",
+          "text": "पर्यायवाची"
+        },
+        {
+          "key": "C",
+          "text": "विपरीतार्थी"
+        },
+        {
+          "key": "D",
+          "text": "एकार्थी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950077",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अर्थ के आधार पर ‘चश्मा’ किस तरह का शब्द है?",
+      "correct_answer": "A",
+      "explanation": "‘चश्मा’ एकार्थी शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "एकार्थी"
+        },
+        {
+          "key": "B",
+          "text": "अनेकार्थी"
+        },
+        {
+          "key": "C",
+          "text": "पर्यायवाची"
+        },
+        {
+          "key": "D",
+          "text": "विपरीतार्थी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950078",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अर्थ के आधार पर ‘फूल’ किस तरह का शब्द है?",
+      "correct_answer": "B",
+      "explanation": "‘फूल’ एकार्थी शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनेकार्थी"
+        },
+        {
+          "key": "B",
+          "text": "एकार्थी"
+        },
+        {
+          "key": "C",
+          "text": "पर्यायवाची"
+        },
+        {
+          "key": "D",
+          "text": "विपरीतार्थी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950079",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अर्थ के आधार पर ‘कनक’ किस तरह का शब्द है?",
+      "correct_answer": "C",
+      "explanation": "‘कनक’ अनेकार्थी शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "एकार्थी"
+        },
+        {
+          "key": "B",
+          "text": "पर्यायवाची"
+        },
+        {
+          "key": "C",
+          "text": "अनेकार्थी"
+        },
+        {
+          "key": "D",
+          "text": "विपरीतार्थी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950080",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अर्थ के आधार पर ‘कल’ किस तरह का शब्द है?",
+      "correct_answer": "D",
+      "explanation": "‘कल’ अनेकार्थी शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "एकार्थी"
+        },
+        {
+          "key": "B",
+          "text": "पर्यायवाची"
+        },
+        {
+          "key": "C",
+          "text": "विपरीतार्थी"
+        },
+        {
+          "key": "D",
+          "text": "अनेकार्थी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950081",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "अर्थ के आधार पर ‘अंबर’ किस तरह का शब्द है?",
+      "correct_answer": "A",
+      "explanation": "‘अंबर’ अनेकार्थी शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनेकार्थी"
+        },
+        {
+          "key": "B",
+          "text": "एकार्थी"
+        },
+        {
+          "key": "C",
+          "text": "पर्यायवाची"
+        },
+        {
+          "key": "D",
+          "text": "विपरीतार्थी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950082",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘लड़का’ किस प्रकार का शब्द है?",
+      "correct_answer": "B",
+      "explanation": "‘लड़का’ विकारी शब्द है, क्योंकि लिंग, वचन, कारक या काल के कारण इसका रूप बदलता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अविकारी"
+        },
+        {
+          "key": "B",
+          "text": "विकारी"
+        },
+        {
+          "key": "C",
+          "text": "रूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950083",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘वह’ किस प्रकार का शब्द है?",
+      "correct_answer": "C",
+      "explanation": "‘वह’ विकारी शब्द है, क्योंकि लिंग, वचन, कारक या काल के कारण इसका रूप बदलता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अविकारी"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "विकारी"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950084",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘सुंदर’ किस प्रकार का शब्द है?",
+      "correct_answer": "D",
+      "explanation": "‘सुंदर’ विकारी शब्द है, क्योंकि लिंग, वचन, कारक या काल के कारण इसका रूप बदलता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अविकारी"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "संकर"
+        },
+        {
+          "key": "D",
+          "text": "विकारी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950085",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘खाना’ किस प्रकार का शब्द है?",
+      "correct_answer": "A",
+      "explanation": "‘खाना’ विकारी शब्द है, क्योंकि लिंग, वचन, कारक या काल के कारण इसका रूप बदलता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "विकारी"
+        },
+        {
+          "key": "B",
+          "text": "अविकारी"
+        },
+        {
+          "key": "C",
+          "text": "रूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950086",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘वहाँ’ किस प्रकार का शब्द है?",
+      "correct_answer": "B",
+      "explanation": "‘वहाँ’ अविकारी शब्द है, क्योंकि यह किसी भी स्थिति में अपना रूप नहीं बदलता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "विकारी"
+        },
+        {
+          "key": "B",
+          "text": "अविकारी"
+        },
+        {
+          "key": "C",
+          "text": "रूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950087",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘धीरे-धीरे’ किस प्रकार का शब्द है?",
+      "correct_answer": "C",
+      "explanation": "‘धीरे-धीरे’ अविकारी शब्द है, क्योंकि यह किसी भी स्थिति में अपना रूप नहीं बदलता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "विकारी"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "अविकारी"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950088",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘और’ किस प्रकार का शब्द है?",
+      "correct_answer": "D",
+      "explanation": "‘और’ अविकारी शब्द है, क्योंकि यह किसी भी स्थिति में अपना रूप नहीं बदलता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "विकारी"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "संकर"
+        },
+        {
+          "key": "D",
+          "text": "अविकारी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950089",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘यदि’ किस प्रकार का शब्द है?",
+      "correct_answer": "A",
+      "explanation": "‘यदि’ अविकारी शब्द है, क्योंकि यह किसी भी स्थिति में अपना रूप नहीं बदलता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अविकारी"
+        },
+        {
+          "key": "B",
+          "text": "विकारी"
+        },
+        {
+          "key": "C",
+          "text": "रूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950090",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘ही’ किस प्रकार का शब्द है?",
+      "correct_answer": "B",
+      "explanation": "‘ही’ अविकारी शब्द है, क्योंकि यह किसी भी स्थिति में अपना रूप नहीं बदलता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "विकारी"
+        },
+        {
+          "key": "B",
+          "text": "अविकारी"
+        },
+        {
+          "key": "C",
+          "text": "रूढ़"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-mcq-950091",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "प्रयोग के आधार पर ‘तो’ किस प्रकार का शब्द है?",
+      "correct_answer": "C",
+      "explanation": "‘तो’ अविकारी शब्द है, क्योंकि यह किसी भी स्थिति में अपना रूप नहीं बदलता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "विकारी"
+        },
+        {
+          "key": "B",
+          "text": "रूढ़"
+        },
+        {
+          "key": "C",
+          "text": "अविकारी"
+        },
+        {
+          "key": "D",
+          "text": "संकर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-short-950092",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "विकारी और अविकारी शब्दों में अंतर बताइए।",
+      "correct_answer": "विकारी शब्दों का रूप लिंग, वचन, कारक और काल के कारण बदल जाता है (संज्ञा, सर्वनाम, विशेषण, क्रिया)। अविकारी शब्द कभी रूप नहीं बदलते (क्रियाविशेषण, संबंधबोधक, समुच्चयबोधक, विस्मयादिबोधक, निपात)।",
+      "explanation": "दोनों के उदाहरण देना अच्छा है।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-short-950093",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "शब्द और पद में क्या अंतर है?",
+      "correct_answer": "सार्थक ध्वनियों का समूह ‘शब्द’ है। जब वही शब्द व्याकरण के नियमों में बँधकर वाक्य में आ जाता है, तब वह ‘पद’ कहलाता है।",
+      "explanation": "वाक्य में आने पर शब्द पद बनता है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch36-tf-950094",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: वाक्य पदों से बनता है, केवल शब्दों से नहीं।",
+      "correct_answer": "A",
+      "explanation": "वाक्य में आने पर शब्द ‘पद’ बन जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-tf-950095",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘स्टेशन’ एक देशज शब्द है।",
+      "correct_answer": "B",
+      "explanation": "‘स्टेशन’ अंग्रेज़ी से आया है, इसलिए यह विदेशी (आगत) शब्द है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch36-tf-950096",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 36,
+      "chapter_title": "व्याकरण: शब्द के भेद (उत्पत्ति, रचना, अर्थ और प्रयोग के आधार पर)",
+      "sub_topic": "शब्द के भेद",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘रेलगाड़ी’ एक संकर शब्द है।",
+      "correct_answer": "A",
+      "explanation": "रेल (अंग्रेज़ी) और गाड़ी (हिंदी) दो भाषाओं के शब्द जुड़े हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    }
+  ]
+}

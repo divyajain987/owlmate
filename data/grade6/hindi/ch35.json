@@ -1,0 +1,5800 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 35,
+    "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+    "textbook": "Hindi grammar topics (from a grammar workbook, reworded)",
+    "total_questions": 199,
+    "last_updated": "2027-01-01"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch35-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘विद्यालय’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "विद्या + आलय = विद्यालय में आ + आ = आ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: विद्यालय",
+      "correct_answer": "विद्या + आलय",
+      "explanation": "‘विद्यालय’ को तोड़ने पर विद्या + आलय मिलता है (आ + आ = आ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: विद्या + आलय",
+      "correct_answer": "विद्यालय — दीर्घ संधि",
+      "explanation": "विद्या और आलय के मेल से विद्यालय बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पुस्तकालय’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "पुस्तक + आलय = पुस्तकालय में अ + आ = आ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: पुस्तकालय",
+      "correct_answer": "पुस्तक + आलय",
+      "explanation": "‘पुस्तकालय’ को तोड़ने पर पुस्तक + आलय मिलता है (अ + आ = आ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: पुस्तक + आलय",
+      "correct_answer": "पुस्तकालय — दीर्घ संधि",
+      "explanation": "पुस्तक और आलय के मेल से पुस्तकालय बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धर्मार्थ’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "धर्म + अर्थ = धर्मार्थ में अ + अ = आ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: धर्मार्थ",
+      "correct_answer": "धर्म + अर्थ",
+      "explanation": "‘धर्मार्थ’ को तोड़ने पर धर्म + अर्थ मिलता है (अ + अ = आ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: धर्म + अर्थ",
+      "correct_answer": "धर्मार्थ — दीर्घ संधि",
+      "explanation": "धर्म और अर्थ के मेल से धर्मार्थ बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘विद्यार्थी’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "विद्या + अर्थी = विद्यार्थी में आ + अ = आ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: विद्यार्थी",
+      "correct_answer": "विद्या + अर्थी",
+      "explanation": "‘विद्यार्थी’ को तोड़ने पर विद्या + अर्थी मिलता है (आ + अ = आ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: विद्या + अर्थी",
+      "correct_answer": "विद्यार्थी — दीर्घ संधि",
+      "explanation": "विद्या और अर्थी के मेल से विद्यार्थी बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘रवींद्र’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "रवि + इंद्र = रवींद्र में इ + इ = ई होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: रवींद्र",
+      "correct_answer": "रवि + इंद्र",
+      "explanation": "‘रवींद्र’ को तोड़ने पर रवि + इंद्र मिलता है (इ + इ = ई)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: रवि + इंद्र",
+      "correct_answer": "रवींद्र — दीर्घ संधि",
+      "explanation": "रवि और इंद्र के मेल से रवींद्र बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गिरीश’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "गिरि + ईश = गिरीश में इ + ई = ई होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: गिरीश",
+      "correct_answer": "गिरि + ईश",
+      "explanation": "‘गिरीश’ को तोड़ने पर गिरि + ईश मिलता है (इ + ई = ई)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: गिरि + ईश",
+      "correct_answer": "गिरीश — दीर्घ संधि",
+      "explanation": "गिरि और ईश के मेल से गिरीश बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सतीश’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "सती + ईश = सतीश में ई + ई = ई होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: सतीश",
+      "correct_answer": "सती + ईश",
+      "explanation": "‘सतीश’ को तोड़ने पर सती + ईश मिलता है (ई + ई = ई)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सती + ईश",
+      "correct_answer": "सतीश — दीर्घ संधि",
+      "explanation": "सती और ईश के मेल से सतीश बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘लघूत्तर’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "लघु + उत्तर = लघूत्तर में उ + उ = ऊ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: लघूत्तर",
+      "correct_answer": "लघु + उत्तर",
+      "explanation": "‘लघूत्तर’ को तोड़ने पर लघु + उत्तर मिलता है (उ + उ = ऊ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: लघु + उत्तर",
+      "correct_answer": "लघूत्तर — दीर्घ संधि",
+      "explanation": "लघु और उत्तर के मेल से लघूत्तर बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हिमालय’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "हिम + आलय = हिमालय में अ + आ = आ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: हिमालय",
+      "correct_answer": "हिम + आलय",
+      "explanation": "‘हिमालय’ को तोड़ने पर हिम + आलय मिलता है (अ + आ = आ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: हिम + आलय",
+      "correct_answer": "हिमालय — दीर्घ संधि",
+      "explanation": "हिम और आलय के मेल से हिमालय बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘देवालय’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "देव + आलय = देवालय में अ + आ = आ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: देवालय",
+      "correct_answer": "देव + आलय",
+      "explanation": "‘देवालय’ को तोड़ने पर देव + आलय मिलता है (अ + आ = आ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: देव + आलय",
+      "correct_answer": "देवालय — दीर्घ संधि",
+      "explanation": "देव और आलय के मेल से देवालय बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सूर्यास्त’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "सूर्य + अस्त = सूर्यास्त में अ + अ = आ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: सूर्यास्त",
+      "correct_answer": "सूर्य + अस्त",
+      "explanation": "‘सूर्यास्त’ को तोड़ने पर सूर्य + अस्त मिलता है (अ + अ = आ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950033",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सूर्य + अस्त",
+      "correct_answer": "सूर्यास्त — दीर्घ संधि",
+      "explanation": "सूर्य और अस्त के मेल से सूर्यास्त बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950034",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कवींद्र’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "कवि + इंद्र = कवींद्र में इ + इ = ई होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950035",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: कवींद्र",
+      "correct_answer": "कवि + इंद्र",
+      "explanation": "‘कवींद्र’ को तोड़ने पर कवि + इंद्र मिलता है (इ + इ = ई)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950036",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: कवि + इंद्र",
+      "correct_answer": "कवींद्र — दीर्घ संधि",
+      "explanation": "कवि और इंद्र के मेल से कवींद्र बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘भानूदय’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "भानु + उदय = भानूदय में उ + उ = ऊ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: भानूदय",
+      "correct_answer": "भानु + उदय",
+      "explanation": "‘भानूदय’ को तोड़ने पर भानु + उदय मिलता है (उ + उ = ऊ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: भानु + उदय",
+      "correct_answer": "भानूदय — दीर्घ संधि",
+      "explanation": "भानु और उदय के मेल से भानूदय बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950040",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सूक्ति’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "सु + उक्ति = सूक्ति में उ + उ = ऊ होता है, इसलिए यह दीर्घ संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950041",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: सूक्ति",
+      "correct_answer": "सु + उक्ति",
+      "explanation": "‘सूक्ति’ को तोड़ने पर सु + उक्ति मिलता है (उ + उ = ऊ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950042",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सु + उक्ति",
+      "correct_answer": "सूक्ति — दीर्घ संधि",
+      "explanation": "सु और उक्ति के मेल से सूक्ति बनता है; यह दीर्घ संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950043",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘महेंद्र’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "महा + इंद्र = महेंद्र में आ + इ = ए होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950044",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: महेंद्र",
+      "correct_answer": "महा + इंद्र",
+      "explanation": "‘महेंद्र’ को तोड़ने पर महा + इंद्र मिलता है (आ + इ = ए)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950045",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: महा + इंद्र",
+      "correct_answer": "महेंद्र — गुण संधि",
+      "explanation": "महा और इंद्र के मेल से महेंद्र बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950046",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘महेश’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "महा + ईश = महेश में आ + ई = ए होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950047",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: महेश",
+      "correct_answer": "महा + ईश",
+      "explanation": "‘महेश’ को तोड़ने पर महा + ईश मिलता है (आ + ई = ए)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950048",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: महा + ईश",
+      "correct_answer": "महेश — गुण संधि",
+      "explanation": "महा और ईश के मेल से महेश बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950049",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गणेश’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "गण + ईश = गणेश में अ + ई = ए होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "यण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950050",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: गणेश",
+      "correct_answer": "गण + ईश",
+      "explanation": "‘गणेश’ को तोड़ने पर गण + ईश मिलता है (अ + ई = ए)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950051",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: गण + ईश",
+      "correct_answer": "गणेश — गुण संधि",
+      "explanation": "गण और ईश के मेल से गणेश बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950052",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सुरेश’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "सुर + ईश = सुरेश में अ + ई = ए होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950053",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: सुरेश",
+      "correct_answer": "सुर + ईश",
+      "explanation": "‘सुरेश’ को तोड़ने पर सुर + ईश मिलता है (अ + ई = ए)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950054",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सुर + ईश",
+      "correct_answer": "सुरेश — गुण संधि",
+      "explanation": "सुर और ईश के मेल से सुरेश बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950055",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नरेंद्र’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "नर + इंद्र = नरेंद्र में अ + इ = ए होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950056",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: नरेंद्र",
+      "correct_answer": "नर + इंद्र",
+      "explanation": "‘नरेंद्र’ को तोड़ने पर नर + इंद्र मिलता है (अ + इ = ए)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950057",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: नर + इंद्र",
+      "correct_answer": "नरेंद्र — गुण संधि",
+      "explanation": "नर और इंद्र के मेल से नरेंद्र बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950058",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘रमेश’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "रमा + ईश = रमेश में आ + ई = ए होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950059",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: रमेश",
+      "correct_answer": "रमा + ईश",
+      "explanation": "‘रमेश’ को तोड़ने पर रमा + ईश मिलता है (आ + ई = ए)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950060",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: रमा + ईश",
+      "correct_answer": "रमेश — गुण संधि",
+      "explanation": "रमा और ईश के मेल से रमेश बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950061",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘परोपकार’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "पर + उपकार = परोपकार में अ + उ = ओ होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "यण संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950062",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: परोपकार",
+      "correct_answer": "पर + उपकार",
+      "explanation": "‘परोपकार’ को तोड़ने पर पर + उपकार मिलता है (अ + उ = ओ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950063",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: पर + उपकार",
+      "correct_answer": "परोपकार — गुण संधि",
+      "explanation": "पर और उपकार के मेल से परोपकार बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950064",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘महोत्सव’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "महा + उत्सव = महोत्सव में आ + उ = ओ होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950065",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: महोत्सव",
+      "correct_answer": "महा + उत्सव",
+      "explanation": "‘महोत्सव’ को तोड़ने पर महा + उत्सव मिलता है (आ + उ = ओ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950066",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: महा + उत्सव",
+      "correct_answer": "महोत्सव — गुण संधि",
+      "explanation": "महा और उत्सव के मेल से महोत्सव बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950067",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सूर्योदय’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "सूर्य + उदय = सूर्योदय में अ + उ = ओ होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950068",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: सूर्योदय",
+      "correct_answer": "सूर्य + उदय",
+      "explanation": "‘सूर्योदय’ को तोड़ने पर सूर्य + उदय मिलता है (अ + उ = ओ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950069",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सूर्य + उदय",
+      "correct_answer": "सूर्योदय — गुण संधि",
+      "explanation": "सूर्य और उदय के मेल से सूर्योदय बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950070",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रश्नोत्तर’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "प्रश्न + उत्तर = प्रश्नोत्तर में अ + उ = ओ होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950071",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: प्रश्नोत्तर",
+      "correct_answer": "प्रश्न + उत्तर",
+      "explanation": "‘प्रश्नोत्तर’ को तोड़ने पर प्रश्न + उत्तर मिलता है (अ + उ = ओ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950072",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: प्रश्न + उत्तर",
+      "correct_answer": "प्रश्नोत्तर — गुण संधि",
+      "explanation": "प्रश्न और उत्तर के मेल से प्रश्नोत्तर बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950073",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘हितोपदेश’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "हित + उपदेश = हितोपदेश में अ + उ = ओ होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "यण संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950074",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: हितोपदेश",
+      "correct_answer": "हित + उपदेश",
+      "explanation": "‘हितोपदेश’ को तोड़ने पर हित + उपदेश मिलता है (अ + उ = ओ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950075",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: हित + उपदेश",
+      "correct_answer": "हितोपदेश — गुण संधि",
+      "explanation": "हित और उपदेश के मेल से हितोपदेश बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950076",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गंगोदक’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "गंगा + उदक = गंगोदक में आ + उ = ओ होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950077",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: गंगोदक",
+      "correct_answer": "गंगा + उदक",
+      "explanation": "‘गंगोदक’ को तोड़ने पर गंगा + उदक मिलता है (आ + उ = ओ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950078",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: गंगा + उदक",
+      "correct_answer": "गंगोदक — गुण संधि",
+      "explanation": "गंगा और उदक के मेल से गंगोदक बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950079",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सप्तर्षि’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "सप्त + ऋषि = सप्तर्षि में अ + ऋ = अर् होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950080",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: सप्तर्षि",
+      "correct_answer": "सप्त + ऋषि",
+      "explanation": "‘सप्तर्षि’ को तोड़ने पर सप्त + ऋषि मिलता है (अ + ऋ = अर्)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950081",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सप्त + ऋषि",
+      "correct_answer": "सप्तर्षि — गुण संधि",
+      "explanation": "सप्त और ऋषि के मेल से सप्तर्षि बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950082",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘महर्षि’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "महा + ऋषि = महर्षि में आ + ऋ = अर् होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950083",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: महर्षि",
+      "correct_answer": "महा + ऋषि",
+      "explanation": "‘महर्षि’ को तोड़ने पर महा + ऋषि मिलता है (आ + ऋ = अर्)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950084",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: महा + ऋषि",
+      "correct_answer": "महर्षि — गुण संधि",
+      "explanation": "महा और ऋषि के मेल से महर्षि बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950085",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘यथेष्ट’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "यथा + इष्ट = यथेष्ट में आ + इ = ए होता है, इसलिए यह गुण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "यण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950086",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: यथेष्ट",
+      "correct_answer": "यथा + इष्ट",
+      "explanation": "‘यथेष्ट’ को तोड़ने पर यथा + इष्ट मिलता है (आ + इ = ए)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950087",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: यथा + इष्ट",
+      "correct_answer": "यथेष्ट — गुण संधि",
+      "explanation": "यथा और इष्ट के मेल से यथेष्ट बनता है; यह गुण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950088",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘एकैक’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "एक + एक = एकैक में अ + ए = ऐ होता है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950089",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: एकैक",
+      "correct_answer": "एक + एक",
+      "explanation": "‘एकैक’ को तोड़ने पर एक + एक मिलता है (अ + ए = ऐ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950090",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: एक + एक",
+      "correct_answer": "एकैक — वृद्धि संधि",
+      "explanation": "एक और एक के मेल से एकैक बनता है; यह वृद्धि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950091",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘सदैव’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "सदा + एव = सदैव में आ + ए = ऐ होता है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950092",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: सदैव",
+      "correct_answer": "सदा + एव",
+      "explanation": "‘सदैव’ को तोड़ने पर सदा + एव मिलता है (आ + ए = ऐ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950093",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सदा + एव",
+      "correct_answer": "सदैव — वृद्धि संधि",
+      "explanation": "सदा और एव के मेल से सदैव बनता है; यह वृद्धि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950094",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मतैक्य’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "मत + ऐक्य = मतैक्य में अ + ऐ = ऐ होता है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "वृद्धि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950095",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: मतैक्य",
+      "correct_answer": "मत + ऐक्य",
+      "explanation": "‘मतैक्य’ को तोड़ने पर मत + ऐक्य मिलता है (अ + ऐ = ऐ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950096",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: मत + ऐक्य",
+      "correct_answer": "मतैक्य — वृद्धि संधि",
+      "explanation": "मत और ऐक्य के मेल से मतैक्य बनता है; यह वृद्धि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950097",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘महैश्वर्य’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "महा + ऐश्वर्य = महैश्वर्य में आ + ऐ = ऐ होता है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950098",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: महैश्वर्य",
+      "correct_answer": "महा + ऐश्वर्य",
+      "explanation": "‘महैश्वर्य’ को तोड़ने पर महा + ऐश्वर्य मिलता है (आ + ऐ = ऐ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950099",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: महा + ऐश्वर्य",
+      "correct_answer": "महैश्वर्य — वृद्धि संधि",
+      "explanation": "महा और ऐश्वर्य के मेल से महैश्वर्य बनता है; यह वृद्धि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950100",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वनौषधि’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "वन + औषधि = वनौषधि में अ + औ = औ होता है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950101",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: वनौषधि",
+      "correct_answer": "वन + औषधि",
+      "explanation": "‘वनौषधि’ को तोड़ने पर वन + औषधि मिलता है (अ + औ = औ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950102",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: वन + औषधि",
+      "correct_answer": "वनौषधि — वृद्धि संधि",
+      "explanation": "वन और औषधि के मेल से वनौषधि बनता है; यह वृद्धि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950103",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘महौषध’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "महा + औषध = महौषध में आ + औ = औ होता है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950104",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: महौषध",
+      "correct_answer": "महा + औषध",
+      "explanation": "‘महौषध’ को तोड़ने पर महा + औषध मिलता है (आ + औ = औ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950105",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: महा + औषध",
+      "correct_answer": "महौषध — वृद्धि संधि",
+      "explanation": "महा और औषध के मेल से महौषध बनता है; यह वृद्धि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950106",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तथैव’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "तथा + एव = तथैव में आ + ए = ऐ होता है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "वृद्धि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950107",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: तथैव",
+      "correct_answer": "तथा + एव",
+      "explanation": "‘तथैव’ को तोड़ने पर तथा + एव मिलता है (आ + ए = ऐ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950108",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: तथा + एव",
+      "correct_answer": "तथैव — वृद्धि संधि",
+      "explanation": "तथा और एव के मेल से तथैव बनता है; यह वृद्धि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950109",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जलौघ’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "जल + ओघ = जलौघ में अ + ओ = औ होता है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950110",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: जलौघ",
+      "correct_answer": "जल + ओघ",
+      "explanation": "‘जलौघ’ को तोड़ने पर जल + ओघ मिलता है (अ + ओ = औ)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950111",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: जल + ओघ",
+      "correct_answer": "जलौघ — वृद्धि संधि",
+      "explanation": "जल और ओघ के मेल से जलौघ बनता है; यह वृद्धि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950112",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘यद्यपि’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "यदि + अपि = यद्यपि में इ + अ = य होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "यण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950113",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: यद्यपि",
+      "correct_answer": "यदि + अपि",
+      "explanation": "‘यद्यपि’ को तोड़ने पर यदि + अपि मिलता है (इ + अ = य)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950114",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: यदि + अपि",
+      "correct_answer": "यद्यपि — यण संधि",
+      "explanation": "यदि और अपि के मेल से यद्यपि बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950115",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘इत्यादि’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "इति + आदि = इत्यादि में इ + आ = या होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "यण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950116",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: इत्यादि",
+      "correct_answer": "इति + आदि",
+      "explanation": "‘इत्यादि’ को तोड़ने पर इति + आदि मिलता है (इ + आ = या)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950117",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: इति + आदि",
+      "correct_answer": "इत्यादि — यण संधि",
+      "explanation": "इति और आदि के मेल से इत्यादि बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950118",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अत्यंत’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "अति + अंत = अत्यंत में इ + अ = य होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "यण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950119",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: अत्यंत",
+      "correct_answer": "अति + अंत",
+      "explanation": "‘अत्यंत’ को तोड़ने पर अति + अंत मिलता है (इ + अ = य)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950120",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: अति + अंत",
+      "correct_answer": "अत्यंत — यण संधि",
+      "explanation": "अति और अंत के मेल से अत्यंत बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950121",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रत्येक’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "प्रति + एक = प्रत्येक में इ + ए = ये होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950122",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: प्रत्येक",
+      "correct_answer": "प्रति + एक",
+      "explanation": "‘प्रत्येक’ को तोड़ने पर प्रति + एक मिलता है (इ + ए = ये)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950123",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: प्रति + एक",
+      "correct_answer": "प्रत्येक — यण संधि",
+      "explanation": "प्रति और एक के मेल से प्रत्येक बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950124",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘स्वागत’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "सु + आगत = स्वागत में उ + आ = वा होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "यण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950125",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: स्वागत",
+      "correct_answer": "सु + आगत",
+      "explanation": "‘स्वागत’ को तोड़ने पर सु + आगत मिलता है (उ + आ = वा)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950126",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सु + आगत",
+      "correct_answer": "स्वागत — यण संधि",
+      "explanation": "सु और आगत के मेल से स्वागत बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950127",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अन्वेषण’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "अनु + एषण = अन्वेषण में उ + ए = वे होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "यण संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950128",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: अन्वेषण",
+      "correct_answer": "अनु + एषण",
+      "explanation": "‘अन्वेषण’ को तोड़ने पर अनु + एषण मिलता है (उ + ए = वे)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950129",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: अनु + एषण",
+      "correct_answer": "अन्वेषण — यण संधि",
+      "explanation": "अनु और एषण के मेल से अन्वेषण बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950130",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अत्यधिक’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "अति + अधिक = अत्यधिक में इ + अ = य होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "यण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950131",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: अत्यधिक",
+      "correct_answer": "अति + अधिक",
+      "explanation": "‘अत्यधिक’ को तोड़ने पर अति + अधिक मिलता है (इ + अ = य)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950132",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: अति + अधिक",
+      "correct_answer": "अत्यधिक — यण संधि",
+      "explanation": "अति और अधिक के मेल से अत्यधिक बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950133",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अत्याचार’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "अति + आचार = अत्याचार में इ + आ = या होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950134",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: अत्याचार",
+      "correct_answer": "अति + आचार",
+      "explanation": "‘अत्याचार’ को तोड़ने पर अति + आचार मिलता है (इ + आ = या)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950135",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: अति + आचार",
+      "correct_answer": "अत्याचार — यण संधि",
+      "explanation": "अति और आचार के मेल से अत्याचार बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950136",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रत्युत्तर’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "प्रति + उत्तर = प्रत्युत्तर में इ + उ = यु होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "यण संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950137",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: प्रत्युत्तर",
+      "correct_answer": "प्रति + उत्तर",
+      "explanation": "‘प्रत्युत्तर’ को तोड़ने पर प्रति + उत्तर मिलता है (इ + उ = यु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950138",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: प्रति + उत्तर",
+      "correct_answer": "प्रत्युत्तर — यण संधि",
+      "explanation": "प्रति और उत्तर के मेल से प्रत्युत्तर बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950139",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘स्वल्प’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "सु + अल्प = स्वल्प में उ + अ = व होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "यण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950140",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: स्वल्प",
+      "correct_answer": "सु + अल्प",
+      "explanation": "‘स्वल्प’ को तोड़ने पर सु + अल्प मिलता है (उ + अ = व)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950141",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: सु + अल्प",
+      "correct_answer": "स्वल्प — यण संधि",
+      "explanation": "सु और अल्प के मेल से स्वल्प बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950142",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पित्राज्ञा’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "पितृ + आज्ञा = पित्राज्ञा में ऋ + आ = रा होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "यण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950143",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: पित्राज्ञा",
+      "correct_answer": "पितृ + आज्ञा",
+      "explanation": "‘पित्राज्ञा’ को तोड़ने पर पितृ + आज्ञा मिलता है (ऋ + आ = रा)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950144",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: पितृ + आज्ञा",
+      "correct_answer": "पित्राज्ञा — यण संधि",
+      "explanation": "पितृ और आज्ञा के मेल से पित्राज्ञा बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950145",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अभ्यागत’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "अभि + आगत = अभ्यागत में इ + आ = या होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "यण संधि"
+        },
+        {
+          "key": "B",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "C",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950146",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: अभ्यागत",
+      "correct_answer": "अभि + आगत",
+      "explanation": "‘अभ्यागत’ को तोड़ने पर अभि + आगत मिलता है (इ + आ = या)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950147",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: अभि + आगत",
+      "correct_answer": "अभ्यागत — यण संधि",
+      "explanation": "अभि और आगत के मेल से अभ्यागत बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950148",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘न्यून’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "नि + ऊन = न्यून में इ + ऊ = यू होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "यण संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950149",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: न्यून",
+      "correct_answer": "नि + ऊन",
+      "explanation": "‘न्यून’ को तोड़ने पर नि + ऊन मिलता है (इ + ऊ = यू)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950150",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: नि + ऊन",
+      "correct_answer": "न्यून — यण संधि",
+      "explanation": "नि और ऊन के मेल से न्यून बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950151",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अत्युक्ति’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "अति + उक्ति = अत्युक्ति में इ + उ = यु होता है, इसलिए यह यण संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "यण संधि"
+        },
+        {
+          "key": "D",
+          "text": "दीर्घ संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950152",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: अत्युक्ति",
+      "correct_answer": "अति + उक्ति",
+      "explanation": "‘अत्युक्ति’ को तोड़ने पर अति + उक्ति मिलता है (इ + उ = यु)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950153",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: अति + उक्ति",
+      "correct_answer": "अत्युक्ति — यण संधि",
+      "explanation": "अति और उक्ति के मेल से अत्युक्ति बनता है; यह यण संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950154",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नयन’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "ने + अन = नयन में ए + अ = अय होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950155",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: नयन",
+      "correct_answer": "ने + अन",
+      "explanation": "‘नयन’ को तोड़ने पर ने + अन मिलता है (ए + अ = अय)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950156",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: ने + अन",
+      "correct_answer": "नयन — अयादि संधि",
+      "explanation": "ने और अन के मेल से नयन बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950157",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गायन’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "गै + अन = गायन में ऐ + अ = आय होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950158",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: गायन",
+      "correct_answer": "गै + अन",
+      "explanation": "‘गायन’ को तोड़ने पर गै + अन मिलता है (ऐ + अ = आय)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950159",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: गै + अन",
+      "correct_answer": "गायन — अयादि संधि",
+      "explanation": "गै और अन के मेल से गायन बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950160",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘भवन’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "भो + अन = भवन में ओ + अ = अव होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950161",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: भवन",
+      "correct_answer": "भो + अन",
+      "explanation": "‘भवन’ को तोड़ने पर भो + अन मिलता है (ओ + अ = अव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950162",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: भो + अन",
+      "correct_answer": "भवन — अयादि संधि",
+      "explanation": "भो और अन के मेल से भवन बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950163",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नायक’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "नै + अक = नायक में ऐ + अ = आय होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950164",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: नायक",
+      "correct_answer": "नै + अक",
+      "explanation": "‘नायक’ को तोड़ने पर नै + अक मिलता है (ऐ + अ = आय)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950165",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: नै + अक",
+      "correct_answer": "नायक — अयादि संधि",
+      "explanation": "नै और अक के मेल से नायक बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950166",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पावन’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "पौ + अन = पावन में औ + अ = आव होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950167",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: पावन",
+      "correct_answer": "पौ + अन",
+      "explanation": "‘पावन’ को तोड़ने पर पौ + अन मिलता है (औ + अ = आव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950168",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: पौ + अन",
+      "correct_answer": "पावन — अयादि संधि",
+      "explanation": "पौ और अन के मेल से पावन बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950169",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पावक’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "पौ + अक = पावक में औ + अ = आव होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950170",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: पावक",
+      "correct_answer": "पौ + अक",
+      "explanation": "‘पावक’ को तोड़ने पर पौ + अक मिलता है (औ + अ = आव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950171",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: पौ + अक",
+      "correct_answer": "पावक — अयादि संधि",
+      "explanation": "पौ और अक के मेल से पावक बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950172",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नाविक’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "नौ + इक = नाविक में औ + इ = आवि होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950173",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: नाविक",
+      "correct_answer": "नौ + इक",
+      "explanation": "‘नाविक’ को तोड़ने पर नौ + इक मिलता है (औ + इ = आवि)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950174",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: नौ + इक",
+      "correct_answer": "नाविक — अयादि संधि",
+      "explanation": "नौ और इक के मेल से नाविक बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950175",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘भविष्य’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "C",
+      "explanation": "भो + इष्य = भविष्य में ओ + इ = अवि होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950176",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: भविष्य",
+      "correct_answer": "भो + इष्य",
+      "explanation": "‘भविष्य’ को तोड़ने पर भो + इष्य मिलता है (ओ + इ = अवि)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950177",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: भो + इष्य",
+      "correct_answer": "भविष्य — अयादि संधि",
+      "explanation": "भो और इष्य के मेल से भविष्य बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950178",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘शयन’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "D",
+      "explanation": "शे + अन = शयन में ए + अ = अय होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "C",
+          "text": "गुण संधि"
+        },
+        {
+          "key": "D",
+          "text": "अयादि संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950179",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: शयन",
+      "correct_answer": "शे + अन",
+      "explanation": "‘शयन’ को तोड़ने पर शे + अन मिलता है (ए + अ = अय)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950180",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: शे + अन",
+      "correct_answer": "शयन — अयादि संधि",
+      "explanation": "शे और अन के मेल से शयन बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950181",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गायक’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "A",
+      "explanation": "गै + अक = गायक में ऐ + अ = आय होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "B",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950182",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: गायक",
+      "correct_answer": "गै + अक",
+      "explanation": "‘गायक’ को तोड़ने पर गै + अक मिलता है (ऐ + अ = आय)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950183",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: गै + अक",
+      "correct_answer": "गायक — अयादि संधि",
+      "explanation": "गै और अक के मेल से गायक बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950184",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पवन’ शब्द में कौन-सी स्वर संधि है?",
+      "correct_answer": "B",
+      "explanation": "पो + अन = पवन में ओ + अ = अव होता है, इसलिए यह अयादि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दीर्घ संधि"
+        },
+        {
+          "key": "B",
+          "text": "अयादि संधि"
+        },
+        {
+          "key": "C",
+          "text": "वृद्धि संधि"
+        },
+        {
+          "key": "D",
+          "text": "गुण संधि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950185",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि-विच्छेद कीजिए: पवन",
+      "correct_answer": "पो + अन",
+      "explanation": "‘पवन’ को तोड़ने पर पो + अन मिलता है (ओ + अ = अव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950186",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "संधि कीजिए और उसका भेद लिखिए: पो + अन",
+      "correct_answer": "पवन — अयादि संधि",
+      "explanation": "पो और अन के मेल से पवन बनता है; यह अयादि संधि है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950187",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "दो ध्वनियों के पास आने पर उनके मेल से जो बदलाव आता है, उसे क्या कहते हैं?",
+      "correct_answer": "C",
+      "explanation": "ध्वनियों के मेल से होने वाले विकार को संधि कहते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "समास"
+        },
+        {
+          "key": "B",
+          "text": "प्रत्यय"
+        },
+        {
+          "key": "C",
+          "text": "संधि"
+        },
+        {
+          "key": "D",
+          "text": "उपसर्ग"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950188",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संधि के कुल कितने मुख्य भेद माने जाते हैं?",
+      "correct_answer": "D",
+      "explanation": "संधि के तीन भेद हैं — स्वर, व्यंजन और विसर्ग संधि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दो"
+        },
+        {
+          "key": "B",
+          "text": "चार"
+        },
+        {
+          "key": "C",
+          "text": "पाँच"
+        },
+        {
+          "key": "D",
+          "text": "तीन"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-mcq-950189",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "स्वर संधि के कितने भेद होते हैं?",
+      "correct_answer": "A",
+      "explanation": "स्वर संधि के पाँच भेद हैं — दीर्घ, गुण, वृद्धि, यण और अयादि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाँच"
+        },
+        {
+          "key": "B",
+          "text": "तीन"
+        },
+        {
+          "key": "C",
+          "text": "चार"
+        },
+        {
+          "key": "D",
+          "text": "छह"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-short-950190",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "संधि किसे कहते हैं? एक उदाहरण दीजिए।",
+      "correct_answer": "दो ध्वनियों (वर्णों) के पास आने पर उनके मेल से जो विकार या बदलाव होता है, उसे संधि कहते हैं। जैसे — विद्या + आलय = विद्यालय।",
+      "explanation": "परिभाषा के साथ सही उदाहरण होना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950191",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "संधि-विच्छेद किसे कहते हैं?",
+      "correct_answer": "संधि से बने शब्द के दोनों मूल शब्दों को अलग-अलग करना संधि-विच्छेद कहलाता है।",
+      "explanation": "विच्छेद का अर्थ है अलग करना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950192",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "स्वर संधि किसे कहते हैं? उसके पाँचों भेदों के नाम लिखिए।",
+      "correct_answer": "दो स्वरों के मेल से होने वाली संधि को स्वर संधि कहते हैं। भेद: दीर्घ, गुण, वृद्धि, यण और अयादि संधि।",
+      "explanation": "परिभाषा और पाँचों नाम दोनों ज़रूरी हैं।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950193",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "दीर्घ संधि में क्या होता है? एक उदाहरण दीजिए।",
+      "correct_answer": "समान स्वर पास आएँ (अ/आ, इ/ई, उ/ऊ) तो वे मिलकर दीर्घ स्वर (आ, ई, ऊ) बन जाते हैं। जैसे — देव + आलय = देवालय।",
+      "explanation": "सजातीय स्वरों का मेल दीर्घ बनाता है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950194",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "गुण संधि में अ/आ के बाद इ/ई आए तो कौन-सा स्वर बनता है? एक उदाहरण दीजिए।",
+      "correct_answer": "‘ए’ बनता है। जैसे — गण + ईश = गणेश।",
+      "explanation": "अ/आ + इ/ई = ए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-short-950195",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "यण संधि का नियम एक उदाहरण सहित लिखिए।",
+      "correct_answer": "इ/ई के बाद कोई असमान स्वर आए तो इ/ई के स्थान पर ‘य्’ हो जाता है। जैसे — अति + अंत = अत्यंत।",
+      "explanation": "य्, व्, र् का आना यण संधि की पहचान है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch35-tf-950196",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘पुस्तकालय’ में दीर्घ संधि है।",
+      "correct_answer": "A",
+      "explanation": "पुस्तक + आलय में अ + आ = आ होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-tf-950197",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘सदैव’ शब्द में गुण संधि है।",
+      "correct_answer": "B",
+      "explanation": "सदा + एव = सदैव में आ + ए = ऐ है, इसलिए यह वृद्धि संधि है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-tf-950198",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘महेश’ शब्द का संधि-विच्छेद ‘महा + ईश’ है।",
+      "correct_answer": "A",
+      "explanation": "आ + ई = ए, इसलिए महा + ईश = महेश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch35-tf-950199",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 35,
+      "chapter_title": "व्याकरण: संधि (स्वर संधि)",
+      "sub_topic": "संधि",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘भवन’ शब्द में अयादि संधि है।",
+      "correct_answer": "A",
+      "explanation": "भो + अन = भवन में ओ + अ = अव होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    }
+  ]
+}

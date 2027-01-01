@@ -1,0 +1,5878 @@
+{
+  "meta": {
+    "grade": 6,
+    "subject": "hindi",
+    "chapter_no": 37,
+    "chapter_title": "व्याकरण: समास",
+    "textbook": "Hindi grammar topics (from a grammar workbook, reworded)",
+    "total_questions": 193,
+    "last_updated": "2027-01-01"
+  },
+  "questions": [
+    {
+      "id": "g6-hin-ch37-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘प्रतिदिन’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘प्रतिदिन’ का विग्रह ‘हर दिन’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: प्रतिदिन",
+      "correct_answer": "हर दिन",
+      "explanation": "‘प्रतिदिन’ का विग्रह — हर दिन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘प्रतिदिन’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "हर दिन — अव्ययीभाव समास",
+      "explanation": "विग्रह: हर दिन; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘आजीवन’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘आजीवन’ का विग्रह ‘जीवन भर’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: आजीवन",
+      "correct_answer": "जीवन भर",
+      "explanation": "‘आजीवन’ का विग्रह — जीवन भर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘आजीवन’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "जीवन भर — अव्ययीभाव समास",
+      "explanation": "विग्रह: जीवन भर; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘यथाशक्ति’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘यथाशक्ति’ का विग्रह ‘शक्ति के अनुसार’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: यथाशक्ति",
+      "correct_answer": "शक्ति के अनुसार",
+      "explanation": "‘यथाशक्ति’ का विग्रह — शक्ति के अनुसार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘यथाशक्ति’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "शक्ति के अनुसार — अव्ययीभाव समास",
+      "explanation": "विग्रह: शक्ति के अनुसार; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘आमरण’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘आमरण’ का विग्रह ‘मरण तक’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "अव्ययीभाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: आमरण",
+      "correct_answer": "मरण तक",
+      "explanation": "‘आमरण’ का विग्रह — मरण तक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘आमरण’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "मरण तक — अव्ययीभाव समास",
+      "explanation": "विग्रह: मरण तक; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘घर-घर’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘घर-घर’ का विग्रह ‘हर घर’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: घर-घर",
+      "correct_answer": "हर घर",
+      "explanation": "‘घर-घर’ का विग्रह — हर घर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘घर-घर’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "हर घर — अव्ययीभाव समास",
+      "explanation": "विग्रह: हर घर; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘निस्संकोच’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘निस्संकोच’ का विग्रह ‘संकोच के बिना’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: निस्संकोच",
+      "correct_answer": "संकोच के बिना",
+      "explanation": "‘निस्संकोच’ का विग्रह — संकोच के बिना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘निस्संकोच’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "संकोच के बिना — अव्ययीभाव समास",
+      "explanation": "विग्रह: संकोच के बिना; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘प्रत्यक्ष’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘प्रत्यक्ष’ का विग्रह ‘आँख के सामने’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: प्रत्यक्ष",
+      "correct_answer": "आँख के सामने",
+      "explanation": "‘प्रत्यक्ष’ का विग्रह — आँख के सामने।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘प्रत्यक्ष’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "आँख के सामने — अव्ययीभाव समास",
+      "explanation": "विग्रह: आँख के सामने; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘रातोंरात’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘रातोंरात’ का विग्रह ‘रात ही रात में’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "अव्ययीभाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: रातोंरात",
+      "correct_answer": "रात ही रात में",
+      "explanation": "‘रातोंरात’ का विग्रह — रात ही रात में।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘रातोंरात’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "रात ही रात में — अव्ययीभाव समास",
+      "explanation": "विग्रह: रात ही रात में; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘सपरिवार’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘सपरिवार’ का विग्रह ‘परिवार के साथ’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: सपरिवार",
+      "correct_answer": "परिवार के साथ",
+      "explanation": "‘सपरिवार’ का विग्रह — परिवार के साथ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘सपरिवार’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "परिवार के साथ — अव्ययीभाव समास",
+      "explanation": "विग्रह: परिवार के साथ; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘यथास्थान’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘यथास्थान’ का विग्रह ‘जो स्थान है उसी पर’ है; इसमें अव्ययीभाव समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: यथास्थान",
+      "correct_answer": "जो स्थान है उसी पर",
+      "explanation": "‘यथास्थान’ का विग्रह — जो स्थान है उसी पर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘यथास्थान’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "जो स्थान है उसी पर — अव्ययीभाव समास",
+      "explanation": "विग्रह: जो स्थान है उसी पर; भेद: अव्ययीभाव समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘विद्यालय’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘विद्यालय’ का विग्रह ‘विद्या के लिए आलय’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: विद्यालय",
+      "correct_answer": "विद्या के लिए आलय",
+      "explanation": "‘विद्यालय’ का विग्रह — विद्या के लिए आलय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950033",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘विद्यालय’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "विद्या के लिए आलय — तत्पुरुष समास",
+      "explanation": "विग्रह: विद्या के लिए आलय; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950034",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘ईश्वरभक्त’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘ईश्वरभक्त’ का विग्रह ‘ईश्वर का भक्त’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950035",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: ईश्वरभक्त",
+      "correct_answer": "ईश्वर का भक्त",
+      "explanation": "‘ईश्वरभक्त’ का विग्रह — ईश्वर का भक्त।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950036",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘ईश्वरभक्त’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "ईश्वर का भक्त — तत्पुरुष समास",
+      "explanation": "विग्रह: ईश्वर का भक्त; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘जीवनसाथी’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘जीवनसाथी’ का विग्रह ‘जीवन का साथी’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: जीवनसाथी",
+      "correct_answer": "जीवन का साथी",
+      "explanation": "‘जीवनसाथी’ का विग्रह — जीवन का साथी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘जीवनसाथी’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "जीवन का साथी — तत्पुरुष समास",
+      "explanation": "विग्रह: जीवन का साथी; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950040",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘लक्ष्यहीन’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘लक्ष्यहीन’ का विग्रह ‘लक्ष्य से हीन’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950041",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: लक्ष्यहीन",
+      "correct_answer": "लक्ष्य से हीन",
+      "explanation": "‘लक्ष्यहीन’ का विग्रह — लक्ष्य से हीन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950042",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘लक्ष्यहीन’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "लक्ष्य से हीन — तत्पुरुष समास",
+      "explanation": "विग्रह: लक्ष्य से हीन; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950043",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘पाठशाला’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘पाठशाला’ का विग्रह ‘पाठ के लिए शाला’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "अव्ययीभाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950044",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: पाठशाला",
+      "correct_answer": "पाठ के लिए शाला",
+      "explanation": "‘पाठशाला’ का विग्रह — पाठ के लिए शाला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950045",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘पाठशाला’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "पाठ के लिए शाला — तत्पुरुष समास",
+      "explanation": "विग्रह: पाठ के लिए शाला; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950046",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘सिरदर्द’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘सिरदर्द’ का विग्रह ‘सिर में दर्द’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950047",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: सिरदर्द",
+      "correct_answer": "सिर में दर्द",
+      "explanation": "‘सिरदर्द’ का विग्रह — सिर में दर्द।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950048",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘सिरदर्द’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "सिर में दर्द — तत्पुरुष समास",
+      "explanation": "विग्रह: सिर में दर्द; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950049",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘स्वरचित’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘स्वरचित’ का विग्रह ‘स्वयं द्वारा रचित’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "D",
+          "text": "बहुव्रीहि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950050",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: स्वरचित",
+      "correct_answer": "स्वयं द्वारा रचित",
+      "explanation": "‘स्वरचित’ का विग्रह — स्वयं द्वारा रचित।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950051",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘स्वरचित’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "स्वयं द्वारा रचित — तत्पुरुष समास",
+      "explanation": "विग्रह: स्वयं द्वारा रचित; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950052",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘रोगमुक्त’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘रोगमुक्त’ का विग्रह ‘रोग से मुक्त’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "अव्ययीभाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950053",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: रोगमुक्त",
+      "correct_answer": "रोग से मुक्त",
+      "explanation": "‘रोगमुक्त’ का विग्रह — रोग से मुक्त।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950054",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘रोगमुक्त’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "रोग से मुक्त — तत्पुरुष समास",
+      "explanation": "विग्रह: रोग से मुक्त; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950055",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘भयभीत’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘भयभीत’ का विग्रह ‘भय से भीत’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "बहुव्रीहि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950056",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: भयभीत",
+      "correct_answer": "भय से भीत",
+      "explanation": "‘भयभीत’ का विग्रह — भय से भीत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950057",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘भयभीत’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "भय से भीत — तत्पुरुष समास",
+      "explanation": "विग्रह: भय से भीत; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950058",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘युद्धभूमि’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘युद्धभूमि’ का विग्रह ‘युद्ध के लिए भूमि’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950059",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: युद्धभूमि",
+      "correct_answer": "युद्ध के लिए भूमि",
+      "explanation": "‘युद्धभूमि’ का विग्रह — युद्ध के लिए भूमि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950060",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘युद्धभूमि’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "युद्ध के लिए भूमि — तत्पुरुष समास",
+      "explanation": "विग्रह: युद्ध के लिए भूमि; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950061",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘गृहप्रवेश’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘गृहप्रवेश’ का विग्रह ‘गृह में प्रवेश’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950062",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: गृहप्रवेश",
+      "correct_answer": "गृह में प्रवेश",
+      "explanation": "‘गृहप्रवेश’ का विग्रह — गृह में प्रवेश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950063",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘गृहप्रवेश’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "गृह में प्रवेश — तत्पुरुष समास",
+      "explanation": "विग्रह: गृह में प्रवेश; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950064",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘घुड़दौड़’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘घुड़दौड़’ का विग्रह ‘घोड़ों की दौड़’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950065",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: घुड़दौड़",
+      "correct_answer": "घोड़ों की दौड़",
+      "explanation": "‘घुड़दौड़’ का विग्रह — घोड़ों की दौड़।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950066",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘घुड़दौड़’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "घोड़ों की दौड़ — तत्पुरुष समास",
+      "explanation": "विग्रह: घोड़ों की दौड़; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950067",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘मनोहर’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘मनोहर’ का विग्रह ‘मन को हरने वाला’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950068",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: मनोहर",
+      "correct_answer": "मन को हरने वाला",
+      "explanation": "‘मनोहर’ का विग्रह — मन को हरने वाला।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950069",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘मनोहर’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "मन को हरने वाला — तत्पुरुष समास",
+      "explanation": "विग्रह: मन को हरने वाला; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950070",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘रेखांकित’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘रेखांकित’ का विग्रह ‘रेखा से अंकित’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950071",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: रेखांकित",
+      "correct_answer": "रेखा से अंकित",
+      "explanation": "‘रेखांकित’ का विग्रह — रेखा से अंकित।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950072",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘रेखांकित’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "रेखा से अंकित — तत्पुरुष समास",
+      "explanation": "विग्रह: रेखा से अंकित; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950073",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘देवमूर्ति’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘देवमूर्ति’ का विग्रह ‘देवता की मूर्ति’ है; इसमें तत्पुरुष समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "बहुव्रीहि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950074",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: देवमूर्ति",
+      "correct_answer": "देवता की मूर्ति",
+      "explanation": "‘देवमूर्ति’ का विग्रह — देवता की मूर्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950075",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘देवमूर्ति’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "देवता की मूर्ति — तत्पुरुष समास",
+      "explanation": "विग्रह: देवता की मूर्ति; भेद: तत्पुरुष समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950076",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘चंद्रमुख’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘चंद्रमुख’ का विग्रह ‘चंद्रमा के समान मुख’ है; इसमें कर्मधारय समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "अव्ययीभाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950077",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: चंद्रमुख",
+      "correct_answer": "चंद्रमा के समान मुख",
+      "explanation": "‘चंद्रमुख’ का विग्रह — चंद्रमा के समान मुख।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950078",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘चंद्रमुख’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "चंद्रमा के समान मुख — कर्मधारय समास",
+      "explanation": "विग्रह: चंद्रमा के समान मुख; भेद: कर्मधारय समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950079",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘नीलकमल’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘नीलकमल’ का विग्रह ‘नीला है जो कमल’ है; इसमें कर्मधारय समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "अव्ययीभाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950080",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: नीलकमल",
+      "correct_answer": "नीला है जो कमल",
+      "explanation": "‘नीलकमल’ का विग्रह — नीला है जो कमल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950081",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘नीलकमल’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "नीला है जो कमल — कर्मधारय समास",
+      "explanation": "विग्रह: नीला है जो कमल; भेद: कर्मधारय समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950082",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘भलामानुस’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘भलामानुस’ का विग्रह ‘भला है जो मनुष्य’ है; इसमें कर्मधारय समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950083",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: भलामानुस",
+      "correct_answer": "भला है जो मनुष्य",
+      "explanation": "‘भलामानुस’ का विग्रह — भला है जो मनुष्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950084",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘भलामानुस’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "भला है जो मनुष्य — कर्मधारय समास",
+      "explanation": "विग्रह: भला है जो मनुष्य; भेद: कर्मधारय समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950085",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अंधविश्वास’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘अंधविश्वास’ का विग्रह ‘अंधा है जो विश्वास’ है; इसमें कर्मधारय समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "D",
+          "text": "बहुव्रीहि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950086",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: अंधविश्वास",
+      "correct_answer": "अंधा है जो विश्वास",
+      "explanation": "‘अंधविश्वास’ का विग्रह — अंधा है जो विश्वास।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950087",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘अंधविश्वास’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "अंधा है जो विश्वास — कर्मधारय समास",
+      "explanation": "विग्रह: अंधा है जो विश्वास; भेद: कर्मधारय समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950088",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘करकमल’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘करकमल’ का विग्रह ‘कमल के समान कर’ है; इसमें कर्मधारय समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "अव्ययीभाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950089",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: करकमल",
+      "correct_answer": "कमल के समान कर",
+      "explanation": "‘करकमल’ का विग्रह — कमल के समान कर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950090",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘करकमल’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "कमल के समान कर — कर्मधारय समास",
+      "explanation": "विग्रह: कमल के समान कर; भेद: कर्मधारय समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950091",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘वचनामृत’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘वचनामृत’ का विग्रह ‘अमृत के समान वचन’ है; इसमें कर्मधारय समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950092",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: वचनामृत",
+      "correct_answer": "अमृत के समान वचन",
+      "explanation": "‘वचनामृत’ का विग्रह — अमृत के समान वचन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950093",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘वचनामृत’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "अमृत के समान वचन — कर्मधारय समास",
+      "explanation": "विग्रह: अमृत के समान वचन; भेद: कर्मधारय समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950094",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘तिरंगा’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘तिरंगा’ का विग्रह ‘तीन रंगों का समूह’ है; इसमें द्विगु समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "द्विगु"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950095",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: तिरंगा",
+      "correct_answer": "तीन रंगों का समूह",
+      "explanation": "‘तिरंगा’ का विग्रह — तीन रंगों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950096",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘तिरंगा’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "तीन रंगों का समूह — द्विगु समास",
+      "explanation": "विग्रह: तीन रंगों का समूह; भेद: द्विगु समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950097",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘दोपहर’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘दोपहर’ का विग्रह ‘दो पहरों का समूह’ है; इसमें द्विगु समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्विगु"
+        },
+        {
+          "key": "B",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950098",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: दोपहर",
+      "correct_answer": "दो पहरों का समूह",
+      "explanation": "‘दोपहर’ का विग्रह — दो पहरों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950099",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘दोपहर’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "दो पहरों का समूह — द्विगु समास",
+      "explanation": "विग्रह: दो पहरों का समूह; भेद: द्विगु समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950100",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘पंचवटी’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘पंचवटी’ का विग्रह ‘पाँच वट वृक्षों का समूह’ है; इसमें द्विगु समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "B",
+          "text": "द्विगु"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950101",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: पंचवटी",
+      "correct_answer": "पाँच वट वृक्षों का समूह",
+      "explanation": "‘पंचवटी’ का विग्रह — पाँच वट वृक्षों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950102",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘पंचवटी’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "पाँच वट वृक्षों का समूह — द्विगु समास",
+      "explanation": "विग्रह: पाँच वट वृक्षों का समूह; भेद: द्विगु समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950103",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘त्रिलोक’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘त्रिलोक’ का विग्रह ‘तीन लोकों का समूह’ है; इसमें द्विगु समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "द्विगु"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950104",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: त्रिलोक",
+      "correct_answer": "तीन लोकों का समूह",
+      "explanation": "‘त्रिलोक’ का विग्रह — तीन लोकों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950105",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘त्रिलोक’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "तीन लोकों का समूह — द्विगु समास",
+      "explanation": "विग्रह: तीन लोकों का समूह; भेद: द्विगु समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950106",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘सप्ताह’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘सप्ताह’ का विग्रह ‘सात दिनों का समूह’ है; इसमें द्विगु समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "द्विगु"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950107",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: सप्ताह",
+      "correct_answer": "सात दिनों का समूह",
+      "explanation": "‘सप्ताह’ का विग्रह — सात दिनों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950108",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘सप्ताह’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "सात दिनों का समूह — द्विगु समास",
+      "explanation": "विग्रह: सात दिनों का समूह; भेद: द्विगु समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950109",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘चौराहा’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘चौराहा’ का विग्रह ‘चार राहों का समूह’ है; इसमें द्विगु समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्विगु"
+        },
+        {
+          "key": "B",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950110",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: चौराहा",
+      "correct_answer": "चार राहों का समूह",
+      "explanation": "‘चौराहा’ का विग्रह — चार राहों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950111",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘चौराहा’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "चार राहों का समूह — द्विगु समास",
+      "explanation": "विग्रह: चार राहों का समूह; भेद: द्विगु समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950112",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘नवरात्र’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘नवरात्र’ का विग्रह ‘नौ रातों का समूह’ है; इसमें द्विगु समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "B",
+          "text": "द्विगु"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950113",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: नवरात्र",
+      "correct_answer": "नौ रातों का समूह",
+      "explanation": "‘नवरात्र’ का विग्रह — नौ रातों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950114",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘नवरात्र’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "नौ रातों का समूह — द्विगु समास",
+      "explanation": "विग्रह: नौ रातों का समूह; भेद: द्विगु समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950115",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘दूध-रोटी’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘दूध-रोटी’ का विग्रह ‘दूध और रोटी’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "द्विगु"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950116",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: दूध-रोटी",
+      "correct_answer": "दूध और रोटी",
+      "explanation": "‘दूध-रोटी’ का विग्रह — दूध और रोटी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950117",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘दूध-रोटी’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "दूध और रोटी — द्वंद्व समास",
+      "explanation": "विग्रह: दूध और रोटी; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950118",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘नाक-कान’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘नाक-कान’ का विग्रह ‘नाक और कान’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्विगु"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950119",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: नाक-कान",
+      "correct_answer": "नाक और कान",
+      "explanation": "‘नाक-कान’ का विग्रह — नाक और कान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950120",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘नाक-कान’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "नाक और कान — द्वंद्व समास",
+      "explanation": "विग्रह: नाक और कान; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950121",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘माँ-बाप’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘माँ-बाप’ का विग्रह ‘माँ और बाप’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "द्विगु"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950122",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: माँ-बाप",
+      "correct_answer": "माँ और बाप",
+      "explanation": "‘माँ-बाप’ का विग्रह — माँ और बाप।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950123",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘माँ-बाप’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "माँ और बाप — द्वंद्व समास",
+      "explanation": "विग्रह: माँ और बाप; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950124",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘सीधा-सादा’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘सीधा-सादा’ का विग्रह ‘सीधा और सादा’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "B",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "द्विगु"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950125",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: सीधा-सादा",
+      "correct_answer": "सीधा और सादा",
+      "explanation": "‘सीधा-सादा’ का विग्रह — सीधा और सादा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950126",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘सीधा-सादा’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "सीधा और सादा — द्वंद्व समास",
+      "explanation": "विग्रह: सीधा और सादा; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950127",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘थोड़ा-बहुत’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘थोड़ा-बहुत’ का विग्रह ‘थोड़ा या बहुत’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "द्विगु"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950128",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: थोड़ा-बहुत",
+      "correct_answer": "थोड़ा या बहुत",
+      "explanation": "‘थोड़ा-बहुत’ का विग्रह — थोड़ा या बहुत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950129",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘थोड़ा-बहुत’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "थोड़ा या बहुत — द्वंद्व समास",
+      "explanation": "विग्रह: थोड़ा या बहुत; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950130",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘पाप-पुण्य’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘पाप-पुण्य’ का विग्रह ‘पाप और पुण्य’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्विगु"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950131",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: पाप-पुण्य",
+      "correct_answer": "पाप और पुण्य",
+      "explanation": "‘पाप-पुण्य’ का विग्रह — पाप और पुण्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950132",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘पाप-पुण्य’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "पाप और पुण्य — द्वंद्व समास",
+      "explanation": "विग्रह: पाप और पुण्य; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950133",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘हानि-लाभ’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘हानि-लाभ’ का विग्रह ‘हानि या लाभ’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "B",
+          "text": "द्विगु"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950134",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: हानि-लाभ",
+      "correct_answer": "हानि या लाभ",
+      "explanation": "‘हानि-लाभ’ का विग्रह — हानि या लाभ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950135",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘हानि-लाभ’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "हानि या लाभ — द्वंद्व समास",
+      "explanation": "विग्रह: हानि या लाभ; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950136",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘हार-जीत’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘हार-जीत’ का विग्रह ‘हार या जीत’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्विगु"
+        },
+        {
+          "key": "B",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950137",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: हार-जीत",
+      "correct_answer": "हार या जीत",
+      "explanation": "‘हार-जीत’ का विग्रह — हार या जीत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950138",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘हार-जीत’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "हार या जीत — द्वंद्व समास",
+      "explanation": "विग्रह: हार या जीत; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950139",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘दाल-चावल’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘दाल-चावल’ का विग्रह ‘दाल और चावल’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्विगु"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "द्वंद्व"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950140",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: दाल-चावल",
+      "correct_answer": "दाल और चावल",
+      "explanation": "‘दाल-चावल’ का विग्रह — दाल और चावल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950141",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘दाल-चावल’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "दाल और चावल — द्वंद्व समास",
+      "explanation": "विग्रह: दाल और चावल; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950142",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘सुख-दुख’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘सुख-दुख’ का विग्रह ‘सुख और दुख’ है; इसमें द्वंद्व समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "द्विगु"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950143",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: सुख-दुख",
+      "correct_answer": "सुख और दुख",
+      "explanation": "‘सुख-दुख’ का विग्रह — सुख और दुख।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950144",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘सुख-दुख’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "सुख और दुख — द्वंद्व समास",
+      "explanation": "विग्रह: सुख और दुख; भेद: द्वंद्व समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950145",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अष्टभुजा’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘अष्टभुजा’ का विग्रह ‘आठ हैं भुजाएँ जिसकी (दुर्गा)’ है; इसमें बहुव्रीहि समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950146",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: अष्टभुजा",
+      "correct_answer": "आठ हैं भुजाएँ जिसकी (दुर्गा)",
+      "explanation": "‘अष्टभुजा’ का विग्रह — आठ हैं भुजाएँ जिसकी (दुर्गा)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950147",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘अष्टभुजा’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "आठ हैं भुजाएँ जिसकी (दुर्गा) — बहुव्रीहि समास",
+      "explanation": "विग्रह: आठ हैं भुजाएँ जिसकी (दुर्गा); भेद: बहुव्रीहि समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950148",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘गजानन’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘गजानन’ का विग्रह ‘गज के समान मुख है जिसका (गणेश)’ है; इसमें बहुव्रीहि समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950149",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: गजानन",
+      "correct_answer": "गज के समान मुख है जिसका (गणेश)",
+      "explanation": "‘गजानन’ का विग्रह — गज के समान मुख है जिसका (गणेश)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950150",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘गजानन’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "गज के समान मुख है जिसका (गणेश) — बहुव्रीहि समास",
+      "explanation": "विग्रह: गज के समान मुख है जिसका (गणेश); भेद: बहुव्रीहि समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950151",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘चंद्रमौलि’ में कौन-सा समास है?",
+      "correct_answer": "C",
+      "explanation": "‘चंद्रमौलि’ का विग्रह ‘चंद्रमा है मस्तक पर जिसके (शिव)’ है; इसमें बहुव्रीहि समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "B",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "C",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950152",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: चंद्रमौलि",
+      "correct_answer": "चंद्रमा है मस्तक पर जिसके (शिव)",
+      "explanation": "‘चंद्रमौलि’ का विग्रह — चंद्रमा है मस्तक पर जिसके (शिव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950153",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘चंद्रमौलि’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "चंद्रमा है मस्तक पर जिसके (शिव) — बहुव्रीहि समास",
+      "explanation": "विग्रह: चंद्रमा है मस्तक पर जिसके (शिव); भेद: बहुव्रीहि समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950154",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘दशानन’ में कौन-सा समास है?",
+      "correct_answer": "D",
+      "explanation": "‘दशानन’ का विग्रह ‘दस हैं मुख जिसके (रावण)’ है; इसमें बहुव्रीहि समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "बहुव्रीहि"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950155",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: दशानन",
+      "correct_answer": "दस हैं मुख जिसके (रावण)",
+      "explanation": "‘दशानन’ का विग्रह — दस हैं मुख जिसके (रावण)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950156",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘दशानन’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "दस हैं मुख जिसके (रावण) — बहुव्रीहि समास",
+      "explanation": "विग्रह: दस हैं मुख जिसके (रावण); भेद: बहुव्रीहि समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950157",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘लंबोदर’ में कौन-सा समास है?",
+      "correct_answer": "A",
+      "explanation": "‘लंबोदर’ का विग्रह ‘लंबा है उदर जिसका (गणेश)’ है; इसमें बहुव्रीहि समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "B",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "C",
+          "text": "कर्मधारय"
+        },
+        {
+          "key": "D",
+          "text": "तत्पुरुष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950158",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: लंबोदर",
+      "correct_answer": "लंबा है उदर जिसका (गणेश)",
+      "explanation": "‘लंबोदर’ का विग्रह — लंबा है उदर जिसका (गणेश)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950159",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘लंबोदर’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "लंबा है उदर जिसका (गणेश) — बहुव्रीहि समास",
+      "explanation": "विग्रह: लंबा है उदर जिसका (गणेश); भेद: बहुव्रीहि समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950160",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘नीलकंठ’ में कौन-सा समास है?",
+      "correct_answer": "B",
+      "explanation": "‘नीलकंठ’ का विग्रह ‘नीला है कंठ जिसका (शिव)’ है; इसमें बहुव्रीहि समास होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अव्ययीभाव"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950161",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "समास-विग्रह कीजिए: नीलकंठ",
+      "correct_answer": "नीला है कंठ जिसका (शिव)",
+      "explanation": "‘नीलकंठ’ का विग्रह — नीला है कंठ जिसका (शिव)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950162",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "apply",
+      "stem": "‘नीलकंठ’ का समास-विग्रह करके समास का नाम लिखिए।",
+      "correct_answer": "नीला है कंठ जिसका (शिव) — बहुव्रीहि समास",
+      "explanation": "विग्रह: नीला है कंठ जिसका (शिव); भेद: बहुव्रीहि समास।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950163",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘प्रतिदिन’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘प्रतिदिन’ = हर दिन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "मरण तक"
+        },
+        {
+          "key": "B",
+          "text": "जीवन भर"
+        },
+        {
+          "key": "C",
+          "text": "हर दिन"
+        },
+        {
+          "key": "D",
+          "text": "हर घर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950164",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘आमरण’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘आमरण’ = मरण तक।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "हर दिन"
+        },
+        {
+          "key": "B",
+          "text": "जीवन भर"
+        },
+        {
+          "key": "C",
+          "text": "हर घर"
+        },
+        {
+          "key": "D",
+          "text": "मरण तक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950165",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘प्रत्यक्ष’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘प्रत्यक्ष’ = आँख के सामने।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आँख के सामने"
+        },
+        {
+          "key": "B",
+          "text": "सिर में दर्द"
+        },
+        {
+          "key": "C",
+          "text": "पाप और पुण्य"
+        },
+        {
+          "key": "D",
+          "text": "सीधा और सादा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950166",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘यथास्थान’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘यथास्थान’ = जो स्थान है उसी पर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंधा है जो विश्वास"
+        },
+        {
+          "key": "B",
+          "text": "जो स्थान है उसी पर"
+        },
+        {
+          "key": "C",
+          "text": "विद्या के लिए आलय"
+        },
+        {
+          "key": "D",
+          "text": "तीन लोकों का समूह"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950167",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘जीवनसाथी’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘जीवनसाथी’ = जीवन का साथी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "सिर में दर्द"
+        },
+        {
+          "key": "B",
+          "text": "पाप और पुण्य"
+        },
+        {
+          "key": "C",
+          "text": "जीवन का साथी"
+        },
+        {
+          "key": "D",
+          "text": "सीधा और सादा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950168",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘सिरदर्द’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘सिरदर्द’ = सिर में दर्द।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "जीवन का साथी"
+        },
+        {
+          "key": "B",
+          "text": "रोग से मुक्त"
+        },
+        {
+          "key": "C",
+          "text": "सीधा और सादा"
+        },
+        {
+          "key": "D",
+          "text": "सिर में दर्द"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950169",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘भयभीत’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘भयभीत’ = भय से भीत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "भय से भीत"
+        },
+        {
+          "key": "B",
+          "text": "नाक और कान"
+        },
+        {
+          "key": "C",
+          "text": "सुख और दुख"
+        },
+        {
+          "key": "D",
+          "text": "माँ और बाप"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950170",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘घुड़दौड़’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘घुड़दौड़’ = घोड़ों की दौड़।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "नीला है जो कमल"
+        },
+        {
+          "key": "B",
+          "text": "घोड़ों की दौड़"
+        },
+        {
+          "key": "C",
+          "text": "रात ही रात में"
+        },
+        {
+          "key": "D",
+          "text": "गृह में प्रवेश"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950171",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘देवमूर्ति’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘देवमूर्ति’ = देवता की मूर्ति।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "शक्ति के अनुसार"
+        },
+        {
+          "key": "B",
+          "text": "मन को हरने वाला"
+        },
+        {
+          "key": "C",
+          "text": "देवता की मूर्ति"
+        },
+        {
+          "key": "D",
+          "text": "पाठ के लिए शाला"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950172",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘भलामानुस’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘भलामानुस’ = भला है जो मनुष्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दो पहरों का समूह"
+        },
+        {
+          "key": "B",
+          "text": "नौ रातों का समूह"
+        },
+        {
+          "key": "C",
+          "text": "अमृत के समान वचन"
+        },
+        {
+          "key": "D",
+          "text": "भला है जो मनुष्य"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950173",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘वचनामृत’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘वचनामृत’ = अमृत के समान वचन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अमृत के समान वचन"
+        },
+        {
+          "key": "B",
+          "text": "नौ रातों का समूह"
+        },
+        {
+          "key": "C",
+          "text": "भला है जो मनुष्य"
+        },
+        {
+          "key": "D",
+          "text": "दो पहरों का समूह"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950174",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘पंचवटी’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘पंचवटी’ = पाँच वट वृक्षों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दस हैं मुख जिसके (रावण)"
+        },
+        {
+          "key": "B",
+          "text": "पाँच वट वृक्षों का समूह"
+        },
+        {
+          "key": "C",
+          "text": "नीला है कंठ जिसका (शिव)"
+        },
+        {
+          "key": "D",
+          "text": "लंबा है उदर जिसका (गणेश)"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950175",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘चौराहा’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘चौराहा’ = चार राहों का समूह।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "युद्ध के लिए भूमि"
+        },
+        {
+          "key": "B",
+          "text": "तीन रंगों का समूह"
+        },
+        {
+          "key": "C",
+          "text": "चार राहों का समूह"
+        },
+        {
+          "key": "D",
+          "text": "तीन लोकों का समूह"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950176",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘नाक-कान’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘नाक-कान’ = नाक और कान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुख और दुख"
+        },
+        {
+          "key": "B",
+          "text": "माँ और बाप"
+        },
+        {
+          "key": "C",
+          "text": "हार या जीत"
+        },
+        {
+          "key": "D",
+          "text": "नाक और कान"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950177",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘थोड़ा-बहुत’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘थोड़ा-बहुत’ = थोड़ा या बहुत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "थोड़ा या बहुत"
+        },
+        {
+          "key": "B",
+          "text": "रेखा से अंकित"
+        },
+        {
+          "key": "C",
+          "text": "ईश्वर का भक्त"
+        },
+        {
+          "key": "D",
+          "text": "लक्ष्य से हीन"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950178",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘हार-जीत’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘हार-जीत’ = हार या जीत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुख और दुख"
+        },
+        {
+          "key": "B",
+          "text": "हार या जीत"
+        },
+        {
+          "key": "C",
+          "text": "नाक और कान"
+        },
+        {
+          "key": "D",
+          "text": "माँ और बाप"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950179",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘अष्टभुजा’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘अष्टभुजा’ = आठ हैं भुजाएँ जिसकी (दुर्गा)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गज के समान मुख है जिसका (गणेश)"
+        },
+        {
+          "key": "B",
+          "text": "चंद्रमा है मस्तक पर जिसके (शिव)"
+        },
+        {
+          "key": "C",
+          "text": "आठ हैं भुजाएँ जिसकी (दुर्गा)"
+        },
+        {
+          "key": "D",
+          "text": "लंबा है उदर जिसका (गणेश)"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950180",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘दशानन’ का समास-विग्रह इनमें से कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘दशानन’ = दस हैं मुख जिसके (रावण)।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पाँच वट वृक्षों का समूह"
+        },
+        {
+          "key": "B",
+          "text": "नीला है कंठ जिसका (शिव)"
+        },
+        {
+          "key": "C",
+          "text": "लंबा है उदर जिसका (गणेश)"
+        },
+        {
+          "key": "D",
+          "text": "दस हैं मुख जिसके (रावण)"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950181",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "अनेक शब्दों के संक्षिप्त रूप में मिलकर एक नया शब्द बनने की क्रिया को क्या कहते हैं?",
+      "correct_answer": "A",
+      "explanation": "दो या अधिक शब्दों का संक्षिप्तीकरण समास कहलाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "समास"
+        },
+        {
+          "key": "B",
+          "text": "संधि"
+        },
+        {
+          "key": "C",
+          "text": "उपसर्ग"
+        },
+        {
+          "key": "D",
+          "text": "प्रत्यय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950182",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "समास के कुल कितने भेद होते हैं?",
+      "correct_answer": "B",
+      "explanation": "अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व और बहुव्रीहि — ये छह भेद हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तीन"
+        },
+        {
+          "key": "B",
+          "text": "छह"
+        },
+        {
+          "key": "C",
+          "text": "चार"
+        },
+        {
+          "key": "D",
+          "text": "पाँच"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950183",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "जिस समास में कोई भी पद प्रधान नहीं होता और दोनों मिलकर किसी तीसरे का बोध कराते हैं, उसे क्या कहते हैं?",
+      "correct_answer": "C",
+      "explanation": "बहुव्रीहि में समस्त पद किसी अन्य संज्ञा की ओर संकेत करता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्वंद्व समास"
+        },
+        {
+          "key": "B",
+          "text": "कर्मधारय समास"
+        },
+        {
+          "key": "C",
+          "text": "बहुव्रीहि समास"
+        },
+        {
+          "key": "D",
+          "text": "द्विगु समास"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950184",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "जिस समास में दोनों पद प्रधान होते हैं और ‘और’ या ‘या’ का लोप हो जाता है, वह कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "द्वंद्व में दोनों पद समान रूप से प्रधान होते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "तत्पुरुष समास"
+        },
+        {
+          "key": "B",
+          "text": "बहुव्रीहि समास"
+        },
+        {
+          "key": "C",
+          "text": "अव्ययीभाव समास"
+        },
+        {
+          "key": "D",
+          "text": "द्वंद्व समास"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-mcq-950185",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "जिस समास का पहला पद संख्यावाची होता है, वह कौन-सा कहलाता है?",
+      "correct_answer": "A",
+      "explanation": "द्विगु में पूर्वपद संख्या बताता है और समस्त पद समूह का बोध कराता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "द्विगु समास"
+        },
+        {
+          "key": "B",
+          "text": "द्वंद्व समास"
+        },
+        {
+          "key": "C",
+          "text": "तत्पुरुष समास"
+        },
+        {
+          "key": "D",
+          "text": "कर्मधारय समास"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-short-950186",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "समास किसे कहते हैं? एक उदाहरण दीजिए।",
+      "correct_answer": "दो या दो से अधिक शब्दों के मेल से, उनके बीच के संबंध बताने वाले शब्दों का लोप करके जो नया शब्द बनता है, उसे समास कहते हैं। जैसे — रसोई के लिए घर = रसोईघर।",
+      "explanation": "परिभाषा और सही उदाहरण चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950187",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "समास-विग्रह किसे कहते हैं?",
+      "correct_answer": "समस्त पद (सामासिक शब्द) में जुड़े हुए शब्दों को अलग-अलग करके लिखना समास-विग्रह कहलाता है।",
+      "explanation": "विग्रह का अर्थ है खोलकर लिखना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950188",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "संधि और समास में अंतर बताइए।",
+      "correct_answer": "संधि में दो ध्वनियों (वर्णों) का मेल होता है, जबकि समास में दो या अधिक शब्दों का संक्षिप्त रूप बनता है और बीच के संबंध-सूचक शब्द हट जाते हैं।",
+      "explanation": "संधि ध्वनियों का और समास शब्दों का मेल है।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-short-950189",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "short",
+      "difficulty": "hard",
+      "bloom_level": "understand",
+      "stem": "तत्पुरुष और कर्मधारय समास में क्या अंतर है? एक-एक उदाहरण दीजिए।",
+      "correct_answer": "तत्पुरुष में उत्तर पद प्रधान होता है और बीच के कारक-चिह्न (को, से, के लिए, का, में, पर) लुप्त होते हैं, जैसे — विद्यालय। कर्मधारय में दोनों पदों में विशेषण-विशेष्य या उपमान-उपमेय का संबंध होता है, जैसे — नीलकमल।",
+      "explanation": "दोनों की पहचान और उदाहरण।",
+      "marks": 3,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch37-tf-950190",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘माँ-बाप’ में द्वंद्व समास है।",
+      "correct_answer": "A",
+      "explanation": "माँ और बाप दोनों पद प्रधान हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-tf-950191",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘तिरंगा’ में द्विगु समास है।",
+      "correct_answer": "A",
+      "explanation": "तीन रंगों का समूह — पहला पद संख्यावाची है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-tf-950192",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘गजानन’ में कर्मधारय समास है।",
+      "correct_answer": "B",
+      "explanation": "‘गज के समान मुख है जिसका’ — यह किसी तीसरे (गणेश) की ओर संकेत करता है, इसलिए बहुव्रीहि समास है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch37-tf-950193",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 37,
+      "chapter_title": "व्याकरण: समास",
+      "sub_topic": "समास",
+      "type": "true_false",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "सही या गलत: ‘प्रतिदिन’ में अव्ययीभाव समास है।",
+      "correct_answer": "A",
+      "explanation": "‘हर दिन’ — पूर्वपद अव्यय है और पूरा शब्द क्रियाविशेषण की तरह आता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01-b",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ]
+    }
+  ]
+}
