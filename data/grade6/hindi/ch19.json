@@ -5,8 +5,8 @@
     "chapter_no": 19,
     "chapter_title": "शब्द-भंडार: विलोम शब्द",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 119,
-    "last_updated": "2026-12-30",
+    "total_questions": 189,
+    "last_updated": "2027-01-01",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -3670,6 +3670,2246 @@
         "from:g6-hin-ch19-mcq-900053"
       ],
       "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अंदर’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘अंदर’ का उलटा अर्थ देने वाला शब्द ‘बाहर’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाहर"
+        },
+        {
+          "key": "B",
+          "text": "शुरू"
+        },
+        {
+          "key": "C",
+          "text": "बुरा"
+        },
+        {
+          "key": "D",
+          "text": "पीछे"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अंदर’ का विलोम शब्द लिखिए।",
+      "correct_answer": "बाहर",
+      "explanation": "‘अंदर’ और ‘बाहर’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अंधकार’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘अंधकार’ का उलटा अर्थ देने वाला शब्द ‘प्रकाश’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रदान"
+        },
+        {
+          "key": "B",
+          "text": "प्रकाश"
+        },
+        {
+          "key": "C",
+          "text": "निराशा"
+        },
+        {
+          "key": "D",
+          "text": "मृत्यु"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अंधकार’ का विलोम शब्द लिखिए।",
+      "correct_answer": "प्रकाश",
+      "explanation": "‘अंधकार’ और ‘प्रकाश’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अँधेरा’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘अँधेरा’ का उलटा अर्थ देने वाला शब्द ‘उजाला’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "हैवान"
+        },
+        {
+          "key": "B",
+          "text": "पाताल"
+        },
+        {
+          "key": "C",
+          "text": "उजाला"
+        },
+        {
+          "key": "D",
+          "text": "ज़मीन"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अँधेरा’ का विलोम शब्द लिखिए।",
+      "correct_answer": "उजाला",
+      "explanation": "‘अँधेरा’ और ‘उजाला’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अगला’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘अगला’ का उलटा अर्थ देने वाला शब्द ‘पिछला’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "पक्का"
+        },
+        {
+          "key": "C",
+          "text": "ज़मीन"
+        },
+        {
+          "key": "D",
+          "text": "पिछला"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अगला’ का विलोम शब्द लिखिए।",
+      "correct_answer": "पिछला",
+      "explanation": "‘अगला’ और ‘पिछला’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अच्छा’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘अच्छा’ का उलटा अर्थ देने वाला शब्द ‘बुरा’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बुरा"
+        },
+        {
+          "key": "B",
+          "text": "अनेक"
+        },
+        {
+          "key": "C",
+          "text": "सनाथ"
+        },
+        {
+          "key": "D",
+          "text": "बाहर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अच्छा’ का विलोम शब्द लिखिए।",
+      "correct_answer": "बुरा",
+      "explanation": "‘अच्छा’ और ‘बुरा’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अधिक’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘अधिक’ का उलटा अर्थ देने वाला शब्द ‘कम’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "थल"
+        },
+        {
+          "key": "B",
+          "text": "कम"
+        },
+        {
+          "key": "C",
+          "text": "उधर"
+        },
+        {
+          "key": "D",
+          "text": "सरल"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अधिक’ का विलोम शब्द लिखिए।",
+      "correct_answer": "कम",
+      "explanation": "‘अधिक’ और ‘कम’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अधर्म’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘अधर्म’ का उलटा अर्थ देने वाला शब्द ‘धर्म’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाहर"
+        },
+        {
+          "key": "B",
+          "text": "बदबू"
+        },
+        {
+          "key": "C",
+          "text": "धर्म"
+        },
+        {
+          "key": "D",
+          "text": "सनाथ"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अधर्म’ का विलोम शब्द लिखिए।",
+      "correct_answer": "धर्म",
+      "explanation": "‘अधर्म’ और ‘धर्म’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनाथ’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘अनाथ’ का उलटा अर्थ देने वाला शब्द ‘सनाथ’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बदबू"
+        },
+        {
+          "key": "B",
+          "text": "बाहर"
+        },
+        {
+          "key": "C",
+          "text": "बुरा"
+        },
+        {
+          "key": "D",
+          "text": "सनाथ"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनाथ’ का विलोम शब्द लिखिए।",
+      "correct_answer": "सनाथ",
+      "explanation": "‘अनाथ’ और ‘सनाथ’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनिवार्य’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘अनिवार्य’ का उलटा अर्थ देने वाला शब्द ‘वैकल्पिक’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "वैकल्पिक"
+        },
+        {
+          "key": "B",
+          "text": "स्फूर्ति"
+        },
+        {
+          "key": "C",
+          "text": "दुरुपयोग"
+        },
+        {
+          "key": "D",
+          "text": "सुपुत्र"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनिवार्य’ का विलोम शब्द लिखिए।",
+      "correct_answer": "वैकल्पिक",
+      "explanation": "‘अनिवार्य’ और ‘वैकल्पिक’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आकाश’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘आकाश’ का उलटा अर्थ देने वाला शब्द ‘पाताल’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "उजाला"
+        },
+        {
+          "key": "B",
+          "text": "पाताल"
+        },
+        {
+          "key": "C",
+          "text": "हैवान"
+        },
+        {
+          "key": "D",
+          "text": "बैठना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आकाश’ का विलोम शब्द लिखिए।",
+      "correct_answer": "पाताल",
+      "explanation": "‘आकाश’ और ‘पाताल’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आगे’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘आगे’ का उलटा अर्थ देने वाला शब्द ‘पीछे’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बदबू"
+        },
+        {
+          "key": "B",
+          "text": "सनाथ"
+        },
+        {
+          "key": "C",
+          "text": "पीछे"
+        },
+        {
+          "key": "D",
+          "text": "धर्म"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आगे’ का विलोम शब्द लिखिए।",
+      "correct_answer": "पीछे",
+      "explanation": "‘आगे’ और ‘पीछे’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आदान’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘आदान’ का उलटा अर्थ देने वाला शब्द ‘प्रदान’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "स्वामी"
+        },
+        {
+          "key": "B",
+          "text": "निराशा"
+        },
+        {
+          "key": "C",
+          "text": "प्रकाश"
+        },
+        {
+          "key": "D",
+          "text": "प्रदान"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आदान’ का विलोम शब्द लिखिए।",
+      "correct_answer": "प्रदान",
+      "explanation": "‘आदान’ और ‘प्रदान’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आदि’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘आदि’ का उलटा अर्थ देने वाला शब्द ‘अंत’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंत"
+        },
+        {
+          "key": "B",
+          "text": "उधर"
+        },
+        {
+          "key": "C",
+          "text": "सरल"
+        },
+        {
+          "key": "D",
+          "text": "वीर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आदि’ का विलोम शब्द लिखिए।",
+      "correct_answer": "अंत",
+      "explanation": "‘आदि’ और ‘अंत’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आरंभ’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘आरंभ’ का उलटा अर्थ देने वाला शब्द ‘अंत’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "वीर"
+        },
+        {
+          "key": "B",
+          "text": "अंत"
+        },
+        {
+          "key": "C",
+          "text": "उधर"
+        },
+        {
+          "key": "D",
+          "text": "सरल"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आरंभ’ का विलोम शब्द लिखिए।",
+      "correct_answer": "अंत",
+      "explanation": "‘आरंभ’ और ‘अंत’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आलस्य’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘आलस्य’ का उलटा अर्थ देने वाला शब्द ‘स्फूर्ति’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "वैकल्पिक"
+        },
+        {
+          "key": "B",
+          "text": "दुरुपयोग"
+        },
+        {
+          "key": "C",
+          "text": "स्फूर्ति"
+        },
+        {
+          "key": "D",
+          "text": "अनिच्छा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आलस्य’ का विलोम शब्द लिखिए।",
+      "correct_answer": "स्फूर्ति",
+      "explanation": "‘आलस्य’ और ‘स्फूर्ति’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आशा’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘आशा’ का उलटा अर्थ देने वाला शब्द ‘निराशा’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "मृत्यु"
+        },
+        {
+          "key": "B",
+          "text": "प्रकाश"
+        },
+        {
+          "key": "C",
+          "text": "प्रदान"
+        },
+        {
+          "key": "D",
+          "text": "निराशा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आशा’ का विलोम शब्द लिखिए।",
+      "correct_answer": "निराशा",
+      "explanation": "‘आशा’ और ‘निराशा’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950033",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आसमान’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘आसमान’ का उलटा अर्थ देने वाला शब्द ‘ज़मीन’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "ज़मीन"
+        },
+        {
+          "key": "B",
+          "text": "उजाला"
+        },
+        {
+          "key": "C",
+          "text": "हैवान"
+        },
+        {
+          "key": "D",
+          "text": "चढ़ाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950034",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘आसमान’ का विलोम शब्द लिखिए।",
+      "correct_answer": "ज़मीन",
+      "explanation": "‘आसमान’ और ‘ज़मीन’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950035",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘इच्छा’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘इच्छा’ का उलटा अर्थ देने वाला शब्द ‘अनिच्छा’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "सुपुत्र"
+        },
+        {
+          "key": "B",
+          "text": "अनिच्छा"
+        },
+        {
+          "key": "C",
+          "text": "प्रदान"
+        },
+        {
+          "key": "D",
+          "text": "स्फूर्ति"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950036",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘इच्छा’ का विलोम शब्द लिखिए।",
+      "correct_answer": "अनिच्छा",
+      "explanation": "‘इच्छा’ और ‘अनिच्छा’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘इधर’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘इधर’ का उलटा अर्थ देने वाला शब्द ‘उधर’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंत"
+        },
+        {
+          "key": "B",
+          "text": "अंत"
+        },
+        {
+          "key": "C",
+          "text": "उधर"
+        },
+        {
+          "key": "D",
+          "text": "सरल"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘इधर’ का विलोम शब्द लिखिए।",
+      "correct_answer": "उधर",
+      "explanation": "‘इधर’ और ‘उधर’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘इनसान’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘इनसान’ का उलटा अर्थ देने वाला शब्द ‘हैवान’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पुरुष"
+        },
+        {
+          "key": "B",
+          "text": "पक्का"
+        },
+        {
+          "key": "C",
+          "text": "उजाला"
+        },
+        {
+          "key": "D",
+          "text": "हैवान"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950040",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘इनसान’ का विलोम शब्द लिखिए।",
+      "correct_answer": "हैवान",
+      "explanation": "‘इनसान’ और ‘हैवान’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950041",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उठना’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘उठना’ का उलटा अर्थ देने वाला शब्द ‘बैठना’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बैठना"
+        },
+        {
+          "key": "B",
+          "text": "पिछला"
+        },
+        {
+          "key": "C",
+          "text": "पक्का"
+        },
+        {
+          "key": "D",
+          "text": "पाताल"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950042",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उठना’ का विलोम शब्द लिखिए।",
+      "correct_answer": "बैठना",
+      "explanation": "‘उठना’ और ‘बैठना’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950043",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उतार’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘उतार’ का उलटा अर्थ देने वाला शब्द ‘चढ़ाव’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पिछला"
+        },
+        {
+          "key": "B",
+          "text": "चढ़ाव"
+        },
+        {
+          "key": "C",
+          "text": "उजाला"
+        },
+        {
+          "key": "D",
+          "text": "पाताल"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950044",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उतार’ का विलोम शब्द लिखिए।",
+      "correct_answer": "चढ़ाव",
+      "explanation": "‘उतार’ और ‘चढ़ाव’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950045",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सदुपयोग’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘सदुपयोग’ का उलटा अर्थ देने वाला शब्द ‘दुरुपयोग’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "स्फूर्ति"
+        },
+        {
+          "key": "B",
+          "text": "वैकल्पिक"
+        },
+        {
+          "key": "C",
+          "text": "दुरुपयोग"
+        },
+        {
+          "key": "D",
+          "text": "अनिच्छा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950046",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सदुपयोग’ का विलोम शब्द लिखिए।",
+      "correct_answer": "दुरुपयोग",
+      "explanation": "‘सदुपयोग’ और ‘दुरुपयोग’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950047",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘एक’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘एक’ का उलटा अर्थ देने वाला शब्द ‘अनेक’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाहर"
+        },
+        {
+          "key": "B",
+          "text": "बाहर"
+        },
+        {
+          "key": "C",
+          "text": "बदबू"
+        },
+        {
+          "key": "D",
+          "text": "अनेक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950048",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘एक’ का विलोम शब्द लिखिए।",
+      "correct_answer": "अनेक",
+      "explanation": "‘एक’ और ‘अनेक’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950049",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कच्चा’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘कच्चा’ का उलटा अर्थ देने वाला शब्द ‘पक्का’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पक्का"
+        },
+        {
+          "key": "B",
+          "text": "ज़मीन"
+        },
+        {
+          "key": "C",
+          "text": "पाताल"
+        },
+        {
+          "key": "D",
+          "text": "चढ़ाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950050",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कच्चा’ का विलोम शब्द लिखिए।",
+      "correct_answer": "पक्का",
+      "explanation": "‘कच्चा’ और ‘पक्का’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950051",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कठिन’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘कठिन’ का उलटा अर्थ देने वाला शब्द ‘सरल’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "उधर"
+        },
+        {
+          "key": "B",
+          "text": "सरल"
+        },
+        {
+          "key": "C",
+          "text": "अंत"
+        },
+        {
+          "key": "D",
+          "text": "वीर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950052",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कठिन’ का विलोम शब्द लिखिए।",
+      "correct_answer": "सरल",
+      "explanation": "‘कठिन’ और ‘सरल’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950053",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कायर’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘कायर’ का उलटा अर्थ देने वाला शब्द ‘वीर’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "सरल"
+        },
+        {
+          "key": "B",
+          "text": "अंत"
+        },
+        {
+          "key": "C",
+          "text": "वीर"
+        },
+        {
+          "key": "D",
+          "text": "अंत"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950054",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कायर’ का विलोम शब्द लिखिए।",
+      "correct_answer": "वीर",
+      "explanation": "‘कायर’ और ‘वीर’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950055",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कुपुत्र’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘कुपुत्र’ का उलटा अर्थ देने वाला शब्द ‘सुपुत्र’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनिच्छा"
+        },
+        {
+          "key": "B",
+          "text": "स्फूर्ति"
+        },
+        {
+          "key": "C",
+          "text": "मृत्यु"
+        },
+        {
+          "key": "D",
+          "text": "सुपुत्र"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950056",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कुपुत्र’ का विलोम शब्द लिखिए।",
+      "correct_answer": "सुपुत्र",
+      "explanation": "‘कुपुत्र’ और ‘सुपुत्र’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950057",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘खत्म’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘खत्म’ का उलटा अर्थ देने वाला शब्द ‘शुरू’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "शुरू"
+        },
+        {
+          "key": "B",
+          "text": "बदबू"
+        },
+        {
+          "key": "C",
+          "text": "सनाथ"
+        },
+        {
+          "key": "D",
+          "text": "बाहर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950058",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘खत्म’ का विलोम शब्द लिखिए।",
+      "correct_answer": "शुरू",
+      "explanation": "‘खत्म’ और ‘शुरू’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950059",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘खुशबू’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘खुशबू’ का उलटा अर्थ देने वाला शब्द ‘बदबू’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बुरा"
+        },
+        {
+          "key": "B",
+          "text": "बदबू"
+        },
+        {
+          "key": "C",
+          "text": "शुरू"
+        },
+        {
+          "key": "D",
+          "text": "धर्म"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950060",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘खुशबू’ का विलोम शब्द लिखिए।",
+      "correct_answer": "बदबू",
+      "explanation": "‘खुशबू’ और ‘बदबू’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950061",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘भीतर’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘भीतर’ का उलटा अर्थ देने वाला शब्द ‘बाहर’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "शुरू"
+        },
+        {
+          "key": "B",
+          "text": "सनाथ"
+        },
+        {
+          "key": "C",
+          "text": "बाहर"
+        },
+        {
+          "key": "D",
+          "text": "बदबू"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950062",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘भीतर’ का विलोम शब्द लिखिए।",
+      "correct_answer": "बाहर",
+      "explanation": "‘भीतर’ और ‘बाहर’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950063",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘जन्म’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘जन्म’ का उलटा अर्थ देने वाला शब्द ‘मृत्यु’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रदान"
+        },
+        {
+          "key": "B",
+          "text": "प्रकाश"
+        },
+        {
+          "key": "C",
+          "text": "निराशा"
+        },
+        {
+          "key": "D",
+          "text": "मृत्यु"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950064",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘जन्म’ का विलोम शब्द लिखिए।",
+      "correct_answer": "मृत्यु",
+      "explanation": "‘जन्म’ और ‘मृत्यु’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950065",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘जल’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘जल’ का उलटा अर्थ देने वाला शब्द ‘थल’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "थल"
+        },
+        {
+          "key": "B",
+          "text": "कम"
+        },
+        {
+          "key": "C",
+          "text": "उधर"
+        },
+        {
+          "key": "D",
+          "text": "अंत"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950066",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘जल’ का विलोम शब्द लिखिए।",
+      "correct_answer": "थल",
+      "explanation": "‘जल’ और ‘थल’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950067",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सेवक’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘सेवक’ का उलटा अर्थ देने वाला शब्द ‘स्वामी’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रकाश"
+        },
+        {
+          "key": "B",
+          "text": "स्वामी"
+        },
+        {
+          "key": "C",
+          "text": "प्रदान"
+        },
+        {
+          "key": "D",
+          "text": "मृत्यु"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950068",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘सेवक’ का विलोम शब्द लिखिए।",
+      "correct_answer": "स्वामी",
+      "explanation": "‘सेवक’ और ‘स्वामी’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch19-mcq-950069",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘स्त्री’ का विलोम (उलटा) शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘स्त्री’ का उलटा अर्थ देने वाला शब्द ‘पुरुष’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पिछला"
+        },
+        {
+          "key": "B",
+          "text": "पक्का"
+        },
+        {
+          "key": "C",
+          "text": "पुरुष"
+        },
+        {
+          "key": "D",
+          "text": "चढ़ाव"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch19-short-950070",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 19,
+      "chapter_title": "शब्द-भंडार: विलोम शब्द",
+      "sub_topic": "विलोम शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘स्त्री’ का विलोम शब्द लिखिए।",
+      "correct_answer": "पुरुष",
+      "explanation": "‘स्त्री’ और ‘पुरुष’ का अर्थ एक-दूसरे के उलट है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
     }
   ]
 }

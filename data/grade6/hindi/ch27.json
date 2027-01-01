@@ -5,8 +5,8 @@
     "chapter_no": 27,
     "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
     "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
-    "total_questions": 21,
-    "last_updated": "2026-12-31"
+    "total_questions": 69,
+    "last_updated": "2027-01-01"
   },
   "questions": [
     {
@@ -776,6 +776,1398 @@
         "school-paper"
       ],
       "created_at": "2026-12-29"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अपेक्षा’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘अपेक्षा’ का अर्थ — उम्मीद; और ‘उपेक्षा’ का अर्थ — अनादर, ध्यान न देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "उम्मीद"
+        },
+        {
+          "key": "B",
+          "text": "मज़बूत"
+        },
+        {
+          "key": "C",
+          "text": "किनारा"
+        },
+        {
+          "key": "D",
+          "text": "खज़ाना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (अपेक्षा / उपेक्षा): माँ को मुझसे बहुत ____ है।",
+      "correct_answer": "अपेक्षा",
+      "explanation": "यहाँ अर्थ के अनुसार ‘अपेक्षा’ (उम्मीद) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (अपेक्षा / उपेक्षा): बड़ों की बात की ____ करना ठीक नहीं।",
+      "correct_answer": "उपेक्षा",
+      "explanation": "यहाँ अर्थ के अनुसार ‘उपेक्षा’ (अनादर, ध्यान न देना) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘असमान’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘असमान’ का अर्थ — जो बराबर न हो; और ‘आसमान’ का अर्थ — आकाश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "वंश, कुल जोड़"
+        },
+        {
+          "key": "B",
+          "text": "जो बराबर न हो"
+        },
+        {
+          "key": "C",
+          "text": "जिसे अभ्यास हो"
+        },
+        {
+          "key": "D",
+          "text": "गरीब, लाचार"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (असमान / आसमान): दोनों भाइयों की ऊँचाई ____ है।",
+      "correct_answer": "असमान",
+      "explanation": "यहाँ अर्थ के अनुसार ‘असमान’ (जो बराबर न हो) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (असमान / आसमान): रात को ____ में तारे चमक रहे थे।",
+      "correct_answer": "आसमान",
+      "explanation": "यहाँ अर्थ के अनुसार ‘आसमान’ (आकाश) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आँधी’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘आँधी’ का अर्थ — तेज़ हवा; और ‘आधी’ का अर्थ — आधा हिस्सा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "थोड़ा-सा"
+        },
+        {
+          "key": "B",
+          "text": "पकाया हुआ"
+        },
+        {
+          "key": "C",
+          "text": "तेज़ हवा"
+        },
+        {
+          "key": "D",
+          "text": "नमस्कार"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (आँधी / आधी): कल शाम ज़ोर की ____ आई और पेड़ गिर गए।",
+      "correct_answer": "आँधी",
+      "explanation": "यहाँ अर्थ के अनुसार ‘आँधी’ (तेज़ हवा) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (आँधी / आधी): मैंने रोटी ____ खा ली।",
+      "correct_answer": "आधी",
+      "explanation": "यहाँ अर्थ के अनुसार ‘आधी’ (आधा हिस्सा) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आदि’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘आदि’ का अर्थ — शुरुआत; और ‘आदी’ का अर्थ — जिसे अभ्यास हो।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "उम्मीद"
+        },
+        {
+          "key": "B",
+          "text": "मज़बूत"
+        },
+        {
+          "key": "C",
+          "text": "खज़ाना"
+        },
+        {
+          "key": "D",
+          "text": "शुरुआत"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (आदि / आदी): इस ग्रंथ का ____ और अंत दोनों रोचक हैं।",
+      "correct_answer": "आदि",
+      "explanation": "यहाँ अर्थ के अनुसार ‘आदि’ (शुरुआत) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (आदि / आदी): दादाजी सुबह जल्दी उठने के ____ हैं।",
+      "correct_answer": "आदी",
+      "explanation": "यहाँ अर्थ के अनुसार ‘आदी’ (जिसे अभ्यास हो) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘काट’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘काट’ का अर्थ — काटने की क्रिया; और ‘काठ’ का अर्थ — लकड़ी।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "काटने की क्रिया"
+        },
+        {
+          "key": "B",
+          "text": "शब्दों का भंडार"
+        },
+        {
+          "key": "C",
+          "text": "जिसे अभ्यास हो"
+        },
+        {
+          "key": "D",
+          "text": "वंश, कुल जोड़"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (काट / काठ): तलवार की ____ बहुत तेज़ थी।",
+      "correct_answer": "काट",
+      "explanation": "यहाँ अर्थ के अनुसार ‘काट’ (काटने की क्रिया) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (काट / काठ): बढ़ई ने ____ की कुर्सी बनाई।",
+      "correct_answer": "काठ",
+      "explanation": "यहाँ अर्थ के अनुसार ‘काठ’ (लकड़ी) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कुल’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘कुल’ का अर्थ — वंश, कुल जोड़; और ‘कूल’ का अर्थ — किनारा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "जो बराबर न हो"
+        },
+        {
+          "key": "B",
+          "text": "वंश, कुल जोड़"
+        },
+        {
+          "key": "C",
+          "text": "जिसे अभ्यास हो"
+        },
+        {
+          "key": "D",
+          "text": "गरीब, लाचार"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (कुल / कूल): इस ____ में सभी लोग विद्वान हुए हैं।",
+      "correct_answer": "कुल",
+      "explanation": "यहाँ अर्थ के अनुसार ‘कुल’ (वंश, कुल जोड़) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (कुल / कूल): नदी के ____ पर नाव बँधी थी।",
+      "correct_answer": "कूल",
+      "explanation": "यहाँ अर्थ के अनुसार ‘कूल’ (किनारा) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कोश’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘कोश’ का अर्थ — शब्दों का भंडार; और ‘कोष’ का अर्थ — खज़ाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "काटने की क्रिया"
+        },
+        {
+          "key": "B",
+          "text": "जिसे अभ्यास हो"
+        },
+        {
+          "key": "C",
+          "text": "शब्दों का भंडार"
+        },
+        {
+          "key": "D",
+          "text": "जो बराबर न हो"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (कोश / कोष): अर्थ जानने के लिए मैंने शब्द-____ खोला।",
+      "correct_answer": "कोश",
+      "explanation": "यहाँ अर्थ के अनुसार ‘कोश’ (शब्दों का भंडार) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (कोश / कोष): राजा का ____ सोने से भरा था।",
+      "correct_answer": "कोष",
+      "explanation": "यहाँ अर्थ के अनुसार ‘कोष’ (खज़ाना) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जलज’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘जलज’ का अर्थ — कमल; और ‘जलद’ का अर्थ — बादल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "हवा"
+        },
+        {
+          "key": "B",
+          "text": "महल"
+        },
+        {
+          "key": "C",
+          "text": "आकाश"
+        },
+        {
+          "key": "D",
+          "text": "कमल"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (जलज / जलद): तालाब में सुंदर ____ खिला था।",
+      "correct_answer": "जलज",
+      "explanation": "यहाँ अर्थ के अनुसार ‘जलज’ (कमल) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (जलज / जलद): आसमान में काले ____ घिर आए।",
+      "correct_answer": "जलद",
+      "explanation": "यहाँ अर्थ के अनुसार ‘जलद’ (बादल) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘निधन’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘निधन’ का अर्थ — मृत्यु; और ‘निर्धन’ का अर्थ — गरीब।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "मृत्यु"
+        },
+        {
+          "key": "B",
+          "text": "किनारा"
+        },
+        {
+          "key": "C",
+          "text": "शुरुआत"
+        },
+        {
+          "key": "D",
+          "text": "मज़बूत"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (निधन / निर्धन): महान कवि के ____ पर पूरे देश ने शोक मनाया।",
+      "correct_answer": "निधन",
+      "explanation": "यहाँ अर्थ के अनुसार ‘निधन’ (मृत्यु) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (निधन / निर्धन): ____ परिवार को हमने कंबल बाँटे।",
+      "correct_answer": "निर्धन",
+      "explanation": "यहाँ अर्थ के अनुसार ‘निर्धन’ (गरीब) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पका’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘पका’ का अर्थ — पकाया हुआ; और ‘पक्का’ का अर्थ — मज़बूत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आधा हिस्सा"
+        },
+        {
+          "key": "B",
+          "text": "पकाया हुआ"
+        },
+        {
+          "key": "C",
+          "text": "तेज़ हवा"
+        },
+        {
+          "key": "D",
+          "text": "थोड़ा-सा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (पका / पक्का): माँ ने ____ हुआ आम काटकर दिया।",
+      "correct_answer": "पका",
+      "explanation": "यहाँ अर्थ के अनुसार ‘पका’ (पकाया हुआ) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (पका / पक्का): इस नदी पर ____ पुल बन गया है।",
+      "correct_answer": "पक्का",
+      "explanation": "यहाँ अर्थ के अनुसार ‘पक्का’ (मज़बूत) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रमाण’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘प्रमाण’ का अर्थ — सबूत; और ‘प्रणाम’ का अर्थ — नमस्कार।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गरीब"
+        },
+        {
+          "key": "B",
+          "text": "आकाश"
+        },
+        {
+          "key": "C",
+          "text": "सबूत"
+        },
+        {
+          "key": "D",
+          "text": "दिवस"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (प्रमाण / प्रणाम): चोरी का कोई ____ नहीं मिला।",
+      "correct_answer": "प्रमाण",
+      "explanation": "यहाँ अर्थ के अनुसार ‘प्रमाण’ (सबूत) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950033",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (प्रमाण / प्रणाम): मैंने दादी को झुककर ____ किया।",
+      "correct_answer": "प्रणाम",
+      "explanation": "यहाँ अर्थ के अनुसार ‘प्रणाम’ (नमस्कार) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950034",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘प्रसाद’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘प्रसाद’ का अर्थ — मंदिर में मिलने वाला भोग; और ‘प्रासाद’ का अर्थ — महल।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक पेड़ या ओढ़ने की चादर"
+        },
+        {
+          "key": "B",
+          "text": "अनादर, ध्यान न देना"
+        },
+        {
+          "key": "C",
+          "text": "काटने की क्रिया"
+        },
+        {
+          "key": "D",
+          "text": "मंदिर में मिलने वाला भोग"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950035",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (प्रसाद / प्रासाद): मंदिर से हम सबने ____ लिया।",
+      "correct_answer": "प्रसाद",
+      "explanation": "यहाँ अर्थ के अनुसार ‘प्रसाद’ (मंदिर में मिलने वाला भोग) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950036",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (प्रसाद / प्रासाद): राजा का ____ बहुत भव्य था।",
+      "correct_answer": "प्रासाद",
+      "explanation": "यहाँ अर्थ के अनुसार ‘प्रासाद’ (महल) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘शाल’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘शाल’ का अर्थ — एक पेड़ या ओढ़ने की चादर; और ‘साल’ का अर्थ — वर्ष।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक पेड़ या ओढ़ने की चादर"
+        },
+        {
+          "key": "B",
+          "text": "मंदिर में मिलने वाला भोग"
+        },
+        {
+          "key": "C",
+          "text": "अनादर, ध्यान न देना"
+        },
+        {
+          "key": "D",
+          "text": "शब्दों का भंडार"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (शाल / साल): सर्दी में दादी ने ऊनी ____ ओढ़ ली।",
+      "correct_answer": "शाल",
+      "explanation": "यहाँ अर्थ के अनुसार ‘शाल’ (एक पेड़ या ओढ़ने की चादर) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (शाल / साल): नया ____ सबके लिए खुशियाँ लाए।",
+      "correct_answer": "साल",
+      "explanation": "यहाँ अर्थ के अनुसार ‘साल’ (वर्ष) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950040",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वात’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘वात’ का अर्थ — हवा; और ‘बात’ का अर्थ — कथन, वार्ता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "महल"
+        },
+        {
+          "key": "B",
+          "text": "हवा"
+        },
+        {
+          "key": "C",
+          "text": "कमल"
+        },
+        {
+          "key": "D",
+          "text": "वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950041",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (वात / बात): ____ रोग में जोड़ों में दर्द रहता है।",
+      "correct_answer": "वात",
+      "explanation": "यहाँ अर्थ के अनुसार ‘वात’ (हवा) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950042",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (वात / बात): मैंने उससे थोड़ी देर ____ की।",
+      "correct_answer": "बात",
+      "explanation": "यहाँ अर्थ के अनुसार ‘बात’ (कथन, वार्ता) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950043",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जरा’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘जरा’ का अर्थ — बुढ़ापा; और ‘ज़रा’ का अर्थ — थोड़ा-सा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "नमस्कार"
+        },
+        {
+          "key": "B",
+          "text": "तेज़ हवा"
+        },
+        {
+          "key": "C",
+          "text": "बुढ़ापा"
+        },
+        {
+          "key": "D",
+          "text": "शुरुआत"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950044",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (जरा / ज़रा): वृद्धावस्था को ____ अवस्था भी कहते हैं।",
+      "correct_answer": "जरा",
+      "explanation": "यहाँ अर्थ के अनुसार ‘जरा’ (बुढ़ापा) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950045",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (जरा / ज़रा): ____ सी बात पर नाराज़ मत हो।",
+      "correct_answer": "ज़रा",
+      "explanation": "यहाँ अर्थ के अनुसार ‘ज़रा’ (थोड़ा-सा) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-mcq-950046",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दीन’ शब्द का सही अर्थ कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘दीन’ का अर्थ — गरीब, लाचार; और ‘दिन’ का अर्थ — दिवस।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कथन, वार्ता"
+        },
+        {
+          "key": "B",
+          "text": "आधा हिस्सा"
+        },
+        {
+          "key": "C",
+          "text": "पकाया हुआ"
+        },
+        {
+          "key": "D",
+          "text": "गरीब, लाचार"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch27-fill-950047",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (दीन / दिन): ____ की सेवा करना पुण्य माना जाता है।",
+      "correct_answer": "दीन",
+      "explanation": "यहाँ अर्थ के अनुसार ‘दीन’ (गरीब, लाचार) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch27-fill-950048",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 27,
+      "chapter_title": "शब्द-भंडार: श्रुतिसम भिन्नार्थक शब्द (समानार्थी-से लगने वाले शब्द)",
+      "sub_topic": "श्रुतिसम भिन्नार्थक शब्द",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "सही शब्द चुनकर खाली जगह भरिए (दीन / दिन): आज का ____ बहुत सुहावना है।",
+      "correct_answer": "दिन",
+      "explanation": "यहाँ अर्थ के अनुसार ‘दिन’ (दिवस) आएगा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
     }
   ]
 }

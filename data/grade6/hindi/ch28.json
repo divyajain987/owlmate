@@ -5,8 +5,8 @@
     "chapter_no": 28,
     "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
     "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
-    "total_questions": 32,
-    "last_updated": "2026-12-31"
+    "total_questions": 46,
+    "last_updated": "2027-01-01"
   },
   "questions": [
     {
@@ -1018,6 +1018,454 @@
         "ai-drafted"
       ],
       "created_at": "2026-12-31"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अंबर’ शब्द का एक अर्थ इनमें से कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘अंबर’ के अर्थ हैं — आकाश, वस्त्र, कपास।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकाश"
+        },
+        {
+          "key": "B",
+          "text": "बाँस"
+        },
+        {
+          "key": "C",
+          "text": "सज़ा"
+        },
+        {
+          "key": "D",
+          "text": "केश"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch28-fill-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अंबर’ के दो अलग-अलग अर्थ लिखिए।",
+      "correct_answer": "आकाश, वस्त्र",
+      "explanation": "‘अंबर’ के अर्थ: आकाश, वस्त्र, कपास।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनंत’ शब्द का एक अर्थ इनमें से कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘अनंत’ के अर्थ हैं — ईश्वर, आकाश, अंतहीन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "छुट्टी"
+        },
+        {
+          "key": "B",
+          "text": "ईश्वर"
+        },
+        {
+          "key": "C",
+          "text": "सज़ा"
+        },
+        {
+          "key": "D",
+          "text": "बाँस"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch28-fill-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अनंत’ के दो अलग-अलग अर्थ लिखिए।",
+      "correct_answer": "ईश्वर, आकाश",
+      "explanation": "‘अनंत’ के अर्थ: ईश्वर, आकाश, अंतहीन।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अवकाश’ शब्द का एक अर्थ इनमें से कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘अवकाश’ के अर्थ हैं — छुट्टी, खाली समय, अवसर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "ईश्वर"
+        },
+        {
+          "key": "B",
+          "text": "सज़ा"
+        },
+        {
+          "key": "C",
+          "text": "छुट्टी"
+        },
+        {
+          "key": "D",
+          "text": "आकाश"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch28-fill-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अवकाश’ के दो अलग-अलग अर्थ लिखिए।",
+      "correct_answer": "छुट्टी, खाली समय",
+      "explanation": "‘अवकाश’ के अर्थ: छुट्टी, खाली समय, अवसर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘गति’ शब्द का एक अर्थ इनमें से कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "‘गति’ के अर्थ हैं — चाल, दशा, मोक्ष।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "केश"
+        },
+        {
+          "key": "B",
+          "text": "आकाश"
+        },
+        {
+          "key": "C",
+          "text": "सज़ा"
+        },
+        {
+          "key": "D",
+          "text": "चाल"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch28-fill-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘गति’ के दो अलग-अलग अर्थ लिखिए।",
+      "correct_answer": "चाल, दशा",
+      "explanation": "‘गति’ के अर्थ: चाल, दशा, मोक्ष।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘दंड’ शब्द का एक अर्थ इनमें से कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "‘दंड’ के अर्थ हैं — सज़ा, डंडा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "सज़ा"
+        },
+        {
+          "key": "B",
+          "text": "आकाश"
+        },
+        {
+          "key": "C",
+          "text": "बाँस"
+        },
+        {
+          "key": "D",
+          "text": "ईश्वर"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch28-fill-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘दंड’ के दो अलग-अलग अर्थ लिखिए।",
+      "correct_answer": "सज़ा, डंडा",
+      "explanation": "‘दंड’ के अर्थ: सज़ा, डंडा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बाल’ शब्द का एक अर्थ इनमें से कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "‘बाल’ के अर्थ हैं — केश, बालक, अनाज की बाली।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "चाल"
+        },
+        {
+          "key": "B",
+          "text": "केश"
+        },
+        {
+          "key": "C",
+          "text": "सज़ा"
+        },
+        {
+          "key": "D",
+          "text": "बाँस"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch28-fill-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘बाल’ के दो अलग-अलग अर्थ लिखिए।",
+      "correct_answer": "केश, बालक",
+      "explanation": "‘बाल’ के अर्थ: केश, बालक, अनाज की बाली।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch28-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वंश’ शब्द का एक अर्थ इनमें से कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "‘वंश’ के अर्थ हैं — बाँस, खानदान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आकाश"
+        },
+        {
+          "key": "B",
+          "text": "सज़ा"
+        },
+        {
+          "key": "C",
+          "text": "बाँस"
+        },
+        {
+          "key": "D",
+          "text": "केश"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch28-fill-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 28,
+      "chapter_title": "शब्द-भंडार: अनेकार्थी शब्द",
+      "sub_topic": "अनेकार्थी शब्द",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वंश’ के दो अलग-अलग अर्थ लिखिए।",
+      "correct_answer": "बाँस, खानदान",
+      "explanation": "‘वंश’ के अर्थ: बाँस, खानदान।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
     }
   ]
 }

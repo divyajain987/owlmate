@@ -5,8 +5,8 @@
     "chapter_no": 29,
     "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
     "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
-    "total_questions": 61,
-    "last_updated": "2026-12-30"
+    "total_questions": 99,
+    "last_updated": "2027-01-01"
   },
   "questions": [
     {
@@ -1764,6 +1764,1222 @@
         "from:g6-hin-ch29-mcq-900023"
       ],
       "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अंधा क्या चाहे दो आँखें’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "A",
+      "explanation": "इस कहावत का भाव है — जिस चीज़ की ज़रूरत हो, वही मिल जाए तो बड़ी खुशी होती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "जिस चीज़ की ज़रूरत हो, वही मिल जाए तो बड़ी खुशी होती है"
+        },
+        {
+          "key": "B",
+          "text": "अनजान लोगों के बीच थोड़ा जानने वाला भी बड़ा माना जाता है"
+        },
+        {
+          "key": "C",
+          "text": "प्रतिभाशाली बच्चों के गुण बचपन में ही दिखने लगते हैं"
+        },
+        {
+          "key": "D",
+          "text": "बहुत बड़ी-बड़ी बातें करने वाले असल में कुछ नहीं करते"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अंधा क्या चाहे दो आँखें’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "जिस चीज़ की ज़रूरत हो, वही मिल जाए तो बड़ी खुशी होती है",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अंधों में काना राजा’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "B",
+      "explanation": "इस कहावत का भाव है — अनजान लोगों के बीच थोड़ा जानने वाला भी बड़ा माना जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "जिस चीज़ की ज़रूरत हो, वही मिल जाए तो बड़ी खुशी होती है"
+        },
+        {
+          "key": "B",
+          "text": "अनजान लोगों के बीच थोड़ा जानने वाला भी बड़ा माना जाता है"
+        },
+        {
+          "key": "C",
+          "text": "प्रतिभाशाली बच्चों के गुण बचपन में ही दिखने लगते हैं"
+        },
+        {
+          "key": "D",
+          "text": "बहुत बड़ी-बड़ी बातें करने वाले असल में कुछ नहीं करते"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अंधों में काना राजा’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "अनजान लोगों के बीच थोड़ा जानने वाला भी बड़ा माना जाता है",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अकेला चना भाड़ नहीं फोड़ सकता’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "C",
+      "explanation": "इस कहावत का भाव है — कोई बड़ा काम अकेला व्यक्ति नहीं कर पाता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक परेशानी से निकलकर दूसरी में फँस जाना"
+        },
+        {
+          "key": "B",
+          "text": "दोषी व्यक्ति का उलटे निर्दोष को दोष देना"
+        },
+        {
+          "key": "C",
+          "text": "कोई बड़ा काम अकेला व्यक्ति नहीं कर पाता"
+        },
+        {
+          "key": "D",
+          "text": "ऊपर से मीठा बोलना और मन में बुराई रखना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अकेला चना भाड़ नहीं फोड़ सकता’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "कोई बड़ा काम अकेला व्यक्ति नहीं कर पाता",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अक्ल बड़ी या भैंस’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "D",
+      "explanation": "इस कहावत का भाव है — बुद्धि का बल शरीर के बल से श्रेष्ठ होता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिना बुलाए ज़बरदस्ती किसी के पीछे पड़ जाना"
+        },
+        {
+          "key": "B",
+          "text": "दोषी व्यक्ति का उलटे निर्दोष को दोष देना"
+        },
+        {
+          "key": "C",
+          "text": "संकट में थोड़ी-सी मदद भी बहुत काम की लगती है"
+        },
+        {
+          "key": "D",
+          "text": "बुद्धि का बल शरीर के बल से श्रेष्ठ होता है"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘अक्ल बड़ी या भैंस’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "बुद्धि का बल शरीर के बल से श्रेष्ठ होता है",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आ बैल मुझे मार’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "A",
+      "explanation": "इस कहावत का भाव है — जान-बूझकर अपने लिए मुसीबत बुलाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "जान-बूझकर अपने लिए मुसीबत बुलाना"
+        },
+        {
+          "key": "B",
+          "text": "बिना मेहनत के अच्छा फल नहीं मिलता"
+        },
+        {
+          "key": "C",
+          "text": "झगड़े की जड़ को ही खत्म कर देना"
+        },
+        {
+          "key": "D",
+          "text": "दूर की चीज़ें हमें अच्छी लगती हैं"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘आ बैल मुझे मार’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "जान-बूझकर अपने लिए मुसीबत बुलाना",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आसमान से गिरा खजूर पर अटका’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "B",
+      "explanation": "इस कहावत का भाव है — एक परेशानी से निकलकर दूसरी में फँस जाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कोई बड़ा काम अकेला व्यक्ति नहीं कर पाता"
+        },
+        {
+          "key": "B",
+          "text": "एक परेशानी से निकलकर दूसरी में फँस जाना"
+        },
+        {
+          "key": "C",
+          "text": "दोषी व्यक्ति का उलटे निर्दोष को दोष देना"
+        },
+        {
+          "key": "D",
+          "text": "ऊपर से मीठा बोलना और मन में बुराई रखना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘आसमान से गिरा खजूर पर अटका’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "एक परेशानी से निकलकर दूसरी में फँस जाना",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘उलटा चोर कोतवाल को डाँटे’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "C",
+      "explanation": "इस कहावत का भाव है — दोषी व्यक्ति का उलटे निर्दोष को दोष देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक परेशानी से निकलकर दूसरी में फँस जाना"
+        },
+        {
+          "key": "B",
+          "text": "कोई बड़ा काम अकेला व्यक्ति नहीं कर पाता"
+        },
+        {
+          "key": "C",
+          "text": "दोषी व्यक्ति का उलटे निर्दोष को दोष देना"
+        },
+        {
+          "key": "D",
+          "text": "ऊपर से मीठा बोलना और मन में बुराई रखना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘उलटा चोर कोतवाल को डाँटे’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "दोषी व्यक्ति का उलटे निर्दोष को दोष देना",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘एक मछली सारे तालाब को गंदा करती है’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "D",
+      "explanation": "इस कहावत का भाव है — एक बुरे व्यक्ति के कारण पूरा समूह बदनाम हो जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत बड़ी-बड़ी बातें करने वाले असल में कुछ नहीं करते"
+        },
+        {
+          "key": "B",
+          "text": "प्रतिभाशाली बच्चों के गुण बचपन में ही दिखने लगते हैं"
+        },
+        {
+          "key": "C",
+          "text": "जिस चीज़ की ज़रूरत हो, वही मिल जाए तो बड़ी खुशी होती है"
+        },
+        {
+          "key": "D",
+          "text": "एक बुरे व्यक्ति के कारण पूरा समूह बदनाम हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘एक मछली सारे तालाब को गंदा करती है’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "एक बुरे व्यक्ति के कारण पूरा समूह बदनाम हो जाता है",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘काला अक्षर भैंस बराबर’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "A",
+      "explanation": "इस कहावत का भाव है — बिलकुल पढ़ा-लिखा न होना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिलकुल पढ़ा-लिखा न होना"
+        },
+        {
+          "key": "B",
+          "text": "अपनी हैसियत से बढ़कर बोलना"
+        },
+        {
+          "key": "C",
+          "text": "झगड़े की जड़ को ही खत्म कर देना"
+        },
+        {
+          "key": "D",
+          "text": "जान-बूझकर अपने लिए मुसीबत बुलाना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘काला अक्षर भैंस बराबर’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "बिलकुल पढ़ा-लिखा न होना",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गेहूँ के साथ घुन भी पिसता है’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "B",
+      "explanation": "इस कहावत का भाव है — दोषी के साथ निर्दोष भी दंड पा जाता है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "ऊपर से मीठा बोलना और मन में बुराई रखना"
+        },
+        {
+          "key": "B",
+          "text": "दोषी के साथ निर्दोष भी दंड पा जाता है"
+        },
+        {
+          "key": "C",
+          "text": "एक परेशानी से निकलकर दूसरी में फँस जाना"
+        },
+        {
+          "key": "D",
+          "text": "कोई बड़ा काम अकेला व्यक्ति नहीं कर पाता"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘गेहूँ के साथ घुन भी पिसता है’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "दोषी के साथ निर्दोष भी दंड पा जाता है",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘छोटा मुँह बड़ी बात’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "C",
+      "explanation": "इस कहावत का भाव है — अपनी हैसियत से बढ़कर बोलना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिलकुल पढ़ा-लिखा न होना"
+        },
+        {
+          "key": "B",
+          "text": "झगड़े की जड़ को ही खत्म कर देना"
+        },
+        {
+          "key": "C",
+          "text": "अपनी हैसियत से बढ़कर बोलना"
+        },
+        {
+          "key": "D",
+          "text": "जान-बूझकर अपने लिए मुसीबत बुलाना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘छोटा मुँह बड़ी बात’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "अपनी हैसियत से बढ़कर बोलना",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो गरजते हैं वे बरसते नहीं’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "D",
+      "explanation": "इस कहावत का भाव है — बहुत बड़ी-बड़ी बातें करने वाले असल में कुछ नहीं करते।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्रतिभाशाली बच्चों के गुण बचपन में ही दिखने लगते हैं"
+        },
+        {
+          "key": "B",
+          "text": "एक बुरे व्यक्ति के कारण पूरा समूह बदनाम हो जाता है"
+        },
+        {
+          "key": "C",
+          "text": "जिस चीज़ की ज़रूरत हो, वही मिल जाए तो बड़ी खुशी होती है"
+        },
+        {
+          "key": "D",
+          "text": "बहुत बड़ी-बड़ी बातें करने वाले असल में कुछ नहीं करते"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘जो गरजते हैं वे बरसते नहीं’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "बहुत बड़ी-बड़ी बातें करने वाले असल में कुछ नहीं करते",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘डूबते को तिनके का सहारा’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "A",
+      "explanation": "इस कहावत का भाव है — संकट में थोड़ी-सी मदद भी बहुत काम की लगती है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "संकट में थोड़ी-सी मदद भी बहुत काम की लगती है"
+        },
+        {
+          "key": "B",
+          "text": "बिना बुलाए ज़बरदस्ती किसी के पीछे पड़ जाना"
+        },
+        {
+          "key": "C",
+          "text": "बुद्धि का बल शरीर के बल से श्रेष्ठ होता है"
+        },
+        {
+          "key": "D",
+          "text": "दोषी व्यक्ति का उलटे निर्दोष को दोष देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘डूबते को तिनके का सहारा’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "संकट में थोड़ी-सी मदद भी बहुत काम की लगती है",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दूर के ढोल सुहावने’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "B",
+      "explanation": "इस कहावत का भाव है — दूर की चीज़ें हमें अच्छी लगती हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिना मेहनत के अच्छा फल नहीं मिलता"
+        },
+        {
+          "key": "B",
+          "text": "दूर की चीज़ें हमें अच्छी लगती हैं"
+        },
+        {
+          "key": "C",
+          "text": "जान-बूझकर अपने लिए मुसीबत बुलाना"
+        },
+        {
+          "key": "D",
+          "text": "झगड़े की जड़ को ही खत्म कर देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘दूर के ढोल सुहावने’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "दूर की चीज़ें हमें अच्छी लगती हैं",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘न रहेगा बाँस न बजेगी बाँसुरी’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "C",
+      "explanation": "इस कहावत का भाव है — झगड़े की जड़ को ही खत्म कर देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "जान-बूझकर अपने लिए मुसीबत बुलाना"
+        },
+        {
+          "key": "B",
+          "text": "दूर की चीज़ें हमें अच्छी लगती हैं"
+        },
+        {
+          "key": "C",
+          "text": "झगड़े की जड़ को ही खत्म कर देना"
+        },
+        {
+          "key": "D",
+          "text": "बिना मेहनत के अच्छा फल नहीं मिलता"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘न रहेगा बाँस न बजेगी बाँसुरी’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "झगड़े की जड़ को ही खत्म कर देना",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘बिन सेवा मेवा नहीं’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "D",
+      "explanation": "इस कहावत का भाव है — बिना मेहनत के अच्छा फल नहीं मिलता।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दूर की चीज़ें हमें अच्छी लगती हैं"
+        },
+        {
+          "key": "B",
+          "text": "जान-बूझकर अपने लिए मुसीबत बुलाना"
+        },
+        {
+          "key": "C",
+          "text": "झगड़े की जड़ को ही खत्म कर देना"
+        },
+        {
+          "key": "D",
+          "text": "बिना मेहनत के अच्छा फल नहीं मिलता"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘बिन सेवा मेवा नहीं’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "बिना मेहनत के अच्छा फल नहीं मिलता",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950033",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मान न मान मैं तेरा मेहमान’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "A",
+      "explanation": "इस कहावत का भाव है — बिना बुलाए ज़बरदस्ती किसी के पीछे पड़ जाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बिना बुलाए ज़बरदस्ती किसी के पीछे पड़ जाना"
+        },
+        {
+          "key": "B",
+          "text": "बुद्धि का बल शरीर के बल से श्रेष्ठ होता है"
+        },
+        {
+          "key": "C",
+          "text": "संकट में थोड़ी-सी मदद भी बहुत काम की लगती है"
+        },
+        {
+          "key": "D",
+          "text": "दोषी व्यक्ति का उलटे निर्दोष को दोष देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950034",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘मान न मान मैं तेरा मेहमान’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "बिना बुलाए ज़बरदस्ती किसी के पीछे पड़ जाना",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950035",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘मुँह में राम बगल में छुरी’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "B",
+      "explanation": "इस कहावत का भाव है — ऊपर से मीठा बोलना और मन में बुराई रखना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "एक परेशानी से निकलकर दूसरी में फँस जाना"
+        },
+        {
+          "key": "B",
+          "text": "ऊपर से मीठा बोलना और मन में बुराई रखना"
+        },
+        {
+          "key": "C",
+          "text": "कोई बड़ा काम अकेला व्यक्ति नहीं कर पाता"
+        },
+        {
+          "key": "D",
+          "text": "दोषी के साथ निर्दोष भी दंड पा जाता है"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950036",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘मुँह में राम बगल में छुरी’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "ऊपर से मीठा बोलना और मन में बुराई रखना",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch29-mcq-950037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘होनहार बिरवान के होत चीकने पात’ लोकोक्ति का भाव क्या है?",
+      "correct_answer": "C",
+      "explanation": "इस कहावत का भाव है — प्रतिभाशाली बच्चों के गुण बचपन में ही दिखने लगते हैं।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत बड़ी-बड़ी बातें करने वाले असल में कुछ नहीं करते"
+        },
+        {
+          "key": "B",
+          "text": "एक बुरे व्यक्ति के कारण पूरा समूह बदनाम हो जाता है"
+        },
+        {
+          "key": "C",
+          "text": "प्रतिभाशाली बच्चों के गुण बचपन में ही दिखने लगते हैं"
+        },
+        {
+          "key": "D",
+          "text": "जिस चीज़ की ज़रूरत हो, वही मिल जाए तो बड़ी खुशी होती है"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch29-short-950038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 29,
+      "chapter_title": "शब्द-भंडार: लोकोक्तियाँ और कहावतें",
+      "sub_topic": "लोकोक्तियाँ",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "‘होनहार बिरवान के होत चीकने पात’ — इस लोकोक्ति का भाव अपने शब्दों में लिखिए।",
+      "correct_answer": "प्रतिभाशाली बच्चों के गुण बचपन में ही दिखने लगते हैं",
+      "explanation": "भाव सही हो तो उत्तर अपने शब्दों में भी माना जाएगा।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
     }
   ]
 }

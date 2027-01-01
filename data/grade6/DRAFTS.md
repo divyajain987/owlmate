@@ -90,6 +90,12 @@ The papers ask mostly short answers, fill-in-the-blank, grammar rewrites and wri
 
 In 52 multiple-choice questions across all six subjects the correct option was clearly the longest (30% or more longer than every wrong option, and at least 20 characters long). The wrong options were lengthened (the correct option and its letter did not change). The pattern now shows in about 10% of multiple-choice questions if one-word options are counted, and in 3.3% if they are not (it was 12% and 5%). About 100 questions in Hindi, English and Social Science are still 1.3 to 1.5 times longer than the next option; that is within natural variation.
 
+## Hindi grammar: words and idioms from a grammar workbook (1 January 2027)
+
+The owner read a Class 6 Hindi grammar workbook they bought for their own use and asked for its word lists to be covered in the bank. Only the facts were used (which word is the opposite of which, what an idiom means, which words sound alike). Every question, option, explanation and example sentence was written fresh and none of the book's wording or example sentences were copied. The book itself and the page notes stay outside the repository.
+
+270 questions were added as `pending_review` and then approved by the owner after a spot check (so they are `curated` and live) for the words the bank did not yet test: 35 opposites (chapter 19), 14 synonym sets (20), 21 idioms (24), 15 one-word substitutes (25), 16 pairs of look-alike words (27), 7 words with several meanings (28) and 19 proverbs (29). Each word has one multiple-choice question for practice and one written question (the written kinds are what the Hindi exam layouts use). Wrong options come from the same list and are picked to be about as long as the right one; the right answer is spread evenly over A to D, and words with a second fair opposite are kept out of the wrong options. Batch tag: `hindi-grammar-book-2027-01-01`.
+
 ## Hindi grammar topics and unseen passages (31 December 2026)
 
 The Hindi bank was reorganised so every grammar topic is its own chapter (14 to 21 and 24 to 31), with the unseen passages in chapters 32 (prose) and 33 (poems). Questions moved out of chapter 22 keep their ids. 231 new questions were written (approved by the owner on 30 December 2026, `source: curated`): anekarthi shabd (28), lokoktiyan (29), upsarg and pratyay (30), viram-chihn and vakya-shuddhi (31), 12 prose passages of about 163 to 201 words and 3 poems with 7 questions each (32, 33). Each passage question carries the whole passage in its text.
