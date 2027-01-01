@@ -140,6 +140,7 @@ export interface KbGroup {
 
 export interface AdminSummary {
   reports: { open: number };
+  feedback: { new: number };
   review: { drafts: number; pending: number; approved: number; rejected: number; approved_in_bulk: number };
   library: { total: number; needs_ocr: number; by_kind: Record<string, number>; access_requests: number };
 }
@@ -627,3 +628,14 @@ export interface PaperLayout {
   id: string; subject: string; kind: "cyclic" | "term"; name: string; total_marks: number; marks: number; duration: string;
   exam_name: string; mix: { easy: number; medium: number; hard: number }; instructions: string[]; sections: PaperLayoutSection[];
 }
+
+/** Feedback about the app itself, from a parent or a child. */
+export interface FeedbackItem {
+  id: number; kind: "problem" | "idea" | "question" | "praise" | "content"; kind_name: string; text: string;
+  status: "new" | "seen" | "done"; reply: string | null; created_at: string;
+}
+export interface AdminFeedbackItem extends FeedbackItem {
+  page: string | null; device: string | null; author_role: "parent" | "child"; parent_name: string | null; parent_email: string | null;
+  child: { name: string; grade: number; school: string | null; board: string } | null;
+}
+

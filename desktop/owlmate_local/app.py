@@ -2345,9 +2345,11 @@ def create_app(
             in_bulk = len({q["id"] for q in drafts} & bulk_ids(conn))
         with db.session(settings.db_path) as conn:
             open_reports = conn.execute("SELECT COUNT(*) FROM question_feedback WHERE status = 'open'").fetchone()[0]
+            new_feedback = conn.execute("SELECT COUNT(*) FROM app_feedback WHERE status = 'new'").fetchone()[0]
             access_requests = conn.execute("SELECT COUNT(*) FROM library_access WHERE status = 'requested'").fetchone()[0]
         return {
             "reports": {"open": open_reports},
+            "feedback": {"new": new_feedback},
             "review": {"drafts": len(drafts), **counts, "approved_in_bulk": in_bulk},
             "library": {
                 "total": sum(r["n"] for r in sources),
@@ -3067,6 +3069,8 @@ def create_app(
         return {"parent_id": parent_id, "status": new_status}
 
     # ---- rewards ---------------------------------------------------------------------------------
+    from . import feedback_routes
+    feedback_routes.register(app, settings=settings, current_principal=current_principal, current_admin=current_admin)
     from . import rewards_routes
 
     rewards_routes.register(app, settings=settings, current_child=current_child, current_parent=current_parent,

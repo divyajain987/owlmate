@@ -20,12 +20,14 @@ const STUDENT_NAV: NavItem[] = [
   { href: "/written/", label: "Written answers", soon: true },
   { href: "/study-plan/", label: "Study plan" },
   { href: "/oral/", label: "Ask Maa", soon: true },
+  { href: "/feedback/", label: "Feedback" },
 ];
 
 const ADMIN_NAV: NavItem[] = [
   { href: "/admin/", label: "Overview" },
   { href: "/admin/review/", label: "Review questions" },
   { href: "/admin/reports/", label: "Student reports" },
+  { href: "/admin/feedback/", label: "Feedback" },
   { href: "/admin/library/", label: "Content library" },
   { href: "/admin/knowledge/", label: "Knowledge base" },
   { href: "/admin/sharing/", label: "Library access" },
@@ -37,6 +39,7 @@ const PARENT_NAV: NavItem[] = [
   { href: "/parent/study-plans/", label: "Study plan" },
   { href: "/parent/content-library/", label: "Content library" },
   { href: "/parent/answer-sheets/", label: "Answer sheets", soon: true },
+  { href: "/parent/feedback/", label: "Feedback" },
   { href: "/parent/account/", label: "Account" },
 ];
 
@@ -124,8 +127,9 @@ export function AppShell({ role, children }: { role: "parent" | "child" | "admin
           {children}
         </Suspense>
       </main>
-      <footer className="mx-auto max-w-5xl px-4 pb-8 text-xs text-slate-400">
-        OwlMate runs on this Mac. Nothing is sent anywhere except sign-in emails.
+      <footer className="mx-auto max-w-5xl px-4 pb-8 text-xs text-slate-500">
+        <Link href="/privacy/" className="underline hover:text-slate-800">Privacy and terms</Link>
+        {role !== "admin" && <> · <Link href={role === "parent" ? "/parent/feedback/" : "/feedback/"} className="underline hover:text-slate-800">Send feedback</Link></>}
       </footer>
     </div>
   );
@@ -142,6 +146,7 @@ export function AuthShell({ children }: { children: ReactNode }) {
           {children}
         </Suspense>
       </div>
+      <p className="mt-8 text-xs text-slate-500"><Link href="/privacy/" className="underline hover:text-slate-800">Privacy and terms</Link></p>
     </div>
   );
 }
