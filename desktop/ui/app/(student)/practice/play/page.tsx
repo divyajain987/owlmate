@@ -80,7 +80,13 @@ export default function PlayPage() {
     setBusy(true);
     setError("");
     try {
-      setReveal(await api.post<WrittenReveal>(`/rounds/${roundId}/written`, { question_id: q.id, text }));
+      const r = await api.post<WrittenReveal>(`/rounds/${roundId}/written`, { question_id: q.id, text });
+      setReveal(r);
+      if (r.auto) {  // the app marked it by the answer key
+        setAwarded(r.awarded ?? 0);
+        setEarned(r.rewards ?? null);
+        setResult({ is_correct: !!r.is_correct, correct_answer: r.model_answer, explanation: r.explanation });
+      }
     } catch (e) {
       setError(e instanceof Error ? e.message : "Couldn't save that answer.");
     } finally {
@@ -194,9 +200,9 @@ export default function PlayPage() {
                     </ul>
                   </>
                 )}
-                {!result && (
+                {!result && reveal.auto === false && (
                   <div className="mt-4">
-                    <p className="font-semibold text-slate-900">How many marks would you give yourself?</p>
+                    <p className="font-semibold text-slate-900">This one can&apos;t be marked automatically. How many marks would you give yourself?</p>
                     <div role="group" aria-label="Your marks" className="mt-2 flex flex-wrap gap-2">
                       {markChoices.map((m) => (
                         <button
@@ -252,9 +258,16 @@ export default function PlayPage() {
             <Alert tone={result.is_correct ? "success" : "error"}>
               <p className="font-semibold">
                 {isWritten
-                  ? `You gave yourself ${awarded ?? 0} of ${q.marks}. ${result.is_correct ? "Well done!" : "Read the model answer once more, then try again later."}`
+                  ? `${reveal?.auto === false ? "You gave yourself" : "You got"} ${awarded ?? 0} of ${q.marks}. ${result.is_correct ? "Well done!" : "Read the model answer once more, then try again later."}`
                   : result.is_correct ? "Correct!" : `Not quite. The answer is ${optionText(q.options, result.correct_answer)}`}
               </p>
+              {isWritten && reveal?.auto && (
+                <p className="mt-1 text-xs">
+                  Marked by comparing with the answer key{reveal.confidence === "rough" ? ", which is rough for a long answer" : ""}.
+                  {reveal.missed && reveal.missed.length > 0 && (awarded ?? 0) < q.marks ? ` Key words you missed: ${reveal.missed.join(", ")}.` : ""}
+                  {" "}Think these marks are wrong? Press <span className="font-semibold">Incorrect</span> below and tell us why.
+                </p>
+              )}
               {!isWritten || result.explanation.length > 0 ? <p className="mt-1">{result.explanation}</p> : null}
             </Alert>
             <EarnedChip r={earned} />
@@ -272,7 +285,7 @@ export default function PlayPage() {
       </Card>
 
       <p className="mt-3 text-xs text-slate-500">
-        {isWritten ? "Tip: write your answer, check it, then mark yourself." : `Tip: press ${q.options.map((o) => o.key).join(", ")} to answer, and Enter for the next question.`}
+        {isWritten ? "Tip: write your answer and press Check: the app marks it against the answer key." : `Tip: press ${q.options.map((o) => o.key).join(", ")} to answer, and Enter for the next question.`}
       </p>
     </div>
   );

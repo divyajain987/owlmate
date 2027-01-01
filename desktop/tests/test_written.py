@@ -101,38 +101,58 @@ def test_only_questions_of_the_students_own_board_are_offered(app, parent, clien
     assert start(isha, qtype="short").status_code == 409
 
 
-def test_a_written_answer_is_kept_then_marked_by_the_student(client):
+def test_a_written_answer_is_marked_by_the_app_against_the_answer_key(client):
     r = start(client, qtype="short").json()
     q = next(x for x in r["questions"] if x["type"] == "short")
     assert q["options"] == [] and "correct_answer" not in q
     url = f"/api/rounds/{r['round_id']}"
     assert client.post(f"{url}/answers", json={"question_id": q["id"], "chosen": "A"}).status_code == 422
+
+    got = client.post(f"{url}/written", json={"question_id": q["id"], "text": "The model answer for short 1."}).json()
+    assert got["auto"] is True and got["awarded"] == 2 and got["is_correct"] is True and got["marks"] == 2
+    assert got["model_answer"].startswith("The model answer") and got["confidence"] == "high"
+    assert [p["point"] for p in got["marking_rubric"]] == ["Names the river", "Says where it flows"]
+    # marked once: asking again, or marking by hand, is refused
+    assert client.post(f"{url}/written", json={"question_id": q["id"], "text": "again"}).status_code == 409
+    assert client.post(f"{url}/written/mark", json={"question_id": q["id"], "awarded": 1}).status_code == 409
+
+
+def test_a_wrong_or_empty_answer_gets_no_marks_and_a_partly_right_one_some(client):
+    r = start(client, qtype="short").json()
+    url = f"/api/rounds/{r['round_id']}"
+    short = next(x for x in r["questions"] if x["type"] == "short")
+    fill = next(x for x in r["questions"] if x["type"] == "fill_blank")
+    half = client.post(f"{url}/written", json={"question_id": short["id"], "text": "the model answer"}).json()
+    assert half["auto"] and half["awarded"] == 1 and half["is_correct"] is True  # half the key words: half the marks
+    none = client.post(f"{url}/written", json={"question_id": fill["id"], "text": ""}).json()
+    assert none["awarded"] == 0 and none["is_correct"] is False  # "I don't know" is allowed
+
+
+def test_a_question_the_app_cannot_mark_is_marked_by_the_student(client, monkeypatch):
+    monkeypatch.setattr("owlmate_local.app.grade_written", lambda q, t: None)
+    r = start(client, qtype="short").json()
+    q = next(x for x in r["questions"] if x["type"] == "short")
+    url = f"/api/rounds/{r['round_id']}"
     assert client.post(f"{url}/written/mark", json={"question_id": q["id"], "awarded": 1}).status_code == 409  # write first
-
-    reveal = client.post(f"{url}/written", json={"question_id": q["id"], "text": "The Ganga flows to the Bay of Bengal."}).json()
-    assert reveal["model_answer"].startswith("The model answer") and reveal["marks"] == 2
-    assert [p["point"] for p in reveal["marking_rubric"]] == ["Names the river", "Says where it flows"]
+    reveal = client.post(f"{url}/written", json={"question_id": q["id"], "text": "My own words."}).json()
+    assert reveal["auto"] is False and reveal["marks"] == 2
     assert client.post(f"{url}/written", json={"question_id": q["id"], "text": "again"}).status_code == 200  # shown again, not overwritten
-
     assert client.post(f"{url}/written/mark", json={"question_id": q["id"], "awarded": 3}).status_code == 422  # over the marks
     done = client.post(f"{url}/written/mark", json={"question_id": q["id"], "awarded": 1.3}).json()
     assert done["awarded"] == 1.5 and done["is_correct"] is True  # halves; half the marks or more counts as right
-    assert client.post(f"{url}/written/mark", json={"question_id": q["id"], "awarded": 2}).status_code == 409
 
 
 def test_results_and_progress_include_written_answers(client):
     r = start(client, qtype="short").json()
     url = f"/api/rounds/{r['round_id']}"
     qs = {q["type"]: q for q in r["questions"]}
-    client.post(f"{url}/written", json={"question_id": qs["short"]["id"], "text": "My short answer"})
-    marked = client.post(f"{url}/written/mark", json={"question_id": qs["short"]["id"], "awarded": 2}).json()
+    marked = client.post(f"{url}/written", json={"question_id": qs["short"]["id"], "text": "The model answer for short 1."}).json()
     assert marked["rewards"]["points"] == 0  # no stars for one answer: stars come from test scores
     client.post(f"{url}/written", json={"question_id": qs["fill_blank"]["id"], "text": ""})  # "I don't know" is allowed
-    client.post(f"{url}/written/mark", json={"question_id": qs["fill_blank"]["id"], "awarded": 0})
     res = client.post(f"{url}/finish").json()
     assert (res["total"], res["correct"], res["percent"]) == (2, 1, 50)
     short = next(i for i in res["items"] if i["type"] == "short")
-    assert short["written"] == {"text": "My short answer", "awarded": 2, "marks": 2}
+    assert short["written"] == {"text": "The model answer for short 1.", "awarded": 2, "marks": 2}
     assert short["correct_answer"].startswith("The model answer") and len(short["marking_rubric"]) == 2
     assert client.get("/api/progress").json()["answers"] == 2
     retry = client.post("/api/rounds", json={"kind": "retry_wrong", "from_round_id": r["round_id"]}).json()
@@ -150,11 +170,10 @@ def test_a_parent_sees_the_written_answer(parent, client):
     url = f"/api/rounds/{r['round_id']}"
     qid = r["questions"][0]["id"]
     client.post(f"{url}/written", json={"question_id": qid, "text": "A long answer."})
-    client.post(f"{url}/written/mark", json={"question_id": qid, "awarded": 4})
     client.post(f"{url}/finish")
     child_id = parent.get("/api/parent/children").json()[0]["id"]
     seen = parent.get(f"/api/parent/children/{child_id}/rounds/{r['round_id']}").json()
-    assert seen["items"][0]["written"]["text"] == "A long answer." and seen["items"][0]["written"]["awarded"] == 4
+    assert seen["items"][0]["written"]["text"] == "A long answer." and seen["items"][0]["written"]["awarded"] is not None
 
 
 # ---- papers read automatically into the shared bank --------------------------------------------------

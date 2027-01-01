@@ -322,7 +322,12 @@ export interface AnswerResult {
 export interface MarkingPoint { point: string; marks: number }
 
 /** What a student sees after writing an answer: the model answer and the marking points. */
-export interface WrittenReveal { model_answer: string; marking_rubric: MarkingPoint[]; explanation: string; marks: number }
+export interface WrittenReveal {
+  model_answer: string; marking_rubric: MarkingPoint[]; explanation: string; marks: number;
+  /** True when the app marked the answer against the answer key (the default); false when the student has to mark it. */
+  auto?: boolean; is_correct?: boolean; awarded?: number; rewards?: RewardEarned; confidence?: "high" | "rough";
+  matched?: string[]; missed?: string[];
+}
 export interface WrittenMarked extends WrittenReveal { is_correct: boolean; awarded: number; rewards?: RewardEarned }
 
 export interface ResultItem extends Question {
