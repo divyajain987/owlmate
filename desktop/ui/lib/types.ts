@@ -520,6 +520,7 @@ export interface AlertItem {
   event_title: string;
   event_start: string;
   child_name: string;
+  chapter_keys?: string[];
 }
 
 export interface NotifySettings {
@@ -558,6 +559,8 @@ export interface RewardSummary {
   recent: { kind: string; label: string; points: number; day: string; detail: string | null }[];
   how: { tiers: { percent: number; stars: number }[]; min_questions: number; cap: number; streaks: { days: number; bonus: number }[]; badge: number; report: number };
   treats: RewardTreat[]; claims: RewardClaim[];
+  /** Short goals that are close: the next star, streak bonus, badge or treat. */
+  quick_wins?: { emoji: string; text: string }[];
 }
 /** What one answer or a finished round just earned. */
 export interface RewardEarned {

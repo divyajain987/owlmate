@@ -3,6 +3,7 @@
 import { Flame, Star } from "lucide-react";
 import type { RewardClaim, RewardEarned, RewardSummary } from "@/lib/types";
 import { Badge, Button, Card, ProgressBar, SectionTitle } from "@/components/ui";
+import { useCelebrate } from "@/components/celebration";
 
 const STATUS: Record<RewardClaim["status"], { label: string; tone: "amber" | "emerald" | "slate" | "rose" }> = {
   requested: { label: "Waiting for your parent", tone: "amber" },
@@ -45,8 +46,34 @@ export function RewardsView({
   data, who, onAsk, onCancel, busy,
 }: { data: RewardSummary; who: string; onAsk?: (id: number) => void; onCancel?: (id: number) => void; busy?: boolean }) {
   const lv = data.level;
+  const { celebrate } = useCelebrate();
+  const h = data.how;
   return (
     <>
+      {/* how to earn stars, first thing on the page, with the goals that are close */}
+      <div className="mb-4 grid gap-4 lg:grid-cols-2">
+        <Card className="border-amber-200 bg-amber-50/60">
+          <p className="text-base font-semibold text-slate-900">⭐ How to earn stars</p>
+          <ul className="mt-2 space-y-1.5 text-sm text-slate-800">
+            <li><span aria-hidden>📝</span> Finish a round of {h.min_questions}+ questions: {h.tiers.map((t) => `${t.percent}% right = ${t.stars} ⭐`).join(", ")}</li>
+            <li><span aria-hidden>🔥</span> Practise days in a row: {h.streaks.map((s) => `${s.days} days +${s.bonus}`).join(", ")}</li>
+            <li><span aria-hidden>🏅</span> Every new badge: +{h.badge}</li>
+            <li><span aria-hidden>🚩</span> Help fix a wrong question: +{h.report}</li>
+          </ul>
+        </Card>
+        <Card className="border-indigo-200 bg-indigo-50/50">
+          <p className="text-base font-semibold text-slate-900">🎯 Quick wins</p>
+          {data.quick_wins && data.quick_wins.length > 0 ? (
+            <ul className="mt-2 space-y-1.5 text-sm text-slate-800">
+              {data.quick_wins.map((w, i) => <li key={i}><span aria-hidden className="mr-1.5">{w.emoji}</span>{w.text}</li>)}
+            </ul>
+          ) : <p className="mt-2 text-sm text-slate-700">You are doing great. Keep practising!</p>}
+          {onAsk && (
+            <Button variant="secondary" className="mt-3" onClick={() => celebrate({ stars: 1, badges: [{ emoji: "🏅", name: "Super learner" }] })}>Show me the magic ✨</Button>
+          )}
+        </Card>
+      </div>
+
       <div className="grid gap-4 lg:grid-cols-3">
         <Card className="lg:col-span-2">
           <div className="flex items-center gap-4">

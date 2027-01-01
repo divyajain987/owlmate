@@ -10,33 +10,34 @@ import { takeFlash } from "@/lib/flash";
 import { gradeLabel } from "@/lib/format";
 import { Alert, Loading } from "./ui";
 import { AlertsBell } from "./alerts";
+import { CelebrationProvider, SoundToggle } from "./celebration";
 
-interface NavItem { href: string; label: string; soon?: boolean }
+interface NavItem { href: string; label: string; soon?: boolean; icon?: string }
 
 // Four tabs for a child, each a thing they can do today. (Feedback and the privacy page are links at the foot; the
 // "Written answers" and "Ask Maa" screens are hidden until they exist.)
 const STUDENT_NAV: NavItem[] = [
-  { href: "/practice/", label: "Practice" },
-  { href: "/study-plan/", label: "My tests" },
-  { href: "/progress/", label: "Progress" },
-  { href: "/rewards/", label: "Stars" },
+  { href: "/practice/", label: "Practice", icon: "✏️" },
+  { href: "/study-plan/", label: "My tests", icon: "📝" },
+  { href: "/progress/", label: "Progress", icon: "📈" },
+  { href: "/rewards/", label: "Stars", icon: "⭐" },
 ];
 
 const ADMIN_NAV: NavItem[] = [
   { href: "/admin/", label: "Overview" },
-  { href: "/admin/review/", label: "Review questions" },
-  { href: "/admin/reports/", label: "Student reports" },
+  { href: "/admin/review/", label: "Review" },
+  { href: "/admin/reports/", label: "Reports" },
   { href: "/admin/feedback/", label: "Feedback" },
-  { href: "/admin/library/", label: "Content library" },
-  { href: "/admin/knowledge/", label: "Knowledge base" },
-  { href: "/admin/sharing/", label: "Library access" },
+  { href: "/admin/library/", label: "Library" },
+  { href: "/admin/knowledge/", label: "Knowledge" },
+  { href: "/admin/sharing/", label: "Access" },
 ];
 
 // Four tabs for a parent. Rewards and treats are one press away on My family; feedback is a link at the foot.
 const PARENT_NAV: NavItem[] = [
   { href: "/parent/", label: "My family" },
-  { href: "/parent/study-plans/", label: "Tests and calendar" },
-  { href: "/parent/content-library/", label: "Content library" },
+  { href: "/parent/study-plans/", label: "Tests" },
+  { href: "/parent/content-library/", label: "Library" },
   { href: "/parent/account/", label: "Account" },
 ];
 
@@ -77,16 +78,17 @@ export function AppShell({ role, children }: { role: "parent" | "child" | "admin
         ? { badge: "Parent", name: me.profile.first_name }
         : { badge: gradeLabel(me.profile), name: me.profile.first_name };
 
-  return (
+  const page = (
     <div className="min-h-screen">
       <header className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3 [@media(max-height:500px)]:py-1.5">
           <Link href={role === "parent" ? "/parent/" : role === "admin" ? "/admin/" : "/practice/"} aria-label="OwlMate home"><Brand /></Link>
           <div className="flex items-center gap-3 text-sm">
             <span className="hidden items-center gap-2 sm:flex">
               <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-700">{who.badge}</span>
               <span className="font-medium text-slate-800">{who.name}</span>
             </span>
+            {role === "child" && <SoundToggle />}
             <AlertsBell role={role} />
             <button
               onClick={logout}
@@ -104,12 +106,13 @@ export function AppShell({ role, children }: { role: "parent" | "child" | "admin
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
                   className={clsx(
-                    "flex items-center gap-1.5 whitespace-nowrap border-b-2 px-3 py-2.5 text-sm font-medium",
+                    "flex items-center gap-1 whitespace-nowrap border-b-2 px-2 py-2.5 text-sm font-medium sm:gap-1.5 sm:px-3 [@media(max-height:500px)]:py-1.5",
                     isActive(item.href)
                       ? "border-indigo-600 text-indigo-700"
                       : "border-transparent text-slate-600 hover:text-slate-900",
                   )}
                 >
+                  {item.icon && <span aria-hidden className="text-base leading-none">{item.icon}</span>}
                   {item.label}
                   {item.soon && <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-slate-500">Soon</span>}
                 </Link>
@@ -118,7 +121,7 @@ export function AppShell({ role, children }: { role: "parent" | "child" | "admin
           </ul>
         </nav>
       </header>
-      <main className="mx-auto max-w-5xl px-4 py-8">
+      <main className="mx-auto max-w-5xl px-4 py-8 [@media(max-height:500px)]:py-3">
         <Suspense fallback={<Loading />}>
           <FlashBanner />
           {children}
@@ -130,6 +133,7 @@ export function AppShell({ role, children }: { role: "parent" | "child" | "admin
       </footer>
     </div>
   );
+  return role === "child" ? <CelebrationProvider>{page}</CelebrationProvider> : page;
 }
 
 /** The centred layout for log in, register and the code screens. */

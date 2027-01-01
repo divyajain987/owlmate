@@ -24,7 +24,7 @@ export default function StudyPlanPage() {
   return (
     <>
       <PageHeader title="My tests and exams" description="Practice tests to complete, and your exams and holidays for the year. Your parent keeps this up to date." />
-      <MyTests />
+      <div className="mb-6"><MyTests /></div>
       {events.length === 0 && (
         <Alert tone="info" className="mb-4">Nothing is in your calendar yet. Ask a parent to add your exam dates in their Study plan page.</Alert>
       )}

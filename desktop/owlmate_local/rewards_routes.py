@@ -60,6 +60,7 @@ def register(
         s["treats"] = [treat_view(r, s["available"], pending) for r in treats_for(conn, student)]
         s["claims"] = [claim_view(r) for r in conn.execute(
             "SELECT * FROM reward_claims WHERE student_id = ? ORDER BY id DESC LIMIT 15", (student["id"],))]
+        s["quick_wins"] = rewards.quick_wins(conn, student, today(), s, s["treats"])
         return s
 
     # ---- the student ------------------------------------------------------------------------------
