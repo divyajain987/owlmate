@@ -250,14 +250,12 @@ def compose(
         return (f"{child} hasn't practised for {name} in {QUIET_DAYS} days",
                 f"{name}{subject} is {when(days_left)} ({dates}).{topics} {prep_line(prep)} "
                 f"There has been no practice on these topics for {QUIET_DAYS} days or more.")
+    # a child gets one short, friendly line; the parent's version above keeps the numbers
     if kind == "exam_soon":
-        return (f"{name} is {when(days_left)}", f"{name}{subject} starts {dates}.{topics} {prep_line(prep)}")
+        return (f"{name} is {when(days_left)}", "A quick round of 10 questions will help you get ready.")
     if kind == "low_preparation":
-        return (f"Time to practise for {name}",
-                f"{name}{subject} is {when(days_left)}.{topics} {prep_line(prep)} Pick the topics in Practice and do a round.")
-    return (f"Practise for {name} today",
-            f"You haven't practised these topics for {QUIET_DAYS} days and {name}{subject} is {when(days_left)}.{topics} "
-            "Even ten questions help.")
+        return (f"Getting ready for {name}", f"It is {when(days_left)}. Try a quick round of 10 questions today.")
+    return (f"Time to practise for {name}", "It has been a few days. Ten questions is a good start.")
 
 
 # ---- making alerts -------------------------------------------------------------------------------------
@@ -347,7 +345,7 @@ def visible_alerts(
     if not include_read:
         where += " AND a.read_at IS NULL"
     rows = conn.execute(
-        f"SELECT a.*, s.first_name AS child_name, e.title AS event_title, e.start_date AS event_start"
+        f"SELECT a.*, s.first_name AS child_name, e.title AS event_title, e.start_date AS event_start, e.chapter_keys AS event_chapters"
         f" FROM alerts a JOIN calendar_events e ON e.id = a.event_id JOIN students s ON s.id = a.student_id"
         f" WHERE {where} ORDER BY a.id DESC LIMIT 50", args,
     ).fetchall()
@@ -359,7 +357,20 @@ def visible_alerts(
             "id": r["id"], "kind": r["kind"], "title": r["title"], "body": r["body"], "read": r["read_at"] is not None,
             "created_at": r["created_at"], "event_id": r["event_id"], "event_title": r["event_title"],
             "event_start": r["event_start"], "child_name": r["child_name"],
+            "chapter_keys": json.loads(r["event_chapters"]) if r["event_chapters"] else [],
         })
+    if recipient == "child":
+        # one line per exam: the most pressing reminder for it (not practised, then behind, then coming up), still unread if any was
+        urgency = {"no_practice": 3, "low_preparation": 2, "exam_soon": 1}
+        best: dict[int, dict[str, Any]] = {}
+        unread: set[int] = set()
+        for a in out:
+            if not a["read"]:
+                unread.add(a["event_id"])
+            cur = best.get(a["event_id"])
+            if cur is None or (urgency.get(a["kind"], 0), a["id"]) > (urgency.get(cur["kind"], 0), cur["id"]):
+                best[a["event_id"]] = a
+        out = sorted((dict(a, read=a["event_id"] not in unread) for a in best.values()), key=lambda a: -a["id"])
     return out
 
 

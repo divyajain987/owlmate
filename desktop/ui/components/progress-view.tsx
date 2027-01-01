@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import clsx from "clsx";
 import type { Progress, SubjectSummary } from "@/lib/types";
-import { pct } from "@/lib/format";
+import { nextGoal, pct, subjectLook } from "@/lib/format";
 import { ActivityStrip, ChapterBars, ScoreTrend, TopicHeatmap } from "./charts";
 import { Alert, Card, EmptyState, Loading, ProgressBar, ResetSelections, SectionTitle, Stat } from "./ui";
 
@@ -106,13 +106,16 @@ function View({
                 onClick={() => onOpen(s.subject)}
                 className="rounded-xl border border-slate-200 bg-white p-4 text-left shadow-sm hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500"
               >
-                <p className="font-semibold text-slate-900">{s.subject_name}</p>
-                <p className="mt-0.5 text-xs text-slate-500">{s.answers} answer{s.answers === 1 ? "" : "s"} · {s.topics} topic{s.topics === 1 ? "" : "s"}</p>
+                <div className="flex items-center gap-3">
+                  <span aria-hidden className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-xl font-bold ${subjectLook(s.subject).tile}`}>{subjectLook(s.subject).icon}</span>
+                  <div>
+                    <p className="font-semibold text-slate-900">{s.subject_name}</p>
+                    <p className="text-xs text-slate-500">✅ {s.mastered} right so far</p>
+                  </div>
+                </div>
                 <div className="mt-3">
-                  <ProgressBar value={s.practice_count ? (100 * s.mastered) / s.practice_count : 0} label={`${s.subject_name}: ${s.mastered} of ${s.practice_count} questions mastered`} />
-                  <p className="mt-1 text-xs text-slate-600">
-                    {s.mastered} of {s.practice_count} mastered · {s.seen} tried
-                  </p>
+                  <ProgressBar value={nextGoal(s.mastered).done * 10} label={`${s.subject_name}: ${nextGoal(s.mastered).text}`} />
+                  <p className="mt-1 text-xs text-slate-600">🎯 {nextGoal(s.mastered).text}</p>
                 </div>
               </button>
             ))}

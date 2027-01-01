@@ -19,3 +19,35 @@ body {
   outline: 2px solid var(--color-indigo-500);
   outline-offset: 2px;
 }
+
+/* Touch screens (phones, iPads). iPhone Safari zooms the page when a text box smaller than 16px gets the cursor, so text boxes are
+   16px there; buttons and boxes are at least 40px tall, ticks are bigger, and a double tap does not zoom. */
+@media (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select, textarea {
+    font-size: 16px;
+  }
+  button, select, input:not([type="checkbox"]):not([type="radio"]):not([type="file"]) {
+    min-height: 40px;
+  }
+  input[type="checkbox"], input[type="radio"] {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+  button, a, label, summary {
+    touch-action: manipulation;
+  }
+}
+
+/* The celebration: a badge runs across the screen leaving sparkles, and a caption pops up (see components/celebration.tsx).
+   People who ask their device for less motion get only the caption. */
+@keyframes owl-run { 0% { transform: translateX(-22vw); } 100% { transform: translateX(118vw); } }
+@keyframes owl-hop { 0%, 100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-26px) rotate(8deg); } }
+@keyframes owl-trail { 0% { transform: translateY(0) scale(0.4); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(var(--rise)) scale(1.1); opacity: 0; } }
+@keyframes owl-spark { 0% { transform: translate(0, 0) scale(0.3); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)) scale(1.2) rotate(var(--rot)); opacity: 0; } }
+@keyframes owl-pop { 0% { transform: scale(0.6); opacity: 0; } 12% { transform: scale(1.08); opacity: 1; } 22% { transform: scale(1); } 80% { opacity: 1; } 100% { opacity: 0; } }
+.owl-run { animation: owl-run 2.7s cubic-bezier(0.35, 0.1, 0.65, 0.9) forwards; }
+.owl-hop { animation: owl-hop 0.42s ease-in-out infinite; }
+.owl-trail { opacity: 0; animation: owl-trail 1.1s ease-out forwards; }
+.owl-spark { opacity: 0; animation: owl-spark 1.3s ease-out forwards; }
+.owl-pop { opacity: 0; animation: owl-pop 3.6s ease-out forwards; }
+@media (prefers-reduced-motion: reduce) { .owl-motion { display: none; } .owl-pop { animation-duration: 3.6s; } }

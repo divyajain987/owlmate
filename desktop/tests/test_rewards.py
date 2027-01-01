@@ -304,3 +304,10 @@ def test_a_parent_who_turned_email_reminders_off_gets_only_the_bell(parent, clie
     mailer.sent.clear()
     client.post(f"/api/rewards/treats/{t['id']}/ask")
     assert len(parent.get("/api/notices").json()) == 1 and mailer.sent == []
+
+
+def test_quick_wins_say_how_far_the_next_star_streak_badge_and_treat_are(client, parent):
+    wins = client.get("/api/rewards").json()["quick_wins"]
+    texts = " ".join(w["text"] for w in wins)
+    assert "first star" in texts and "3 days in a row" in texts and "First round" in texts   # a new child: everything is ahead
+    assert len(wins) <= 4 and all(w["emoji"] for w in wins)

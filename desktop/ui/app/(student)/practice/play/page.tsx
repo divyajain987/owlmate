@@ -9,6 +9,7 @@ import { optionText } from "@/lib/format";
 import { Alert, Badge, Button, Card, Loading, ProgressBar } from "@/components/ui";
 import { QuestionMarks } from "@/components/question-marks";
 import { EarnedChip, earnedMessage } from "@/components/rewards-view";
+import { useCelebrate } from "@/components/celebration";
 import { setFlash } from "@/lib/flash";
 import type { RewardEarned } from "@/lib/types";
 
@@ -30,16 +31,23 @@ export default function PlayPage() {
   const [marks, setMarks] = useState<Record<string, Mark[]>>({});
   const nextRef = useRef<HTMLButtonElement>(null);
 
+  const { celebrate } = useCelebrate();
   const finish = useCallback(async () => {
     try {
       const done = await api.post<{ rewards: RewardEarned | null }>(`/rounds/${roundId}/finish`);
       const msg = earnedMessage(done.rewards);
       if (msg) setFlash(msg);
+      if (done.rewards) celebrate({ stars: done.rewards.stars ?? done.rewards.points, badges: done.rewards.badges, streakBonus: done.rewards.streak_bonus });
       router.replace(`/results/?round=${roundId}`);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Couldn't finish.");
     }
-  }, [roundId, router]);
+  }, [roundId, router, celebrate]);
+
+  // a badge or a streak bonus that comes with an answer
+  useEffect(() => {
+    if (earned && (earned.badges.length > 0 || earned.streak_bonus)) celebrate({ badges: earned.badges, streakBonus: earned.streak_bonus });
+  }, [earned, celebrate]);
 
   // Load the round; after a page reload this resumes at the first unanswered question.
   useEffect(() => {
@@ -75,12 +83,12 @@ export default function PlayPage() {
     }
   }, [q, result, busy, roundId]);
 
-  async function checkWritten() {
+  async function checkWritten(onPaper = false) {
     if (!q || busy) return;
     setBusy(true);
     setError("");
     try {
-      const r = await api.post<WrittenReveal>(`/rounds/${roundId}/written`, { question_id: q.id, text });
+      const r = await api.post<WrittenReveal>(`/rounds/${roundId}/written`, { question_id: q.id, text: onPaper ? "" : text, on_paper: onPaper });
       setReveal(r);
       if (r.auto) {  // the app marked it by the answer key
         setAwarded(r.awarded ?? 0);
@@ -187,7 +195,17 @@ export default function PlayPage() {
               className="mt-2 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 disabled:bg-slate-50"
               placeholder="Write it as you would in the exam. You can leave it empty if you don't know."
             />
-            {!reveal && <Button onClick={checkWritten} loading={busy} className="mt-3">Check my answer</Button>}
+            {!reveal && (
+              <div className="mt-3 flex flex-wrap items-center gap-2">
+                <Button onClick={() => checkWritten(false)} loading={busy}>Check my answer</Button>
+                {/^g6-(hin|san)/.test(q.id) && (
+                  <Button variant="secondary" disabled={busy} onClick={() => checkWritten(true)}>✍️ I wrote it on paper</Button>
+                )}
+              </div>
+            )}
+            {!reveal && /^g6-(hin|san)/.test(q.id) && (
+              <p className="mt-2 text-xs text-slate-600">⌨️ Tip: add the Hindi keyboard in your device settings, or write it on paper and check it against the model answer.</p>
+            )}
             {reveal && (
               <div className="mt-4 rounded-lg border border-indigo-200 bg-indigo-50/60 p-4 text-sm" aria-live="polite">
                 <p className="font-semibold text-slate-900">Model answer</p>
@@ -202,7 +220,7 @@ export default function PlayPage() {
                 )}
                 {!result && reveal.auto === false && (
                   <div className="mt-4">
-                    <p className="font-semibold text-slate-900">This one can&apos;t be marked automatically. How many marks would you give yourself?</p>
+                    <p className="font-semibold text-slate-900">Compare with the model answer. How many marks would you give yourself?</p>
                     <div role="group" aria-label="Your marks" className="mt-2 flex flex-wrap gap-2">
                       {markChoices.map((m) => (
                         <button
@@ -223,7 +241,7 @@ export default function PlayPage() {
           </div>
         )}
 
-        <div className={clsx("mt-5 grid gap-2", isWritten && "hidden")} role="group" aria-label="Answer choices">
+        <div className={clsx("mt-5 grid gap-2 [@media(max-height:500px)]:mt-3 [@media(max-height:500px)]:grid-cols-2", isWritten && "hidden")} role="group" aria-label="Answer choices">
           {q.options.map((o) => {
             const isRight = result && o.key === result.correct_answer;
             const isWrong = result && o.key === chosen && !result.is_correct;
@@ -255,11 +273,11 @@ export default function PlayPage() {
 
         {result && (
           <div className="mt-5" aria-live="polite">
-            <Alert tone={result.is_correct ? "success" : "error"}>
+            <Alert tone={result.is_correct ? "success" : "info"}>
               <p className="font-semibold">
                 {isWritten
-                  ? `${reveal?.auto === false ? "You gave yourself" : "You got"} ${awarded ?? 0} of ${q.marks}. ${result.is_correct ? "Well done!" : "Read the model answer once more, then try again later."}`
-                  : result.is_correct ? "Correct!" : `Not quite. The answer is ${optionText(q.options, result.correct_answer)}`}
+                  ? `${result.is_correct ? "🌟" : "💪"} ${reveal?.auto === false ? "You gave yourself" : "You got"} ${awarded ?? 0} of ${q.marks}. ${result.is_correct ? "Well done!" : "Good try! Read the model answer, and you will get it next time."}`
+                  : result.is_correct ? "🌟 Correct!" : `💪 Good try! The answer is ${optionText(q.options, result.correct_answer)}`}
               </p>
               {isWritten && reveal?.auto && (
                 <p className="mt-1 text-xs">
@@ -284,7 +302,7 @@ export default function PlayPage() {
         />
       </Card>
 
-      <p className="mt-3 text-xs text-slate-500">
+      <p className="mt-3 text-xs text-slate-500 [@media(pointer:coarse)]:hidden">
         {isWritten ? "Tip: write your answer and press Check: the app marks it against the answer key." : `Tip: press ${q.options.map((o) => o.key).join(", ")} to answer, and Enter for the next question.`}
       </p>
     </div>

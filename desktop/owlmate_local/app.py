@@ -119,6 +119,7 @@ class AnswerIn(BaseModel):
 class WrittenIn(BaseModel):
     question_id: str
     text: str = Field(default="", max_length=4000)  # may be empty: "I don't know" is allowed
+    on_paper: bool = False  # written on paper (Hindi and Sanskrit are hard to type on a phone): the child marks it themself
 
 
 class WrittenMarkIn(BaseModel):
@@ -875,8 +876,9 @@ def create_app(
             if existing is None:
                 conn.execute(
                     "INSERT INTO written_answers (round_id, question_id, answer_text, max_marks, submitted_at)"
-                    " VALUES (?, ?, ?, ?, ?)", (round_id, q["id"], body.text.strip(), float(q["marks"]), db.now()))
-            graded = grade_written(q, body.text)
+                    " VALUES (?, ?, ?, ?, ?)",
+                    (round_id, q["id"], "(written on paper)" if body.on_paper else body.text.strip(), float(q["marks"]), db.now()))
+            graded = None if body.on_paper else grade_written(q, body.text)
             if graded is None:
                 return {**reveal_of(q), "auto": False}
             awarded = float(graded["awarded"])
@@ -1961,6 +1963,10 @@ def create_app(
                 f"UPDATE alerts SET read_at = COALESCE(read_at, ?) WHERE id = ? AND {clause}", [db.now(), alert_id, *args])
             if cur.rowcount == 0:
                 raise HTTPException(404, "No such alert")
+            if role == "child":  # a child sees one reminder per exam, so reading it reads the others for that exam too
+                a = conn.execute("SELECT event_id, student_id FROM alerts WHERE id = ?", (alert_id,)).fetchone()
+                conn.execute("UPDATE alerts SET read_at = COALESCE(read_at, ?) WHERE event_id = ? AND student_id = ? AND recipient = 'child'",
+                             (db.now(), a["event_id"], a["student_id"]))
         return {"ok": True}
 
     @app.post("/api/alerts/read-all")

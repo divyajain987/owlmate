@@ -42,3 +42,24 @@ export function dayLabel(iso: string): string {
 
 export const isoDay = (d: Date) =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
+/** A picture and a colour for each subject, so a child can tell them apart at a glance. */
+export const SUBJECTS_LOOK: Record<string, { icon: string; tile: string; bar: string }> = {
+  maths: { icon: "🔢", tile: "bg-sky-100", bar: "bg-sky-500" },
+  science: { icon: "🔬", tile: "bg-emerald-100", bar: "bg-emerald-500" },
+  "social-science": { icon: "🌍", tile: "bg-amber-100", bar: "bg-amber-500" },
+  english: { icon: "📖", tile: "bg-rose-100", bar: "bg-rose-500" },
+  hindi: { icon: "अ", tile: "bg-orange-100", bar: "bg-orange-500" },
+  sanskrit: { icon: "🪔", tile: "bg-violet-100", bar: "bg-violet-500" },
+};
+export const subjectLook = (subject: string) => SUBJECTS_LOOK[subject] ?? { icon: "📚", tile: "bg-slate-100", bar: "bg-indigo-500" };
+
+/** A small goal instead of a big total: the next round number of right answers (10, 20, 30...), and how many are left. */
+export function nextGoal(mastered: number): { target: number; left: number; done: number; text: string } {
+  const target = (Math.floor(mastered / 10) + 1) * 10;
+  const left = target - mastered;
+  return {
+    target, left, done: mastered % 10,
+    text: mastered === 0 ? "Goal: get 10 questions right" : `${left} more right ${left === 1 ? "answer" : "answers"} to reach ${target}`,
+  };
+}

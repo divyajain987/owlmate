@@ -6,7 +6,7 @@ import clsx from "clsx";
 import { FileUp } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
-import { pct } from "@/lib/format";
+import { nextGoal, pct, subjectLook } from "@/lib/format";
 import type { Chapter, Difficulty, DifficultyChoice, Progress, QGroup, QtypeChoice, RoundStart, TopicMatch } from "@/lib/types";
 import { Alert, Badge, Button, Card, EmptyState, Loading, PageHeader, ProgressBar, ResetSelections, SectionTitle } from "@/components/ui";
 
@@ -154,16 +154,18 @@ export default function PracticePage() {
           {subjects.map((s) => {
             const p = bySubject[s.subject];
             const total = s.chapters.reduce((n, c) => n + c.practice_count, 0);
+            const look = subjectLook(s.subject);
+            const goal = nextGoal(p?.mastered ?? 0);
             return (
               <div key={s.subject} className="flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h2 className="text-lg font-semibold text-slate-900">{s.name}</h2>
-                <p className="mt-1 text-sm text-slate-600">{s.chapters.length} topic{s.chapters.length === 1 ? "" : "s"} · {total} questions</p>
-                {p && p.practice_count > 0 && (
-                  <div className="mt-3">
-                    <ProgressBar value={(100 * p.mastered) / p.practice_count} label={`${s.name}: ${p.mastered} of ${p.practice_count} mastered`} />
-                    <p className="mt-1 text-xs text-slate-500">{p.mastered} of {p.practice_count} mastered</p>
-                  </div>
-                )}
+                <div className="flex items-center gap-3">
+                  <span aria-hidden className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-2xl font-bold ${look.tile}`}>{look.icon}</span>
+                  <h2 className="text-lg font-semibold text-slate-900">{s.name}</h2>
+                </div>
+                <div className="mt-3">
+                  <ProgressBar value={goal.done * 10} label={`${s.name}: ${goal.text}`} />
+                  <p className="mt-1 text-xs text-slate-600">🎯 {goal.text}</p>
+                </div>
                 <div className="mt-4 flex flex-wrap gap-2">
                   <Button onClick={() => quickStart(s)} loading={starting} disabled={total === 0}>Practise now</Button>
                   <Button variant="secondary" onClick={() => pickSubject(s.subject)}>Choose topics</Button>

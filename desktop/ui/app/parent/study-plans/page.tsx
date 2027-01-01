@@ -26,7 +26,12 @@ export default function StudyPlanParentPage() {
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [tab, setTab] = useState<"calendar" | "tests">("calendar");
-  useEffect(() => { if (window.location.hash === "#tests") setTab("tests"); }, []);
+  useEffect(() => {
+    const fromHash = () => { if (window.location.hash === "#tests") setTab("tests"); };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+    return () => window.removeEventListener("hashchange", fromHash);
+  }, []);
   function pickTab(t: "calendar" | "tests") { setTab(t); window.history.replaceState(null, "", t === "tests" ? "#tests" : window.location.pathname); }
 
   const reload = useCallback(async () => {
@@ -53,7 +58,7 @@ export default function StudyPlanParentPage() {
   return (
     <>
       <PageHeader
-        title="Study plan"
+        title="Tests and calendar"
         description="The academic calendar, with exams and holidays, and practice tests made from the question bank."
       />
       <div role="tablist" aria-label="Study plan" className="mb-5 flex gap-2 border-b border-slate-200">

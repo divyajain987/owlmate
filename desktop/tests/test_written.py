@@ -259,3 +259,13 @@ def test_an_approved_question_is_practised_by_every_student_of_that_board(auto, 
         c.post("/api/session/child", json={"username": name, "password": CHILD_PASSWORD})
         [ch] = c.get("/api/chapters").json()
         assert ch["practice_count"] == 5 + 2  # the five already there for a CBSE student, plus the two approved
+
+
+def test_an_answer_written_on_paper_is_marked_by_the_student(client):
+    r = start(client, qtype="short").json()
+    q = next(x for x in r["questions"] if x["type"] == "short")
+    url = f"/api/rounds/{r['round_id']}"
+    got = client.post(f"{url}/written", json={"question_id": q["id"], "text": "", "on_paper": True}).json()
+    assert got["auto"] is False and got["model_answer"].startswith("The model answer")  # shown so the child can compare
+    done = client.post(f"{url}/written/mark", json={"question_id": q["id"], "awarded": 2}).json()
+    assert done["awarded"] == 2 and done["is_correct"] is True

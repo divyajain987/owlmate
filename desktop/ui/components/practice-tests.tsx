@@ -53,6 +53,7 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
   const [layout, setLayout] = useState<Layout>("custom");
   const [sections, setSections] = useState<Sec[]>(defaultSections);
   const [template, setTemplate] = useState<Template | null>(null);
+  const [customise, setCustomise] = useState(false);
   const [layouts, setLayouts] = useState<PaperLayout[]>([]);
   const [chosenLayout, setChosenLayout] = useState<PaperLayout | null>(null);
   const [mix, setMix] = useState({ easy: 40, medium: 40, hard: 20 });
@@ -294,7 +295,16 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
                 </div>
               )}
 
-              {/* ---- 2. how it is set out ---- */}
+              {/* ---- 2. customise (closed by default: the quick buttons and the default sections are enough for most) ---- */}
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <Button type="button" variant="secondary" onClick={() => setCustomise((c) => !c)} aria-expanded={customise}>{customise ? "Hide the options" : "Customise the test"}</Button>
+                <span className="text-sm text-slate-600">
+                  {layout === "exam" && chosenLayout ? `${chosenLayout.name}, ${chosenLayout.total_marks} marks` : layout === "template" && template ? `Like your old paper, ${template.total_marks} marks` : "Usual sections"}
+                  {`: about ${asked} questions, around ${marks} marks`}
+                </span>
+              </div>
+              {customise && (
+                <div className="mt-2">
               <p className="mb-2 mt-6 text-sm font-semibold text-slate-900">2. How should it be set out?</p>
               <div role="radiogroup" aria-label="How the test is set out" className="flex flex-wrap gap-2">
                 <button type="button" role="radio" aria-checked={layout === "custom"} className={pill(layout === "custom")} onClick={() => setLayout("custom")}>Choose the sections myself</button>
@@ -350,6 +360,9 @@ export function PracticeTestGenerator({ children }: { children: Child[] }) {
                 <textarea id="instructions" name="instructions" rows={3} maxLength={1200} className="mt-1 block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
               </details>
               {fields.sections && <Alert tone="error" className="mt-3">{fields.sections}</Alert>}
+                </div>
+              )}
+
               <Button type="submit" loading={busy} disabled={picked.size === 0 || asked === 0 || sections.length === 0 || (layout === "template" && !template) || (layout === "exam" && !chosenLayout)} className="mt-5">Make a practice test</Button>
             </>
           ) : (
