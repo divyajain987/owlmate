@@ -5,8 +5,8 @@
     "chapter_no": 20,
     "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
     "textbook": "Grade 6 Hindi grammar and vocabulary practice (extra practice, not one NCERT lesson)",
-    "total_questions": 71,
-    "last_updated": "2026-12-30",
+    "total_questions": 99,
+    "last_updated": "2027-01-01",
     "maintainer": "divyajain987",
     "drafted_by": "AI (Claude), awaiting a parent's review"
   },
@@ -2218,6 +2218,902 @@
         "from:g6-hin-ch22-mcq-900354"
       ],
       "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘अँधेरा’ का पर्यायवाची है?",
+      "correct_answer": "A",
+      "explanation": "‘अँधेरा’ के समान अर्थ वाले शब्दों में ‘अंधकार’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अंधकार"
+        },
+        {
+          "key": "B",
+          "text": "लंबोदर"
+        },
+        {
+          "key": "C",
+          "text": "आचार्य"
+        },
+        {
+          "key": "D",
+          "text": "वाटिका"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अँधेरा’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "अंधकार, तम",
+      "explanation": "‘अँधेरा’ के पर्यायवाची: अंधकार, तम, तिमिर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘अध्यापक’ का पर्यायवाची है?",
+      "correct_answer": "B",
+      "explanation": "‘अध्यापक’ के समान अर्थ वाले शब्दों में ‘शिक्षक’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "श्यामा"
+        },
+        {
+          "key": "B",
+          "text": "शिक्षक"
+        },
+        {
+          "key": "C",
+          "text": "कोकिला"
+        },
+        {
+          "key": "D",
+          "text": "वाटिका"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अध्यापक’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "शिक्षक, गुरु",
+      "explanation": "‘अध्यापक’ के पर्यायवाची: शिक्षक, गुरु, आचार्य।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘अहंकार’ का पर्यायवाची है?",
+      "correct_answer": "C",
+      "explanation": "‘अहंकार’ के समान अर्थ वाले शब्दों में ‘घमंड’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "धेनु"
+        },
+        {
+          "key": "B",
+          "text": "गुरु"
+        },
+        {
+          "key": "C",
+          "text": "घमंड"
+        },
+        {
+          "key": "D",
+          "text": "चाह"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘अहंकार’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "घमंड, अभिमान",
+      "explanation": "‘अहंकार’ के पर्यायवाची: घमंड, अभिमान, गर्व।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘इच्छा’ का पर्यायवाची है?",
+      "correct_answer": "D",
+      "explanation": "‘इच्छा’ के समान अर्थ वाले शब्दों में ‘चाह’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आहत"
+        },
+        {
+          "key": "B",
+          "text": "पिक"
+        },
+        {
+          "key": "C",
+          "text": "बाग"
+        },
+        {
+          "key": "D",
+          "text": "चाह"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘इच्छा’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "चाह, कामना",
+      "explanation": "‘इच्छा’ के पर्यायवाची: चाह, कामना, लालसा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘उद्यान’ का पर्यायवाची है?",
+      "correct_answer": "A",
+      "explanation": "‘उद्यान’ के समान अर्थ वाले शब्दों में ‘बाग’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बाग"
+        },
+        {
+          "key": "B",
+          "text": "पिक"
+        },
+        {
+          "key": "C",
+          "text": "दंत"
+        },
+        {
+          "key": "D",
+          "text": "रोष"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उद्यान’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "बाग, बगीचा",
+      "explanation": "‘उद्यान’ के पर्यायवाची: बाग, बगीचा, वाटिका।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘उन्नति’ का पर्यायवाची है?",
+      "correct_answer": "B",
+      "explanation": "‘उन्नति’ के समान अर्थ वाले शब्दों में ‘तरक्की’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुस्सा"
+        },
+        {
+          "key": "B",
+          "text": "तरक्की"
+        },
+        {
+          "key": "C",
+          "text": "वृष्टि"
+        },
+        {
+          "key": "D",
+          "text": "शिक्षक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘उन्नति’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "तरक्की, प्रगति",
+      "explanation": "‘उन्नति’ के पर्यायवाची: तरक्की, प्रगति, विकास।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘कोयल’ का पर्यायवाची है?",
+      "correct_answer": "C",
+      "explanation": "‘कोयल’ के समान अर्थ वाले शब्दों में ‘कोकिला’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आक्रोश"
+        },
+        {
+          "key": "B",
+          "text": "विनायक"
+        },
+        {
+          "key": "C",
+          "text": "कोकिला"
+        },
+        {
+          "key": "D",
+          "text": "अभिमान"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘कोयल’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "कोकिला, पिक",
+      "explanation": "‘कोयल’ के पर्यायवाची: कोकिला, पिक, श्यामा।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘क्रोध’ का पर्यायवाची है?",
+      "correct_answer": "D",
+      "explanation": "‘क्रोध’ के समान अर्थ वाले शब्दों में ‘गुस्सा’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आचार्य"
+        },
+        {
+          "key": "B",
+          "text": "प्रगति"
+        },
+        {
+          "key": "C",
+          "text": "विनायक"
+        },
+        {
+          "key": "D",
+          "text": "गुस्सा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘क्रोध’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "गुस्सा, रोष",
+      "explanation": "‘क्रोध’ के पर्यायवाची: गुस्सा, रोष, आक्रोश।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘गणेश’ का पर्यायवाची है?",
+      "correct_answer": "A",
+      "explanation": "‘गणेश’ के समान अर्थ वाले शब्दों में ‘गजानन’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गजानन"
+        },
+        {
+          "key": "B",
+          "text": "सुरभि"
+        },
+        {
+          "key": "C",
+          "text": "बारिश"
+        },
+        {
+          "key": "D",
+          "text": "बगीचा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘गणेश’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "गजानन, विनायक",
+      "explanation": "‘गणेश’ के पर्यायवाची: गजानन, विनायक, लंबोदर।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘गाय’ का पर्यायवाची है?",
+      "correct_answer": "B",
+      "explanation": "‘गाय’ के समान अर्थ वाले शब्दों में ‘धेनु’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुरु"
+        },
+        {
+          "key": "B",
+          "text": "धेनु"
+        },
+        {
+          "key": "C",
+          "text": "घमंड"
+        },
+        {
+          "key": "D",
+          "text": "गर्व"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘गाय’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "धेनु, सुरभि",
+      "explanation": "‘गाय’ के पर्यायवाची: धेनु, सुरभि, गौ।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘घायल’ का पर्यायवाची है?",
+      "correct_answer": "C",
+      "explanation": "‘घायल’ के समान अर्थ वाले शब्दों में ‘आहत’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दशन"
+        },
+        {
+          "key": "B",
+          "text": "रोष"
+        },
+        {
+          "key": "C",
+          "text": "आहत"
+        },
+        {
+          "key": "D",
+          "text": "बाग"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘घायल’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "आहत, ज़ख़्मी",
+      "explanation": "‘घायल’ के पर्यायवाची: आहत, ज़ख़्मी, क्षत-विक्षत।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘दाँत’ का पर्यायवाची है?",
+      "correct_answer": "D",
+      "explanation": "‘दाँत’ के समान अर्थ वाले शब्दों में ‘दंत’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "चाह"
+        },
+        {
+          "key": "B",
+          "text": "रोष"
+        },
+        {
+          "key": "C",
+          "text": "पिक"
+        },
+        {
+          "key": "D",
+          "text": "दंत"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘दाँत’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "दंत, दशन",
+      "explanation": "‘दाँत’ के पर्यायवाची: दंत, दशन, रद।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘पाठशाला’ का पर्यायवाची है?",
+      "correct_answer": "A",
+      "explanation": "‘पाठशाला’ के समान अर्थ वाले शब्दों में ‘विद्यालय’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "विद्यालय"
+        },
+        {
+          "key": "B",
+          "text": "ज़ख़्मी"
+        },
+        {
+          "key": "C",
+          "text": "विनायक"
+        },
+        {
+          "key": "D",
+          "text": "श्यामा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘पाठशाला’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "विद्यालय, स्कूल",
+      "explanation": "‘पाठशाला’ के पर्यायवाची: विद्यालय, स्कूल, शिक्षालय।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch20-mcq-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "mcq",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "इनमें से कौन-सा शब्द ‘वर्षा’ का पर्यायवाची है?",
+      "correct_answer": "B",
+      "explanation": "‘वर्षा’ के समान अर्थ वाले शब्दों में ‘बारिश’ भी है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बगीचा"
+        },
+        {
+          "key": "B",
+          "text": "बारिश"
+        },
+        {
+          "key": "C",
+          "text": "सुरभि"
+        },
+        {
+          "key": "D",
+          "text": "स्कूल"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch20-short-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 20,
+      "chapter_title": "शब्द-भंडार: पर्यायवाची शब्द",
+      "sub_topic": "पर्यायवाची शब्द",
+      "type": "short",
+      "difficulty": "easy",
+      "bloom_level": "remember",
+      "stem": "‘वर्षा’ के कोई दो पर्यायवाची शब्द लिखिए।",
+      "correct_answer": "बारिश, बरसात",
+      "explanation": "‘वर्षा’ के पर्यायवाची: बारिश, बरसात, वृष्टि।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
     }
   ]
 }

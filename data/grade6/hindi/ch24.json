@@ -5,8 +5,8 @@
     "chapter_no": 24,
     "chapter_title": "व्याकरण: मुहावरे",
     "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
-    "total_questions": 70,
-    "last_updated": "2026-12-30"
+    "total_questions": 112,
+    "last_updated": "2027-01-01"
   },
   "questions": [
     {
@@ -2124,6 +2124,1350 @@
         "from:g6-hin-ch22-mcq-900374"
       ],
       "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अंग-अंग टूटना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "A",
+      "explanation": "‘अंग-अंग टूटना’ का अर्थ है — पूरे शरीर में बहुत थकान या दर्द होना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पूरे शरीर में बहुत थकान या दर्द होना"
+        },
+        {
+          "key": "B",
+          "text": "बिना ज़रूरत किसी काम में दखल देना"
+        },
+        {
+          "key": "C",
+          "text": "किसी बात को अच्छी तरह याद रख लेना"
+        },
+        {
+          "key": "D",
+          "text": "रणभूमि में बहादुरी से प्राण देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘अंग-अंग टूटना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: पूरे शरीर में बहुत थकान या दर्द होना। वाक्य: दिन भर खेत में काम करने के बाद किसान का अंग-अंग टूट रहा था।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘अगर-मगर करना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "B",
+      "explanation": "‘अगर-मगर करना’ का अर्थ है — बहाने बनाकर काम टालना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "शर्म से सिर झुका लेना"
+        },
+        {
+          "key": "B",
+          "text": "बहाने बनाकर काम टालना"
+        },
+        {
+          "key": "C",
+          "text": "पूरी तरह बरबाद कर देना"
+        },
+        {
+          "key": "D",
+          "text": "किसी काम की शुरुआत करना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘अगर-मगर करना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: बहाने बनाकर काम टालना। वाक्य: माँ ने होमवर्क करने को कहा तो तुम अगर-मगर क्यों कर रहे हो?",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘आँखें नीची होना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "C",
+      "explanation": "‘आँखें नीची होना’ का अर्थ है — शर्म से सिर झुका लेना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहाने बनाकर काम टालना"
+        },
+        {
+          "key": "B",
+          "text": "पूरी तरह बरबाद कर देना"
+        },
+        {
+          "key": "C",
+          "text": "शर्म से सिर झुका लेना"
+        },
+        {
+          "key": "D",
+          "text": "साफ़-साफ़ इनकार कर देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘आँखें नीची होना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: शर्म से सिर झुका लेना। वाक्य: अपनी गलती मानते समय उसकी आँखें नीची हो गईं।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘ईद का चाँद होना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "D",
+      "explanation": "‘ईद का चाँद होना’ का अर्थ है — बहुत दिनों बाद दिखाई देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बना-बनाया काम बिगाड़ देना"
+        },
+        {
+          "key": "B",
+          "text": "बात को बढ़ा-चढ़ाकर कहना"
+        },
+        {
+          "key": "C",
+          "text": "साफ़-साफ़ इनकार कर देना"
+        },
+        {
+          "key": "D",
+          "text": "बहुत दिनों बाद दिखाई देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘ईद का चाँद होना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: बहुत दिनों बाद दिखाई देना। वाक्य: तुम तो परीक्षा के बाद ईद का चाँद हो गए, मिलने ही नहीं आते।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गाँठ बाँधना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "A",
+      "explanation": "‘गाँठ बाँधना’ का अर्थ है — किसी बात को अच्छी तरह याद रख लेना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "किसी बात को अच्छी तरह याद रख लेना"
+        },
+        {
+          "key": "B",
+          "text": "बिना ज़रूरत किसी काम में दखल देना"
+        },
+        {
+          "key": "C",
+          "text": "रणभूमि में बहादुरी से प्राण देना"
+        },
+        {
+          "key": "D",
+          "text": "अपनी बात या जगह से बिलकुल न हटना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘गाँठ बाँधना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: किसी बात को अच्छी तरह याद रख लेना। वाक्य: दादी की सीख को मैंने गाँठ बाँध लिया है।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘गुड़-गोबर करना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "B",
+      "explanation": "‘गुड़-गोबर करना’ का अर्थ है — बना-बनाया काम बिगाड़ देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बहुत दिनों बाद दिखाई देना"
+        },
+        {
+          "key": "B",
+          "text": "बना-बनाया काम बिगाड़ देना"
+        },
+        {
+          "key": "C",
+          "text": "किसी से दूरी बनाकर रखना"
+        },
+        {
+          "key": "D",
+          "text": "किसी काम की शुरुआत करना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘गुड़-गोबर करना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: बना-बनाया काम बिगाड़ देना। वाक्य: जल्दबाज़ी में उसने पूरी चित्रकारी का गुड़-गोबर कर दिया।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘घी के दीए जलाना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "C",
+      "explanation": "‘घी के दीए जलाना’ का अर्थ है — बहुत खुशी मनाना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्राण छोड़ देना"
+        },
+        {
+          "key": "B",
+          "text": "विजय प्राप्त करना"
+        },
+        {
+          "key": "C",
+          "text": "बहुत खुशी मनाना"
+        },
+        {
+          "key": "D",
+          "text": "हार मान लेना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘घी के दीए जलाना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: बहुत खुशी मनाना। वाक्य: भारत के जीतने पर पूरे मोहल्ले ने घी के दीए जलाए।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘घुटने टेक देना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "D",
+      "explanation": "‘घुटने टेक देना’ का अर्थ है — हार मान लेना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्राण छोड़ देना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत खुशी मनाना"
+        },
+        {
+          "key": "C",
+          "text": "विजय प्राप्त करना"
+        },
+        {
+          "key": "D",
+          "text": "हार मान लेना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘घुटने टेक देना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: हार मान लेना। वाक्य: कड़ी मेहनत देखकर विरोधी टीम ने घुटने टेक दिए।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘घोड़े बेचकर सोना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "A",
+      "explanation": "‘घोड़े बेचकर सोना’ का अर्थ है — निश्चिंत होकर गहरी नींद सोना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "निश्चिंत होकर गहरी नींद सोना"
+        },
+        {
+          "key": "B",
+          "text": "छोटी-सी बात को बहुत बढ़ा देना"
+        },
+        {
+          "key": "C",
+          "text": "मन में शक होना, गड़बड़ लगना"
+        },
+        {
+          "key": "D",
+          "text": "बना-बनाया काम बिगाड़ देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘घोड़े बेचकर सोना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: निश्चिंत होकर गहरी नींद सोना। वाक्य: परीक्षा खत्म होते ही रिया घोड़े बेचकर सो गई।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘टस से मस न होना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "B",
+      "explanation": "‘टस से मस न होना’ का अर्थ है — अपनी बात या जगह से बिलकुल न हटना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "रणभूमि में बहादुरी से प्राण देना"
+        },
+        {
+          "key": "B",
+          "text": "अपनी बात या जगह से बिलकुल न हटना"
+        },
+        {
+          "key": "C",
+          "text": "बिना ज़रूरत किसी काम में दखल देना"
+        },
+        {
+          "key": "D",
+          "text": "किसी बात को अच्छी तरह याद रख लेना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘टस से मस न होना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: अपनी बात या जगह से बिलकुल न हटना। वाक्य: समझाने पर भी मुन्ना अपनी ज़िद से टस से मस नहीं हुआ।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘टाँग अड़ाना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "C",
+      "explanation": "‘टाँग अड़ाना’ का अर्थ है — बिना ज़रूरत किसी काम में दखल देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "किसी बात को अच्छी तरह याद रख लेना"
+        },
+        {
+          "key": "B",
+          "text": "रणभूमि में बहादुरी से प्राण देना"
+        },
+        {
+          "key": "C",
+          "text": "बिना ज़रूरत किसी काम में दखल देना"
+        },
+        {
+          "key": "D",
+          "text": "अपनी बात या जगह से बिलकुल न हटना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘टाँग अड़ाना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: बिना ज़रूरत किसी काम में दखल देना। वाक्य: हमारे खेल में टाँग अड़ाने की तुम्हें कोई ज़रूरत नहीं।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘तिल का ताड़ बनाना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "D",
+      "explanation": "‘तिल का ताड़ बनाना’ का अर्थ है — छोटी-सी बात को बहुत बढ़ा देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "निश्चिंत होकर गहरी नींद सोना"
+        },
+        {
+          "key": "B",
+          "text": "मन में शक होना, गड़बड़ लगना"
+        },
+        {
+          "key": "C",
+          "text": "रणभूमि में बहादुरी से प्राण देना"
+        },
+        {
+          "key": "D",
+          "text": "छोटी-सी बात को बहुत बढ़ा देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘तिल का ताड़ बनाना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: छोटी-सी बात को बहुत बढ़ा देना। वाक्य: ज़रा-सी खरोंच पर तिल का ताड़ मत बनाओ।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दम तोड़ना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "A",
+      "explanation": "‘दम तोड़ना’ का अर्थ है — प्राण छोड़ देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्राण छोड़ देना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत खुशी मनाना"
+        },
+        {
+          "key": "C",
+          "text": "विजय प्राप्त करना"
+        },
+        {
+          "key": "D",
+          "text": "हार मान लेना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘दम तोड़ना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: प्राण छोड़ देना। वाक्य: लंबी बीमारी के बाद बूढ़े बाबा ने दम तोड़ दिया।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दाल में कुछ काला होना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "B",
+      "explanation": "‘दाल में कुछ काला होना’ का अर्थ है — मन में शक होना, गड़बड़ लगना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "निश्चिंत होकर गहरी नींद सोना"
+        },
+        {
+          "key": "B",
+          "text": "मन में शक होना, गड़बड़ लगना"
+        },
+        {
+          "key": "C",
+          "text": "बना-बनाया काम बिगाड़ देना"
+        },
+        {
+          "key": "D",
+          "text": "बहुत दिनों बाद दिखाई देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘दाल में कुछ काला होना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: मन में शक होना, गड़बड़ लगना। वाक्य: दरवाज़ा खुला देखकर मुझे लगा कि दाल में कुछ काला है।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दूर से ही नमस्कार करना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "C",
+      "explanation": "‘दूर से ही नमस्कार करना’ का अर्थ है — किसी से दूरी बनाकर रखना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "किसी काम की शुरुआत करना"
+        },
+        {
+          "key": "B",
+          "text": "बात को बढ़ा-चढ़ाकर कहना"
+        },
+        {
+          "key": "C",
+          "text": "किसी से दूरी बनाकर रखना"
+        },
+        {
+          "key": "D",
+          "text": "साफ़-साफ़ इनकार कर देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘दूर से ही नमस्कार करना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: किसी से दूरी बनाकर रखना। वाक्य: झगड़ालू लड़कों से मैं दूर से ही नमस्कार कर लेता हूँ।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950031",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दो टूक जवाब देना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "D",
+      "explanation": "‘दो टूक जवाब देना’ का अर्थ है — साफ़-साफ़ इनकार कर देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "बात को बढ़ा-चढ़ाकर कहना"
+        },
+        {
+          "key": "B",
+          "text": "किसी से दूरी बनाकर रखना"
+        },
+        {
+          "key": "C",
+          "text": "किसी काम की शुरुआत करना"
+        },
+        {
+          "key": "D",
+          "text": "साफ़-साफ़ इनकार कर देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950032",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘दो टूक जवाब देना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: साफ़-साफ़ इनकार कर देना। वाक्य: पिताजी ने मोबाइल माँगने पर मुझे दो टूक जवाब दे दिया।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950033",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘धूल में मिला देना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "A",
+      "explanation": "‘धूल में मिला देना’ का अर्थ है — पूरी तरह बरबाद कर देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "पूरी तरह बरबाद कर देना"
+        },
+        {
+          "key": "B",
+          "text": "किसी काम की शुरुआत करना"
+        },
+        {
+          "key": "C",
+          "text": "बहाने बनाकर काम टालना"
+        },
+        {
+          "key": "D",
+          "text": "शर्म से सिर झुका लेना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950034",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘धूल में मिला देना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: पूरी तरह बरबाद कर देना। वाक्य: एक भूल ने उसकी सारी मेहनत को धूल में मिला दिया।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950035",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘नमक-मिर्च लगाना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "B",
+      "explanation": "‘नमक-मिर्च लगाना’ का अर्थ है — बात को बढ़ा-चढ़ाकर कहना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "साफ़-साफ़ इनकार कर देना"
+        },
+        {
+          "key": "B",
+          "text": "बात को बढ़ा-चढ़ाकर कहना"
+        },
+        {
+          "key": "C",
+          "text": "किसी काम की शुरुआत करना"
+        },
+        {
+          "key": "D",
+          "text": "किसी से दूरी बनाकर रखना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950036",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘नमक-मिर्च लगाना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: बात को बढ़ा-चढ़ाकर कहना। वाक्य: पड़ोसी हर बात में नमक-मिर्च लगाकर सुनाती हैं।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950037",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पताका फहराना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "C",
+      "explanation": "‘पताका फहराना’ का अर्थ है — विजय प्राप्त करना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "प्राण छोड़ देना"
+        },
+        {
+          "key": "B",
+          "text": "बहुत खुशी मनाना"
+        },
+        {
+          "key": "C",
+          "text": "विजय प्राप्त करना"
+        },
+        {
+          "key": "D",
+          "text": "बहाने बनाकर काम टालना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950038",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘पताका फहराना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: विजय प्राप्त करना। वाक्य: हमारी कबड्डी टीम ने राज्य-स्तर पर पताका फहराई।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950039",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘वीरगति को प्राप्त होना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "D",
+      "explanation": "‘वीरगति को प्राप्त होना’ का अर्थ है — रणभूमि में बहादुरी से प्राण देना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अपनी बात या जगह से बिलकुल न हटना"
+        },
+        {
+          "key": "B",
+          "text": "बिना ज़रूरत किसी काम में दखल देना"
+        },
+        {
+          "key": "C",
+          "text": "किसी बात को अच्छी तरह याद रख लेना"
+        },
+        {
+          "key": "D",
+          "text": "रणभूमि में बहादुरी से प्राण देना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950040",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘वीरगति को प्राप्त होना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: रणभूमि में बहादुरी से प्राण देना। वाक्य: सीमा पर डटे सैनिक देश के लिए वीरगति को प्राप्त हुए।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch24-mcq-950041",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘श्रीगणेश करना’ मुहावरे का क्या अर्थ है?",
+      "correct_answer": "A",
+      "explanation": "‘श्रीगणेश करना’ का अर्थ है — किसी काम की शुरुआत करना।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "किसी काम की शुरुआत करना"
+        },
+        {
+          "key": "B",
+          "text": "साफ़-साफ़ इनकार कर देना"
+        },
+        {
+          "key": "C",
+          "text": "किसी से दूरी बनाकर रखना"
+        },
+        {
+          "key": "D",
+          "text": "बात को बढ़ा-चढ़ाकर कहना"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch24-short-950042",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 24,
+      "chapter_title": "व्याकरण: मुहावरे",
+      "sub_topic": "मुहावरे",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "apply",
+      "stem": "‘श्रीगणेश करना’ मुहावरे का अर्थ बताते हुए उसे अपने वाक्य में प्रयोग कीजिए।",
+      "correct_answer": "अर्थ: किसी काम की शुरुआत करना। वाक्य: आज से हमने पुस्तकालय की सफ़ाई का श्रीगणेश कर दिया।",
+      "explanation": "अर्थ सही होना चाहिए और वाक्य में मुहावरा सही संदर्भ में आना चाहिए।",
+      "marks": 2,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
     }
   ]
 }

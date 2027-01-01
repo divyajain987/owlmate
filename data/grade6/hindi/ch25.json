@@ -5,8 +5,8 @@
     "chapter_no": 25,
     "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
     "textbook": "Hindi grammar topics (Malhar syllabus and school papers)",
-    "total_questions": 61,
-    "last_updated": "2026-12-30"
+    "total_questions": 91,
+    "last_updated": "2027-01-01"
   },
   "questions": [
     {
@@ -1980,6 +1980,966 @@
         "from:g6-hin-ch22-mcq-900353"
       ],
       "created_at": "2026-12-30"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950001",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो बच्चों को शिक्षा दे’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘अध्यापक’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अध्यापक"
+        },
+        {
+          "key": "B",
+          "text": "कटुभाषी"
+        },
+        {
+          "key": "C",
+          "text": "गुप्तचर"
+        },
+        {
+          "key": "D",
+          "text": "आत्मकथा"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950002",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जो बच्चों को शिक्षा दे।",
+      "correct_answer": "अध्यापक",
+      "explanation": "‘जो बच्चों को शिक्षा दे’ के लिए सही एक शब्द ‘अध्यापक’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950003",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसकी कोई समाप्ति न हो’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘अनंत’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आयात"
+        },
+        {
+          "key": "B",
+          "text": "अनंत"
+        },
+        {
+          "key": "C",
+          "text": "आधुनिक"
+        },
+        {
+          "key": "D",
+          "text": "आकर्षक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950004",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जिसकी कोई समाप्ति न हो।",
+      "correct_answer": "अनंत",
+      "explanation": "‘जिसकी कोई समाप्ति न हो’ के लिए सही एक शब्द ‘अनंत’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950005",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो मन को अपनी ओर खींच ले’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘आकर्षक’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गोपनीय"
+        },
+        {
+          "key": "B",
+          "text": "दुर्गम"
+        },
+        {
+          "key": "C",
+          "text": "आकर्षक"
+        },
+        {
+          "key": "D",
+          "text": "आधुनिक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950006",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जो मन को अपनी ओर खींच ले।",
+      "correct_answer": "आकर्षक",
+      "explanation": "‘जो मन को अपनी ओर खींच ले’ के लिए सही एक शब्द ‘आकर्षक’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950007",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो बड़ों के आदेश का पालन करे’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘आज्ञाकारी’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कार्यकुशल"
+        },
+        {
+          "key": "B",
+          "text": "आविष्कार"
+        },
+        {
+          "key": "C",
+          "text": "कटुभाषी"
+        },
+        {
+          "key": "D",
+          "text": "आज्ञाकारी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950008",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जो बड़ों के आदेश का पालन करे।",
+      "correct_answer": "आज्ञाकारी",
+      "explanation": "‘जो बड़ों के आदेश का पालन करे’ के लिए सही एक शब्द ‘आज्ञाकारी’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950009",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘स्वयं लिखी हुई अपनी जीवन-कथा’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘आत्मकथा’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आत्मकथा"
+        },
+        {
+          "key": "B",
+          "text": "उपरोक्त"
+        },
+        {
+          "key": "C",
+          "text": "कटुभाषी"
+        },
+        {
+          "key": "D",
+          "text": "अध्यापक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950010",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: स्वयं लिखी हुई अपनी जीवन-कथा।",
+      "correct_answer": "आत्मकथा",
+      "explanation": "‘स्वयं लिखी हुई अपनी जीवन-कथा’ के लिए सही एक शब्द ‘आत्मकथा’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950011",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो वर्तमान समय का हो’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘आधुनिक’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्गम"
+        },
+        {
+          "key": "B",
+          "text": "आधुनिक"
+        },
+        {
+          "key": "C",
+          "text": "औषधालय"
+        },
+        {
+          "key": "D",
+          "text": "आकर्षक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950012",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जो वर्तमान समय का हो।",
+      "correct_answer": "आधुनिक",
+      "explanation": "‘जो वर्तमान समय का हो’ के लिए सही एक शब्द ‘आधुनिक’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950013",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘दूसरे देश से सामान मँगवाना’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘आयात’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अनंत"
+        },
+        {
+          "key": "B",
+          "text": "दुर्गम"
+        },
+        {
+          "key": "C",
+          "text": "आयात"
+        },
+        {
+          "key": "D",
+          "text": "आधुनिक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950014",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: दूसरे देश से सामान मँगवाना।",
+      "correct_answer": "आयात",
+      "explanation": "‘दूसरे देश से सामान मँगवाना’ के लिए सही एक शब्द ‘आयात’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950015",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘पहली बार कोई नई चीज़ खोज निकालना’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘आविष्कार’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "आज्ञाकारी"
+        },
+        {
+          "key": "B",
+          "text": "उपरोक्त"
+        },
+        {
+          "key": "C",
+          "text": "आत्मकथा"
+        },
+        {
+          "key": "D",
+          "text": "आविष्कार"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950016",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: पहली बार कोई नई चीज़ खोज निकालना।",
+      "correct_answer": "आविष्कार",
+      "explanation": "‘पहली बार कोई नई चीज़ खोज निकालना’ के लिए सही एक शब्द ‘आविष्कार’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950017",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जहाँ पहुँचना बहुत कठिन हो’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘दुर्गम’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्गम"
+        },
+        {
+          "key": "B",
+          "text": "गोपनीय"
+        },
+        {
+          "key": "C",
+          "text": "औषधालय"
+        },
+        {
+          "key": "D",
+          "text": "आकर्षक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950018",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जहाँ पहुँचना बहुत कठिन हो।",
+      "correct_answer": "दुर्गम",
+      "explanation": "‘जहाँ पहुँचना बहुत कठिन हो’ के लिए सही एक शब्द ‘दुर्गम’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950019",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसका उल्लेख ऊपर हो चुका हो’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘उपरोक्त’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुप्तचर"
+        },
+        {
+          "key": "B",
+          "text": "उपरोक्त"
+        },
+        {
+          "key": "C",
+          "text": "आत्मकथा"
+        },
+        {
+          "key": "D",
+          "text": "अध्यापक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950020",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जिसका उल्लेख ऊपर हो चुका हो।",
+      "correct_answer": "उपरोक्त",
+      "explanation": "‘जिसका उल्लेख ऊपर हो चुका हो’ के लिए सही एक शब्द ‘उपरोक्त’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950021",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जहाँ दवाइयाँ मिलती या दी जाती हों’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘औषधालय’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "दुर्गम"
+        },
+        {
+          "key": "B",
+          "text": "आधुनिक"
+        },
+        {
+          "key": "C",
+          "text": "औषधालय"
+        },
+        {
+          "key": "D",
+          "text": "गोपनीय"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950022",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जहाँ दवाइयाँ मिलती या दी जाती हों।",
+      "correct_answer": "औषधालय",
+      "explanation": "‘जहाँ दवाइयाँ मिलती या दी जाती हों’ के लिए सही एक शब्द ‘औषधालय’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950023",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘कठोर और कड़वे वचन बोलने वाला’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "D",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘कटुभाषी’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "गुप्तचर"
+        },
+        {
+          "key": "B",
+          "text": "अध्यापक"
+        },
+        {
+          "key": "C",
+          "text": "उपरोक्त"
+        },
+        {
+          "key": "D",
+          "text": "कटुभाषी"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950024",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: कठोर और कड़वे वचन बोलने वाला।",
+      "correct_answer": "कटुभाषी",
+      "explanation": "‘कठोर और कड़वे वचन बोलने वाला’ के लिए सही एक शब्द ‘कटुभाषी’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950025",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो अपने काम में निपुण हो’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "A",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘कार्यकुशल’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "कार्यकुशल"
+        },
+        {
+          "key": "B",
+          "text": "आज्ञाकारी"
+        },
+        {
+          "key": "C",
+          "text": "आविष्कार"
+        },
+        {
+          "key": "D",
+          "text": "अध्यापक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950026",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जो अपने काम में निपुण हो।",
+      "correct_answer": "कार्यकुशल",
+      "explanation": "‘जो अपने काम में निपुण हो’ के लिए सही एक शब्द ‘कार्यकुशल’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950027",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जो छिपकर खबरें और भेद इकट्ठा करे’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "B",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘गुप्तचर’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "अध्यापक"
+        },
+        {
+          "key": "B",
+          "text": "गुप्तचर"
+        },
+        {
+          "key": "C",
+          "text": "आत्मकथा"
+        },
+        {
+          "key": "D",
+          "text": "उपरोक्त"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950028",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जो छिपकर खबरें और भेद इकट्ठा करे।",
+      "correct_answer": "गुप्तचर",
+      "explanation": "‘जो छिपकर खबरें और भेद इकट्ठा करे’ के लिए सही एक शब्द ‘गुप्तचर’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
+    },
+    {
+      "id": "g6-hin-ch25-mcq-950029",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "mcq",
+      "difficulty": "medium",
+      "bloom_level": "remember",
+      "stem": "‘जिसे छिपाकर रखना ज़रूरी हो’ — इस वाक्यांश के लिए एक शब्द कौन-सा है?",
+      "correct_answer": "C",
+      "explanation": "इस पूरे वाक्यांश का एक शब्द में रूप ‘गोपनीय’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01",
+      "options": [
+        {
+          "key": "A",
+          "text": "औषधालय"
+        },
+        {
+          "key": "B",
+          "text": "आधुनिक"
+        },
+        {
+          "key": "C",
+          "text": "गोपनीय"
+        },
+        {
+          "key": "D",
+          "text": "आकर्षक"
+        }
+      ]
+    },
+    {
+      "id": "g6-hin-ch25-short-950030",
+      "grade": 6,
+      "subject": "hindi",
+      "chapter_no": 25,
+      "chapter_title": "व्याकरण: अनेक शब्दों के लिए एक शब्द",
+      "sub_topic": "अनेक शब्दों के लिए एक शब्द",
+      "type": "short",
+      "difficulty": "medium",
+      "bloom_level": "understand",
+      "stem": "एक शब्द में लिखिए: जिसे छिपाकर रखना ज़रूरी हो।",
+      "correct_answer": "गोपनीय",
+      "explanation": "‘जिसे छिपाकर रखना ज़रूरी हो’ के लिए सही एक शब्द ‘गोपनीय’ है।",
+      "marks": 1,
+      "source": "curated",
+      "batch": "hindi-grammar-book-2027-01-01",
+      "tags": [
+        "syllabus-topic",
+        "ai-drafted",
+        "reworded"
+      ],
+      "created_at": "2027-01-01"
     }
   ]
 }
