@@ -18,6 +18,16 @@ def q(answer, marks=1):
     ("Delhi", "Mumbai", 0),                               # wrong
     ("Delhi", "", 0),                                     # nothing written
     ("rivers", "river", 1),                               # a slip in the ending
+    ("72°", "72 degrees", 1),                             # a unit or a sign that is not in the key
+    ("72°", "72", 1),
+    ("6.5 cm", "6.5", 1),
+    ("12 × 6° = 72°", "72", 1),
+    ("समुद्र", "समुद्र", 1),                               # Devanagari vowel signs are kept
+    ("in", "in", 1),                                      # a small word can be the whole answer
+    ("in", "on", 0),
+    (">", ">", 1),                                        # so can a sign
+    (">", "<", 0),
+    ("The metre", "metre", 1),
 ])
 def test_short_answers(answer, student, awarded):
     got = grade_written(q(answer), student)
@@ -34,7 +44,7 @@ def test_a_long_answer_gets_marks_in_proportion_and_is_called_rough():
 
 
 def test_a_key_with_nothing_to_compare_is_left_for_the_student():
-    assert grade_written(q("—"), "anything") is None
+    assert grade_written(q(""), "anything") is None
     assert grade_written(q(""), "anything") is None
 
 

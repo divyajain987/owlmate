@@ -250,3 +250,59 @@ def summary(conn: sqlite3.Connection, student: sqlite3.Row, today: date) -> dict
             "streaks": [{"days": d, "bonus": b} for d, b in STREAK_BONUS.items()], "badge": BADGE_BONUS, "report": REPORT_STARS,
         },
     }
+
+
+# ---- quick wins: how far the next star, streak bonus, badge or treat is -------------------------------------------------
+
+def quick_wins(conn: sqlite3.Connection, student: sqlite3.Row, today: date, s: dict[str, Any], treats: list[dict[str, Any]] | None = None) -> list[dict[str, str]]:
+    """A few short, friendly goals that are close: the next star from a test, the next streak bonus, the nearest badge and the
+    nearest treat. `s` is the summary (stars and badges so far); `treats` are the child's treats with their cost."""
+    sid = student["id"]
+    wins: list[dict[str, str]] = []
+    # the next star from a test
+    last = conn.execute("SELECT ref FROM reward_events WHERE student_id = ? AND kind = 'test' ORDER BY id DESC LIMIT 1", (sid,)).fetchone()
+    percent = int(last["ref"].split(":")[1]) if last and ":" in last["ref"] else None
+    if percent is None:
+        wins.append({"emoji": "⭐", "text": f"Finish a round of {TEST_MIN_QUESTIONS} or more questions and get {int(TIERS[-1][0])}% right to earn your first star."})
+    else:
+        need = next(((p, n) for p, n in sorted(TIERS) if percent < p), None)
+        if need:
+            wins.append({"emoji": "⭐", "text": f"Your last round was {percent}%. Get {int(need[0])}% right in a round of {TEST_MIN_QUESTIONS}+ questions for "
+                                                f"{'a star' if need[1] == 1 else f'{need[1]} stars'}."})
+        else:
+            wins.append({"emoji": "⭐", "text": "Your last round was perfect! Do it again for 3 more stars."})
+    # the next streak bonus
+    st = s["streak"]
+    nxt = next(((d, b) for d, b in sorted(STREAK_BONUS.items()) if d > st["current"]), None)
+    if nxt:
+        days, bonus = nxt
+        left = days - st["current"]
+        keep = "" if st["practised_today"] or st["current"] == 0 else " Practise today to keep your streak."
+        wins.append({"emoji": "🔥", "text": (f"Practise {days} days in a row for +{bonus} stars." if st["current"] == 0
+                                              else f"{left} more day{'s' if left != 1 else ''} in a row for +{bonus} stars.{keep}")})
+    # the nearest badge
+    earned = {b["id"] for b in s["badges"] if b.get("earned_at")}
+    answers = conn.execute("SELECT COUNT(*) FROM answers a JOIN rounds r ON r.id = a.round_id WHERE r.student_id = ?", (sid,)).fetchone()[0]
+    rounds = conn.execute("SELECT COUNT(*) FROM rounds WHERE student_id = ? AND finished_at IS NOT NULL", (sid,)).fetchone()[0]
+    near: list[tuple[int, str, str]] = []
+    if "first_round" not in earned and rounds == 0:
+        near.append((1, "🎯", "Finish your first round to win the First round badge (+5 stars)."))
+    for bid, n in (("answers_10", 10), ("answers_100", 100), ("answers_500", 500)):
+        if bid not in earned and answers < n:
+            near.append((n - answers, BADGE_BY_ID[bid]["emoji"], f"Answer {n - answers} more question{'s' if n - answers != 1 else ''} to win the {BADGE_BY_ID[bid]['name']} badge (+5 stars)."))
+            break
+    if "star_test" not in earned:
+        near.append((50, "💫", "Get every question right in a round of 5 or more to win the Perfect test badge (+5 stars)."))
+    if near:
+        near.sort()
+        wins.append({"emoji": near[0][1], "text": near[0][2]})
+    # the nearest treat
+    mine = [t for t in (treats or []) if t.get("active", True)]
+    ahead = sorted((t for t in mine if t["cost"] > s["available"]), key=lambda t: t["cost"])
+    if ahead:
+        gap = ahead[0]["cost"] - s["available"]
+        wins.append({"emoji": "🎁", "text": f"{gap} more star{'s' if gap != 1 else ''} to ask for “{ahead[0]['title']}”."})
+    elif any(t["cost"] <= s["available"] and not t.get("asked") for t in mine):
+        best = max((t for t in mine if t["cost"] <= s["available"] and not t.get("asked")), key=lambda t: t["cost"])
+        wins.append({"emoji": "🎁", "text": f"You have enough stars to ask for “{best['title']}”!"})
+    return wins[:4]

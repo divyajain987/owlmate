@@ -42,6 +42,9 @@ STOP = {
     "लिए", "द्वारा", "होता", "होती", "होते", "करना", "किया", "गया", "गई", "गए",
     # Sanskrit
     "च", "अस्ति", "सः", "सा", "तत्", "इति", "अपि", "एव",
+    # units: a number is right with or without its unit
+    "cm", "mm", "m", "km", "kg", "g", "mg", "l", "ml", "s", "sec", "min", "hr", "degree", "degrees", "rs", "rupee", "rupees",
+    "metre", "metres", "meter", "meters", "litre", "litres", "units", "unit", "सेमी", "मीटर", "किलो", "रुपये", "रुपया",
 }
 PUNCT = re.compile(r"[\s\.,;:!?\"'“”‘’()\[\]{}\-–—_/\\।॥|•*]+")
 SPLIT_ALTERNATIVES = re.compile(r"\s*(?:/|;|\bor\b|\bOR\b|\sया\s)\s*")
@@ -49,13 +52,27 @@ LABEL = re.compile(r"^\s*(?:model answer|answer|marking guide|उत्तर)\s
 ZERO_WIDTH = dict.fromkeys(map(ord, "\u200b\u200c\u200d\ufeff"), None)
 
 
+def _keep(token: str) -> str:
+    """Only letters, digits and the marks that belong to letters (Devanagari vowel signs): 72° becomes 72, 6.5 stays 6.5."""
+    return "".join(ch for ch in token if unicodedata.category(ch)[0] in "LNM" or (ch == "." and token.count(".") == 1 and token[0].isdigit()))
+
+
 def norm_tokens(text: str) -> list[str]:
     text = unicodedata.normalize("NFC", text or "").translate(ZERO_WIDTH).lower()
-    return [t for t in PUNCT.split(text) if t]
+    # keep a decimal point inside a number (6.5) before the punctuation split would remove it
+    text = re.sub(r"(?<=\d)\.(?=\d)", "\u2024", text)
+    tokens = [t.replace("\u2024", ".") for t in PUNCT.split(text) if t]
+    return [k for k in (_keep(t) for t in tokens) if k]
 
 
 def content_tokens(text: str) -> list[str]:
     return [t for t in norm_tokens(text) if t not in STOP]
+
+
+def all_tokens(text: str) -> list[str]:
+    """When every word of an answer is a small one ("in", "the metre"): the words, but not the articles."""
+    toks = norm_tokens(text)
+    return [t for t in toks if t not in ("the", "a", "an")] or toks
 
 
 def _round_half(x: float) -> float:
@@ -69,6 +86,8 @@ def _alternatives(model: str) -> list[str]:
     for part in SPLIT_ALTERNATIVES.split(model):
         if part and part != model:
             out.append(part)
+    if "=" in model:  # a worked answer ("12 x 6 = 72"): the result after the last "=" is accepted on its own
+        out.append(model.rsplit("=", 1)[1])
     inside = re.findall(r"[(（]([^)）]{2,80})[)）]", model)
     out += inside
     outside = re.sub(r"[(（][^)）]*[)）]", " ", model).strip()
@@ -95,17 +114,20 @@ def grade_written(question: dict[str, Any], answer_text: str) -> dict[str, Any] 
     """Marks for a written answer by comparing it with the answer key, or None when the key has nothing to compare with."""
     max_marks = float(question["marks"])
     model = (question.get("correct_answer") or "").strip()
-    key_tokens = content_tokens(model)
-    if not model or not key_tokens:
+    key_tokens = content_tokens(model) or all_tokens(model)  # an answer that is only a small word ("in", "on") is still an answer
+    if not model:
         return None
+    if not key_tokens:  # only signs, like ">": the answer must be the same signs
+        same = " ".join((answer_text or "").split()).lower() == " ".join(model.split()).lower()
+        return {"awarded": max_marks if same else 0.0, "max": max_marks, "matched": [], "missed": [] if same else [model], "method": "answer_key", "confidence": "high"}
     student_all = norm_tokens(answer_text)
-    student = {t for t in student_all if t not in STOP} or set(student_all)
+    student = set(student_all)
     if not student_all:
         return {"awarded": 0.0, "max": max_marks, "matched": [], "missed": key_tokens[:6], "method": "answer_key", "confidence": "high"}
     # 1. short answers: the student's answer matches one accepted answer
     best, best_tokens = -1.0, []
     for alt in _alternatives(model):
-        toks = list(dict.fromkeys(content_tokens(alt)))
+        toks = list(dict.fromkeys(content_tokens(alt) or all_tokens(alt)))
         if not toks:
             continue
         hit = [t for t in toks if _token_hit(t, student)]

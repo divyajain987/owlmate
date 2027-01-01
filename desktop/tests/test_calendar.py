@@ -219,19 +219,19 @@ def test_import_into_another_familys_child_is_refused(app, parent, client, maile
 def test_an_exam_in_a_week_raises_alerts_for_parent_and_child(parent, client):
     exam(parent)
     kid_alerts = client.get("/api/alerts").json()
-    assert [a["kind"] for a in kid_alerts][0] == "exam_soon" or {a["kind"] for a in kid_alerts} >= {"exam_soon"}
-    soon = next(a for a in kid_alerts if a["kind"] == "exam_soon")
-    assert "Half-yearly Social Science is in 7 days" in soon["title"] and "Not started: Test Chapter" in soon["body"]
+    # a child gets one short, friendly line per exam (the most pressing one), with the exam's topics so it can open practice
+    assert len(kid_alerts) == 1 and kid_alerts[0]["kind"] == "no_practice" and kid_alerts[0]["chapter_keys"] == [CH]
+    assert "Half-yearly Social Science" in kid_alerts[0]["title"] and len(kid_alerts[0]["body"]) < 80
 
     parent_alerts = parent.get("/api/alerts").json()
     p_soon = next(a for a in parent_alerts if a["kind"] == "exam_soon")
-    assert "Aarav's" in p_soon["title"] and p_soon["child_name"] == "Aarav"
+    assert "Aarav's" in p_soon["title"] and p_soon["child_name"] == "Aarav" and "Not started: Test Chapter" in p_soon["body"]  # the parent keeps the numbers
     assert len(client.get("/api/alerts").json()) == len(kid_alerts)  # not made twice
 
 
 def test_reminders_come_at_the_milestones_only(app, parent, client):
     exam(parent, days=7)
-    kinds = lambda: [a for a in client.get("/api/alerts").json() if a["kind"] == "exam_soon"]
+    kinds = lambda: [a for a in parent.get("/api/alerts").json() if a["kind"] == "exam_soon"]
     assert len(kinds()) == 1
     app.state.today = lambda: TODAY + timedelta(days=2)   # 5 days to go: still the 7-day reminder
     assert len(kinds()) == 1
@@ -278,7 +278,7 @@ def test_no_practice_close_to_an_exam_is_flagged(parent, client):
     exam(parent, days=5)
     assert "no_practice" in kinds_for(client)
     msg = next(a for a in client.get("/api/alerts").json() if a["kind"] == "no_practice")
-    assert "haven't practised" in msg["body"]
+    assert "Time to practise" in msg["title"] and "Ten questions" in msg["body"]
     mum = next(a for a in parent.get("/api/alerts").json() if a["kind"] == "no_practice")
     assert "0 of 4" in mum["body"] and "Aarav" in mum["title"]
 
@@ -305,7 +305,7 @@ def test_old_practice_counts_as_not_practising(settings, parent, client):
 
 def test_nagging_is_spaced_out(app, parent, client):
     exam(parent, days=5)
-    nags = lambda: [a for a in client.get("/api/alerts?" ).json() if a["kind"] == "no_practice"]
+    nags = lambda: [a for a in parent.get("/api/alerts?" ).json() if a["kind"] == "no_practice"]
     assert len(nags()) == 1
     app.state.today = lambda: TODAY + timedelta(days=1)
     assert len(nags()) == 1   # the next day: not again
@@ -683,8 +683,8 @@ def test_reminders_say_what_is_left_and_what_is_weak(three_chapters, parent, cli
     assert "Not started: Third Chapter." in body
     assert "Needs work (under 60% right): Second Chapter (1 of 4 right)." in body
     assert "Done and going well: Test Chapter." in body
-    kid_body = next(a for a in client.get("/api/alerts").json() if a["kind"] == "low_preparation")["body"]
-    assert "Third Chapter" in kid_body and "Second Chapter" in kid_body
+    kid = client.get("/api/alerts").json()
+    assert len(kid) == 1 and len(kid[0]["chapter_keys"]) == 3 and len(kid[0]["body"]) < 80  # short, with the topics to open practice on
 
 
 def test_one_weak_chapter_is_enough_to_raise_a_reminder(three_chapters, parent, client):
@@ -741,3 +741,15 @@ def test_a_read_alert_stays_in_the_last_month_list(app, parent, client, mailer):
     assert client.get("/api/alerts").json() == []
     assert len(client.get("/api/alerts?history=1").json()) == len(mine)  # nothing vanished
     assert client.get("/api/notices?history=1").status_code == 200
+
+
+def test_reading_a_childs_reminder_reads_the_others_for_the_same_exam(parent, client):
+    exam(parent, days=5)
+    parent.get("/api/alerts")  # raise the parent's too
+    one = client.get("/api/alerts").json()
+    assert len(one) == 1
+    assert client.post(f"/api/alerts/{one[0]['id']}/read").status_code == 200
+    assert client.get("/api/alerts").json() == []  # the exam's other reminders went with it
+    history = client.get("/api/alerts?history=1").json()
+    assert len(history) == 1 and history[0]["read"] is True  # still listed for the month, once
+
